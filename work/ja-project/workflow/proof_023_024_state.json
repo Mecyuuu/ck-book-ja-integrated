@@ -1,0 +1,44 @@
+{
+  "agent": "/root/proof_023_024",
+  "status": "complete",
+  "packets": {
+    "pp265-276": {
+      "source_path": "corpus/packets/pages-265-276-compact.json",
+      "source_hash": "9e6ab01fbb27d04cbd36b735f75d6ab2cc83973cecd5abbce9f0e05c88e3f93c",
+      "revised_hash": "a7a94950621cf3315c7b3009d0c275b7905cdc66d03c8d2cf46deab185fb95e4",
+      "final_hash": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "changes": [
+        {
+          "id": "u0273-024",
+          "field": "ja",
+          "issue": "直前のTYPEスロットとコードを踏まえ、ordinalがage-categoryの個々の属性値ではなくTYPE欄の値であることを明示する。型区分と属性値の混同を避けるための限定的な修正。",
+          "before": "TYPEスロットは、一覧中の値に順序を想定するかどうかを示す。型nominal（名義型）は、順序を想定しないことを意味する。別の値型であるage-category（年齢カテゴリ）には順序があるため、その型の値はordinal（順序型）となる。",
+          "after": "TYPEスロットは、一覧中の値に順序を想定するかどうかを示す。型nominal（名義型）は、順序を想定しないことを意味する。別の値型であるage-category（年齢カテゴリ）には順序があるため、TYPEスロットの値はordinal（順序型）となる。"
+        },
+        {
+          "id": "u0273-025",
+          "field": "ja",
+          "issue": "residence-application関係のタプルが表すrequestを、内心の希望と読める表現から、原文の申請という行為に明確化した。",
+          "before": "二つの概念の間に、residence-applicationという関係を定義する。この関係の各インスタンス（「タプル」）は、特定の申請者（個人または家族）が特定の住宅を希望することを表す。関係線の両端にある数字は、",
+          "after": "二つの概念の間に、residence-applicationという関係を定義する。この関係の各インスタンス（「タプル」）は、特定の申請者（個人または家族）による特定の住宅への申請を表す。関係線の両端にある数字は、"
+        }
+      ]
+    },
+    "pp277-288": {
+      "source_path": "corpus/packets/pages-277-288-compact.json",
+      "source_hash": "0cffeab3b978e3479dd857038b9dfc8fac04200939ff43a1dcfc086776f402fa",
+      "revised_hash": "7b14f0dd4314f77e77398c452932cd028ef8c5ab57cc42a9ce8f594122bd25dc",
+      "final_hash": "5dbfb8708cbb89ef03481930961c4d69744931cf28c96970f08e7caf587fd434",
+      "changes": [
+        {
+          "id": "u0285-011",
+          "field": "ja",
+          "issue": "every year or soの概数を保ったまま、日本語の頻度と期間の不自然な組合せを修正した。",
+          "before": "住宅の事例では、知識ベースの内容を埋めるのは難しくなかった。抽象化、要求、決定ルールに関するすべての情報が、隔週刊の情報誌に含まれていた。知識ベースに格納する領域知識の完全な一覧は、付録にある。これらのルールは、通常、定期的な更新が必要となる。例えば、家賃・収入の表は、毎年程度の間隔で変更される可能性が高い。",
+          "after": "住宅の事例では、知識ベースの内容を埋めるのは難しくなかった。抽象化、要求、決定ルールに関するすべての情報が、隔週刊の情報誌に含まれていた。知識ベースに格納する領域知識の完全な一覧は、付録にある。これらのルールは、通常、定期的な更新が必要となる。例えば、家賃・収入の表は、1年程度の間隔で変更される可能性が高い。"
+        }
+      ]
+    }
+  },
+  "completed_at": "2026-11-30T10:41:55.256511+00:00"
+}

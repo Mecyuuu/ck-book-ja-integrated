@@ -1,0 +1,132 @@
+{
+  "html_sha256": "361502721b2b1745f206e6dc7fba5f4a9f65889744bf21d2bb87ca22896b8443",
+  "method": "Inkscape with native and translated font glyphs converted to paths at their original advances and transforms. Source HTML is unchanged.",
+  "pages": [
+    {
+      "page": 32,
+      "source_svg_sha256": "a6729cf47ac0a923e7c55d7ae33b08aa424d48ba98069b0d8a3bdc2cf693689d",
+      "outline_file": "tmp/label-rule-final/page-0032-outlined.svg",
+      "outline_sha256": "9443e37c15653cd4e8cf333f38870fc9ff933f5acf19d6f5b9225841be446984",
+      "png": "tmp/label-rule-final/page-0032-ja.png",
+      "png_sha256": "71017804546e1e655f5efda68c8979bff4c6423d00f13d613035b6ea2a82b507",
+      "outlined_text_nodes": 39
+    },
+    {
+      "page": 62,
+      "source_svg_sha256": "f7fc65393ec43db3aa302c78c90bf6abbb301107937a5398e84af542a1ac1b05",
+      "outline_file": "tmp/label-rule-final/page-0062-outlined.svg",
+      "outline_sha256": "12074b050184f6c455e53a4b29e856c62f4f45516946e3b5ecd6dd8eceb8e55a",
+      "png": "tmp/label-rule-final/page-0062-ja.png",
+      "png_sha256": "9b99c43338f2b35d576795963f1e2cbf29acec59af04d74fd543e9b6c1862c11",
+      "outlined_text_nodes": 31
+    },
+    {
+      "page": 71,
+      "source_svg_sha256": "49ed874542298aef9de01aae2b35ad12c1e33a6b100826e1723cbead78879876",
+      "outline_file": "tmp/label-rule-final/page-0071-outlined.svg",
+      "outline_sha256": "39df1b2c519e9ae210df9fa4ebb3ebc80aaf47b807d0ceb12dfa740a0d6c99fc",
+      "png": "tmp/label-rule-final/page-0071-ja.png",
+      "png_sha256": "32b7efb3b1072a8b770c1bf053076449d60356f5315813a652a0b3af5818170a",
+      "outlined_text_nodes": 32
+    },
+    {
+      "page": 124,
+      "source_svg_sha256": "579a06873ce9e706509dc45180a69e538d93812f954a02cf6bf710423745cafc",
+      "outline_file": "tmp/label-rule-final/page-0124-outlined.svg",
+      "outline_sha256": "90bf985f5c61d3ee157bfcb59e82af6cc0fcdebca10d48a65c672f31390cb011",
+      "png": "tmp/label-rule-final/page-0124-ja.png",
+      "png_sha256": "dba00656ddaed9aa134301e23ad9765121695a0e40fbe7105376a214a4cee4c4",
+      "outlined_text_nodes": 32
+    },
+    {
+      "page": 171,
+      "source_svg_sha256": "9915c36abaa911b98e5bebfd04d2b43fe212c7d73761203b7ca4c4c54db45195",
+      "outline_file": "tmp/label-rule-final/page-0171-outlined.svg",
+      "outline_sha256": "8179b725738221cf5e959a4cf2b1578fb8f4c7c5782a9678947bfc1a08c9ea7e",
+      "png": "tmp/label-rule-final/page-0171-ja.png",
+      "png_sha256": "70eb82c9450a88e69eccc732621f88f3337876685acc015ddc7d76fab714e17b",
+      "outlined_text_nodes": 54
+    },
+    {
+      "page": 193,
+      "source_svg_sha256": "6cbec3e0991f51a48636490f309442f49941fd1c0a2bac21b2352b2eda35780a",
+      "outline_file": "tmp/label-rule-final/page-0193-outlined.svg",
+      "outline_sha256": "c3a436f06f5d746ba1d59746ae405e0568bb12ad275074d5d21bbbecb44dcd3f",
+      "png": "tmp/label-rule-final/page-0193-ja.png",
+      "png_sha256": "a4906ac8a7949f75b35dbe5cd625f645d906e2537b4b8de748589b2799231cc9",
+      "outlined_text_nodes": 29
+    },
+    {
+      "page": 199,
+      "source_svg_sha256": "54bb914d7690fef1f452e56857ca172ef01571ee60afda36ad61c47426251321",
+      "outline_file": "tmp/label-rule-final/page-0199-outlined.svg",
+      "outline_sha256": "03161dd031b5569e4549e9c5dee7f467c6583b3fc39725a6ee9e4f7ccb630892",
+      "png": "tmp/label-rule-final/page-0199-ja.png",
+      "png_sha256": "2fac2013bd6bfc1c8f47038b53fc0ea73a3b1d7d7a05929e06d960f23008a732",
+      "outlined_text_nodes": 53
+    },
+    {
+      "page": 235,
+      "source_svg_sha256": "c56d4f56a1d0d379e4647a165af4aeb393863f6f0316c16ffb2397dee398129b",
+      "outline_file": "tmp/label-rule-final/page-0235-outlined.svg",
+      "outline_sha256": "74cbaca66b6583c01374eb2b9e8179dea33724f2b842446db19f15b1c84733b9",
+      "png": "tmp/label-rule-final/page-0235-ja.png",
+      "png_sha256": "cb7fb294f506fb8a472b7c433b937ad5293e614ab327893d7f44072feb84b022",
+      "outlined_text_nodes": 33
+    },
+    {
+      "page": 240,
+      "source_svg_sha256": "c2f652da69c6449d79e71956b02814ac0f7937ad55a8b8be61026eee042c7af9",
+      "outline_file": "tmp/label-rule-final/page-0240-outlined.svg",
+      "outline_sha256": "fce90cad46f1dd27f067fab5ac7147309591bd069f52a88e8cbf44ddb5cc80af",
+      "png": "tmp/label-rule-final/page-0240-ja.png",
+      "png_sha256": "8368ae3de139c722f2be379913519484c088d616d5b849bb3a826561baf1976a",
+      "outlined_text_nodes": 31
+    },
+    {
+      "page": 244,
+      "source_svg_sha256": "dad2a959cea1696bde0d92448a821748469c08750d36c27b8394047637a24866",
+      "outline_file": "tmp/label-rule-final/page-0244-outlined.svg",
+      "outline_sha256": "cb8dcca8d30cad68f446ee1d33243b683d976d9c48de34d627410753113305a7",
+      "png": "tmp/label-rule-final/page-0244-ja.png",
+      "png_sha256": "02bb7c6aa756145b7866b54ac26ad3071c177e22038127d245ee3fae6900f8f7",
+      "outlined_text_nodes": 32
+    },
+    {
+      "page": 280,
+      "source_svg_sha256": "6a68d7d77bd90c90226f4cc6ec1b2c834a23906c41d58802d898f89ffb8b43ee",
+      "outline_file": "tmp/label-rule-final/page-0280-outlined.svg",
+      "outline_sha256": "347747febb0440df92e23742f6f8393375035b4fea2151d376ef67145159ea33",
+      "png": "tmp/label-rule-final/page-0280-ja.png",
+      "png_sha256": "7cdb3a70fd580595a9590dcf8e2243d74c2df69bf061cbded0ee87b93a555612",
+      "outlined_text_nodes": 48
+    },
+    {
+      "page": 324,
+      "source_svg_sha256": "0c20575ce62beae587a164ce623dfca962b35214ca24b9138ee51fb523c29dab",
+      "outline_file": "tmp/label-rule-final/page-0324-outlined.svg",
+      "outline_sha256": "82529796b331ef6824c4953bb064667dba143364bde582d1ab089e2afbe06142",
+      "png": "tmp/label-rule-final/page-0324-ja.png",
+      "png_sha256": "19fd77e26a4a5afef5f656d7959ef36f419c3410b5d4ed71dad0d6adf691edff",
+      "outlined_text_nodes": 35
+    },
+    {
+      "page": 347,
+      "source_svg_sha256": "637495483d6a22f03044b1c0aa1722e2f1cfdb1bccc0c015610df6330eeab7b7",
+      "outline_file": "tmp/label-rule-final/page-0347-outlined.svg",
+      "outline_sha256": "70878e2f034a0c153fbc8c3590934fbc4308570541c2861655afb2c5d42bf14f",
+      "png": "tmp/label-rule-final/page-0347-ja.png",
+      "png_sha256": "c91f411624b49b8f63872e9c1da9c5f86f90933a4c2cd26a46b6ddc56f4d51f9",
+      "outlined_text_nodes": 50
+    },
+    {
+      "page": 453,
+      "source_svg_sha256": "1de57917e2089e7045270d4e0f52da411034cf2725a30aefbdb7dd7b5ddeaac6",
+      "outline_file": "tmp/label-rule-final/page-0453-outlined.svg",
+      "outline_sha256": "080bc22bd70850d0512da9b66b64ec74bbd2934338389613ffdf2da9cf29735f",
+      "png": "tmp/label-rule-final/page-0453-ja.png",
+      "png_sha256": "49ffc09ea38a8b62b08c66640ea2b7cc7f86a8b37c9f3355935a3476168d8ca4",
+      "outlined_text_nodes": 30
+    }
+  ]
+}

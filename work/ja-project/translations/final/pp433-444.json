@@ -1,0 +1,1377 @@
+{
+  "batch_id": "pp433-444",
+  "stage": "final",
+  "agent": "/root/restore_final_proof",
+  "translations": [
+    {
+      "id": "u0433-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0433-002",
+      "notes": [],
+      "ja": "416",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0433-003",
+      "notes": [
+        "制御条件を表す非終端記号。"
+      ],
+      "ja": "control-condition",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-004",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0433-005",
+      "notes": [
+        "機能呼出しに解があるかを検査する。"
+      ],
+      "ja": "⟨ has-solution function-call ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-006",
+      "notes": [
+        "機能呼出しから新しい解が得られるかを検査する。"
+      ],
+      "ja": "⟨ new-solution function-call ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-007",
+      "notes": [
+        "ロールが空であるかを検査する。"
+      ],
+      "ja": "⟨ empty Role ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-008",
+      "notes": [
+        "二つの制御条件の論理積。"
+      ],
+      "ja": "⟨ control-condition and control-condition ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-009",
+      "notes": [
+        "二つの制御条件の論理和。"
+      ],
+      "ja": "⟨ control-condition or control-condition ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-010",
+      "notes": [
+        "二つの制御条件の排他的論理和。"
+      ],
+      "ja": "⟨ control-condition xor control-condition ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-011",
+      "notes": [
+        "制御条件の否定。"
+      ],
+      "ja": "⟨ not control-condition ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-012",
+      "notes": [
+        "ロールの要素数を整数と比較する。"
+      ],
+      "ja": "⟨ size Role comparison-operator Integer ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-013",
+      "notes": [
+        "ロールを値と比較する。"
+      ],
+      "ja": "⟨ Role comparison-operator Value ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-014",
+      "notes": [
+        "制御条件を丸括弧でまとめる。"
+      ],
+      "ja": "⟨ ( control-condition ) ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-015",
+      "notes": [
+        "制御条件を任意のテキストで記述する。"
+      ],
+      "ja": "\"Text\" .",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-016",
+      "notes": [
+        "ロール操作を表す非終端記号。"
+      ],
+      "ja": "role-operation",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-017",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0433-018",
+      "notes": [
+        "ロールにロール式の値を代入する。"
+      ],
+      "ja": "Role ‘:=’ role-expression ; .",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-019",
+      "notes": [
+        "ロール式を表す非終端記号。"
+      ],
+      "ja": "role-expression",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-020",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0433-021",
+      "notes": [
+        "ロール式の選択肢の一つはロールそのもの。"
+      ],
+      "ja": "Role |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-022",
+      "notes": [
+        "単項ロール演算子をロール式へ適用する。"
+      ],
+      "ja": "⟨ unary-role-operator role-expression ⟩ |",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-023",
+      "notes": [
+        "二つのロール式を二項ロール演算子で結ぶ。"
+      ],
+      "ja": "⟨ role-expression binary-role-operator role-expression ⟩ .",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-024",
+      "notes": [
+        "二項ロール演算子を表す非終端記号。"
+      ],
+      "ja": "binary-role-operator",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-025",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0433-026",
+      "notes": [
+        "追加add、削除delete、差を取るsubtractを列挙する。"
+      ],
+      "ja": "add | delete | subtract .",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-027",
+      "notes": [
+        "単項ロール演算子を表す非終端記号。"
+      ],
+      "ja": "unary-role-operator",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-028",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0433-029",
+      "notes": [
+        "要素member、選択select、無作為選択select-randomを列挙する。"
+      ],
+      "ja": "member | select | select-random .",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0433-030",
+      "notes": [],
+      "ja": "A.2.8 問題解決手法",
+      "preserved_reason": "Aは付録の節番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0433-031",
+      "notes": [],
+      "ja": "問題解決手法（PSM）は、一般化されたタスク手法である（第13章を参照）。PSMの記述は、通常、特定のアプリケーションの知識モデルには含めず、アプリケーション開発者が利用する別のライブラリに置く。仕様を完全なものにするため、対応する言語定義をここに含める。",
+      "preserved_reason": "PSMは問題解決手法の略称として保持する。"
+    },
+    {
+      "id": "u0433-032",
+      "notes": [
+        "PSM知識は、名前と任意の用語説明、0個以上のPSM記述を持つ。PSM自体は、名前、任意の用語説明と実現可能な問題型、機能への分解、入力・出力・中間ロール、制御構造を定める。任意の説明として、能力、仮定、実用上の考慮事項、費用、効用、通信プロトコルを置ける。"
+      ],
+      "ja": "psm-knowledge::= psm-knowledge Psm-knowledge [ terminology ] psm-description* end psm-knowledge [ Psm-knowledge ; ] . psm::= psm Psm ; [ terminology ] [ can-realize : problem-type , ... ; ] decomposition : functions : Function , ... ; roles : input : role-description+ output : role-description+ intermediate : role-description+ control-structure : control-structure [ competence : \"Text\" ; ] [ assumptions : \"Text\" ; ] [ pragmatic-concerns : \"Text\" ; ] [ cost : \"Text\" ; ] [ utility : \"Text\" ; ] [ communication-protocol : \"Text\" ; ] end psm [ Psm ; ] .",
+      "preserved_reason": "形式構文の記号と識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0434-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0434-002",
+      "notes": [],
+      "ja": "417",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0434-003",
+      "notes": [
+        "問題型として、評価、割当て、分類、構成、設計、診断、モデリング、監視、計画立案、予測、スケジューリング、または任意のテキストを指定する。"
+      ],
+      "ja": "problem-type::= assessment | assignment | classification | configuration | design | diagnosis | modelling | monitoring | planning | prediction | scheduling | \"Text\" .",
+      "preserved_reason": "BNFの形式構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0434-004",
+      "notes": [],
+      "ja": "A.2.9 オントロジーマッピング",
+      "preserved_reason": "Aは付録の節番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0434-005",
+      "notes": [],
+      "ja": "注　オントロジーマッピングの詳しい記述は、今後の研究課題である。"
+    },
+    {
+      "id": "u0434-006",
+      "notes": [
+        "オントロジーマッピングは、名前、任意の用語説明、対応付け元と対応付け先の領域スキーマ、対応付けを記したテキストからなる。"
+      ],
+      "ja": "ontology-mapping::= ontology-mapping Ontology-mapping ; [ terminology ] from : Domain-schema ; to : Domain-schema ; mappings : \"Text\" ; end ontology-mapping [ Ontology-mapping ; ] .",
+      "preserved_reason": "BNFの形式構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0434-007",
+      "notes": [],
+      "ja": "A.2.10 式",
+      "preserved_reason": "Aは付録の節番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0434-008",
+      "notes": [
+        "「発展途上」は原書の記述時点を指す。NMFの名称は原文どおり保持した。"
+      ],
+      "ja": "equationの構文は、NMF（Neutral Model Format）から採用した。NMFは、数学モデルを定義するための、発展途上の標準である。基本的な入口は、equationである（A.2.10節、417ページ）。演算子と、その優先順位の説明は、operator-precedenceにある（A.1.3節、404ページ）。",
+      "preserved_reason": "Aは付録の節番号を示す識別文字として保持する。NMFとNeutral Model Formatは標準の名称、equationとoperator-precedenceは参照先となる形式構文名として保持する。"
+    },
+    {
+      "id": "u0434-009",
+      "notes": [],
+      "ja": "式"
+    },
+    {
+      "id": "u0434-010",
+      "notes": [
+        "式は、括弧によるグループ化、単項の符号・否定演算子、二項の算術・論理・比較・参照・式演算子、符号なし定数、変数式、関数式、条件式から定義される。変数式には任意で微分と添字を付けられる。添字は角括弧内のコンマ区切りの式。符号なし定数は整数、実数、またはテキスト。関数式は関数名と括弧内の式の並び。条件式はif／thenと任意のelseを用い、end ifで閉じる。"
+      ],
+      "ja": "equation::= ‘(’ equation ‘)’ | sign-operator equation | negation-operator equation | equation arithmetic-operator equation | equation logical-operator equation | equation comparison-operator equation | equation dereference-operator equation | equation equation-operator equation | unsigned-constant | variable-expression | function-expression | conditional-expression . variable-expression::= Variable [ derivative ] [ subscripts ] . subscripts::= ‘[’ equation , ... ‘]’ . unsigned-constant::= Unsigned-integer | Unsigned-real | \"Text\" . function-expression::= Function ( equation , ... ) . conditional-expression::= if equation then equation [ else equation ] end if .",
+      "preserved_reason": "BNFの形式構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0435-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0435-002",
+      "notes": [],
+      "ja": "418",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-003",
+      "notes": [],
+      "ja": "演算子"
+    },
+    {
+      "id": "u0435-004",
+      "notes": [
+        "式を表す非終端記号equation。"
+      ],
+      "ja": "equation",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-005",
+      "notes": [
+        "等価演算子。"
+      ],
+      "ja": "equivalence-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-006",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-007",
+      "notes": [],
+      "ja": "‘=’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-008",
+      "notes": [
+        "代入演算子。"
+      ],
+      "ja": "assignment-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-009",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-010",
+      "notes": [],
+      "ja": "‘:=’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-011",
+      "notes": [
+        "符号演算子。"
+      ],
+      "ja": "sign-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-012",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-013",
+      "notes": [],
+      "ja": "‘+’ | ‘-’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-014",
+      "notes": [
+        "否定演算子。"
+      ],
+      "ja": "negation-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-015",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-016",
+      "notes": [
+        "notは論理否定。"
+      ],
+      "ja": "not .",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-017",
+      "notes": [
+        "算術演算子。"
+      ],
+      "ja": "arithmetic-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-018",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-019",
+      "notes": [],
+      "ja": "‘+’ | ‘-’ | ‘*’ | ‘/’ | ‘**’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-020",
+      "notes": [
+        "論理演算子。"
+      ],
+      "ja": "logical-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-021",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-022",
+      "notes": [
+        "論理積and、論理和or、排他的論理和xor。"
+      ],
+      "ja": "and | or | xor .",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-023",
+      "notes": [
+        "含意演算子。"
+      ],
+      "ja": "implication-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-024",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-025",
+      "notes": [],
+      "ja": "‘->’ | ‘<-’ | ‘<->’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-026",
+      "notes": [
+        "参照先を取得する演算子。"
+      ],
+      "ja": "dereference-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-027",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-028",
+      "notes": [],
+      "ja": "‘.’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-029",
+      "notes": [
+        "比較演算子。"
+      ],
+      "ja": "comparison-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-030",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-031",
+      "notes": [],
+      "ja": "‘<’ | ‘>’ | ‘<=’ | ‘>=’ | ‘==’ | ‘!=’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-032",
+      "notes": [
+        "微分演算子。"
+      ],
+      "ja": "derivative-operator",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-033",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-034",
+      "notes": [],
+      "ja": "‘’’ .",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0435-035",
+      "notes": [],
+      "ja": "A.2.11 補助構文",
+      "preserved_reason": "Aは付録の節番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0435-036",
+      "notes": [],
+      "ja": "多重度"
+    },
+    {
+      "id": "u0435-037",
+      "notes": [
+        "多重度はany（任意）、自然数による個数、自然数に+を付けた下限指定、または自然数同士を-で結んだ範囲で指定する。"
+      ],
+      "ja": "cardinality::= cardinality : cardinality-spec ; . cardinality-spec::= any | Natural | Natural \"+\" | Natural \"-\" Natural .",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-038",
+      "notes": [],
+      "ja": "ロール"
+    },
+    {
+      "id": "u0435-039",
+      "notes": [
+        "role:に続けてロール名とセミコロンを記す。"
+      ],
+      "ja": "role::= role : Role ; .",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-040",
+      "notes": [],
+      "ja": "用語説明"
+    },
+    {
+      "id": "u0435-041",
+      "notes": [
+        "用語説明には、description（説明）、sources（出典）、synonyms（同義語）、translation（翻訳語）をそれぞれ任意で指定できる。説明と出典はテキスト、同義語と翻訳語は名前の並びで記す。"
+      ],
+      "ja": "terminology::= [ description : \"Text\" ; ] [ sources : \"Text\" ; ] [ synonyms : Name , ... ; ] [ translation : Name , ... ; ] .",
+      "preserved_reason": "形式構文の識別子・記号を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0435-042",
+      "notes": [],
+      "ja": "構成要素には、テキストによる説明と出典（教科書、辞書）に加えて、同義語や翻訳語の一覧を注記できる。"
+    },
+    {
+      "id": "u0436-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0436-002",
+      "notes": [],
+      "ja": "419",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0436-003",
+      "notes": [],
+      "ja": "A.3 住宅割当てアプリケーションの知識モデル全体",
+      "preserved_reason": "Aは付録の節番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0436-004",
+      "notes": [
+        "Housingという知識モデルを開始する。"
+      ],
+      "ja": "KNOWLEDGE-MODEL Housing;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0436-005",
+      "notes": [
+        "コメントの日本語訳：住宅の事例研究における評価タスクの知識モデル。詳しくは第10章を参照。"
+      ],
+      "ja": "/* Knowledge model for the assessment task in the housing case study.\nSee for more information Chapter 10.",
+      "preserved_reason": "コード内コメントを原表記で保持し、その全文の日本語訳を注記する。"
+    },
+    {
+      "id": "u0436-006",
+      "notes": [
+        "著者：Guus Schreiber、UvA。最終更新：1998年5月25日。人名、所属略記、日付の原表記とコメント終端を保持する。"
+      ],
+      "ja": "AUTHOR:\nGuus Schreiber, UvA\nLAST MODIFIED:\n25 May 1998\n*/",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0436-007",
+      "notes": [
+        "residence-domainという領域知識を開始する。"
+      ],
+      "ja": "DOMAIN-KNOWLEDGE residence-domain;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0436-008",
+      "notes": [
+        "assessment-schemaという領域スキーマを開始する。"
+      ],
+      "ja": "DOMAIN-SCHEMA assessment-schema;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0436-009",
+      "notes": [
+        "DESCRIPTIONの訳：住宅配分システムのデータベース内にある、住宅の記述。",
+        "residenceの属性は、番号、住宅カテゴリ、建物種別、住所、市、部屋数、家賃、最小・最大居住者数、補助種別、床面積（平方メートル）、階、エレベータの有無。建物種別のhouseは戸建て住宅、apartmentは集合住宅の住戸。最小居住者数が最大居住者数以下という公理を持つ。"
+      ],
+      "ja": "CONCEPT residence;\nDESCRIPTION:\n\"A description of a residence in the database of the\ndistribution system\";\nATTRIBUTES:\nnumber: NATURAL;\ncategory: {starter-residence, follow-up-residence};\nbuild-type: {house, apartment};\nstreet-address: STRING;\ncity: STRING;\nnum-rooms: NATURAL;\nrent: REAL;\nmin-num-inhabitants: NATURAL;\nmax-num-inhabitants: NATURAL;\nsubsidy-type: subsidy-type-value;\nsurface-in-square-meters: NATURAL;\nfloor: NATURAL;\nlift-available: BOOLEAN;\nAXIOMS:\nmin-num-inhabitants <= max-num-inhabitants;\nEND CONCEPT residence;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0436-010",
+      "notes": [
+        "補助種別の値型subsidy-type-valueは名義型で、subsidizable（補助対象）とfree-sector（自由家賃部門）を値に持つ。"
+      ],
+      "ja": "VALUE-TYPE subsidy-type-value;\nTYPE: NOMINAL;\nVALUE-LIST: {subsidizable, free-sector};\nEND VALUE-TYPE subsidy-type-value;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0436-011",
+      "notes": [
+        "DESCRIPTIONの訳：住宅の申請候補者として登録された、個人または人々の集まり（世帯）。",
+        "applicant概念の属性として、登録番号、申請者の種別（starter／existing-resident）、氏名を定める。残りの属性は次ページへ続く。"
+      ],
+      "ja": "CONCEPT applicant;\nDESCRIPTION:\n\"A person or group of persons (household) registered as\npotential applicants for a residence\";\nATTRIBUTES:\nregistration-number: STRING;\napplicant-type: {starter, existing-resident};\nname: STRING;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0437-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0437-002",
+      "notes": [],
+      "ja": "420",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0437-003",
+      "notes": [
+        "applicantの属性の続き。住所、市、生年月日、年齢、年齢カテゴリ、年間総収入、世帯人数、世帯型を定める。公理は、現在日と生年月日の差をFLOORで切り捨てて年齢とする、原文どおりの式を保持する。"
+      ],
+      "ja": "street-address: STRING;\ncity: STRING;\nbirth-date: STRING;\nage: NATURAL;\nage-category: age-category-value;\ngross-yearly-income: NATURAL;\nhousehold-size: NATURAL;\nhousehold-type:\nhousehold-type-value;\nAXIOMS:\napplicant.age = FLOOR(TODAY() - applicant.birth-date);\nEND CONCEPT applicant;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0437-004",
+      "notes": [
+        "age-category-valueは順序型で、22歳以下、23～64歳、65歳以上の三つの値を持つ。列挙値の原表記を保持する。"
+      ],
+      "ja": "VALUE-TYPE age-category-value;\nTYPE: ORDINAL;\nVALUE-LIST: {’upto 22’, ’23-64’, ’65+’};\nEND VALUE-TYPE age-category-value;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0437-005",
+      "notes": [
+        "household-type-valueは名義型で、single-person（単身世帯）とmulti-person（複数人世帯）を持つ。"
+      ],
+      "ja": "VALUE-TYPE household-type-value;\nTYPE: NOMINAL;\nVALUE-LIST: {single-person, multi-person};\nEND VALUE-TYPE household-type-value;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0437-006",
+      "notes": [
+        "DESCRIPTIONの訳：申請者による、特定の住宅への申請。",
+        "residence-applicationはapplicantとresidenceを結ぶ二項関係。引数ごとの多重度は原記述の0+と0-2を保持し、application-dateは日付型とする。"
+      ],
+      "ja": "BINARY-RELATION residence-application;\nDESCRIPTION:\n\"Application of an applicant for a certain residence. \";\nARGUMENT-1: applicant;\nCARDINALITY: 0+;\nARGUMENT-2: residence;\nCARDINALITY: 0-2;\nATTRIBUTES:\napplication-date: DATE;\nEND BINARY-RELATION residence-application;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0437-007",
+      "notes": [
+        "コメントの日本語訳：評価知識の型。"
+      ],
+      "ja": "/* assessment knowledge types */",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0437-008",
+      "notes": [
+        "住宅申請の1個以上の記述から1個の抽象化された記述へ対応付けるルール型residence-abstraction。接続記号はhas-abstraction。終了名は原文のresidence--abstraction（二重ハイフン）を保持し、開始名との相違を訂正していない。"
+      ],
+      "ja": "RULE-TYPE residence-abstraction;\nANTECEDENT:\nresidence-application;\nCARDINALITY: 1+;\nCONSEQUENT:\nresidence-application;\nCARDINALITY: 1;\nCONNECTION-SYMBOL:\nhas-abstraction;\nEND RULE-TYPE residence--abstraction;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0437-009",
+      "notes": [
+        "住宅の基準residence-criterionは、真理値型のtruth-value属性を持つ概念。"
+      ],
+      "ja": "CONCEPT residence-criterion;\nATTRIBUTES:\ntruth-value: BOOLEAN;\nEND CONCEPT residence-criterion;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0438-002",
+      "notes": [],
+      "ja": "421",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-003",
+      "notes": [
+        "correct-household-size（適切な世帯人数）を、residence-criterionの下位概念として定義する。"
+      ],
+      "ja": "CONCEPT correct-household-size;\nSUB-TYPE-OF: residence-criterion;\nEND CONCEPT correct-household-size;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-004",
+      "notes": [
+        "correct-residence-type（適切な住宅種別）を、residence-criterionの下位概念として定義する。後のルールで使うcorrect-residence-categoryとは原文の名前が異なる。"
+      ],
+      "ja": "CONCEPT correct-residence-type;\nSUB-TYPE-OF: residence-criterion;\nEND CONCEPT correct-residence-type;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-005",
+      "notes": [
+        "residence-specific-constraints（住宅固有の制約）を、residence-criterionの下位概念として定義する。"
+      ],
+      "ja": "CONCEPT residence-specific-constraints;\nSUB-TYPE-OF: residence-criterion;\nEND CONCEPT residence-specific-constraints;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-006",
+      "notes": [
+        "rent-fits-income（所得に見合う家賃）を、residence-criterionの下位概念として定義する。"
+      ],
+      "ja": "CONCEPT rent-fits-income;\nSUB-TYPE-OF: residence-criterion;\nEND CONCEPT rent-fits-income;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-007",
+      "notes": [
+        "residence-requirementは、1個以上の住宅申請の記述から1個の住宅基準へ、indicatesで対応付けるルール型。"
+      ],
+      "ja": "RULE-TYPE residence-requirement;\nANTECEDENT:\nresidence-application;\nCARDINALITY: 1+;\nCONSEQUENT:\nresidence-criterion;\nCARDINALITY: 1;\nCONNECTION-SYMBOL:\nindicates;\nEND RULE-TYPE residence-requirement;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-008",
+      "notes": [
+        "residence-decisionは、value属性としてeligible（適格）とnot-eligible（不適格）のいずれかを持つ。"
+      ],
+      "ja": "CONCEPT residence-decision;\nATTRIBUTES:\nvalue: {eligible, not-eligible};\nEND CONCEPT residence-decision;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-009",
+      "notes": [
+        "residence-decision-ruleは、住宅の基準から住宅の判定へimpliesで結ぶルール型。"
+      ],
+      "ja": "RULE-TYPE residence-decision-rule;\nANTECEDENT:\nresidence-criterion;\nCONSEQUENT:\nresidence-decision;\nCONNECTION-SYMBOL:\nimplies;\nEND RULE-TYPE residence-decision-rule;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-010",
+      "notes": [
+        "assessment-schema領域スキーマを終了する。"
+      ],
+      "ja": "END DOMAIN-SCHEMA assessment-schema;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0438-011",
+      "notes": [
+        "system-description知識ベースで、assessment-schemaのresidence-abstractionを利用する。EXPRESSIONS以下にルール式を置く。コメントの日本語訳：抽象化ルール。"
+      ],
+      "ja": "KNOWLEDGE-BASE system-description;\nUSES:\nresidence-abstraction FROM assessment-schema;\nEXPRESSIONS:\n/* Abstraction rules */",
+      "preserved_reason": "知識ベースのコードとコメントを保持し、コメントの日本語訳とコードの説明を注記する。"
+    },
+    {
+      "id": "u0438-012",
+      "notes": [
+        "申請者の年齢が23未満という前件。HAS-ABSTRACTION以降の後件は次ページへ続く。"
+      ],
+      "ja": "applicant.age < 23\nHAS-ABSTRACTION",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0439-002",
+      "notes": [],
+      "ja": "422",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-003",
+      "notes": [
+        "前ページの年齢23未満という条件を、年齢カテゴリupto 22へ抽象化する。"
+      ],
+      "ja": "applicant.age-category = ’upto 22’;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-004",
+      "notes": [
+        "年齢23以上かつ65未満を、年齢カテゴリ23-64へ抽象化する。"
+      ],
+      "ja": "applicant.age >= 23 AND\napplicant.age < 65\nHAS-ABSTRACTION\napplicant.age-category = ’23-64’;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-005",
+      "notes": [
+        "年齢65以上を、年齢カテゴリ65+へ抽象化する。"
+      ],
+      "ja": "applicant.age >= 65\nHAS-ABSTRACTION\napplicant.age-category = ’65+’;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-006",
+      "notes": [
+        "世帯人数1を、世帯型single-personへ抽象化する。"
+      ],
+      "ja": "applicant.household-size = 1\nHAS-ABSTRACTION\napplicant.household-type = single-person;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-007",
+      "notes": [
+        "世帯人数が1より多い場合を、世帯型multi-personへ抽象化し、system-description知識ベースを終了する。"
+      ],
+      "ja": "applicant.household-size > 1\nHAS-ABSTRACTION\napplicant.household-type = multi-person;\nEND KNOWLEDGE-BASE system-description;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-008",
+      "notes": [
+        "measurement-system知識ベースで、assessment-schemaのresidence-requirementとresidence-decision-ruleを利用する。コメントの日本語訳：要求。"
+      ],
+      "ja": "KNOWLEDGE-BASE measurement-system;\nUSES:\nresidence-requirement FROM assessment-schema,\nresidence-decision-rule FROM assessment-schema;\nEXPRESSIONS:\n/* Requirements */",
+      "preserved_reason": "コードとコメントを原表記で保持し、コメントの日本語訳を注記する。"
+    },
+    {
+      "id": "u0439-009",
+      "notes": [
+        "コメントの日本語訳：住宅カテゴリは適切か。"
+      ],
+      "ja": "/* correct residence category? */",
+      "preserved_reason": "コードとコメントを原表記で保持し、コメントの日本語訳を注記する。"
+    },
+    {
+      "id": "u0439-010",
+      "notes": [
+        "補助種別がfree-sectorであれば、correct-residence-categoryの真理値をtrueとする。residence.descriptionという原文の参照経路を保持する。"
+      ],
+      "ja": "residence.description.subsidy-type = free-sector\nINDICATES\ncorrect-residence-category.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-011",
+      "notes": [
+        "住宅カテゴリがstarter-residence、申請者のsub-typeがstarterであれば、住宅カテゴリの適切さをtrueとする。原文のsub-typeは、概念定義の属性applicant-typeと表記が異なる。"
+      ],
+      "ja": "residence.category = starter-residence AND\napplicant.sub-type = starter\nINDICATES\ncorrect-residence-category.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-012",
+      "notes": [
+        "住宅カテゴリがfollow-up-residence、申請者のsub-typeがexisting-residentであれば、住宅カテゴリの適切さをtrueとする。sub-typeの表記を保持する。"
+      ],
+      "ja": "residence.category = follow-up-residence AND\napplicant.sub-type = existing-resident\nINDICATES\ncorrect-residence-category.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0439-013",
+      "notes": [
+        "コメントの日本語訳：世帯人数は適切か。"
+      ],
+      "ja": "/* correct household size? */",
+      "preserved_reason": "コードとコメントを原表記で保持し、コメントの日本語訳を注記する。"
+    },
+    {
+      "id": "u0439-014",
+      "notes": [
+        "世帯人数が住宅の最小居住者数以上かつ最大居住者数以下であるという前件。後件は次ページへ続く。"
+      ],
+      "ja": "residence.description.min-num-inhabitants <=\napplicant.household-size\nAND\nresidence.description.max-num-inhabitants >=\napplicant.household-size\nINDICATES",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0440-002",
+      "notes": [],
+      "ja": "423",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-003",
+      "notes": [
+        "前ページの世帯人数の条件から、correct-household-sizeの真理値をtrueとする。"
+      ],
+      "ja": "correct-household-size.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-004",
+      "notes": [
+        "コメントの日本語訳：所得に見合う家賃――自由家賃部門の住宅。"
+      ],
+      "ja": "/* rent fits income\nfree sector residence */",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0440-005",
+      "notes": [
+        "年間総収入が70000以上、家賃が1007より大きいとき、所得に見合う家賃という基準をtrueとする。数値と不等号は原文どおり保持する。"
+      ],
+      "ja": "applicant.gross-yearly-income >= 70000 AND\nresidence.description.rent > 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-006",
+      "notes": [
+        "コメントの日本語訳：所得に見合う家賃――22歳以下の単身世帯。"
+      ],
+      "ja": "/* rent fits income\nsingle-person upto 22\n*/",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0440-007",
+      "notes": [
+        "単身世帯、22歳以下、年間総収入27000未満、家賃524未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income < 27000 AND\nresidence.description.rent < 524\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-008",
+      "notes": [
+        "単身世帯、22歳以下、年間総収入27000以上35000未満、家賃1007未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income >= 27000 AND\napplicant.gross-yearly-income <\n35000 AND\nresidence.description.rent < 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-009",
+      "notes": [
+        "単身世帯、22歳以下、年間総収入35000以上45000未満、家賃600以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income >= 35000 AND\napplicant.gross-yearly-income <\n45000 AND\nresidence.description.rent >= 600\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-010",
+      "notes": [
+        "単身世帯、22歳以下、年間総収入45000以上70000未満、家賃810以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income >= 45000 AND\napplicant.gross-yearly-income <\n70000 AND\nresidence.description.rent >= 810\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0440-011",
+      "notes": [
+        "コメントの日本語訳：所得に見合う家賃――22歳以下の複数人世帯。"
+      ],
+      "ja": "/* rent fits income\nmulti-person upto 22\n*/",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0440-012",
+      "notes": [
+        "複数人世帯、22歳以下、年間総収入38000未満、家賃524未満という条件。後件は次ページへ続く。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income < 38000 AND\nresidence.description.rent < 524",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0441-002",
+      "notes": [],
+      "ja": "424",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-003",
+      "notes": [
+        "前ページの条件から、rent-fits-incomeの真理値をtrueとする。"
+      ],
+      "ja": "INDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-004",
+      "notes": [
+        "複数人世帯、22歳以下、年間総収入38000以上46000未満、家賃1007未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income >= 38000 AND\napplicant.gross-yearly-income <\n46000 AND\nresidence.description.rent < 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-005",
+      "notes": [
+        "複数人世帯、22歳以下、年間総収入46000以上56000未満、家賃600以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income >= 46000 AND\napplicant.gross-yearly-income <\n56000 AND\nresidence.description.rent >= 600\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-006",
+      "notes": [
+        "複数人世帯、22歳以下、年間総収入56000以上70000未満、家賃810以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’upto 22’ AND\napplicant.gross-yearly-income >= 56000 AND\napplicant.gross-yearly-income <\n70000 AND\nresidence.description.rent >= 810\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-007",
+      "notes": [
+        "コメントの日本語訳：所得に見合う家賃――23～64歳の単身世帯。"
+      ],
+      "ja": "/* rent fits income\nsingle-person 23-64 */",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0441-008",
+      "notes": [
+        "単身世帯、23～64歳、年間総収入25000未満、家賃679未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income < 25000 AND\nresidence.description.rent < 679\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-009",
+      "notes": [
+        "単身世帯、23～64歳、年間総収入25000以上35000未満、家賃1007未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income >= 25000 AND\napplicant.gross-yearly-income <\n35000 AND\nresidence.description.rent < 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0441-010",
+      "notes": [
+        "単身世帯、23～64歳、年間総収入35000以上45000未満、家賃600以上という条件。後件は次ページへ続く。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income >= 35000 AND\napplicant.gross-yearly-income <\n45000 AND\nresidence.description.rent >= 600\nINDICATES",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0442-002",
+      "notes": [],
+      "ja": "425",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-003",
+      "notes": [
+        "前ページの条件から、rent-fits-incomeの真理値をtrueとする。"
+      ],
+      "ja": "rent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-004",
+      "notes": [
+        "単身世帯、23～64歳、年間総収入45000以上70000未満、家賃810以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income >= 45000 AND\napplicant.gross-yearly-income <\n70000 AND\nresidence.description.rent >= 810\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-005",
+      "notes": [
+        "コメントの日本語訳：所得に見合う家賃――23～64歳の複数人世帯。"
+      ],
+      "ja": "/* rent fits income\nmulti-person 23-64 */",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0442-006",
+      "notes": [
+        "複数人世帯、23～64歳、年間総収入34000未満、家賃679未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income < 34000 AND\nresidence.description.rent < 679\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-007",
+      "notes": [
+        "複数人世帯、23～64歳、年間総収入24000以上46000未満、家賃1007未満の場合にtrueとする。直前のルールの34000と異なり、ここは原文どおり24000である。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income >= 24000 AND\napplicant.gross-yearly-income <\n46000 AND\nresidence.description.rent < 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-008",
+      "notes": [
+        "複数人世帯、23～64歳、年間総収入46000以上56000未満、家賃600以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income >= 46000 AND\napplicant.gross-yearly-income <\n56000 AND\nresidence.description.rent >= 600\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-009",
+      "notes": [
+        "複数人世帯、23～64歳、年間総収入56000以上70000未満、家賃810以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’23-64’ AND\napplicant.gross-yearly-income >= 56000 AND\napplicant.gross-yearly-income <\n70000 AND\nresidence.description.rent >= 810\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0442-010",
+      "notes": [
+        "コメントの日本語訳：所得に見合う家賃――65歳以上の単身世帯。"
+      ],
+      "ja": "/* rent fits income\nsingle-person 65+ */",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0442-011",
+      "notes": [
+        "単身世帯、65歳以上、年間総収入25000未満という条件。家賃の条件と後件は次ページへ続く。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income < 25000 AND",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0443-002",
+      "notes": [],
+      "ja": "426",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-003",
+      "notes": [
+        "前ページからの続きで、家賃679未満ならrent-fits-incomeをtrueとする。"
+      ],
+      "ja": "residence.description.rent < 679\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-004",
+      "notes": [
+        "単身世帯、65歳以上、年間総収入25000以上29000未満、家賃1007未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income >= 25000 AND\napplicant.gross-yearly-income <\n29000 AND\nresidence.description.rent < 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-005",
+      "notes": [
+        "単身世帯、65歳以上、年間総収入29000以上45000未満、家賃600以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income >= 29000 AND\napplicant.gross-yearly-income <\n45000 AND\nresidence.description.rent >= 600\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-006",
+      "notes": [
+        "単身世帯、65歳以上、年間総収入45000以上70000未満、家賃810以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = single-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income >= 45000 AND\napplicant.gross-yearly-income <\n70000 AND\nresidence.description.rent >= 810\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-007",
+      "notes": [
+        "コメントの日本語訳：所得に見合う家賃――65歳以上の複数人世帯。"
+      ],
+      "ja": "/* rent fits income\nmulti-person 65+ */",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0443-008",
+      "notes": [
+        "複数人世帯、65歳以上、年間総収入31000未満、家賃679未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income < 31000 AND\nresidence.description.rent < 679\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-009",
+      "notes": [
+        "複数人世帯、65歳以上、年間総収入31000以上39000未満、家賃1007未満の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income >= 31000 AND\napplicant.gross-yearly-income <\n39000 AND\nresidence.description.rent < 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0443-010",
+      "notes": [
+        "複数人世帯、65歳以上、年間総収入39000以上56000未満という条件。家賃の条件と後件は次ページへ続く。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income >= 39000 AND\napplicant.gross-yearly-income <\n56000 AND",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0444-002",
+      "notes": [],
+      "ja": "427",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-003",
+      "notes": [
+        "前ページからの続きで、家賃600以上ならrent-fits-incomeをtrueとする。"
+      ],
+      "ja": "residence.description.rent >= 600\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-004",
+      "notes": [
+        "複数人世帯、65歳以上、年間総収入56000以上70000未満、家賃810以上の場合にtrueとする。"
+      ],
+      "ja": "applicant.household-type = multi-person AND\napplicant.age-category = ’65+’ AND\napplicant.gross-yearly-income >= 56000 AND\napplicant.gross-yearly-income <\n70000 AND\nresidence.description.rent >= 810\nINDICATES\nrent-fits-income.truth-value = true;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-005",
+      "notes": [
+        "コメントの日本語訳：判定ルール。"
+      ],
+      "ja": "/* decision rules */",
+      "preserved_reason": "コードコメントを保持し、その日本語訳を注記する。"
+    },
+    {
+      "id": "u0444-006",
+      "notes": [
+        "住宅カテゴリ、世帯人数、家賃と所得、住宅固有の制約という四つの基準がすべてtrueなら、判定をeligible（適格）とする。"
+      ],
+      "ja": "correct-residence-category.truth-value = true AND\ncorrect-household-size.truth-value = true AND\nrent-fits-income.truth-value = true AND\nresidence-specific-constraints.truth-value = true\nIMPLIES\nresidence-decision.value = eligible;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-007",
+      "notes": [
+        "住宅カテゴリの基準がfalseなら、判定をnot-eligible（不適格）とする。"
+      ],
+      "ja": "correct-residence-category.truth-value = false\nIMPLIES\nresidence-decision.value = not-eligible;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-008",
+      "notes": [
+        "世帯人数の基準がfalseなら、判定をnot-eligible（不適格）とする。"
+      ],
+      "ja": "correct-household-size.truth-value = false\nIMPLIES\nresidence-decision.value = not-eligible;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-009",
+      "notes": [
+        "家賃と所得の基準がfalseなら、判定をnot-eligible（不適格）とする。"
+      ],
+      "ja": "rent-fits-income.truth-value = false\nIMPLIES\nresidence-decision.value = not-eligible;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-010",
+      "notes": [
+        "住宅固有の制約がfalseなら、判定をnot-eligible（不適格）とし、measurement-system知識ベースを終了する。"
+      ],
+      "ja": "residence-specific-constraints.truth-value = false\nIMPLIES\nresidence-decision.value = not-eligible;\nEND KNOWLEDGE-BASE measurement-system;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-011",
+      "notes": [
+        "領域知識の記述を終了する。"
+      ],
+      "ja": "END DOMAIN-KNOWLEDGE",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-012",
+      "notes": [
+        "assessment-inferencesという推論知識を開始する。"
+      ],
+      "ja": "INFERENCE-KNOWLEDGE assessment-inferences;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-013",
+      "notes": [
+        "case-description（ケース記述）は動的な知識ロールで、residence-applicationへ対応付ける。"
+      ],
+      "ja": "KNOWLEDGE-ROLE case-description;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING:\nresidence-application;\nEND KNOWLEDGE-ROLE case-description;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0444-014",
+      "notes": [
+        "case-specific-requirements（ケース固有の要求）は動的な知識ロール。領域への対応付けは次ページへ続く。"
+      ],
+      "ja": "KNOWLEDGE-ROLE case-specific-requirements;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING:",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    }
+  ],
+  "self_check": {
+    "all_target_ids": true,
+    "meaning_checked": true,
+    "numbers_checked": true,
+    "terminology_checked": true,
+    "independent_source_review_complete": true,
+    "independent_final_proofreading_complete": true,
+    "all_source_and_revised_units_reread": true,
+    "original_images_and_page_boundaries_checked": true
+  }
+}

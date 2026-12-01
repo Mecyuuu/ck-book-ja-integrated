@@ -1,0 +1,2324 @@
+{
+  "packet_id": "pp061-072",
+  "page_start": 61,
+  "page_end": 72,
+  "source_words": 4170,
+  "target_ids": [
+    "u0061-001",
+    "u0061-002",
+    "u0061-003",
+    "u0061-004",
+    "u0061-005",
+    "u0061-006",
+    "u0061-007",
+    "u0061-008",
+    "u0062-001",
+    "u0062-002",
+    "u0062-003",
+    "u0062-004",
+    "u0062-005",
+    "u0062-006",
+    "u0062-007",
+    "u0062-008",
+    "u0062-009",
+    "u0062-010",
+    "u0062-011",
+    "u0062-012",
+    "u0062-013",
+    "u0062-014",
+    "u0062-015",
+    "u0062-016",
+    "u0062-017",
+    "u0062-018",
+    "u0062-019",
+    "u0062-020",
+    "u0062-021",
+    "u0062-022",
+    "u0062-023",
+    "u0063-001",
+    "u0063-002",
+    "u0063-003",
+    "u0063-004",
+    "u0063-005",
+    "u0063-006",
+    "u0063-007",
+    "u0063-008",
+    "u0063-009",
+    "u0063-010",
+    "u0063-011",
+    "u0063-012",
+    "u0063-013",
+    "u0064-001",
+    "u0064-002",
+    "u0064-003",
+    "u0064-004",
+    "u0064-005",
+    "u0064-006",
+    "u0064-007",
+    "u0064-008",
+    "u0064-009",
+    "u0064-010",
+    "u0064-011",
+    "u0064-012",
+    "u0064-013",
+    "u0064-014",
+    "u0064-015",
+    "u0064-016",
+    "u0064-017",
+    "u0064-018",
+    "u0064-019",
+    "u0064-020",
+    "u0064-021",
+    "u0064-022",
+    "u0064-023",
+    "u0064-024",
+    "u0064-025",
+    "u0064-026",
+    "u0065-001",
+    "u0065-002",
+    "u0065-003",
+    "u0065-004",
+    "u0065-005",
+    "u0065-006",
+    "u0065-007",
+    "u0065-008",
+    "u0066-001",
+    "u0066-002",
+    "u0066-003",
+    "u0066-004",
+    "u0066-005",
+    "u0066-006",
+    "u0066-007",
+    "u0066-008",
+    "u0066-009",
+    "u0066-010",
+    "u0066-011",
+    "u0066-012",
+    "u0066-013",
+    "u0066-014",
+    "u0066-015",
+    "u0066-016",
+    "u0066-017",
+    "u0066-018",
+    "u0066-019",
+    "u0066-020",
+    "u0066-021",
+    "u0066-022",
+    "u0066-023",
+    "u0066-024",
+    "u0066-025",
+    "u0066-026",
+    "u0066-027",
+    "u0066-028",
+    "u0066-029",
+    "u0066-030",
+    "u0066-031",
+    "u0066-032",
+    "u0066-033",
+    "u0066-034",
+    "u0066-035",
+    "u0066-036",
+    "u0066-037",
+    "u0066-038",
+    "u0066-039",
+    "u0066-040",
+    "u0066-041",
+    "u0066-042",
+    "u0067-001",
+    "u0067-002",
+    "u0067-003",
+    "u0067-004",
+    "u0067-005",
+    "u0067-006",
+    "u0067-007",
+    "u0067-008",
+    "u0067-009",
+    "u0067-010",
+    "u0067-011",
+    "u0067-012",
+    "u0067-013",
+    "u0067-014",
+    "u0067-015",
+    "u0067-016",
+    "u0067-017",
+    "u0067-018",
+    "u0067-019",
+    "u0067-020",
+    "u0067-021",
+    "u0067-022",
+    "u0067-023",
+    "u0067-024",
+    "u0067-025",
+    "u0067-026",
+    "u0067-027",
+    "u0067-028",
+    "u0068-001",
+    "u0068-002",
+    "u0068-003",
+    "u0068-004",
+    "u0068-005",
+    "u0068-006",
+    "u0068-007",
+    "u0068-008",
+    "u0068-009",
+    "u0068-010",
+    "u0068-011",
+    "u0068-012",
+    "u0068-013",
+    "u0068-014",
+    "u0068-015",
+    "u0068-016",
+    "u0068-017",
+    "u0068-018",
+    "u0068-019",
+    "u0068-020",
+    "u0068-021",
+    "u0068-022",
+    "u0068-023",
+    "u0068-024",
+    "u0068-025",
+    "u0068-026",
+    "u0068-027",
+    "u0068-028",
+    "u0068-029",
+    "u0068-030",
+    "u0068-031",
+    "u0068-032",
+    "u0069-001",
+    "u0069-002",
+    "u0069-003",
+    "u0069-004",
+    "u0069-005",
+    "u0069-006",
+    "u0069-007",
+    "u0069-008",
+    "u0069-009",
+    "u0069-010",
+    "u0069-011",
+    "u0069-012",
+    "u0069-013",
+    "u0069-014",
+    "u0069-015",
+    "u0070-001",
+    "u0070-002",
+    "u0070-003",
+    "u0070-004",
+    "u0070-005",
+    "u0070-006",
+    "u0070-007",
+    "u0070-008",
+    "u0070-009",
+    "u0070-010",
+    "u0070-011",
+    "u0070-012",
+    "u0070-013",
+    "u0071-001",
+    "u0071-002",
+    "u0071-003",
+    "u0071-004",
+    "u0071-005",
+    "u0071-006",
+    "u0071-007",
+    "u0071-008",
+    "u0071-009",
+    "u0071-010",
+    "u0071-011",
+    "u0071-012",
+    "u0071-013",
+    "u0071-014",
+    "u0072-001",
+    "u0072-002",
+    "u0072-003",
+    "u0072-004",
+    "u0072-005",
+    "u0072-006",
+    "u0072-007",
+    "u0072-008",
+    "u0072-009",
+    "u0072-010",
+    "u0072-011",
+    "u0072-012",
+    "u0072-013",
+    "u0072-014",
+    "u0072-015",
+    "u0072-016",
+    "u0072-017",
+    "u0072-018",
+    "u0072-019",
+    "u0072-020",
+    "u0072-021",
+    "u0072-022",
+    "u0072-023",
+    "u0072-024",
+    "u0072-025",
+    "u0072-026",
+    "u0072-027",
+    "u0072-028",
+    "u0072-029",
+    "u0072-030",
+    "u0072-031",
+    "u0072-032"
+  ],
+  "context_before": [
+    {
+      "id": "u0060-007",
+      "page": 60,
+      "en": "Given the above results of the organization model study, ample material is now available for well-founded decision-making on feasibility and scope. Very briefly, following the format given for this in worksheet OM-5 the main proposed conclusions and decisions are as follows.",
+      "context_only": true
+    },
+    {
+      "id": "u0060-008",
+      "page": 60,
+      "en": "Business feasibility From the study it is clear that building a knowledge system for decision-making will not, in itself, solve the problem. Higher benefits in speeding up the overall process can be expected by focusing on improvements in archiving and reporting instead. Quantitative indicators have been given above. The knowledge-system solution would be limited with respect to needed changes in the organization. It would require a more decentralized PC-based computer infrastructure, and associated changes with respect to the individual offices. Also, the position of the testers would clearly change, while people at the intake might lose some of their discretionary power in making “gray area” decisions. If archiving and reporting is chosen as the target area, the impact on the organization is likely to be much more important. As can be seen by comparing the structure and process/task components of the organization model, several different departments play a role, and moreover these tasks reoccur at different places in the overall process. Even the external computer center, largely outside the control of the organization, would have to be involved.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0061-001",
+      "page": 61,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0061-002",
+      "page": 61,
+      "kind": "page_number",
+      "en": "44",
+      "en_sha256": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6",
+      "protected": true
+    },
+    {
+      "id": "u0061-003",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "Technical feasibility The main technical risk associated with the knowledge system according to the above analysis is how to deal with (or perhaps better, how to leave it to humans) the gray aspects (improper cheat or fudge data) of decision-making. These provide very good examples of tacit knowledge in the organization, hard to explicate and formalize in a computational fashion. The alternative solution, focusing on improving archiving and reporting, did not appear to pose technical risks, at least at the first stage (we mention in passing that it did later on).",
+      "en_sha256": "cb085879b7baa066b0d3136c97d0b15b9ca9114d62c0c3a88f38ec7da9a18a6d",
+      "protected": false
+    },
+    {
+      "id": "u0061-004",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "Project feasibility For the knowledge-system solution, the technical risk combined with the limited benefits expected in terms of time saved gives rise to wonder whether it is wise to continue now in the initially suggested direction. On the other hand, a project targeted at archiving and reporting would need, as a first step, to ensure participation and commitment from the various actors, or need to downscale desired procedural changes to a more restricted and local level to start with.",
+      "en_sha256": "7038cef8398f909ebc779dbefeffba7c9f427237a0d76c243aa673604b0b95ab",
+      "protected": false
+    },
+    {
+      "id": "u0061-005",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "Proposed actions Based on the organization model results, the best proposal obviously is to redirect the project from a knowledge system for decision-making, to simplifying the workflow and procedures related to archiving and reporting. Therefore, it was proposed to refrain from building a knowledge system for decision support, and to start working on the bottlenecks in archiving, which were now perceived — due to the organization model study — as the most crucial ones in dealing with the application backlog.",
+      "en_sha256": "4f3913f1ee49acd515510ee511dc76a5c303d41a7576fa1734caa07fa85779d0",
+      "protected": false
+    },
+    {
+      "id": "u0061-006",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "This case study shows how important it is to pay attention to organizational factors at an early stage, and it shows the capability of the CommonKADS methodology to clarify these factors in a step-by-step manner. This is even more pressing when the results are different from what one expects at the beginning, as was the case here. However, the experience described in the case study is not at all uncommon in practice. It points to an important lesson ensuing from knowledge management. As knowledge in an organization is often tacit, one should not be surprised when it turns out to be quite different from what you initially expect.",
+      "en_sha256": "acbb7e59d46f31c55ab41ceb7d3733281e768da2e3aa51dd0a05fc25fc3c7b8a",
+      "protected": false
+    },
+    {
+      "id": "u0061-007",
+      "page": 61,
+      "kind": "heading",
+      "en": "3.5 Impact and Improvement Analysis: Task and Agent Modelling",
+      "en_sha256": "2bcdfbbf54f857a0e6b09bda9df12f33d3305a30dc01c9f54300e3c89d37414f",
+      "protected": false
+    },
+    {
+      "id": "u0061-008",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "We now imagine that a feasibility study has been concluded positively, and that the knowledge project has got the green light to continue. So, it’s time to take the next step, and to zoom in on the features of the relevant tasks, the agents that carry them out, and on the knowledge items used by the agents in performing tasks. All these aspects refine the results from the organization model. For their description CommonKADS offers the task and agent models. The outcome of this study is detailed insight into the impact of a knowledge system, and especially what improvement actions are possible or necessary in the organization in conjunction with the introduction of a knowledge system.",
+      "en_sha256": "00aac79cfdb35228efc27127a062b285722e89da5c4bf310537bac821114ee7a",
+      "protected": false
+    },
+    {
+      "id": "u0062-001",
+      "page": 62,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0062-002",
+      "page": 62,
+      "kind": "page_number",
+      "en": "45",
+      "en_sha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c",
+      "protected": true
+    },
+    {
+      "id": "u0062-003",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "(Sub)Function and Flow",
+      "en_sha256": "c6adcaa7fee2ba9dde3b423cc77c8e79cf20201d310d6497c170ee0cb9a2ce65",
+      "protected": false
+    },
+    {
+      "id": "u0062-004",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Objects Structure (Data)",
+      "en_sha256": "e3fa7892f81c546570a86b2db27d5561f1b9e00006585e3863a20253f465f172",
+      "protected": false
+    },
+    {
+      "id": "u0062-005",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Information",
+      "en_sha256": "1cb0ba125f84c982b00ba3639cdfb2cee6b70f94b5e0115c045fef607af4f216",
+      "protected": false
+    },
+    {
+      "id": "u0062-006",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Time and Control",
+      "en_sha256": "ce01815e95211f920d7c6324fe83bd7465d7caf1b0c9d1db770c8fb8625b8af7",
+      "protected": false
+    },
+    {
+      "id": "u0062-007",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Systems (3D) View",
+      "en_sha256": "cf4464e7ba19a6130fa80cf24f37dd97f214985e1bd346556760b76e2addf9ad",
+      "protected": false
+    },
+    {
+      "id": "u0062-008",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Managerial",
+      "en_sha256": "c30ff067090ff4063b954c2c94f93907d5d77f8c4f7b99e9e949ce4202522b30",
+      "protected": false
+    },
+    {
+      "id": "u0062-009",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "View",
+      "en_sha256": "dcc839a4015c4b7dd9db959a8f757833b8adb92462a751b973386e453c6d58a3",
+      "protected": false
+    },
+    {
+      "id": "u0062-010",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Knowledge and Competences",
+      "en_sha256": "50aad4b753624010d4dbb2495a235f84370897be3895ac04db4782f9677cbe2c",
+      "protected": false
+    },
+    {
+      "id": "u0062-011",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "TASK MODEL",
+      "en_sha256": "6ae5c71c57e6c2d4d42f793670c79d069a372b2dda4dd307b6da57d95e2cabdd",
+      "protected": false
+    },
+    {
+      "id": "u0062-012",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Agents",
+      "en_sha256": "279b44d2ab4b40c0fc132f8f3051293544cca91de9c8aa14f2cd29adb132b0ee",
+      "protected": false
+    },
+    {
+      "id": "u0062-013",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Performance and Quality",
+      "en_sha256": "0fc372041dcb636358a97ed83568db0315e392d5de5d70c92613242d4497ca84",
+      "protected": false
+    },
+    {
+      "id": "u0062-014",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Resources",
+      "en_sha256": "e89b30aa1dc30a6ad8c34610689bede83b3ef645a24c3a84a0990826687fb735",
+      "protected": false
+    },
+    {
+      "id": "u0062-015",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Goal and Value",
+      "en_sha256": "0cac15ae17e9a1bbd91bd1fa0c2dbe733223b026415a35ae189a23805de4e1fd",
+      "protected": false
+    },
+    {
+      "id": "u0062-016",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "Figure 3.7 Overview of the CommonKADS task model.",
+      "en_sha256": "7c97fea3100b20b8e74b10693363ab3f34255ea16ace17ebf6f491227cac166f",
+      "protected": false
+    },
+    {
+      "id": "u0062-017",
+      "page": 62,
+      "kind": "figure_label",
+      "en": "The notion of task, although important, has different connotations. As a commonsense concept, it is a human activity to achieve some purpose. In the above organizational study it has been viewed in the (not incompatible) sense of a well-defined subpart of a business process. The notion of task has also emerged as a crucial one in the theory and methodol-",
+      "en_sha256": "3b78049ab81bc9716da28854b0e11906cd16b118b10f72bdbf3866a93106eb6e",
+      "protected": false
+    },
+    {
+      "id": "u0062-018",
+      "page": 62,
+      "kind": "paragraph",
+      "en": "ogy of knowledge systems and of knowledge sharing and reuse. Later we will see that it is a core technical concept in the modelling of expertise.",
+      "en_sha256": "b9256795f9532263d4efc8e629070183e7d80d362d759e0774b7c07352043f2d",
+      "protected": false
+    },
+    {
+      "id": "u0062-019",
+      "page": 62,
+      "kind": "paragraph",
+      "en": "Thus, we need a link between the notion of task in the human and organizational sense of the word, and the more information systems-oriented concept we will employ later on. The CommonKADS task model serves as this linking pin between the organizational aspect and the knowledge-system aspect of a task.",
+      "en_sha256": "b62bf5cc44b563d4742b077645d0d0ee3aeec3e43fcda6e8d6756004112739b5",
+      "protected": false
+    },
+    {
+      "id": "u0062-020",
+      "page": 62,
+      "kind": "paragraph",
+      "en": "In this perspective, the following definition is suitable. A task is a subpart of a business process that:",
+      "en_sha256": "c6303ee42e7668834cba238ab78854df3d93a8a566fbe4862d1b1acdae8e45e4",
+      "protected": false
+    },
+    {
+      "id": "u0062-021",
+      "page": 62,
+      "kind": "paragraph",
+      "en": "• represents a goal-oriented activity adding value to the organization;",
+      "en_sha256": "722931555e3889a77378c45af6ea3134b38f091ad195c4d8cdbda49b8b76c7bb",
+      "protected": false
+    },
+    {
+      "id": "u0062-022",
+      "page": 62,
+      "kind": "paragraph",
+      "en": "• handles inputs and delivers desired outputs in a structured and controlled way;",
+      "en_sha256": "d0c46a6058cb86026d4e7eb42836a3b36befbf61b69a53bbda0e62d25b6a9300",
+      "protected": false
+    },
+    {
+      "id": "u0062-023",
+      "page": 62,
+      "kind": "paragraph",
+      "en": "• consumes resources;",
+      "en_sha256": "5ae740a4e0440bfad80dec321ad8229cbb06c7bc97432e53e2351f1c5858c15f",
+      "protected": false
+    },
+    {
+      "id": "u0063-001",
+      "page": 63,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0063-002",
+      "page": 63,
+      "kind": "page_number",
+      "en": "46",
+      "en_sha256": "25fc0e7096fc653718202dc30b0c580b8ab87eac11a700cba03a7c021bc35b0c",
+      "protected": true
+    },
+    {
+      "id": "u0063-003",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "• requires (and provides) knowledge and other competences;",
+      "en_sha256": "0ee4437a2c54b3081d3d77ebec456bb9b6c03bc8df8a033cf67e1577e1c55f6b",
+      "protected": false
+    },
+    {
+      "id": "u0063-004",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "• is carried out according to given quality and performance criteria;",
+      "en_sha256": "164bc67ab8ccb953a4e0bc6941e8a87528fdd9a44ebe4373a165389d48770d92",
+      "protected": false
+    },
+    {
+      "id": "u0063-005",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "• is performed by responsible and accountable agents.",
+      "en_sha256": "4d001b5499b619e32d3a185f194d54d72bee91e4c5ab4564f3289583ba98c240",
+      "protected": false
+    },
+    {
+      "id": "u0063-006",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "A corresponding impression of the CommonKADS task model is depicted in Figure 3.7.",
+      "en_sha256": "eba79a5f3781827713f7a174e25a3b99982324f682e20f3718d92e84d1006001",
+      "protected": false
+    },
+    {
+      "id": "u0063-007",
+      "page": 63,
+      "kind": "heading",
+      "en": "3.5.1 Task Analysis",
+      "en_sha256": "20cf3c27be47e1514b42ba4356085f34ae87ea1c3e3e00d44602b0a5e8b9264f",
+      "protected": false
+    },
+    {
+      "id": "u0063-008",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "Following this definition (and Figure 3.7) of what a task is, the information covered in the task model is specified with the help of worksheet TM-1, given in Table 3.7. It can be viewed as a refinement of the data from worksheet OM-3 (Table 3.3).",
+      "en_sha256": "dee015708441f45f30ea07496c7e2edfef69aaa083e72e58bbc738913770b552",
+      "protected": false
+    },
+    {
+      "id": "u0063-009",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "A few points are worth noting here. Some of the items in the task model, such as value, quality, and performance, refer directly to organizational considerations. They predominantly have a management and business administration flavor. Here, CommonKADS provides the opportunity to integrate information from, e.g., quality assurance systems existing in the organization.",
+      "en_sha256": "5e4c2dd9a64f26920e0e9512f6b4a849db3fa23e39b75b492e4a97d8340740f3",
+      "protected": false
+    },
+    {
+      "id": "u0063-010",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "Other items in the task model, notably dependency/flow, objects handled, and time/control, have a natural link with state-of-the-art approaches to information-systems modelling, such as structured analysis and design, information engineering, and object-oriented methodology. In all these approaches, we find what we may call a three-dimensional view on information modelling. Such a 3D information model consists of the following dimensions:",
+      "en_sha256": "f531e49b798098ce7e04594f272f237ee730abb3076a7434a6d41ef0e29aa709",
+      "protected": false
+    },
+    {
+      "id": "u0063-011",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "Functional view A decomposition into subtasks, their inputs and outputs, and the I/O flow connecting these subtasks into an overall information flow network. Traditional data-flow diagrams are a widely used technique here. If you want to use a UML notation the best candidate is (again) an activity diagram (see the object-flow notations in Section 14.2).",
+      "en_sha256": "f10e46252fb8961bee1b1d7a9fb71a1ca261c52ffb9e80471c058aafe4430bd7",
+      "protected": false
+    },
+    {
+      "id": "u0063-012",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "Static information structure A description of the information content and structure of objects that are handled in the task, such as its input and output objects, in terms of entities and their relationships (or objects and associations). The UML class diagram is the notation of choice for modelling the information structure. This simplifies the link with subsequent detailed knowledge modelling. The main ingredients of the UML class-diagram notations can be found in Section 14.4.",
+      "en_sha256": "936d6ffa33f789dc1b2c01fbff882f522b8f03efa10031e5b3da937476048e39",
+      "protected": false
+    },
+    {
+      "id": "u0063-013",
+      "page": 63,
+      "kind": "paragraph",
+      "en": "Control or dynamic view A description of the temporal order of and control over the subtasks, providing a picture of the triggering events, decision-making points, and other knowledge about time aspects. Depending on the type of control, this aspect is commonly represented by means of either state diagrams (in case control is dominated by external events or is strongly asynchronous) or by means of activity diagrams (in case of (mostly) synchronous internal control). A quick introduction to state diagrams can be found in Section 14.3.",
+      "en_sha256": "c65e75f8d00a9e322bb5eee68a7d95704f176b549e0924b515c3857797f3282c",
+      "protected": false
+    },
+    {
+      "id": "u0064-001",
+      "page": 64,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0064-002",
+      "page": 64,
+      "kind": "page_number",
+      "en": "47",
+      "en_sha256": "31489056e0916d59fe3add79e63f095af3ffb81604691f21cad442a85c7be617",
+      "protected": true
+    },
+    {
+      "id": "u0064-003",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Task Model",
+      "en_sha256": "69a31ee3b65e492337c0693cc750be1354fc5bd98efdf8fe5fda720ada5d016b",
+      "protected": false
+    },
+    {
+      "id": "u0064-004",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Task Analysis Worksheet TM-1",
+      "en_sha256": "1d034a088d9e5b948de54acc1151a089da04b33c2f7aa008bc7748452d94b9ab",
+      "protected": false
+    },
+    {
+      "id": "u0064-005",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "TASK",
+      "en_sha256": "e3091486247e1aa08c721716ec36c40e218a9c3b84aff13396fa0f6e2b4d8b5d",
+      "protected": false
+    },
+    {
+      "id": "u0064-006",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Task identifier and task name",
+      "en_sha256": "ca9282400806ab23b25285b1b620e85964abcc393746a18193da214acd6a76bc",
+      "protected": false
+    },
+    {
+      "id": "u0064-007",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "ORGANIZATION",
+      "en_sha256": "43747dc4ca90dd3f8861641f19538e5e78a9143137153a6a72df88f07baeb817",
+      "protected": false
+    },
+    {
+      "id": "u0064-008",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Indicate the business process this task is a part of, and where in the organization (structure, people) it is carried out",
+      "en_sha256": "5b01a895a2086e7bf05cd922e11f1525c34c4b2b506ffe5f5fd6a98538066310",
+      "protected": false
+    },
+    {
+      "id": "u0064-009",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "GOAL AND VALUE",
+      "en_sha256": "398651af34b7ea35630e6307590d1e1187ce7be55920e8af644807faf3837861",
+      "protected": false
+    },
+    {
+      "id": "u0064-010",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Describe the goal of the task and the value that its execution adds to the process this task is a part of",
+      "en_sha256": "556e83ec38bfd94a588d31e22f4b07766c7c3d98c12eb57e96e726933816275f",
+      "protected": false
+    },
+    {
+      "id": "u0064-011",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "DEPENDENCY AND FLOW",
+      "en_sha256": "227e5722434c4e6c83314e7c13919c7baf2aa12a4ff09c95a782db112d1b2b1d",
+      "protected": false
+    },
+    {
+      "id": "u0064-012",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Input tasks: tasks delivering inputs to this task Output tasks: tasks that use (some of) the outputs of this task You can use a data-flow diagram or an activity diagram here to describe this.",
+      "en_sha256": "e8d9e95b2d3eb04bea2e35f71d22a2155d7eb1049fddc4779020f1cc7769723a",
+      "protected": false
+    },
+    {
+      "id": "u0064-013",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "OBJECTS HANDLED",
+      "en_sha256": "487ad654c0067f8c2afd961c7ed40c4aeca5a679e46a328faf19afddbaf21b8d",
+      "protected": false
+    },
+    {
+      "id": "u0064-014",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Input objects: The objects, including information and knowledge items, that are input to the task Output objects: The objects, including information and knowledge items, that are delivered by the task as outputs Internal objects Important objects (if any), including information and knowledge items, that are used internally within the task but are not input or output to other tasks You may want to include a class diagram here to describe the information objects handled by the task.",
+      "en_sha256": "8512bd1c0a5691500100da20e0e51352cef2c561271b72758a3128085c2f06b2",
+      "protected": false
+    },
+    {
+      "id": "u0064-015",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "TIMING AND CONTROL",
+      "en_sha256": "77b2b2fc559cde112e55a2038c6e947046c8fd4c331053ea0c6520044fccdba9",
+      "protected": false
+    },
+    {
+      "id": "u0064-016",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Describe frequency and duration of the task. Describe the control relation with other tasks. For this you may want to use a state diagram or a activity diagram. Describe control constraints: (i) preconditions that must hold before the task can be executed; (ii) postconditions that must hold as result of execution of the task.",
+      "en_sha256": "397469a7bb68e808f6d8840057dbf9d162e04a313a0874d9c34f746c7285327d",
+      "protected": false
+    },
+    {
+      "id": "u0064-017",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "AGENTS",
+      "en_sha256": "370f346f47cb65d94fd904ecb4ceeb17d784965984b0f8e52cce79ff95451a54",
+      "protected": false
+    },
+    {
+      "id": "u0064-018",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "The staff members and/or the information systems (cf. OM-2 and OM-3) that are responsible for carrying out the task",
+      "en_sha256": "69cadd5c2653b1520832619bea63075552fced8263953034231dc3ec0e3b4c33",
+      "protected": false
+    },
+    {
+      "id": "u0064-019",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "KNOWLEDGE AND COMPETENCE",
+      "en_sha256": "56be10f137dd352176468fbf8721863cae04b629b21271486b17c7edcabd42db",
+      "protected": false
+    },
+    {
+      "id": "u0064-020",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Competences needed for successful task performance. For the knowledge items involved, there is a separate worksheet TM-2. List other relevant skills and competences here. Indicate which elements of the task are knowledge intensive. Note that tasks can also deliver competences to the organization, and it may be worthwhile to indicate that here.",
+      "en_sha256": "12e970f215757b04efd7688d61270b17cd4bd71d9c19afe3c304be5dff783490",
+      "protected": false
+    },
+    {
+      "id": "u0064-021",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "RESOURCES",
+      "en_sha256": "77c7846a04be2c92d94cba13c1c34cfd2a2f4bbbb12f040c9919b621b5f85faa",
+      "protected": false
+    },
+    {
+      "id": "u0064-022",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "Describe and preferably quantify the various resources consumed by the task (staff time, systems and equipment, materials, financial budgets. The description is typically a refinement of the resource descriptions in OM-2",
+      "en_sha256": "01d120e1a78f870092be26bbeb2276dacba19ea5586bdd16c1f9ec20dabacf3a",
+      "protected": false
+    },
+    {
+      "id": "u0064-023",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "QUALITY AND PERFORMANCE",
+      "en_sha256": "1be33433acd0aae010ca53136579da20b558ecc45d5b28ddccdfceafde9cf0dd",
+      "protected": false
+    },
+    {
+      "id": "u0064-024",
+      "page": 64,
+      "kind": "figure_label",
+      "en": "List the quality and performance measures that are used by the organization to determine successful task execution",
+      "en_sha256": "51679a26a66a7c8d60920c0583bff391a40f839828bf86b33ede7dfe31a828e7",
+      "protected": false
+    },
+    {
+      "id": "u0064-025",
+      "page": 64,
+      "kind": "caption",
+      "en": "Table 3.7 Worksheet TM-1: Refined description of the tasks within the target process.",
+      "en_sha256": "565a27465a4e78396a081145f9e7e7e8fa763c83cdde9e1c5c1d969ad0d45e37",
+      "protected": false
+    },
+    {
+      "id": "u0064-026",
+      "page": 64,
+      "kind": "paragraph",
+      "en": "Note that most of the time these descriptions already exist, at least partially. We also want to point out that the knowledge model exploits a similar multidimensional view of knowledge modelling. These three dimensions are clearly reflected in the items in the task model indicated as dependency/flow, objects handled, and time/control. Hence, the task model provides an integrative link with accepted standard methodology for information modelling and analysis.",
+      "en_sha256": "b1bc9c3fa30d3ca75601ba40c605621a5b148db15b4bc70c058cdc6798a6fbc7",
+      "protected": false
+    },
+    {
+      "id": "u0065-001",
+      "page": 65,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0065-002",
+      "page": 65,
+      "kind": "page_number",
+      "en": "48",
+      "en_sha256": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71",
+      "protected": true
+    },
+    {
+      "id": "u0065-003",
+      "page": 65,
+      "kind": "heading",
+      "en": "3.5.2 Knowledge Bottleneck Analysis",
+      "en_sha256": "38d5f16f9a8615ab4643763211c912663607e9960944e51274c885684804b603",
+      "protected": false
+    },
+    {
+      "id": "u0065-004",
+      "page": 65,
+      "kind": "paragraph",
+      "en": "Next, the item of knowledge and competence is a key item in our task model, and for this reason it is again modelled by means of a separate worksheet TM-2, presented in Table 3.8. It constitutes a refinement of the data from worksheet OM-4 (Table 3.4) on knowledge assets. As with the other worksheets, it is rather self-explanatory. It has a highly important function, since it concentrates in detail on bottlenecks and improvements relating to specific areas of knowledge. Hence, this analysis is not only worthwhile for knowledge systems but is a useful step in knowledge management in general, to achieve superior use of knowledge by the organization.",
+      "en_sha256": "4953684fe14f6c6473b7e5a1727d30e1e801cd13de747c5e18855de9b2642eeb",
+      "protected": false
+    },
+    {
+      "id": "u0065-005",
+      "page": 65,
+      "kind": "paragraph",
+      "en": "Much of this information can be obtained by simple and direct questions to the people involved. Examples are: How often do you carry out this task? How much time does it take? Who depends on your results? Whom do you talk to in carrying out this task? What do you need in order to start with it? What happens to the organization if it goes wrong? What may go wrong, and what do you do then? How do you know that the task is successfully concluded? Such questions are best asked with the help of concrete task examples. With the answers you can write down a task scenario. Scenario techniques are very helpful in getting a practical understanding, and later on they are useful in validating the information and setting up a system test plan.",
+      "en_sha256": "c8bd8bcf19c78fa9d5c0b268f5193db2a6d19827d765fc6194a913524c616323",
+      "protected": false
+    },
+    {
+      "id": "u0065-006",
+      "page": 65,
+      "kind": "heading",
+      "en": "3.5.3 Agent Descriptions",
+      "en_sha256": "a6e146a1dc9f3095e77cff6a7a0252753000f937d4bd49d8901bd25993f5484d",
+      "protected": false
+    },
+    {
+      "id": "u0065-007",
+      "page": 65,
+      "kind": "paragraph",
+      "en": "The above steps in the impact and improvement study were dominated by the viewpoint of tasks to be carried out. It is also useful to consider the information from the rather different perspective of individual agents (staff workers; sometimes also information systems can be viewed as agents). This is done in the CommonKADS agent model, displayed in Table 3.9 by means of a rather straightforward worksheet AM-1. The purpose of the agent model is to understand the roles and competences that the various actors in the organization bring with them to perform a shared task. The information contained in the agent specification is for a large part a rearrangement of information already existing in previous worksheets. However, the present arrangement may be useful to better judge impacts and organizational changes from the viewpoint of the various agents. It also yields input information for other CommonKADS models, especially the communication model.",
+      "en_sha256": "9aa9796ca6d0d0ecdf4c91082030db83361b6f3c380cf83a2c0d2f9b44fc391d",
+      "protected": false
+    },
+    {
+      "id": "u0065-008",
+      "page": 65,
+      "kind": "paragraph",
+      "en": "To show graphically how agents participate in (new) tasks carried out by a (new) system, it is useful to construct a UML use-case diagram. This diagram shows what services are provided by a “system” to agents involved. Use-case diagrams are helpful when presenting potential solutions to stakeholders. A brief introduction into use-case diagrams can be found in Section 14.5.",
+      "en_sha256": "1cce1c9fc76f10f5ed473f9f2e261982019c8198d17b828030abdca65dfb0ff7",
+      "protected": false
+    },
+    {
+      "id": "u0066-001",
+      "page": 66,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0066-002",
+      "page": 66,
+      "kind": "page_number",
+      "en": "49",
+      "en_sha256": "0e17daca5f3e175f448bacace3bc0da47d0655a74c8dd0dc497a3afbdad95f1f",
+      "protected": true
+    },
+    {
+      "id": "u0066-003",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Task Model",
+      "en_sha256": "69a31ee3b65e492337c0693cc750be1354fc5bd98efdf8fe5fda720ada5d016b",
+      "protected": false
+    },
+    {
+      "id": "u0066-004",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Knowledge Item Worksheet TM-2",
+      "en_sha256": "057f77f369da55e491b0321fb60633c7323819b7b202cce25ff8c24a7db81918",
+      "protected": false
+    },
+    {
+      "id": "u0066-005",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "NAME",
+      "en_sha256": "eaa589322731009980d99891b5c7850ac5172dda7cdf73a533ab403332d7e944",
+      "protected": false
+    },
+    {
+      "id": "u0066-006",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Knowledge item",
+      "en_sha256": "ed92cef87d1c815ce96c1acabb5d10295b906af4f78915e706efb45cd5e56d93",
+      "protected": false
+    },
+    {
+      "id": "u0066-007",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "POSSESSED BY",
+      "en_sha256": "015d53ddad6106f0847400d52ba6c5c272b71a042daf2899aff48bee6a1770ca",
+      "protected": false
+    },
+    {
+      "id": "u0066-008",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Agent",
+      "en_sha256": "11b39c93777e8f1f3983bdba7c72b22fe68cfea20c677e9de53e17cb7dbfb19f",
+      "protected": false
+    },
+    {
+      "id": "u0066-009",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "USED IN",
+      "en_sha256": "f101c435ebd121c71ff37cbc7625a1fce7743485c9c960d4c14dd3575470fda4",
+      "protected": false
+    },
+    {
+      "id": "u0066-010",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Task identifier and name.",
+      "en_sha256": "778253172c5ff4f1a45df04db77ec194486e65835062f9454b5b1b3aa7e36181",
+      "protected": false
+    },
+    {
+      "id": "u0066-011",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "DOMAIN",
+      "en_sha256": "83762a435ee1d0600670a2f48f38000d900e2df158c69c38f72895c14bccc5fe",
+      "protected": false
+    },
+    {
+      "id": "u0066-012",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Wider domain the knowledge is embedded in (specialist field,",
+      "en_sha256": "6b0b002ebd13500104f356de4fdb2019a65580ff6eec36411798b8367efcd2fe",
+      "protected": false
+    },
+    {
+      "id": "u0066-013",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "discipline, branch of science or engineering, professional community)",
+      "en_sha256": "e9fc23a4490f3b45a08a8337706adf80bb081af46e8ff9dce59680b64f44613b",
+      "protected": false
+    },
+    {
+      "id": "u0066-014",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Nature of the knowledge",
+      "en_sha256": "3df87ca7581f3bf4f0c9e35cb0bb198e53d7ca6391fdb0e7a861a6d2da040d34",
+      "protected": false
+    },
+    {
+      "id": "u0066-015",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Bottleneck / to be improved?",
+      "en_sha256": "3f5025445077ab461e056fcd26825ca3e027089c851b2e832a20abe945e82691",
+      "protected": false
+    },
+    {
+      "id": "u0066-016",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Formal, rigorous",
+      "en_sha256": "56db010c674a5d2cd1d7a1e387636e53802ca3761e713f0fd8ea0acd4b5eb52a",
+      "protected": false
+    },
+    {
+      "id": "u0066-017",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Empirical, quantitative",
+      "en_sha256": "e6247f390327115942486272ff3b55347e6a150d58dc3f40b0b32da41dc37dd4",
+      "protected": false
+    },
+    {
+      "id": "u0066-018",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Heuristic, rules of thumb",
+      "en_sha256": "130cf3fea82bc20448ad03e06c4f141c8b437187b00c1f12561d43a45d2a9ded",
+      "protected": false
+    },
+    {
+      "id": "u0066-019",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Highly specialized, domain-specific",
+      "en_sha256": "732b0c5f0d8f795de0c386d74b52c48dce5e6b1e391f336469ca37065c7799a1",
+      "protected": false
+    },
+    {
+      "id": "u0066-020",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Experience-based",
+      "en_sha256": "0e4f00ac762371000adf852d4bbbf1f8db565fbb26aaa3547481d0cec398ce38",
+      "protected": false
+    },
+    {
+      "id": "u0066-021",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Action-based",
+      "en_sha256": "e3396688370dfd256f18c30ce9f715afa9897ece8b46343c92d11428b9f4d3a4",
+      "protected": false
+    },
+    {
+      "id": "u0066-022",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Incomplete",
+      "en_sha256": "75f33cdfc8e52098ea07f853e36473fe35bbe128d6c320019185bc888f9b3ca3",
+      "protected": false
+    },
+    {
+      "id": "u0066-023",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Uncertain, may be incorrect",
+      "en_sha256": "19c0ec790babce8895eb5425d783c8e6c9a8150fb174687b30759e329d027486",
+      "protected": false
+    },
+    {
+      "id": "u0066-024",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Quickly changing",
+      "en_sha256": "1e53ccb129ff0c98f7ffd91ae877bcc18c2ffa88ae0ec0b55bb9752ea56812ad",
+      "protected": false
+    },
+    {
+      "id": "u0066-025",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Hard to verify",
+      "en_sha256": "6416f02b1f767af27694a8d8263e94de9fb678e772902644326f67f4e255622f",
+      "protected": false
+    },
+    {
+      "id": "u0066-026",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Tacit, hard to transfer",
+      "en_sha256": "ad72358a26b27824e5e98047291129b7664b62cc37199cbc5884cfc8e7cd0d66",
+      "protected": false
+    },
+    {
+      "id": "u0066-027",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Form of the knowledge",
+      "en_sha256": "e04b03b1e10fbfa9e942bcde915dc91b83385fba47c034e2b10823dbb9bf7823",
+      "protected": false
+    },
+    {
+      "id": "u0066-028",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Mind",
+      "en_sha256": "a765af77a8a71f6f99eff13bbc9b45ad7d865a78ea93186b436e8771e42c2343",
+      "protected": false
+    },
+    {
+      "id": "u0066-029",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Paper",
+      "en_sha256": "35045eff549e30b5bdf44abb9999f383d87bc54002b130fdcdd05315e188419e",
+      "protected": false
+    },
+    {
+      "id": "u0066-030",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Electronic",
+      "en_sha256": "a284c4f1684aadafdf8d50fc232d831882ee957473e148922bb59dba21b5967b",
+      "protected": false
+    },
+    {
+      "id": "u0066-031",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Action skill",
+      "en_sha256": "fff3f0587eb75a6d5b32b68559a8129e7a91fa861a2129d6246eb084e2491c00",
+      "protected": false
+    },
+    {
+      "id": "u0066-032",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Other",
+      "en_sha256": "f97e9da0e3b879f0a9df979ae260a5f7e1371edb127c1862d4f861981166cdc1",
+      "protected": false
+    },
+    {
+      "id": "u0066-033",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Availability of knowledge",
+      "en_sha256": "794b0fdb575d48dfc9287550be1b423df90768ab39839c2deb9a61e6da6cb084",
+      "protected": false
+    },
+    {
+      "id": "u0066-034",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Limitations in time",
+      "en_sha256": "b4d5a6f7d2901f9afa2d0efb4b912ad2a0bb24aacdb3e8cac3120c5cae03e3c0",
+      "protected": false
+    },
+    {
+      "id": "u0066-035",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Limitations in space",
+      "en_sha256": "8a7136c2970ebed01036647c96023f0b9343197ee86ec2d2fe853ef272015217",
+      "protected": false
+    },
+    {
+      "id": "u0066-036",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Limitations in access",
+      "en_sha256": "2c0599c083e3b2de294806182aa7ab2dbde6b4de2a80e98ee0ed6923e72c1327",
+      "protected": false
+    },
+    {
+      "id": "u0066-037",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Limitations in quality",
+      "en_sha256": "1688c540df2f5c69c4432770bc906a3289620c60aa81f0f02b98574c3406156d",
+      "protected": false
+    },
+    {
+      "id": "u0066-038",
+      "page": 66,
+      "kind": "figure_label",
+      "en": "Limitations in form",
+      "en_sha256": "b33bf51751e7d769dfd38d1b4ac32fa83fdb273844f0e5b417e4736d2ba01034",
+      "protected": false
+    },
+    {
+      "id": "u0066-039",
+      "page": 66,
+      "kind": "caption",
+      "en": "Table 3.8 Worksheet TM-2: Specification of the knowledge employed for a task, and possible bottlenecks and areas for improvement.",
+      "en_sha256": "b208af6c39b955a12a75e880137b511c1e2cdef23ff2afe9bc7dd6f0a8693d0e",
+      "protected": false
+    },
+    {
+      "id": "u0066-040",
+      "page": 66,
+      "kind": "heading",
+      "en": "3.5.4 Recommendations and Actions",
+      "en_sha256": "b93fe47f5b6db390291fc6641b8c50b65b9a5cce8807500d54d27b6c20d661cc",
+      "protected": false
+    },
+    {
+      "id": "u0066-041",
+      "page": 66,
+      "kind": "paragraph",
+      "en": "Finally, with the worksheets TM-1, TM-2, and AM-1 we have collected all information related to the task and agent models (see also Figure 3.7). The remaining step is to integrate this information into a document for managerial decision-making about changes and improvements in the organization. For this purpose, Table 3.10 presents a complete checklist (constituting worksheet OTA-1).",
+      "en_sha256": "8590e6ff8576a4307b610ef3ddd308754adbd839c0de2e83dd56c6895f88fd9b",
+      "protected": false
+    },
+    {
+      "id": "u0066-042",
+      "page": 66,
+      "kind": "paragraph",
+      "en": "Proposed actions for improvement are accompanying measures, but are not part of the knowledge-systems work itself. However, they are highly important for ensuring com-",
+      "en_sha256": "4fc3e7f4c9ee8174eea6beb3706bb910c7c0d649d4f9a3c079d9d1f80bb841b8",
+      "protected": false
+    },
+    {
+      "id": "u0067-001",
+      "page": 67,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0067-002",
+      "page": 67,
+      "kind": "page_number",
+      "en": "50",
+      "en_sha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+      "protected": true
+    },
+    {
+      "id": "u0067-003",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "Agent Model",
+      "en_sha256": "8336b2fbda794c0de80008be33a09a2d208e54a9387b91faacd4300ca7c3d99e",
+      "protected": false
+    },
+    {
+      "id": "u0067-004",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "Agent Worksheet AM-1",
+      "en_sha256": "470b3dd246f31388448f27675e48bad4c22829fc84dca4d56caa70298b18c11b",
+      "protected": false
+    },
+    {
+      "id": "u0067-005",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "NAME",
+      "en_sha256": "eaa589322731009980d99891b5c7850ac5172dda7cdf73a533ab403332d7e944",
+      "protected": false
+    },
+    {
+      "id": "u0067-006",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "Name of the agent",
+      "en_sha256": "c12ff6e125e801f096d5ffd3fa2d5e65495b43f5df58ba93e02183faf465410c",
+      "protected": false
+    },
+    {
+      "id": "u0067-007",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "ORGANIZATION",
+      "en_sha256": "43747dc4ca90dd3f8861641f19538e5e78a9143137153a6a72df88f07baeb817",
+      "protected": false
+    },
+    {
+      "id": "u0067-008",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "Indicate how the agent is positioned in the organization, as inherited from the organization-model worksheet descriptions, including the type (human, information system), position in the organization structure, ...",
+      "en_sha256": "fd646f1627adb5c293d8c06f036ddbc3ed131c67326521ae4e044b1518a918c0",
+      "protected": false
+    },
+    {
+      "id": "u0067-009",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "INVOLVED IN",
+      "en_sha256": "a9861e012f8c15d8c242cac2df7bc6afe6fe5729b960d3e070d10cc172e2052a",
+      "protected": false
+    },
+    {
+      "id": "u0067-010",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "List of tasks (cf. TM-1)",
+      "en_sha256": "206167c1c8cded13e0d6d1f37525fd621aadc8849e771c6a35723e7a0ce020e6",
+      "protected": false
+    },
+    {
+      "id": "u0067-011",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "COMMUNICATES WITH",
+      "en_sha256": "cf910f443cb4f3f9fbce1a056539783066bf71f48f3715730ed3a230e7323992",
+      "protected": false
+    },
+    {
+      "id": "u0067-012",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "List of agent names",
+      "en_sha256": "56b68c82a31ad2f1dcdb2b7ceb9283a1075177aaa21c1b4e3cb9011d067763eb",
+      "protected": false
+    },
+    {
+      "id": "u0067-013",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "KNOWLEDGE",
+      "en_sha256": "7dbef783a890cc6b396427ccab7cec1188d58a9419d3c4ef536edf08b70b26df",
+      "protected": false
+    },
+    {
+      "id": "u0067-014",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "List of knowledge items possessed by the agent (cf. TM-2)",
+      "en_sha256": "9b6ddf02366292ecef77302526b156f0f39e117fbb367e867d0a0363513b330d",
+      "protected": false
+    },
+    {
+      "id": "u0067-015",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "OTHER COMPETENCES",
+      "en_sha256": "5c7744e58d5e99e837c5111a0ffe80155b2555008ce1fcfc02b964af60007f99",
+      "protected": false
+    },
+    {
+      "id": "u0067-016",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "List of other required or present competences of the agent",
+      "en_sha256": "6f6fb33dca9af932fd1c5ba8ba0716555c690380548f1fa7bf912e3b8937a28f",
+      "protected": false
+    },
+    {
+      "id": "u0067-017",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "RESPONSIBILITIES AND CONSTRAINTS",
+      "en_sha256": "cd6c363753f2728cd4f1aa5f76ba96b79c6f88572d2fa8d79fd65c964f68bc66",
+      "protected": false
+    },
+    {
+      "id": "u0067-018",
+      "page": 67,
+      "kind": "figure_label",
+      "en": "List of responsibilities the agent has in task execution, and of restrictions in this respect. Constraints may refer to limitations in authority, but also to inside or outside legal or professional norms, or the like.",
+      "en_sha256": "1c876a0dd6d4d2cfedcfda078aeb54bd1f289ffd71e9dc05c8453766c966d5c8",
+      "protected": false
+    },
+    {
+      "id": "u0067-019",
+      "page": 67,
+      "kind": "caption",
+      "en": "Table 3.9 Worksheet AM-1: Agent specification according to the CommonKADS agent model.",
+      "en_sha256": "386f15f5d71342b8d264a6795fa7a56bb479adc483b6477bec976956922edecb",
+      "protected": false
+    },
+    {
+      "id": "u0067-020",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "mitment and support from the relevant players in the organization. The major issues for decision-making here are:",
+      "en_sha256": "bc2a9e2748036557712e59ee83836be94e85ccd6ba6deced55b5b32bf155f2ac",
+      "protected": false
+    },
+    {
+      "id": "u0067-021",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "• Are organizational changes recommended and if so, which ones?",
+      "en_sha256": "6909cb20f5ccfb6a7611ea90b8b8cc1773417ce8fbb376ce2061eefb775e59a3",
+      "protected": false
+    },
+    {
+      "id": "u0067-022",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "• What measures have to be implemented regarding specific tasks and workers involved? In particular, what improvements are possible regarding use and availability of knowledge?",
+      "en_sha256": "b3fcd80c232b2cf3c27af8aa68b8bbe129cb53d35c83fcd5db71bbb3b197b9a7",
+      "protected": false
+    },
+    {
+      "id": "u0067-023",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "• Have these changes sufficient support from the people involved? Are further facilitating actions called for?",
+      "en_sha256": "c264560c0e437f9a3e876bc561bcf4aabd780281fd45472d642d92216cb90021",
+      "protected": false
+    },
+    {
+      "id": "u0067-024",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "• What will be the further direction of the knowledge system project?",
+      "en_sha256": "cfc5090d69c42b40373319d963b33f5e9ec0a0ce2b2696adf3b2447e17c29ec3",
+      "protected": false
+    },
+    {
+      "id": "u0067-025",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "This completes the organization-task-agent analysis. Even without building knowledge systems, it is likely that this analysis brings to the surface many measures and improvements that lead to better use of knowledge by the organization.",
+      "en_sha256": "9352bc1c747bd65395e91506f91a09d7ffadce8b32882e5822c05fa7146702fe",
+      "protected": false
+    },
+    {
+      "id": "u0067-026",
+      "page": 67,
+      "kind": "heading",
+      "en": "3.6 Case: Ice-Cream Product Development",
+      "en_sha256": "87c0355edd7a514d3190dbeaf17629145389a8f7bac7e3f8f7d38bd17c45eed7",
+      "protected": false
+    },
+    {
+      "id": "u0067-027",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "Did it ever occur to you that ice cream is a very knowledge-intensive product? Ice cream, as simple as it may seem, actually involves deep knowledge about an amalgam of delicate product structures and properties, about sophisticated production processes, and last but not least, about consumer preferences that are often local and change over time. In a successful ice-cream business, these very different knowledge areas have to be strongly intertwined. Catering to ever-changing consumer interests in addition requires a steady stream of new ice-cream products that appear on the market in a timely fashion.",
+      "en_sha256": "1cc1a03b35cd2008c8d5c62140f0d7f7f87258705251ee743a918de8a5a60b66",
+      "protected": false
+    },
+    {
+      "id": "u0067-028",
+      "page": 67,
+      "kind": "paragraph",
+      "en": "Ice cream thus represents a tough knowledge management challenge. At the Unilever company this challenge has been taken up. As a case study, we discuss the PARIS project",
+      "en_sha256": "139233ec3fccd03c1af32b0aae58465eaa0f12319731f78ebb7ea7d97a9b8510",
+      "protected": false
+    },
+    {
+      "id": "u0068-001",
+      "page": 68,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0068-002",
+      "page": 68,
+      "kind": "page_number",
+      "en": "51",
+      "en_sha256": "031b4af5197ec30a926f48cf40e11a7dbc470048a21e4003b7a3c07c5dab1baa",
+      "protected": true
+    },
+    {
+      "id": "u0068-003",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "Organization, Task, Agent Models",
+      "en_sha256": "3200f9540cb21a38041cb55cc7853feffb8c10e2fc02b4445f56a3f892446d1d",
+      "protected": false
+    },
+    {
+      "id": "u0068-004",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "Worksheet OTA-1: Checklist for Impact and Improvement Decision Document",
+      "en_sha256": "6c97e5e3c563549091dcc95cec0e2ff17e952d14ec5f8707e0a5da514032f9b8",
+      "protected": false
+    },
+    {
+      "id": "u0068-005",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "IMPACTS AND CHANGES IN ORGANIZATION",
+      "en_sha256": "6616b2d34a65a6c1d47f73c4910fbe43823dab3537645f1d3e8e37c3e1da493f",
+      "protected": false
+    },
+    {
+      "id": "u0068-006",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "Describe which impacts and changes the considered knowledge system solution brings with respect to the organization, by comparing the differences between the organization model (worksheet OM-2) in the current situation, and how it will look in the future. This has to be done for all (variant) components in a global fashion (specific aspects for individual tasks or staff members are dealt with below).",
+      "en_sha256": "4ded83ee07e0faf72ff182264c0e5830ed0f72baa080e235ada5ccc7b4e9efb2",
+      "protected": false
+    },
+    {
+      "id": "u0068-007",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "1. Structure",
+      "en_sha256": "c8f58aa8a6289a5ff439e524e809d341b4f26decbb8a8f3f37ad46bd81265f76",
+      "protected": false
+    },
+    {
+      "id": "u0068-008",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "2. Process",
+      "en_sha256": "a14ef72cbd7f458be80bbaf47914fd6436d51a826deaf97cb302eacd199a82b7",
+      "protected": false
+    },
+    {
+      "id": "u0068-009",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "3. Resources",
+      "en_sha256": "ae02def6fb754bcd7d80db63b4e1f347043791d26c4bbf0c437b1742e21455bd",
+      "protected": false
+    },
+    {
+      "id": "u0068-010",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "4. People",
+      "en_sha256": "f7e56268252d952219c8a53ef3b51bf4f0eb93bf781b461c981f21e215251b92",
+      "protected": false
+    },
+    {
+      "id": "u0068-011",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "5. Knowledge",
+      "en_sha256": "87201e1af8501251889c9bf932b76e4a7dc614002e016baa6df384415550bd84",
+      "protected": false
+    },
+    {
+      "id": "u0068-012",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "6. Culture & power",
+      "en_sha256": "0359064b3e9ea1c65e69d561b5ce25aee4c0221ee06f33e69a55132634e7fd6a",
+      "protected": false
+    },
+    {
+      "id": "u0068-013",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "TASK/AGENT-SPECIFIC IMPACTS AND CHANGES",
+      "en_sha256": "42430fb6078e71a3ed11d1285a3d820d7044eb45b8fd1616e733123b1c7b1716",
+      "protected": false
+    },
+    {
+      "id": "u0068-014",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "Describe which impacts and changes the considered knowledge system solution brings with respect to individual tasks and agents, by comparing the differences between the task and agent models (worksheets TA-1/2 and AM-1) in the current situation, and what they will look like in the future. It is important to look not only at the staff members directly involved in a task but also other actors and stakeholders (decision-makers, users, clients).",
+      "en_sha256": "ac36d125d8b1440ebf5959ef8276f97d1efa20d4022d5170a460c4d6674831eb",
+      "protected": false
+    },
+    {
+      "id": "u0068-015",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "1. Changes in task layout",
+      "en_sha256": "839a9c1e3020c5dc412d13da08d3e3716e910f2e7397606799b52442e0e1017c",
+      "protected": false
+    },
+    {
+      "id": "u0068-016",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "(flow, dependencies, objects handled, timing, control)",
+      "en_sha256": "8fae02647efc619d9de453bce3d328b3094e4d2ce153cc9e65e975156ae5c4f9",
+      "protected": false
+    },
+    {
+      "id": "u0068-017",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "2. Changes in needed resources",
+      "en_sha256": "d45abe8885f86451c0a17197b2966eab6accc7291df14117b0b3877b4f14972e",
+      "protected": false
+    },
+    {
+      "id": "u0068-018",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "3. Performance and quality criteria",
+      "en_sha256": "aa3663ed8b28dd46f1627d0786f778c9a80963be3befcd5a88bd9300179c3c43",
+      "protected": false
+    },
+    {
+      "id": "u0068-019",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "4. Changes in staffing, involved agents",
+      "en_sha256": "78da6da5cf37f06f7b069aa02a421aa8609ebd3c027695b6af7cdee1e44a3472",
+      "protected": false
+    },
+    {
+      "id": "u0068-020",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "5. Changes in individual positions, responsibilities, authority, constraints in task execution",
+      "en_sha256": "a5c4019b55f476f7488dc38b08d525983ae3a872973a70036b275f60cbbaa9cc",
+      "protected": false
+    },
+    {
+      "id": "u0068-021",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "6. Changes required in knowledge and competences",
+      "en_sha256": "f0fbe73c27f029b7daac86d31304c822880b027333fc1e915325a592177ebc9d",
+      "protected": false
+    },
+    {
+      "id": "u0068-022",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "7. Changes in communication",
+      "en_sha256": "10121c41145b08cd9821f0ea1a89e661855b7b395bd5e558264d60859c2e0b75",
+      "protected": false
+    },
+    {
+      "id": "u0068-023",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "ATTITUDES AND COMMITMENTS",
+      "en_sha256": "27dde3d42eed6bd3d4fc64e372b36ab7be4a4b5166d836109b59dc15e9a1e0fa",
+      "protected": false
+    },
+    {
+      "id": "u0068-024",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "Consider how the individual actors and stakeholders involved will react to the suggested changes, and whether there will be a sufficient basis to successfully carry through these changes",
+      "en_sha256": "b8c1773dedf5bfdd2e1e9b389f095a6f13bffc6d1572bb92db2a3d9ff5f33ea5",
+      "protected": false
+    },
+    {
+      "id": "u0068-025",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "PROPOSED ACTIONS",
+      "en_sha256": "ae8fecd78468c01ba73d43548f76bf6f40086ac87efecc874c950eb0cc2b72b6",
+      "protected": false
+    },
+    {
+      "id": "u0068-026",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "This is the part of the impacts and improvements decision document that is directly subject to managerial commitment and decision-making. It weights and integrates the previous analysis results into recommended concrete steps for action:",
+      "en_sha256": "ae102beac6e7448dd5210ccf9da9f23c24dfb6106429cf0ef786a0bda1a7cbb0",
+      "protected": false
+    },
+    {
+      "id": "u0068-027",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "1. Improvements: What are the recommended changes, with respect to the organization, as well as individual tasks, staff members, and systems?",
+      "en_sha256": "41f08fa83a80f708bd6cc69df39012132b3efadfc2089c8832d1f3bd233048da",
+      "protected": false
+    },
+    {
+      "id": "u0068-028",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "2. Accompanying measures: What supporting measures are to be taken to facilitate these changes (e.g., training, facilities)",
+      "en_sha256": "aef5b551de99295065ae026c4440e4b51d56b96445286c5163fd3176ecfe13d8",
+      "protected": false
+    },
+    {
+      "id": "u0068-029",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "3. What further project action is recommended with respect to the undertaken knowledge system solution?",
+      "en_sha256": "f3fd13895b62121f877c67af3fd402b2a11f442f64d856ca773b4b3241325d45",
+      "protected": false
+    },
+    {
+      "id": "u0068-030",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "4. Expected results, costs, benefits: reconsider items from the earlier feasibility decision document",
+      "en_sha256": "854477a28fff57f3b26cbd9dc0d065cbbc60789b60eefb94aff941098117d708",
+      "protected": false
+    },
+    {
+      "id": "u0068-031",
+      "page": 68,
+      "kind": "figure_label",
+      "en": "5. If circumstances inside or outside the organization change, under what conditions is it wise to reconsider the proposed decisions?",
+      "en_sha256": "c6cc0c56be7f686345fb366586015e8e4d8bcdc16db808a88535c40f5c898443",
+      "protected": false
+    },
+    {
+      "id": "u0068-032",
+      "page": 68,
+      "kind": "caption",
+      "en": "Table 3.10 Worksheet OTA-1: Checklist for the impacts and improvements decision document.",
+      "en_sha256": "0dce279cb0f5915c5d8236e2b9489c31e507d192cd6382da7be1b714600f34cc",
+      "protected": false
+    },
+    {
+      "id": "u0069-001",
+      "page": 69,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0069-002",
+      "page": 69,
+      "kind": "page_number",
+      "en": "52",
+      "en_sha256": "41cfc0d1f2d127b04555b7246d84019b4d27710a3f3aff6e7764375b1e06e05d",
+      "protected": true
+    },
+    {
+      "id": "u0069-003",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "Organization Model",
+      "en_sha256": "b5750a9787adf538b42b37b2bb97f8d299ae3805cc3368e33ebe3b6d361e40ff",
+      "protected": false
+    },
+    {
+      "id": "u0069-004",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "Problems and Opportunities Worksheet OM-1",
+      "en_sha256": "e114bf03f27b7a04ba5fdc0a65c900ca681814393785441825e2a87420049143",
+      "protected": false
+    },
+    {
+      "id": "u0069-005",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "PROBLEMS AND OPPORTUNITIES",
+      "en_sha256": "8d649045d0d8e7379b78a8a066d449a722d4cf647917dd9560fa7f1924ee8dec",
+      "protected": false
+    },
+    {
+      "id": "u0069-006",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "* Speed-up time to market of new ice-cream products * Leverage-associated knowledge across functions and sites",
+      "en_sha256": "a19ea002b1abfc2f29ff8b9a6c7a2b0dcdd35c30b78f15ff34430caf0ea5d43b",
+      "protected": false
+    },
+    {
+      "id": "u0069-007",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "ORGANIZATIONAL CONTEXT",
+      "en_sha256": "6856d9e7469ec697502e020703cc9503b789c94be1aeb4e8e497c8dacf7b18a2",
+      "protected": false
+    },
+    {
+      "id": "u0069-008",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "Vision and strategy: * Achieve a situation as depicted in Figure 3.8 External factors: * Local and changing consumer preferences * Variety in relevant national legislation * Branding issues * Strong international competition Major value drivers: * Fast-moving alignment with local consumer markets by new product introductions",
+      "en_sha256": "0f4bf5cc7eb34611aa18a799713d4a0f293a8907023ca205da77138bcff8994d",
+      "protected": false
+    },
+    {
+      "id": "u0069-009",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "SOLUTIONS",
+      "en_sha256": "df75caa1aa0c0016317e6d9445d6e25086bae2b67c4a4ee513e06a714fb6c1f3",
+      "protected": false
+    },
+    {
+      "id": "u0069-010",
+      "page": 69,
+      "kind": "figure_label",
+      "en": "Solution 1: Upgrade current IT systems for product development Solution 2: Develop new functionalities through knowledge systems (e.g., assessment, processing support) Solution 3: Let specific solution direction be the result of a stakeholder-driven process, as depicted in Figure 3.9",
+      "en_sha256": "42ac9ec64b17734709432337056e84f4b79c066948648f7c397e772ff95ad977",
+      "protected": false
+    },
+    {
+      "id": "u0069-011",
+      "page": 69,
+      "kind": "caption",
+      "en": "Table 3.11 Worksheet OM-1: Problems, organizational context and possible solutions for the PARIS ice-cream project.",
+      "en_sha256": "45315a743580fd1c3d21303a3d0d93ac97caa312fc36bd3db37558294df5bce7",
+      "protected": false
+    },
+    {
+      "id": "u0069-012",
+      "page": 69,
+      "kind": "paragraph",
+      "en": "which comprised a feasibility study on ways to improve knowledge management and knowledge-systems support for the ice-cream business at Unilever. In this and similar projects, the CommonKADS approach is being used as the standard methodology by the responsible unit for knowledge management and engineering. The PARIS study clearly exemplifies, first, how important organizational analyses are in IT systems strategy and development, and second, how standard knowledge methodology supports knowledge management and engineering applications that go way beyond building knowledge systems.",
+      "en_sha256": "ec28674deac633fb32cea14acec8737152e7047f74fc03afa216f151c3ca6b92",
+      "protected": false
+    },
+    {
+      "id": "u0069-013",
+      "page": 69,
+      "kind": "heading",
+      "en": "3.6.1 Ice-Cream Organization Model",
+      "en_sha256": "5f512de3e91ca3b6cb64f4ef348aac78898df7e7068ef17b08e0b6d456f365a8",
+      "protected": false
+    },
+    {
+      "id": "u0069-014",
+      "page": 69,
+      "kind": "paragraph",
+      "en": "In the preparatory phase of the PARIS study, a variety of potential application ideas were listed by the project team, including different types of knowledge systems (design, assessment, manufacturing), ways to prevent loss of skills due to retirement, and new functionalities of existing conventional IT support systems. As a fundamental principle, any knowledge project must have active and direct support from the (in this case, ice-cream) business itself. Therefore, initial and open interviews were held with various business executives in order to establish the main directions of the PARIS project and the business support for them.",
+      "en_sha256": "37851aee0337e14751ff025a648d22040368009a3466dd34ae8f5fdc9fcc12e0",
+      "protected": false
+    },
+    {
+      "id": "u0069-015",
+      "page": 69,
+      "kind": "paragraph",
+      "en": "OM-1: Organizational context, problems, solutions portfolio Outcomes of this initial analysis are shown in Table 3.11 presenting the first worksheet OM-1. Important problem/opportunity areas were identified: (1) reducing the time to market of new ice-cream products, and (2) leveraging associated knowledge across different functions and sites (in",
+      "en_sha256": "ee4f926a7cde0ec5caaea13cb703d0f526e9cbc5614100c2031b22e4d1f54f94",
+      "protected": false
+    },
+    {
+      "id": "u0070-001",
+      "page": 70,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0070-002",
+      "page": 70,
+      "kind": "page_number",
+      "en": "53",
+      "en_sha256": "2858dcd1057d3eae7f7d5f782167e24b61153c01551450a628cee722509f6529",
+      "protected": true
+    },
+    {
+      "id": "u0070-003",
+      "page": 70,
+      "kind": "figure_label",
+      "en": "Product formulation",
+      "en_sha256": "daa1b92d87d33f79cf5c3da869d9774dce492bf9ff11cd8de9e01d51ece7b5cd",
+      "protected": false
+    },
+    {
+      "id": "u0070-004",
+      "page": 70,
+      "kind": "figure_label",
+      "en": "Manufacturing",
+      "en_sha256": "c6838ed989fd7d93ba9023466783c95230843ee13acafd63a355f9ad766cc39f",
+      "protected": false
+    },
+    {
+      "id": "u0070-005",
+      "page": 70,
+      "kind": "figure_label",
+      "en": "Product properties (physical, sensory)",
+      "en_sha256": "58159a4db6235ff6177f3e3336d4d65e5a378d4f70b7accfa5226540dddf3e46",
+      "protected": false
+    },
+    {
+      "id": "u0070-006",
+      "page": 70,
+      "kind": "figure_label",
+      "en": "Marketing",
+      "en_sha256": "f5904cf7a1231a7a13a8cffbd2f0482984a1c69e96fc48dd96be8858a1707e60",
+      "protected": false
+    },
+    {
+      "id": "u0070-007",
+      "page": 70,
+      "kind": "figure_label",
+      "en": "Production processes",
+      "en_sha256": "3e96ae20912b650e9e1f83b365e2eb324d242d4277770e9045f1dd8e597a776c",
+      "protected": false
+    },
+    {
+      "id": "u0070-008",
+      "page": 70,
+      "kind": "figure_label",
+      "en": "Consumer preferences",
+      "en_sha256": "734e2d134f8c0ba157ed82cf1320bfcb0606514c8b1df2bdb52e684e3a854d72",
+      "protected": false
+    },
+    {
+      "id": "u0070-009",
+      "page": 70,
+      "kind": "figure_label",
+      "en": "Feedback learning loop",
+      "en_sha256": "6b14a5fcb2d0f856d03b12709e66fbb888a1878c9d39522350c7b7b0477cdb88",
+      "protected": false
+    },
+    {
+      "id": "u0070-010",
+      "page": 70,
+      "kind": "caption",
+      "en": "Figure 3.8 A vision for ice-cream knowledge management, seen as an organizational learning feedback loop.",
+      "en_sha256": "5fe75aee47329501af49426865619b7156af95a9250ba0b74507ba30e719145e",
+      "protected": false
+    },
+    {
+      "id": "u0070-011",
+      "page": 70,
+      "kind": "paragraph",
+      "en": "view of the fact that Unilever has a range of ice-cream factories in many different countries spanning several continents). Interestingly, from the early business interviews a vision picture emerged that is presented in Figure 3.8. It shows how the different knowledge areas — product and development knowledge, manufacturing processes expertise, market knowledge — should ideally be integrated into what was described as an organizational learning cycle. Information systems support is important if it functions within this cycle, but it also became clear that such support is only one component within a broader cross-function and cross-site ice-cream knowledge management.",
+      "en_sha256": "7c04bd07021a3bcd8009b354ed06489194376ede2f6def242f22912709021522",
+      "protected": false
+    },
+    {
+      "id": "u0070-012",
+      "page": 70,
+      "kind": "paragraph",
+      "en": "As seen from worksheet OM-1, different solution directions are possible. At this stage, the PARIS project team chose not to preselect a specific system solution, but to drive this through a strongly stakeholder-oriented knowledge-pull project approach (thus, the process-oriented solution No. 3 was chosen). From the stakeholder interviews it appeared that the strongest knowledge pull from the ice-cream business was to be expected in the area of product formulation and development, for which there already was a conventional but limited IT support tool. The approach selected, where stakeholders in the business act as the project sponsors, is shown in Figure 3.9.",
+      "en_sha256": "4d59d0ba522cc90cd5893dadccd4f0b9c49aa01b895a02b289a550362b126f00",
+      "protected": false
+    },
+    {
+      "id": "u0070-013",
+      "page": 70,
+      "kind": "paragraph",
+      "en": "OM-2: Description of focus area in the organization After the initial phase of stakeholder interviewing, studies were done by surveying several ice-cream factories in different countries of Europe, as well as in the United States. The selected focus area, new product development, appears to be a key business process for continued market success. The second worksheet OM-2 in Table 3.12 describes some results of this part of the study. A general picture of the organizational structure of an ice-cream factory is given in Figure 3.10. Product development is the focal business process, and it has a number of major sequential stages running from product idea generation to product postlaunch review. However, it",
+      "en_sha256": "1b67c5ae64629cbd0dcff16ab96c9d3ce6378dafc7b4ebbecce837e0abbe76b8",
+      "protected": false
+    },
+    {
+      "id": "u0071-001",
+      "page": 71,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0071-002",
+      "page": 71,
+      "kind": "page_number",
+      "en": "54",
+      "en_sha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e",
+      "protected": true
+    },
+    {
+      "id": "u0071-003",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "Identify stakeholders and project sponsors",
+      "en_sha256": "72d9d0787981c0050639afc8dd8e62378a369460b71ce0994ba45af73e1ba2d2",
+      "protected": false
+    },
+    {
+      "id": "u0071-004",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "Develop factory assessment approach",
+      "en_sha256": "e5845bf73576cfa9c43874d68ae2ba6167fe3784bc09e001143bf90d17634369",
+      "protected": false
+    },
+    {
+      "id": "u0071-005",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "Interview the stakeholders",
+      "en_sha256": "1721daa60cefa3cb3c82659d6dead0f2593263aa30272296079ea95e83524877",
+      "protected": false
+    },
+    {
+      "id": "u0071-006",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "Feasibility study results",
+      "en_sha256": "df0dcbc6baec9e3333100914f696399bc26cd7af21d7ca0ded99cc1391a76509",
+      "protected": false
+    },
+    {
+      "id": "u0071-007",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "Assess factories",
+      "en_sha256": "f168e7c96d2e95fa81e57d223588677681e88cba8027eab30dbf994b028da56a",
+      "protected": false
+    },
+    {
+      "id": "u0071-008",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "Follow-up project plan & agreement",
+      "en_sha256": "9efac20ed2116e2eb7d085fae445f1946ab4eef5ce38b3eb3fd5054703ef4efe",
+      "protected": false
+    },
+    {
+      "id": "u0071-009",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "System storyboards",
+      "en_sha256": "fc68d832c9dee3dc2f0c1b59036b64d4b41c725afd1d20bd7a16628b094b43ba",
+      "protected": false
+    },
+    {
+      "id": "u0071-010",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "Figure 3.9 The PARIS stakeholder-driven project approach.",
+      "en_sha256": "b24ad122d5aa927ca3ab8269a97629428e1f77511c75c4bffe55d44e50bb797c",
+      "protected": false
+    },
+    {
+      "id": "u0071-011",
+      "page": 71,
+      "kind": "figure_label",
+      "en": "is clear from the people slot that many different functional areas are involved in product development, even including legal staff. These strong cross-functional aspects are very relevant to devising knowledge management actions.",
+      "en_sha256": "033e61561ea50d83dabd200cc1c4e527b7901a46139c3c42b16c0b0bc5b5c844",
+      "protected": false
+    },
+    {
+      "id": "u0071-012",
+      "page": 71,
+      "kind": "image_label",
+      "en": "CommonKADS",
+      "en_sha256": "8d0e3f6f25b20776f2f8568e6bf40ec3075d48badd6f400e77c1505e95626bed",
+      "protected": false
+    },
+    {
+      "id": "u0071-013",
+      "page": 71,
+      "kind": "paragraph",
+      "en": "OM-3: Breakdown of the product development business process This worksheet OM-3, Table 3.13, describes the main tasks giving a breakdown of the “process” slot in the previous worksheet OM-2. Each task listed is concluded by a go/no-go decision before the next product development task may commence. For any new product introduction on the market (many dozens every year), all tasks must have been concluded successfully, in the indicated sequential order. All tasks are in their own way knowledge intensive, especially the feasibility phase and to a lesser extent the planning phase. This is because the subtasks in these phases necessitate a more experimental approach and therefore tend to be iterative; the more knowledge is applied in the first cycle, the less iterations are needed. We note that here only the top-level task breakdown of the product development process has been presented. Every task mentioned in worksheet OM-3 is in its turn decomposed into a dozen or so subtasks. In the PARIS project they were specified in similar worksheets, but in this case study we can only consider a small fragment of them.",
+      "en_sha256": "f52365b1896b7db45b8cf5668102ffffcd57d36eb1a9fa2d5f84a4533e754887",
+      "protected": false
+    },
+    {
+      "id": "u0071-014",
+      "page": 71,
+      "kind": "paragraph",
+      "en": "OM-4: Example knowledge assets in the ice-cream domain The fourth worksheet, OM-4, gives a description of the main knowledge assets in the part of the organization we",
+      "en_sha256": "97420fe13ae8f78bcf70bb44681077dcd10b522088b75fca28b3e1c58d1dba05",
+      "protected": false
+    },
+    {
+      "id": "u0072-001",
+      "page": 72,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0072-002",
+      "page": 72,
+      "kind": "page_number",
+      "en": "55",
+      "en_sha256": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc",
+      "protected": true
+    },
+    {
+      "id": "u0072-003",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Organization Model",
+      "en_sha256": "b5750a9787adf538b42b37b2bb97f8d299ae3805cc3368e33ebe3b6d361e40ff",
+      "protected": false
+    },
+    {
+      "id": "u0072-004",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Variant Aspects Worksheet OM-2",
+      "en_sha256": "9de5ad99fd8530e100665662e160a672bc9f764bd72388a040eee6e8029df1f1",
+      "protected": false
+    },
+    {
+      "id": "u0072-005",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "STRUCTURE",
+      "en_sha256": "bd3642a7f18ed8f9e092357c65cff531950be5f2bc91d0399175b91ae9db4c1f",
+      "protected": false
+    },
+    {
+      "id": "u0072-006",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "See Figure 3.10",
+      "en_sha256": "0824481d2887426e77752d1fd2257219189e97ce38e31f7b4e90c61b235df77e",
+      "protected": false
+    },
+    {
+      "id": "u0072-007",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "PROCESS",
+      "en_sha256": "290678ae3ac225a89d5bd2b1c9483f8c661342695aefd03c157eeef62f3e7322",
+      "protected": false
+    },
+    {
+      "id": "u0072-008",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Product development process: involves five major phases. See high-level breakdown in worksheet OM-3 (Table 3.13)",
+      "en_sha256": "d9e0b5c6f062826bdd2d2c9bd737c213af98af0d801abbb6b4ece5cec6c5e397",
+      "protected": false
+    },
+    {
+      "id": "u0072-009",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "PEOPLE",
+      "en_sha256": "0ab25a59ac13f7da53bb7f7acb687fce8f3988de308944bbb2668368c385b55c",
+      "protected": false
+    },
+    {
+      "id": "u0072-010",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Wide range of functional areas is involved in product development: e.g., marketing, sales, logistics, quality management, operations planning, manufacturing, and the legal department",
+      "en_sha256": "c1427b2aa31d47352847bf3cfe3298d8946d5f00d83b78c970f61cf4bf1a4e37",
+      "protected": false
+    },
+    {
+      "id": "u0072-011",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "RESOURCES",
+      "en_sha256": "77c7846a04be2c92d94cba13c1c34cfd2a2f4bbbb12f040c9919b621b5f85faa",
+      "protected": false
+    },
+    {
+      "id": "u0072-012",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "* Information systems: existing system for storage of ice-cream formulations, capable of making certain predictive calculations of product properties, used as a tool for product development managers * ...",
+      "en_sha256": "82e5a5b1a863a9226721f611c3b6f319592e41a3c9c180f8b71dc6cf6134d6c2",
+      "protected": false
+    },
+    {
+      "id": "u0072-013",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "KNOWLEDGE",
+      "en_sha256": "7dbef783a890cc6b396427ccab7cec1188d58a9419d3c4ef536edf08b70b26df",
+      "protected": false
+    },
+    {
+      "id": "u0072-014",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Linked to the different functional areas listed above, evidently wider than product development sec",
+      "en_sha256": "e01463ce6f8262503c5cf6c3a51f484b0ad23b0578c5c4da056d8058211aa5ba",
+      "protected": false
+    },
+    {
+      "id": "u0072-015",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "CULTURE & POWER",
+      "en_sha256": "40737d26639bc71c0cca309d6b3ea349323ad41808a448fdeb0d6a498944172b",
+      "protected": false
+    },
+    {
+      "id": "u0072-016",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "* Focus on features of own market * Local cross-functional interplay between marketing, process technology and operations people",
+      "en_sha256": "1a7da04e63a9c6e1e6271e4325d3a8e869e520d15a4fc35f0a8426ef019439b0",
+      "protected": false
+    },
+    {
+      "id": "u0072-017",
+      "page": 72,
+      "kind": "caption",
+      "en": "Table 3.12 Worksheet OM-2: Description of variant organization aspects of an ice-cream factory.",
+      "en_sha256": "621a144ecffff3dfdfdcacb930edcfb77b8ba1ae95b77f499c89668dfe8b9487",
+      "protected": false
+    },
+    {
+      "id": "u0072-018",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "General director",
+      "en_sha256": "01f3ab14047663636e1edb3824d2803ae262f5050e90758908cedbec503b591f",
+      "protected": false
+    },
+    {
+      "id": "u0072-019",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Personnel director",
+      "en_sha256": "f8a3fc55d9b986e83428dc524a9a2fa0d64e7657210cfa798c543b5f9a5a00c5",
+      "protected": false
+    },
+    {
+      "id": "u0072-020",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Marketing & sales director",
+      "en_sha256": "bdca594c28a7bcf36e93441672a4e58041d338e49fcc5f95c886b7c9642b53f3",
+      "protected": false
+    },
+    {
+      "id": "u0072-021",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Finance director",
+      "en_sha256": "96bf2cf5ccd5a64a8d13a8c7c833cbbee36a413a02c07947027a056debb2bb4d",
+      "protected": false
+    },
+    {
+      "id": "u0072-022",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Technical director",
+      "en_sha256": "9d72a07b686ae71480f9daedc5bc6c8a6f19a0824d8030247866d0401173ebc2",
+      "protected": false
+    },
+    {
+      "id": "u0072-023",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Logistics management",
+      "en_sha256": "24e550d533c97779f69fb2bf42f6891de19d829a55e1f59c229dc8bb31be5f00",
+      "protected": false
+    },
+    {
+      "id": "u0072-024",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Manufacturing management",
+      "en_sha256": "105477d1bdfe8f5673fbb619c6c7aa8950a2a3e4ec176d4f41cfd3faaa044923",
+      "protected": false
+    },
+    {
+      "id": "u0072-025",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Technical dept. management",
+      "en_sha256": "d8b72366da4dabfeb84828a367cc6aa44f27dc79b86f5fb8829744f2fde8031a",
+      "protected": false
+    },
+    {
+      "id": "u0072-026",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Development dept. management",
+      "en_sha256": "ecc1ecb85c570a0b420977f06a482f500b6a3162d17ed656d2e99de25679d98d",
+      "protected": false
+    },
+    {
+      "id": "u0072-027",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Coldstore & warehouse management",
+      "en_sha256": "b1baf8b42f75f51b9dde602c33fd35eebae3373a72ff6a8796b6a361dfbc8b53",
+      "protected": false
+    },
+    {
+      "id": "u0072-028",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Information & IT management",
+      "en_sha256": "edf4943f4769149b395be985289c951d2c7d95dde789bc270061d455aa8fb93a",
+      "protected": false
+    },
+    {
+      "id": "u0072-029",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Ice-cream development",
+      "en_sha256": "1facc382e7f667aa014845a51492f5e25871043fd9f13278d417a3067c2140a2",
+      "protected": false
+    },
+    {
+      "id": "u0072-030",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Quality assurance",
+      "en_sha256": "d276b9a2f1a7bd9bc3ee3eedc1af7774b5e5ad282c609efd4b8605a5599aef1d",
+      "protected": false
+    },
+    {
+      "id": "u0072-031",
+      "page": 72,
+      "kind": "figure_label",
+      "en": "Packaging design",
+      "en_sha256": "b97bcbfc160c33d96eaea1cfabcbe1ecfd89692b824998057c5574b0ee113e19",
+      "protected": false
+    },
+    {
+      "id": "u0072-032",
+      "page": 72,
+      "kind": "caption",
+      "en": "Figure 3.10 A typical organization structure of an ice-cream company.",
+      "en_sha256": "912d1aafb6e563bbe9bffdffb0dbcca85338165a6f1d4b52a166c837118adb76",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0073-003",
+      "page": 73,
+      "en": "Organization Model",
+      "context_only": true
+    },
+    {
+      "id": "u0073-004",
+      "page": 73,
+      "en": "Process Breakdown Worksheet OM-3",
+      "context_only": true
+    }
+  ]
+}

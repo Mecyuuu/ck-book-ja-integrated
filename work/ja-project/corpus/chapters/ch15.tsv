@@ -1,0 +1,469 @@
+id	pdf_page	kind	protected	source_text	ja
+u0394-001	394	heading	True	15	
+u0394-002	394	heading	False	Project Management	
+u0394-003	394	figure_label	False	Key points of this chapter:	
+u0394-004	394	figure_label	False	• Knowledge project management needs careful attention, but is otherwise based on straightforward principles rooted in common sense and systematic thinking.	
+u0394-005	394	figure_label	False	• How to strike a balance between rigorous control and the need for adaptability and flexibility.	
+u0394-006	394	figure_label	False	• How to decompose a project into manageable pieces: the concepts of project cycles and model states.	
+u0394-007	394	figure_label	False	• How to carry out a risk analysis.	
+u0394-008	394	figure_label	False	• How not to manage a knowledge-system project.	
+u0394-009	394	heading	False	15.1 Control versus Flexibility: Striking the Balance	
+u0394-010	394	paragraph	False	Software projects have the reputation of being difficult to control. Since much expert knowledge is tacit, this holds even more for knowledge-system projects. Notwithstanding this, there is a need for control, since projects are required to deliver expected results on time, within budget, and with prespecified quality. The question we discuss in this chapter is how one can achieve this, while at the same time knowledge projects often have something of a learning character, so that the structure of knowledge may turn out to deviate from what was anticipated, requirements may change in the process, and goals must accordingly be adjusted along the project route.	
+u0394-011	394	paragraph	False	The classic way to control software projects is depicted in Figure 15.1. In software engineering it is known as the waterfall model, but it is an approach quite typical of many different areas of project management. The essential idea is to break down a project into a sequence of separate and prespecified phases, each phase resulting in its own distinct type of deliverables and associated documentation.	
+u0395-001	395	running_header	False	Chapter 15	
+u0395-002	395	page_number	True	378	
+u0395-003	395	figure_label	False	Strategy Phase	
+u0395-004	395	figure_label	False	Information Analysis	
+u0395-005	395	figure_label	False	System Design	
+u0395-006	395	figure_label	False	Program and Test	
+u0395-007	395	figure_label	False	Operation Maintenance	
+u0395-008	395	caption	False	Figure 15.1 The classic “waterfall” life cycle for software engineering.	
+u0395-009	395	paragraph	False	The strategy phase, for example, ends with a document outlining the results of a feasibility study, the project brief, i.e., the business goals the project is supposed to meet, and the project plan. The information analysis phase starts from here, and delivers a requirements document based on the structure, flow, and control of the information that is to be processed by the prospective system. Then the design stage turns this into a technical system specification of the architecture and software module structure in relation to the chosen software and hardware platform. Next, the system is programmed accordingly, integrated, and tested, after which it is handed over to the user organization. At this point, system development is completed, and the operational life of the system has started. From the software engineering point of view, the work done on the system is called maintenance, although in practice often many new requirements and new functionalities are introduced in the course of time. The system life cycle ends when it is phased out or decommissioned.	
+u0395-010	395	paragraph	False	Thus, characteristic of the waterfall approach is its linear sequence of prefixed phases. The result of each phase has to be accepted and signed off by the customer. In project management terms, therefore, the end of each phase usually represents a milestone of the project at which a go/no-go decision is taken for the next phase. If one would carry out a knowledge system project according to the CommonKADS methodology, but within a waterfall framework, it would probably be phased as follows:	
+u0395-011	395	paragraph	False	1. Scoping and feasibility study (organization model, Chapter 3);	
+u0395-012	395	paragraph	False	2. Impact and improvement study (task and agent models, Chapter 3);	
+u0395-013	395	paragraph	False	3. Knowledge analysis (knowledge model, Chapter 5);	
+u0395-014	395	paragraph	False	4. Communication interface analysis (communication model, Chapter 9);	
+u0395-015	395	paragraph	False	5. System design (design model, Chapter 11);	
+u0395-016	395	paragraph	False	6. Knowledge-system implementation (Chapter 12).	
+u0396-001	396	running_header	False	Project Management	
+u0396-002	396	page_number	True	379	
+u0396-003	396	figure_label	False	Gather expert data	
+u0396-004	396	figure_label	False	Implement prototype	
+u0396-005	396	figure_label	False	Iterate	
+u0396-006	396	figure_label	False	Validate Get feedback	
+u0396-007	396	caption	False	Figure 15.2 Rapid, evolutionary prototyping approach to software system development.	
+u0396-008	396	paragraph	False	A strong advantage of the waterfall model is that it provides a very clear-cut handle for managerial control. However, practice has shown that it has a number of disadvantages as well:	
+u0396-009	396	paragraph	False	• The early phases are mainly document-oriented, and visible and operational results in terms of software that can be tried out and judged by end users appear only rather late in the life cycle. Hence, it is sometimes difficult to see progress and to maintain the confidence in the project by stakeholders such as managers, clients and prospective users.	
+u0396-010	396	paragraph	False	• Prefixed phases make changes during the project — owing to changed external circumstances, new insights gained from ongoing work in the project, changing needs and requirements — very difficult and costly. So, the waterfall model is very rigid. It is adequate for applications for which the road to go is clear well in advance, for example, yet another database or spreadsheet application that is based on many similar previous experiences within the organization. It does not work for advanced information systems or innovative projects where uncertainty or change plays a role. Therefore, it is also not very well suited for knowledge-intensive systems projects.	
+u0396-011	396	paragraph	False	Other models for the software process have therefore been developed that produce useful results at an earlier stage and are more flexible in dealing with uncertainty and change. One such model, called an evolutionary or prototyping approach, is shown in Figure 15.2. It may be considered as the extreme opposite of the waterfall model: it aims to produce practical results quickly in a number of iterative improvements based on learning from the previous cycle. So it is highly adaptable and experimental. This is its strong	
+u0397-001	397	running_header	False	Chapter 15	
+u0397-002	397	page_number	True	380	
+u0397-003	397	figure_label	False	MONITOR	
+u0397-004	397	figure_label	False	REVIEW	
+u0397-005	397	figure_label	False	cycle-3	
+u0397-006	397	figure_label	False	cycle-2	
+u0397-007	397	figure_label	False	cycle-1	
+u0397-008	397	figure_label	False	cycle-0	
+u0397-009	397	figure_label	False	RISK	
+u0397-010	397	figure_label	False	PLAN	
+u0397-011	397	caption	False	Figure 15.3 The spiral model for the software life cycle.	
+u0397-012	397	paragraph	False	point as well as its weak spot: due to its lack of structure it is not really possible to come up with sound project goals and plans in advance. The prototyping approach has been en vogue for quite some time in the childhood years of expert systems, but experience has shown that it is hard to keep managerial control over such projects. Rather than being planned and controlled, they emerge and unfold organically over time. But, as with the waterfall approach, this is not what you really want for projects that aim at industry-quality knowledge systems. Neither extreme rigidity nor extreme flexibility yields the solution for knowledge projects.	
+u0397-013	397	paragraph	False	A model for software development that attempts to combine the good features of both the waterfall and prototyping approaches has been proposed by Barry Boehm (1988). It stems from the area of complex large-scale information systems, as found in large government software projects, and in defense and high-tech industries such as aerospace and so on. As the straight line symbolizes the waterfall approach and the circle represents the prototyping approach, this intermediate approach is known as the spiral model, as depicted in Figure 15.3. The four quadrants indicate recurring and structured steps of project management activity. Through this, the aim is to achieve progress by means of subsequent cycles	
+u0398-001	398	running_header	False	Project Management	
+u0398-002	398	page_number	True	381	
+u0398-003	398	paragraph	False	that may be adapted on the basis of experience from previous cycles. Depending on the situation, one may decide for analysis and design documents as in the waterfall model, but also for prototyping activities if these are judged to be more illuminating or useful. In this way, the spiral model aims at striking a balance between structured control and flexibility. The CommonKADS approach to the management of knowledge projects has grown out of this idea of a spiral development.	
+u0398-004	398	heading	False	15.2 Project Planning: The CommonKADS Life-Cycle Model	
+u0398-005	398	paragraph	False	The CommonKADS life-cycle approach is based on the following principles:	
+u0398-006	398	paragraph	False	• Project planning concentrates first of all on products and outputs to be delivered, rather than on activities or phases.	
+u0398-007	398	paragraph	False	• Project planning is done in a configurable and adaptive manner in terms of spiral-like cycles, which are driven by a systematic assessment of the risks to the project.	
+u0398-008	398	paragraph	False	• Quality assurance is an integrated part of project management, due to the fact that quality is “engineered into” knowledge-system development through the CommonKADS methodology.	
+u0398-009	398	paragraph	False	These principles are practically supported by two important elements of the CommonKADS methodology: (1) the model suite, as discussed in the previous chapters, and (2) the project management cycle, as displayed in Figure 15.4. The project management cycle consists of four activities — review, risk, plan, and monitor — that recur in every cycle of the project:	
+u0398-010	398	paragraph	False	1. Review This is the first stage in the project management at each cycle. The current status of the project is reviewed, and the main objectives for the upcoming cycle are established. For the initial round, cycle-0, an overall project plan, including a quality plan, is developed. Internal and external constraints on the project are reviewed and alternatives are investigated by the project manager. An important task to close off the review stage is to ensure the commitment of the various stakeholders of the project, which may include managers and decision-makers involved, customers, prospective users, experts.	
+u0398-011	398	paragraph	False	2. Risk The general directions for the project as set at the review stage constitutes the input for the second project management stage: risk assessment. The obstacles that are potentially in the way of success of the project are identified, and their significance is assessed. How to do this is discussed in detail in the next section. Needed counter-actions are decided upon by the project manager, and fed into the subsequent stage: planning.	
+u0398-012	398	paragraph	False	3. Plan Given a clear view obtained in the previous two stages on objectives, existing risks, and associated actions to be undertaken, the next step is to make a detailed plan for the next cycle. This covers the standard planning activities in project management,	
+u0399-001	399	running_header	False	Chapter 15	
+u0399-002	399	page_number	True	382	
+u0399-003	399	figure_label	False	MONITOR	
+u0399-004	399	figure_label	False	REVIEW	
+u0399-005	399	figure_label	False	- review progress -set cycle objectives - consider constraints - investigate alternatives - commit	
+u0399-006	399	figure_label	False	- monitor development work - prepare acceptance assessment - evaluate cycle results	
+u0399-007	399	figure_label	False	- plan cycle tasks - allocate resources - agree acceptance criteria	
+u0399-008	399	figure_label	False	- identify risks - carry out risk assessment - decide on development steps	
+u0399-009	399	figure_label	False	RISK	
+u0399-010	399	figure_label	False	PLAN	
+u0399-011	399	caption	False	Figure 15.4 The CommonKADS configurable life cycle, based on the spiral model, for knowledge system projects. The four quadrants indicate the stages and activities to be carried out in project management.	
+u0399-012	399	paragraph	False	including establishing a work breakdown structure in terms of tasks, a schedule of these tasks, e.g., with the help of a Gantt chart, allocating the needed resources and personnel to these tasks, and agreeing on the acceptance criteria for the work to be carried out.	
+u0399-013	399	paragraph	False	4. Monitor After this, the next cycle of development work commences. The progress of this work is being monitored and, where needed, steered by the project manager. The meetings with stakeholders relating to the acceptance of the work in the current cycle are being prepared, and the produced outputs are evaluated. The results of this evaluation are then fed into the next stage, the review part of the next cycle.	
+u0399-014	399	heading	False	15.3 Assessing Risks	
+u0399-015	399	paragraph	False	A salient feature of the CommonKADS life cycle is that project planning is based on a systematic consideration of the risks to the project. Therefore, before detailed planning of the next cycle begins, a stage of risk assessment takes place (see the second, lower-right quadrant in Figure 15.4). This is the second stage in the project management cycle. Here,	
+u0400-001	400	running_header	False	Project Management	
+u0400-002	400	page_number	True	383	
+u0400-003	400	figure_label	False	Project Management	
+u0400-004	400	figure_label	False	Risk Assessment Worksheet PM-1	
+u0400-005	400	figure_label	False	RISK	
+u0400-006	400	figure_label	False	AFFECTED QUALITY FEATURE	
+u0400-007	400	figure_label	False	LIKELIHOOD OF OCCURRENCE	
+u0400-008	400	figure_label	False	SEVERITY OF EFFECT ON PROJECT	
+u0400-009	400	figure_label	False	RANK OF RISK	
+u0400-010	400	figure_label	False	COUNTERMEASURE	
+u0400-011	400	figure_label	False	Risk identifier and nature	
+u0400-012	400	figure_label	False	Quality feature at stake due to risk	
+u0400-013	400	figure_label	False	Very low, low, medium, high, very high	
+u0400-014	400	figure_label	False	Very low, low, medium, high, very high	
+u0400-015	400	figure_label	False	Ranking number, based on product of likelihood and effect	
+u0400-016	400	figure_label	False	Action to be taken against risk	
+u0400-017	400	caption	False	Table 15.1 Worksheet PM-1: Worksheet for carrying out project risk identification and assessment.	
+u0400-018	400	paragraph	False	the aim is to identify what kind of risks exist that may hamper the progress of the project, to estimate how likely they are to occur, and, if so, how severe they impact the project as a whole, in order to design adequate countermeasures against the important risks. The analysis of project risks can be conveniently done with the aid of the worksheet given in Table 15.1. A list of risks commonly encountered in knowledge projects is given can be found at the CommonKADS website. This list can be used as a checklist by the project manager.	
+u0400-019	400	paragraph	False	As an example, a commonly occurring risk is that the expert is difficult to get access to and has not much time available. This will endanger the intended functionality of the system (see the quality feature tree of Figure 15.6). In many situations, the probability that this risk actually will occur is quite high, and so is the severity of its impact on the overall project. Thus, this kind of risk will be ranked with a high priority, and high-level management action may be needed as a countermeasure to reduce this risk. Another example of risk is that during knowledge modelling end users of the future system have no clear idea of what exactly is going on and wonder about the usability of the system. Such a risk might be countered by deciding to develop and demonstrate a prototype for the graphical user-interface. Thus, the actions following from such a risk assessment will help to shape project planning for the next cycle.	
+u0400-020	400	heading	False	15.4 Plan: Setting Objectives through Model States	
+u0400-021	400	paragraph	False	We pointed out that the CommonKADS life-cycle approach concentrates first of all on setting objectives in terms of outputs to be delivered, rather than activities or phases. Here, the model suite plays a key role. Project objectives for a cycle are expressed and measured	
+u0401-001	401	running_header	False	Chapter 15	
+u0401-002	401	page_number	True	384	
+u0401-003	401	figure_label	False	Project Management	
+u0401-004	401	figure_label	False	Model State Planning Worksheet PM-2	
+u0401-005	401	figure_label	False	Attribute	
+u0401-006	401	figure_label	False	Description	
+u0401-007	401	figure_label	False	MODEL NAME	
+u0401-008	401	figure_label	False	One of the CommonKADS models: organization, task, agent, knowledge, communication, design model.	
+u0401-009	401	figure_label	False	STATE VARIABLE	
+u0401-010	401	figure_label	False	A part or component(s) of the selected model on which project work is to done (e.g., the inference layer of the knowledge model).	
+u0401-011	401	figure_label	False	STATE VALUE	
+u0401-012	401	figure_label	False	An indicator of the degree of completion to be achieved by the work on the selected model component(s). The following qualitative five-point range is useful:	
+u0401-013	401	figure_label	False	1. Empty: The starting state value, indicating that no work has been done yet.	
+u0401-014	401	figure_label	False	2. Identified: Basic features relating to the selected model component(s) have been listed. These may refer to essential characteristics of the model component (e.g., the task decomposition shows the typical features of an assessment type of task), identifying external requirements and inputs (e.g., listing the information sources that will be used for the work on the model).	
+u0401-015	401	figure_label	False	3. Described: The modelling or implementation work has been fully carried out. This is the level of a complete first version or draft.	
+u0401-016	401	figure_label	False	4. Validated: The work done is tested, verified, and validated with respect to outside criteria or sources (e.g., against given quality measures, external requirements, or by checking the correctness of developed models with relevant experts).	
+u0401-017	401	figure_label	False	5. Completed: The work on the model component is finished according to the established acceptance criteria (e.g., being accepted and signed off after a review with the client).	
+u0401-018	401	figure_label	False	QUALITY METRICS	
+u0401-019	401	figure_label	False	The quality metrics according to the quality plan that will be used to measure whether the desired model state has indeed been achieved. Also, the procedure to establish this is to be indicated here.	
+u0401-020	401	figure_label	False	ROLE	
+u0401-021	401	figure_label	False	This is an optional attribute of a model state. It can be used to indicate that a model state plays a specific role in a project, e.g., as a milestone at which a go/no-go decision is to be taken.	
+u0401-022	401	figure_label	False	DEPENDENCIES	
+u0401-023	401	figure_label	False	This is an optional attribute: sometimes it is useful to indicate that achievement of a model state critically depends on certain external inputs (e.g., a management decision to be taken, equipment to be available, or results from another part of the project to be finished).	
+u0401-024	401	caption	False	Table 15.2 Worksheet PM-2: How to describe a model state, as an objective to be achieved by the project.	
+u0401-025	401	paragraph	False	in terms of a certain degree of completion of one or more models, to be achieved as an output by the work in the upcoming cycle. This concept reflecting the degree of completion of a CommonKADS model is called the model state. How a model state is described is indicated in Table 15.2.	
+u0401-026	401	paragraph	False	Project planning (the third, lower-left quadrant in Figure 15.4) is thus based on setting objectives for the next project cycle in terms of the model states, following the approach given in Table 15.2. In essence it is quite simple, as the project manager has to go over the following checklist of questions:	
+u0402-001	402	running_header	False	Project Management	
+u0402-002	402	page_number	True	385	
+u0402-003	402	figure_label	False	Project Management	
+u0402-004	402	figure_label	False	Set objectives	
+u0402-005	402	figure_label	False	- understand current situation	
+u0402-006	402	figure_label	False	Define target model states	
+u0402-007	402	figure_label	False	OM: problem description = validated	
+u0402-008	402	figure_label	False	Identify risks	
+u0402-009	402	figure_label	False	- problem description incomplete	
+u0402-010	402	figure_label	False	Plan development activities	
+u0402-011	402	figure_label	False	Review objectives	
+u0402-012	402	figure_label	False	Development	
+u0402-013	402	figure_label	False	current model => new model description	
+u0402-014	402	figure_label	False	OM: process = described	
+u0402-015	402	figure_label	False	OM: structure = described	
+u0402-016	402	figure_label	False	Quality Control	
+u0402-017	402	figure_label	False	OM: problem = described	
+u0402-018	402	figure_label	False	OM: problem = validated	
+u0402-019	402	figure_label	False	TM: time load = described	
+u0402-020	402	figure_label	False	TM: decomposition = described	
+u0402-021	402	caption	False	Figure 15.5 Example project management cycle with associated development activities. The arrows indicate the sequencing of activities. OM, organization model; TM, task model.	
+u0402-022	402	paragraph	False	1. What model(s) are to be worked on in the next cycle?	
+u0402-023	402	paragraph	False	2. On which component(s) of this model should the development work focus?	
+u0402-024	402	paragraph	False	3. To what degree or extent must this be carried out in the upcoming cycle?	
+u0402-025	402	paragraph	False	4. By what means, resources, development method, or technique?	
+u0402-026	402	paragraph	False	5. How do we establish that the desired end state has been reached?	
+u0402-027	402	paragraph	False	6. How do we measure that its quality is satisfactory?	
+u0402-028	402	paragraph	False	It is important to note that the first three questions make the project life cycle configurable and scalable. It is at the discretion of the project manager to decide on which model, model components, and/or software modules the project will work on in the next cycle. This is based on the outcomes of previous cycles, so that the project is able to learn from experience, and can adapt to changing needs or circumstances in a flexible way.	
+u0403-001	403	running_header	False	Chapter 15	
+u0403-002	403	page_number	True	386	
+u0403-003	403	paragraph	False	An example of a project management cycle is depicted in Figure 15.5. Suppose we are at the very beginning of a knowledge project. Then, it is often necessary to gather relevant information from the different parties involved to understand the current situation better (review stage, upper left). A major risk may be that the problem to be solved, as it is perceived by the various parties in the organization, is not really fully clear for the project team (risk stage, middle upper left). For example, the project team may in part come from another part of the organization, as is often the case with separate IT development departments. Thus, in planning the first cycle of the project (plan stage, upper right), it is important to achieve a state whereby the problem description has been validated by the relevant outside parties to the project (e.g., the key decision-makers at the management level). Development activities are planned accordingly, for example, by scheduling meetings or interviews with those decision-makers. The bottom part indicates the monitor stage of the project management cycle, where the actual development activities are carried out. Here we see example components from organization and task modelling, as treated in Chapter 3. The results of the development work are then evaluated against the project and quality plan, after which a new project cycle begins with a new review stage (middle left). The next round of the spiral commences.	
+u0403-004	403	heading	False	15.5 Notes on Quality and Project Documentation	
+u0403-005	403	paragraph	False	Acting as a project manager requires active involvement in a wide, even disparate, variety of tasks. To summarize what a project manager should take care of it is helpful to give a concise overview of the project management documentation that is typically produced in the course of a knowledge project. We will do that in this section, along with some supporting checklists.	
+u0403-006	403	paragraph	False	CommonKADS project documentation is listed in Table 15.3. The documentation of each cycle is outlined in Table 15.4.	
+u0403-007	403	paragraph	False	As we may expect, much of the documentation applies generally to any project. The cycle reports constitute the project management documentation that is most specific for knowledge projects, as it follows from the CommonKADS life-cycle model. But note that similar documentation will occur in other areas of information-system development, where a spiral approach is employed as the model for project management.	
+u0403-008	403	paragraph	False	The quality plan, as indicated above, is an important part of any project plan as it is developed in the initial cycle (cycle-0). Quality attributes relevant to knowledge system projects are presented in Figure 15.6. The lower part is representative of information systems in general. The upper two branches of the tree are characteristic for knowledge-oriented projects. The branch indicated as knowledge capture refers to the quality features of the activities of knowledge acquisition, modelling and validation as carried out by the knowledge engineers in the project team. The knowledge usability branch denotes the quality features of the knowledge as it will be embedded in the prospective system. Thus, this	
+u0404-001	404	running_header	False	Project Management	
+u0404-002	404	page_number	True	387	
+u0404-003	404	figure_label	False	adequacy structuredness validity coverage testability	
+u0404-004	404	figure_label	False	Knowledge Capture	
+u0404-005	404	figure_label	False	effectiveness completeness reliability certainty accessibility transferability	
+u0404-006	404	figure_label	False	Knowledge Usability	
+u0404-007	404	figure_label	False	suitability interoperability accuracy compliance security	
+u0404-008	404	figure_label	False	Functionality	
+u0404-009	404	figure_label	False	maturity fault tolerance recoverability	
+u0404-010	404	figure_label	False	Reliability	
+u0404-011	404	figure_label	False	understandability learnability operability	
+u0404-012	404	figure_label	False	Usability	
+u0404-013	404	figure_label	False	Quality Feature	
+u0404-014	404	figure_label	False	time behavior resource behavior	
+u0404-015	404	figure_label	False	Efficiency	
+u0404-016	404	figure_label	False	analyzability changeability stability testability	
+u0404-017	404	figure_label	False	Maintainability	
+u0404-018	404	figure_label	False	adaptability installability conformance replaceability	
+u0404-019	404	figure_label	False	Portability	
+u0404-020	404	caption	False	Figure 15.6 Tree of quality features.	
+u0405-001	405	running_header	False	Chapter 15	
+u0405-002	405	page_number	True	388	
+u0405-003	405	paragraph	False	Knowledge Project Documentation	
+u0405-004	405	text_fragment	False	Project plan At the initiating cycle of the project (cycle 0) an overall project plan is developed. It is updated as necessary as the project progresses. This overall project plan will typically cover the following topics: • Project motivation, background, scope, goals. • Project deliverables. • An overall work breakdown, covering the list of project cycles and an associated description of project tasks and schedule. A more detailed description for each cycle is given in the cycle documentation (see below). • Overall resources available to the project within any established budget. • Project organization, personnel, external dependencies, reporting relationships, training, and experience. • References to the contract and other relevant external or background material. Quality plan This plan is also produced at the initiating cycle of the project (cycle 0), in conjunction with the above overall project plan. The important elements of the quality are treated separately later on in in this section. Cycle documentation For each cycle, a more detailed management document is produced. Its structure and content is discussed in the separate box immediately below. Project close down report At the end of a project, it is worthwhile to produce a document that evaluates the project as a whole. Such a report will cover the lessons learned for the organization from the project, and indicate recommendations and proposed guidelines for the future. This may refer to different areas, e.g., follow-up work, improvements to the quality system, intercompany and client cooperation, or staffing, resourcing, and training issues.	
+u0405-005	405	caption	False	Table 15.3 Overview of project documentation.	
+u0405-006	405	paragraph	False	branch represents the view of future users and beneficiaries of the knowledge, which often are mainly outside the project.	
+u0405-007	405	paragraph	False	For the most part, therefore, the quality plan for knowledge projects has the same structure and covers the same topics as is the case for other information systems. Table 15.5 provides a checklist of the main elements in a quality plan.	
+u0405-008	405	paragraph	False	A key element in the contract and the project plan will always be the set of deliverables that the project is required to produce. A default list is given in Table 15.6.	
+u0405-009	405	paragraph	False	Note that this standard list is only to be used as a general guideline. Depending on the size and nature of the project, changes in the list will have to be made by the project manager. For example, in exploratory projects it may be that only the first two deliverables are needed. In small projects it might be useful to combine deliverables (for example, on knowledge modelling, communication, design, and test), while in large projects it may be wise to split up deliverables (for example, split up the knowledge-model document into parts regarding task structure, domain knowledge, and problem-solving methods). This possibility of breaking up or combining deliverables is precisely the idea behind a spiral	
+u0406-001	406	running_header	False	Project Management	
+u0406-002	406	page_number	True	389	
+u0406-003	406	paragraph	False	Project Cycle Documentation	
+u0406-004	406	text_fragment	False	At each cycle of the project, a specific cycle document is created at the start, and completed as the cycle progresses. In its structure, it follows the review-risk-plan-monitor project management activities, as we have discussed them above (cf. Figure 15.4). Hence, cycle documents will typically cover the following topics: • Review – Position and purpose of the cycle within the overall project plan – Summary of the outcome of the previous cycle, defining the starting point of the current cycle – Cycle objectives and outline plan – Constraints, considered alternatives, choices made for the cycle • Risk – List and explanation of identified risks – Risk assessment according to the worksheet PM-2 given in Table 15.2 – Resulting conclusions for the cycle plan and development approach • Plan – Cycle plan, covering task breakdown, resource allocation, cycle outputs, accounting for the risk assessment and detailing the overall project plan – The cycle outputs are based on the concept and definition of CommonKADS model states, according to the worksheet PM-1 given in Table 15.2 – A description of the (agreed) acceptance criteria, on the basis of which the planned cycle outputs will be evaluated • Monitor – Periodic progress reports, as standardly required by the organization – Records of acceptance assessment meetings evaluating the cycle outputs – Concluding review of the actual results measured against the expected project progress, as an input to the next cycle	
+u0406-005	406	caption	False	Table 15.4 Overview of project cycle documentation.	
+u0406-006	406	paragraph	False	development approach. The decision on this rests with the project manager, in agreement of course with the outside decision-makers that are involved. This is an important element in the configurability and scalability of the CommonKADS life cycle.	
+u0406-007	406	paragraph	False	In the development of conventional information systems, usually a requirements document is produced that defines what the purpose and content of the system is supposed to be from the viewpoint of the client and user. In CommonKADS, essentially the model suite as a whole plays a role equivalent to that of a requirements document. Because the requirements document is such a major element in many conventional development methodologies, we show how it maps onto the CommonKADS model suite components in Table 15.7. The indicated structure of a requirements document has been adopted from standards such as the IEEE Guide to Requirements Specification.	
+u0407-001	407	running_header	False	Chapter 15	
+u0407-002	407	page_number	True	390	
+u0407-003	407	text_fragment	False	1. Introduction and scope 2. Organization and responsibilities 3. Deliverables 4. Requirements tracking 5. Documentation plan 6. Standards, procedures, conventions 7. Methodology, techniques, tools 8. Subcontracting and purchasing 9. Quality features and metrics (cf. Figure 15.6) 10. Reviews of project work and management 11. Quality system and quality assurance records 12. Configuration management and change control 13. Verification and validation plan 14. Model development plan	
+u0407-004	407	caption	False	Table 15.5 Topics covered in a quality plan.	
+u0407-005	407	text_fragment	False	1. Scoping and feasibility study (organization model) 2. Impact and improvement study (task/agent model) 3. Knowledge model report 4. Design report (including design and communication models) 5. Software deliverables 6. System documentation (including user manual, installation and maintenance guide) 7. Test report on knowledge verification and validation	
+u0407-006	407	caption	False	Table 15.6 Default list of project deliverables.	
+u0407-007	407	paragraph	False	As a final note, a major concern for project managers is always to keep control over the budget and human effort spent on the road toward achieving the project goal. In planning and managing a knowledge project, it is therefore necessary to have an advance estimate of the effort needed to carry out different activities, such as knowledge modelling, organizational analysis, design and implementation. Actual data on these aspects are currently limited, however. As in software-engineering economy in general, every organization should gather its own specific data to get a grip on the costs incurred by knowledge projects. Data that are available suggest that the economy of knowledge projects is similar to that of other advanced complex information systems. Typical, but rough, indicators are given in Table 15.8. The more knowledge intensive an application is, the more effort has to be relatively spent to knowledge acquisition, modelling, and validation. This is analogous to information systems in general, where a global rule is that information analysis and design take a greater portion of the total effort with increasing complexity of the application.	
+u0408-001	408	running_header	False	Project Management	
+u0408-002	408	page_number	True	391	
+u0408-003	408	figure_label	False	CommonKADS equivalent	
+u0408-004	408	figure_label	False	Requirements document section	
+u0408-005	408	figure_label	False	Introduction	
+u0408-006	408	figure_label	False	Scope	
+u0408-007	408	figure_label	False	Project plan; scoping and feasibility report	
+u0408-008	408	figure_label	False	General description	
+u0408-009	408	figure_label	False	Objectives	
+u0408-010	408	figure_label	False	Contract; project plan	
+u0408-011	408	figure_label	False	Expected future enhancements	
+u0408-012	408	figure_label	False	Impact and improvement report	
+u0408-013	408	figure_label	False	Organizational requirements	
+u0408-014	408	figure_label	False	Impact and improvement report	
+u0408-015	408	figure_label	False	Functional requirements	
+u0408-016	408	figure_label	False	Task model	
+u0408-017	408	figure_label	False	Interface requirements	
+u0408-018	408	figure_label	False	Human factors and human-computer interaction	
+u0408-019	408	figure_label	False	Agent model; communication model	
+u0408-020	408	figure_label	False	Explanatory requirements	
+u0408-021	408	figure_label	False	Communication model	
+u0408-022	408	figure_label	False	Hardware and software interfaces	
+u0408-023	408	figure_label	False	Organization model (computing resources); communication model; design model	
+u0408-024	408	figure_label	False	Information requirements	
+u0408-025	408	figure_label	False	Knowledge model	
+u0408-026	408	figure_label	False	Performance requirements	
+u0408-027	408	figure_label	False	Design model	
+u0408-028	408	figure_label	False	Information storage requirements	
+u0408-029	408	figure_label	False	Knowledge model (domain knowledge); design model	
+u0408-030	408	figure_label	False	Design constraints	
+u0408-031	408	figure_label	False	Development environment constraints	
+u0408-032	408	figure_label	False	Design model	
+u0408-033	408	figure_label	False	Operational environment constraints	
+u0408-034	408	figure_label	False	Organization model (target); design model	
+u0408-035	408	figure_label	False	Resource constraints	
+u0408-036	408	figure_label	False	Contract; project plan	
+u0408-037	408	figure_label	False	Quality constraints	
+u0408-038	408	figure_label	False	Verification requirements	
+u0408-039	408	figure_label	False	Quality plan (verification and validation plan)	
+u0408-040	408	figure_label	False	Attributes	
+u0408-041	408	figure_label	False	Contract; quality plan	
+u0408-042	408	figure_label	False	Acceptance testing requirements	
+u0408-043	408	figure_label	False	Contract; quality plan (standards)	
+u0408-044	408	figure_label	False	Other requirements	
+u0408-045	408	figure_label	False	Installation requirements	
+u0408-046	408	figure_label	False	Organization model; design model	
+u0408-047	408	figure_label	False	Documentation requirements	
+u0408-048	408	figure_label	False	Contract; project plan	
+u0408-049	408	figure_label	False	Glossary	
+u0408-050	408	figure_label	False	identical	
+u0408-051	408	figure_label	False	References	
+u0408-052	408	figure_label	False	identical	
+u0408-053	408	caption	False	Table 15.7 A conventional requirements document and how it maps onto the CommonKADS model suite.	
+u0408-054	408	figure_label	False	Effort Distribution in Knowledge-System Development	
+u0408-055	408	figure_label	False	Activity	
+u0408-056	408	figure_label	False	Percentage	
+u0408-057	408	figure_label	False	Project management	
+u0408-058	408	figure_label	True	10%	
+u0408-059	408	figure_label	False	Organization-task-agent models	
+u0408-060	408	figure_label	True	10%	
+u0408-061	408	figure_label	False	Knowledge modelling	
+u0408-062	408	figure_label	True	30%	
+u0408-063	408	figure_label	False	Design and communication models	
+u0408-064	408	figure_label	True	20%	
+u0408-065	408	figure_label	False	Implementation and testing	
+u0408-066	408	figure_label	True	25%	
+u0408-067	408	figure_label	False	Quality assurance	
+u0408-068	408	figure_label	True	5%	
+u0408-069	408	caption	False	Table 15.8 Rough distribution of efforts spent in the various activities in a typical knowledge system project.	
+u0409-001	409	running_header	False	Chapter 15	
+u0409-002	409	page_number	True	392	
+u0409-003	409	figure_label	False	steam generator	
+u0409-004	409	figure_label	False	reactor vessel	
+u0409-005	409	figure_label	False	P	
+u0409-006	409	figure_label	False	core	
+u0409-007	409	figure_label	False	pumps	
+u0409-008	409	figure_label	False	neutron detectors	
+u0409-009	409	figure_label	False	Figure 15.7 Schematic diagram of a nuclear reactor. The type shown here is a so-called pressurized water reactor.	
+u0409-010	409	figure_label	True	15.6	
+u0409-011	409	figure_label	False	Case: A Project on Nuclear Reactor Noise Analysis	
+u0409-012	409	figure_label	True	15.6.1	
+u0409-013	409	figure_label	False	Application Domain and Project Brief	
+u0409-014	409	paragraph	False	Noise is a naturally occurring phenomenon in many technical and nontechnical systems, and it is found in very diverse domains, such as acoustics, mechanics, and electromagnetism. It is the joint result of a large variety of small signals caused by the various components of a working system. Noise is not only annoying but also of practical interest: its analysis can yield valuable information about the state of a system. It is the basis, for example, of seismic investigations. By comparing noise signals produced by a system with those generated by a reference system that is considered to be of excellent quality, one can distinguish between good and poor products or equipment. That’s why it is used in industry for product quality control, and for condition monitoring of production process equipment for the purpose of early failure detection and predictive maintenance.	
+u0409-015	409	paragraph	False	At the Netherlands Energy Research Foundation ECN, a specialist group has been working for many years on noise analysis of nuclear reactors. reactor gives a simple schematic of a nuclear reactor. Nuclear fission reactions in the core of the reactor vessel produce heat. This heat is transported by boron-carrying coolant water that is pumped	
+u0410-001	410	running_header	False	Project Management	
+u0410-002	410	page_number	True	393	
+u0410-003	410	figure_label	False	pow erspectrum neutrondetector	
+u0410-004	410	figure_label	False	1,0E -04	
+u0410-005	410	figure_label	False	1,0E -05	
+u0410-006	410	figure_label	False	1,0E -06	
+u0410-007	410	figure_label	False	nAP SD	
+u0410-008	410	figure_label	False	1,0E -07	
+u0410-009	410	figure_label	False	1,0E -08	
+u0410-010	410	figure_label	False	1,0E -09	
+u0410-011	410	figure_label	False	1,0E -10	
+u0410-012	410	figure_label	True	0	
+u0410-013	410	figure_label	True	1	
+u0410-014	410	figure_label	True	3	
+u0410-015	410	figure_label	True	4	
+u0410-016	410	figure_label	True	5	
+u0410-017	410	figure_label	True	6	
+u0410-018	410	figure_label	True	8	
+u0410-019	410	figure_label	True	9	
+u0410-020	410	figure_label	True	10 11 13 14 15 16 18 19 20 21 23 24 25 26 28 29 30 31	
+u0410-021	410	figure_label	False	f (Hz)	
+u0410-022	410	figure_label	False	Figure 15.8 An example of a noise spectrum of a nuclear reactor, as measured by the neutron detectors.	
+u0410-023	410	figure_label	False	through the core to a steam generator that drives a turbine. This creates forces on the core as a result of which it will vibrate within the reactor vessel. This generates noise that can	
+u0410-024	410	paragraph	False	be measured with the help of the neutron detectors located around the vessel. An example of a measured noise spectrum is displayed in Figure 15.8. It shows the energy fluctuations measured by the neutron detectors as a function of the frequency. It is the specialist’s task to interpret the meaning and importance of these fluctuations.	
+u0410-025	410	paragraph	False	Noise analysis of spectra such as those in Figure 15.8 enables one to infer important physical parameters of the reactor. For example, one can derive the so-called reactivity that indicates how many new neutrons are generated through the nuclear fission reactions. This parameter should remain stable and below a threshold value. For noise analysis, delicate mathematical theories, algorithms, and computer packages are available. These are limited, however. For the interpretation of the produced information in diagnostic terms it appears that noise analysis experts are usually involved. Therefore, the idea sparking off the project was that a knowledge system might be a useful tool in enhancing existing mathematical software by supporting the diagnostic interpretation of the system condition. This would make noise analysis more widely applicable. The project brief was to investigate to what extent this was indeed the case.	
+u0411-001	411	running_header	False	Chapter 15	
+u0411-002	411	page_number	True	394	
+u0411-003	411	figure_label	False	Project Management	
+u0411-004	411	figure_label	False	Risk Assessment Worksheet PM-1: Noise-Analysis System:	
+u0411-005	411	figure_label	False	RISK	
+u0411-006	411	figure_label	False	AFFECTED QUALITY FEATURE	
+u0411-007	411	figure_label	False	LIKELIHOOD OF OCCURRENCE	
+u0411-008	411	figure_label	False	SEVERITY OF EFFECT ON PROJECT	
+u0411-009	411	figure_label	False	RANK OF RISK	
+u0411-010	411	figure_label	False	COUNTERMEASURE	
+u0411-011	411	figure_label	False	Lack of acquaintance with domain	
+u0411-012	411	figure_label	False	Knowledge capture	
+u0411-013	411	figure_label	False	Very high	
+u0411-014	411	figure_label	False	Very high	
+u0411-015	411	figure_label	True	1	
+u0411-016	411	figure_label	False	Study domain literature, make glossary, on-the-job training with expert group.	
+u0411-017	411	figure_label	False	Unknown complexity of task	
+u0411-018	411	figure_label	False	Knowledge capture	
+u0411-019	411	figure_label	False	Very high	
+u0411-020	411	figure_label	False	High	
+u0411-021	411	figure_label	True	2	
+u0411-022	411	figure_label	False	Focus knowledge acquisition with experts early on this topic by empirical scenarios.	
+u0411-023	411	figure_label	False	Limited availability of expert	
+u0411-024	411	figure_label	False	Knowledge capture and usability, functionality	
+u0411-025	411	figure_label	False	High	
+u0411-026	411	figure_label	False	High	
+u0411-027	411	figure_label	True	3	
+u0411-028	411	figure_label	False	Develop contacts also with other, outside experts.	
+u0411-029	411	caption	False	Table 15.9 Worksheet PM-1: Risk analysis for the nuclear reactor noise analysis and interpretation system.	
+u0411-030	411	heading	False	15.6.2 First Project Cycle	
+u0411-031	411	paragraph	False	In the initiating cycle-0 of the project, the broad overall project goals and approach were worked out and agreed with the specialist group. In the review stage of first cycle, the central objective defined was to get a detailed understanding of the state of the art and how a knowledge system can advance this. Next, a risk analysis was carried out. It revealed the following main risks (see Table 15.9): (1) insufficient acquaintance with the domain by the knowledge engineer; (2) complexity of the noise analysis task unknown; (3) limited availability of the expert. The first and third risks are very common in knowledge-system projects. The second risk, task complexity, resulted from inspection of early knowledge elicitation data. It appeared to be ambiguous in the sense that the noise interpretation task could be quite simple like a classification task. Alternatively, it might be extremely complex as a form of heavy mathematical model-based reasoning, or it might be of intermediate complexity as in assessment-type tasks. Different parts of the elicitation data could be construed or interpreted to support either position.	
+u0411-032	411	paragraph	False	As a result of this risk assessment, in the planning stage a cycle plan has been developed that incorporates the risk countermeasures listed in Table 15.9. Outputs of the cycle are in terms of CommonKADS model components and their states. The resulting plan is shown in the form of a Gantt chart in Figure 15.9, and in summary worksheet form in Table 15.10. The following activities were defined in the cycle-1 plan:	
+u0412-001	412	running_header	False	Project Management	
+u0412-002	412	page_number	True	395	
+u0412-003	412	figure_label	False	OM-a	
+u0412-004	412	figure_label	False	OM-b	
+u0412-005	412	figure_label	True	8	
+u0412-006	412	figure_label	True	40	
+u0412-007	412	figure_label	False	TM-a	
+u0412-008	412	figure_label	False	TM-c	
+u0412-009	412	figure_label	True	8	
+u0412-010	412	figure_label	True	8	
+u0412-011	412	figure_label	False	KM-a	
+u0412-012	412	figure_label	False	TM-b	
+u0412-013	412	figure_label	True	24	
+u0412-014	412	figure_label	True	60	
+u0412-015	412	figure_label	False	time	
+u0412-016	412	figure_label	False	CYCLE-1	
+u0412-017	412	caption	False	Figure 15.9 Gantt chart of the plan for the first cycle in the noise-analysis knowledge project. The numbers denote the estimated hours of effort for an activity.	
+u0412-018	412	paragraph	False	KM-a As a preliminary part of the domain layer of the knowledge model, make a	
+u0412-019	412	paragraph	False	glossary of important domain concepts and a first-cut domain-specific ontology (cf. Chapter 7).	
+u0412-020	412	paragraph	False	OM-a Develop the organization model for the current situation.	
+u0412-021	412	paragraph	False	OM-b Develop the organization model for the envisaged new situation, with knowledge	
+u0412-022	412	paragraph	False	system introduced.	
+u0412-023	412	paragraph	False	TM-a Make a first version of the task model for the existing mathematical signal-	
+u0412-024	412	paragraph	False	processing software system.	
+u0412-025	412	paragraph	False	TM-b Make a first version of the task model for the noise interpretation tasks of the	
+u0412-026	412	paragraph	False	expert.	
+u0412-027	412	paragraph	False	TM-c Make a first version of the task model for the envisaged knowledge system.	
+u0412-028	412	paragraph	False	In the subsequent develop/monitor stage, activities were carried out following the cycle plan. Knowledge acquisition was done by means of an array of different methods, including open and structured interviews, think-aloud protocols by the expert, consulting other specialists, collecting and studying technical domain literature, and on-the-job training in the expert group by the knowledge engineer, actually processing measured real-time data from a nuclear-power station. This approach was indeed successful to counteract the risks mentioned in Table 15.9. A highly interesting conclusion was that reactor-noise interpretation is very close to an assessment type of task. So it could be concluded that, given the fact that the task is not overly complex for a knowledge system, further work on the	
+u0413-001	413	running_header	False	Chapter 15	
+u0413-002	413	page_number	True	396	
+u0413-003	413	figure_label	False	Project Management	
+u0413-004	413	figure_label	False	Model State Planning Worksheet PM-2: Cycle 1 Noise-Analysis System	
+u0413-005	413	figure_label	False	Attribute	
+u0413-006	413	figure_label	False	Description	
+u0413-007	413	figure_label	False	MODEL NAME	
+u0413-008	413	figure_label	False	KM-a: knowledge model	
+u0413-009	413	figure_label	False	OM-a/b: organization model	
+u0413-010	413	figure_label	False	TM-a/b/c: task model	
+u0413-011	413	figure_label	False	STATE VARIABLE	
+u0413-012	413	figure_label	False	KM-a: Domain knowledge (initial domain schema)	
+u0413-013	413	figure_label	False	OM-a/b: All organization model components	
+u0413-014	413	figure_label	False	TM-a/b/c: Task type and top-level decomposition	
+u0413-015	413	figure_label	False	STATE VALUE	
+u0413-016	413	figure_label	False	KM-a: Identified	
+u0413-017	413	figure_label	False	OM-a/b: Described	
+u0413-018	413	figure_label	False	TM-a/b/c: Identified	
+u0413-019	413	figure_label	False	QUALITY METRICS	
+u0413-020	413	figure_label	False	Knowledge capture, evaluated by e.g., teach back to experts and other responsible staff	
+u0413-021	413	caption	False	Table 15.10 Worksheet PM-2: Cycle 1 planning for the nuclear reactor noise analysis and interpretation system.	
+u0413-022	413	paragraph	False	project was warranted. Second, it was concluded that further work could be based on the reusable task template discussed in Chapter 6. This turned out to be indeed the case and it made things significantly easier later on.	
+u0413-023	413	paragraph	False	Even with the flexible but sound planning due to the spiral project management approach, project monitoring is needed during development (i.e., the fourth quadrant of the spiral) because unexpected things might happen along the road. In the noise-analysis project, although the activities did follow the cycle plan, the total effort (indicated in Figure 15.9) appeared to be underestimated. This was mainly due to the time it took to consult other experts from outside organizations. The benefit of doing this was, however, that a full second case study could be carried out, based on another nuclear reactor of a different type and situated at a different location. The results were a clear validation of the conclusion that reactor noise interpretation is an assessment type of task. Later on, it turned out to be possible to build a single generic task-inference model covering both cases, and based on the reusable assessment task template.	
+u0413-024	413	paragraph	False	Another interesting experience was that initially the expectations of expert and knowledge engineer differed more than was anticipated, although they had formally agreed on project brief and approach beforehand. This became visible in the transcripts of an interview dialogue such as the following:	
+u0413-025	413	paragraph	False	Knowledge engineer: (shows noise spectra as in Figure 15.8) — If the reactivity differs from the expected value, is it possible to say what the possible causes are? Does it also show up in or affect the values of other physical parameters?	
+u0413-026	413	paragraph	False	In response, initially the expert tended to find such questions not very relevant for developing a knowledge system, and came up with counterquestions such as:	
+u0414-001	414	running_header	False	Project Management	
+u0414-002	414	page_number	True	397	
+u0414-003	414	figure_label	False	Project Management	
+u0414-004	414	figure_label	False	Model State Planning Worksheet PM-2: Cycle 2 Noise-Analysis System	
+u0414-005	414	figure_label	False	Attribute	
+u0414-006	414	figure_label	False	Description	
+u0414-007	414	figure_label	False	MODEL NAME	
+u0414-008	414	figure_label	False	OM-c: Organization model	
+u0414-009	414	figure_label	False	TM-d: Task model	
+u0414-010	414	figure_label	False	STATE VARIABLE	
+u0414-011	414	figure_label	False	OM-c: Resources and problems/opportunities components	
+u0414-012	414	figure_label	False	TM-d: Task goal/value, performance/quality, and resources components	
+u0414-013	414	figure_label	False	STATE VALUE	
+u0414-014	414	figure_label	False	OM-c: Completed	
+u0414-015	414	figure_label	False	TM-d: Described	
+u0414-016	414	figure_label	False	QUALITY METRICS	
+u0414-017	414	figure_label	False	Knowledge capture (coverage), knowledge usability (effectiveness), functionality (suitability, accuracy); evaluated mainly by differential or comparative analysis	
+u0414-018	414	caption	False	Table 15.11 Worksheet PM-2: Cycle 2 planning for the nuclear reactor noise analysis and interpretation system.	
+u0414-019	414	paragraph	False	Expert: In what language are you going to implement the system? On a VAX or a PC?	
+u0414-020	414	paragraph	False	This shows — and this is a very general experience, especially in open-ended projects as many knowledge projects are — that expectation management with respect to the various project parties and stakeholders is a crucial activity.	
+u0414-021	414	heading	False	15.6.3 Second and Further Project Cycles	
+u0414-022	414	paragraph	False	The first project cycle concentrated on task-domain content and complexity, as the main risks were perceived to be related to these aspects. Now that these risks were seen to be quite well under control, the second cycle of the noise analysis project focused on the economic cost-benefit aspects. The reason was that, given the technical feasibility established in the first cycle, the main risk was now considered to lie in the danger that the initial estimates of the economic feasibility might be overly crude. Thus, the cycle-2 plan aimed to cater for this by two activities: OM-c, detailing the organization model especially with respect to its problems/opportunities and resources components (see Chapter 3), and TM-d, comparing the envisaged system task model with the capabilities and associated costs of existing commercial systems on the market (see Table 15.11 and Figure 15.10, left). This resulted in a more detailed insight into added value vs. cost of the prospective noise knowledge system.	
+u0414-023	414	paragraph	False	The results of the second cycle were not unequivocal. A market study done by an external company indicated the potential for significant savings on a worldwide basis. It was also clear, however, that national interests and political issues related to nuclear energy were a complicating factor, difficult to quantify in financial terms. Visits of the knowledge engineer to potential end users revealed some, not unexpected, reluctance to change existing work procedures and habits, as well as some, again not unexpected, differences in	
+u0415-001	415	running_header	False	Chapter 15	
+u0415-002	415	page_number	True	398	
+u0415-003	415	figure_label	False	KM-b	
+u0415-004	415	figure_label	False	KM-d	
+u0415-005	415	figure_label	True	20	
+u0415-006	415	figure_label	True	20	
+u0415-007	415	figure_label	False	KM-c	
+u0415-008	415	figure_label	False	KM-e	
+u0415-009	415	figure_label	False	OM-c	
+u0415-010	415	figure_label	True	20	
+u0415-011	415	figure_label	True	20	
+u0415-012	415	figure_label	True	40	
+u0415-013	415	figure_label	False	DM	
+u0415-014	415	figure_label	False	TM-d	
+u0415-015	415	figure_label	True	40	
+u0415-016	415	figure_label	True	10	
+u0415-017	415	figure_label	False	time	
+u0415-018	415	figure_label	False	time	
+u0415-019	415	figure_label	False	CYCLE-2	
+u0415-020	415	figure_label	False	CYCLE-3	
+u0415-021	415	caption	False	Figure 15.10 Gantt charts of the second (left) and third (right) cycles of the noise-analysis project planning. For an explanation of the activities, see the text.	
+u0415-022	415	paragraph	False	attitudes between engineers on the work floor and their managers. The comparison with existing commercial systems indicated a quite clear ceiling cost of the knowledge system of some tens of thousands of dollars (a figure which was estimated to be achievable). Furthermore, gradually it became clear that there was some commercial potential in industrial sectors other than nuclear energy, such as the offshore business. Overall, a moderate further investment in noise knowledge systems was considered to be justified.	
+u0415-023	415	paragraph	False	Next, the third project cycle again focused more on domain-knowledge content: the main risk seen was to ensure that the delicate and rather technical aspects of this domain could indeed be adequately converted into forms and rules suitable for computer treatment. Accordingly, the cycle-3 plan concentrated on filling in the various components of the knowledge and design models, as seen in Figure 15.10 (right). Here, the activities defined were KM-b: describe the assessment task instances in both cases; KM-c: describe the related inference structures; KM-d/e: describe/complete the domain models in the domain layer of the knowledge model; DM: identify ensuing architecture, platform, and application design decisions (cf. Chapter 11).	
+u0415-024	415	paragraph	False	These activities involved some significant technical effort, but did not lead to any unexpected surprises. As the focus was on domain-knowledge content, a regular contact with the noise-analysis expert group was maintained to ensure the quality of the work. From the third cycle onward, the project life cycle became rather predictable, and could be more and more managed in the waterfall form discussed early in this Chapter. For the implementation of the noise knowledge system, it appeared that any standard rule-based software architecture and environment was suitable, with a characteristic size of several dozens of rules for a single application.	
+u0416-001	416	running_header	False	Project Management	
+u0416-002	416	page_number	True	399	
+u0416-003	416	heading	False	15.6.4 Reflections and Lessons Learned	
+u0416-004	416	paragraph	False	The project case study described above is, we believe, quite typical of many knowledge projects. Especially in the initial stages, the project manager has to deal with a lot of unknown or uncertain factors. Here, not even the task type and complexity of the application were really clear in advance. In fact, it was taken into account that review of the first cycle could well lead to the recommendation to stop the project, because the task appears too complex for an information system.	
+u0416-005	416	paragraph	False	These elements of uncertainty present a compelling case for a flexible and configurable project management approach, as the proposed CommonKADS version of the risk-based spiral model. Even a superficial look at the case study reveals that it leads to a clearly nonwaterfall project. In knowledge projects, iterative elements must be built in by design, often in the course of the learning process itself. Further testimony to this is to imagine what the project plan would have looked like if outcomes of a previous cycle had been slightly different (for example, more or less complexity of the task, more or less optimistic economic feasibility estimates, etc.).	
+u0416-006	416	paragraph	False	The case study also emphasizes the importance of analyzing the business and organizational aspects of knowledge-system development and introduction. These aspects are often underestimated by computer scientists and software engineers, who tend to have a bias and preference for the content-related technical aspects. Then, the danger is often poor handling of what we have called expectation management of end users and customers. Managers, marketers and persons with a background in business administration are often more sensitive to these aspects. For them, a common pitfall is often a limited appreciation of the technical aspects of a knowledge project. As hinted at in the case study, a reasonable technical competence is needed to make adequate economic and marketing forecasts, at least in a second, more refined round of the project spiral.	
+u0416-007	416	paragraph	False	Sometimes, there can be unanticipated positive surprises. Reactor noise analysis and housing application or credit card fraud assessment are obviously very disparate domains. Nevertheless, it turned out that the assessment task template, originally developed in financial and policy applications, could be reused in this highly technical noise analysis domain. Such a finding is gratifying: something a project team can hope for, strive for, but never plan for. It is a showcase for the unexpectedly wide range and potential of generic and reusable models we have argued for at several places in this book. It also points to a personal quality of good knowledge project managers: to be able to surf good project waves even if you did not expect them — as if you expected them.	
+u0416-008	416	heading	False	15.7 How Not to Manage a Knowledge-System Project	
+u0416-009	416	paragraph	False	To end this chapter, it would be useful to summarize lessons and guidelines for good project management. In contrast, however, it may be even more illuminating and memorable to show — based on true stories and many years of practical experience! — what to do as a	
+u0417-001	417	running_header	False	Chapter 15	
+u0417-002	417	page_number	True	400	
+u0417-003	417	paragraph	False	project manager if you want to head for disaster in your knowledge project. Here, then, are some (only some!) of our recipes for failure:	
+u0417-004	417	paragraph	False	1. One of the tedious aspects of being a project manager is that you have to balance the different, and often conflicting, interests of outside stakeholders such as clients, users, experts, and department managers. This is extremely time-consuming and slows down the technical progress of your project. So the best strategy is not to waste too much time on these stakeholders. Since they usually are ignorant about knowledge systems, they are not of much help to you anyway.	
+u0417-005	417	paragraph	False	2. Cautious project managers live by so-called 80-20 rules. For example, 80% of the system functionality can often be delivered with only 20% of the project budget, while the final 20% of functionality consumes the remaining 80% of the budget. Such rules are used to argue in favor of modest improvements in the degree of automation. You, on the other hand, will of course make the real difference. So, go for the full 100%. If you cannot think big, you will never act big.	
+u0417-006	417	paragraph	False	3. Knowledge projects are often viewed by outsiders as innovative, sometimes complex and risky. This may lead to some resistance. To overcome this, you as a project manager have to sell the project well. Do this by introducing high ambitions and expectations from all stakeholders right from the start. In this era of business process redesign, one must go for quantum leaps of improvement, not limited steps. After all, as a project manager you will be remembered only for a big success, not for a number of small ones. (The drawback to this strategy is that you may also be remembered for a big mistake.)	
+u0417-007	417	paragraph	False	4. The power, image, and position of a project manager within an organization in practice depends on the budget he controls. This is why a spiral approach is not adequate: the danger is that you get your budget only in portions cycle by cycle, and that each time you have to make a case for it based on results. To improve your status in the organization, you will be better off by going for one big budget right at the start, based on big expectations.	
+u0417-008	417	paragraph	False	5. We are happy to include some more real-life recipes for disaster from you... Of course, the above “guidelines” are meant in an ironic way. This helps, we hope, to get the message across about careful project management: because situations as indicated here are not only Dilbert-like cartoons but regrettably do really happen in projects.	
+u0417-009	417	heading	False	15.8 Bibliographical Notes and Further Reading	
+u0417-010	417	paragraph	False	A classic and still useful text on the economic aspects of the software life cycle and its planning is Boehm (1981). The spiral life-cycle model was first proposed in Boehm (1988). The CommonKADS adaptation of this, including the state-based project management approach, was developed in the KADS-II project (see the reports at the CommonKADS web-site). A recent, concise student text on software project management is Ricketts (1998). Related risk analysis is extensively treated in Hall (1998). System project management	
+u0418-001	418	running_header	False	Project Management	
+u0418-002	418	page_number	True	401	
+u0418-003	418	paragraph	False	procedures are often a formal element in quality management systems in organizations (Peratec 1994). As pointed out in this chapter, the CommonKADS suite of aspect models constitutes a comprehensive approach to knowledge-oriented requirements engineering that includes the upfront stages before system specification. For techniques useful in the very early stages, see also Chapter 8 on knowledge elicitation. For knowledge managers and related business consultancy, Scott-Morgan (1994) is recommended additional reading. A recent good practice guide on software requirements engineering in general is Sommerville (1997). The work described in the case study was carried out by Sjaak Kaandorp at ECN.	

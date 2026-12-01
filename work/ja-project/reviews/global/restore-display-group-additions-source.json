@@ -1,0 +1,84 @@
+{
+  "schema": "ck-reviewed-display-group-additions-source-v1",
+  "agent": "/root/restore_concepts_flow",
+  "stage": "independent_source_review",
+  "status": "approved",
+  "created_at_utc": "2026-12-01T10:54:48.480829+00:00",
+  "proposal_file": "workflow/restore-display-group-additions-proposal.json",
+  "proposal_sha256": "19ce165150afe3aa745e5d5e872cb232ce19a5f564199c8ce3dadf4e6c87972c",
+  "approved_ids": [
+    "flow-u0462-015"
+  ],
+  "approved_unit_ids": [
+    "u0462-015",
+    "u0462-016"
+  ],
+  "coverage": {
+    "groups": 1,
+    "page_segments": 1,
+    "units": 2,
+    "join_rules": 1,
+    "source_pdf_pages": [
+      462
+    ],
+    "printed_pages": [
+      "445"
+    ]
+  },
+  "source_pdf": {
+    "file": "upload/ck-book.pdf",
+    "sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489"
+  },
+  "source_crop_viewed": {
+    "file": "tmp/restore-final-proof/display-group-review/wegge-man-source-page462.png",
+    "sha256": "b825c53051d802aebdd7ca7c970b1b518c221bdcb2b52eb9e4de5dc825ac715a",
+    "bbox": [
+      135,
+      325,
+      515,
+      408
+    ]
+  },
+  "findings": [
+    {
+      "id": "flow-u0462-015",
+      "decision": "approved",
+      "reason_ja": "原PDF462のWeggeman (1996)の2行の書誌本文に、直下のWürzburg, Germany, Ergon Verlag.が同じ段落の出版地・出版社として続くことを原画像で確認した。次のWielemaker項目との段落間隔も区別した。英語原綴り・頁範囲の終止符を残し空白1個で接続し、日本語訳題suffixを出版社行の後へ移す表示規則が適切である。",
+      "source_item_positions_zero_based": [
+        12,
+        13
+      ],
+      "canonical_kind_preserved": [
+        "paragraph",
+        "text_fragment"
+      ],
+      "en_joiner": " ",
+      "ja_joiner": " ",
+      "remove_trailing_hyphen": false,
+      "exact_suffix_moved_after_full_citation": " ［訳題：知識管理：学習する組織の実践方法／収録書：知識管理―組織、能力、方法論］"
+    }
+  ],
+  "checks": {
+    "all_proposal_source_hashes_match": true,
+    "base_overlay_proposal_unchanged_and_hash_pinned": true,
+    "base_final_packet_hash_matches": true,
+    "unit_en_and_ja_hashes_match": true,
+    "unit_source_ids_kind_item_bbox_exact": true,
+    "preserved_reasons_match_base_final": true,
+    "physical_and_printed_page_attribution_exact": true,
+    "original_flow_items_are_adjacent": true,
+    "no_overlap_with_existing_399_group_units": true,
+    "all_suffixes_prefixes_and_notes_exact": true,
+    "visible_suffix_source_attribution_exact": true,
+    "pure_renderer_english_matches_expected": true,
+    "pure_renderer_japanese_matches_expected": true,
+    "source_and_display_image_hashes_match": true,
+    "canonical_data_or_existing_proposal_modified": false
+  },
+  "expected_display": {
+    "en": "Weggeman, M. (1996). Knowledge management: The modus operandi for a learning organization. In Schreinemakers, J., editor, Knowledge Management — Organization, Competence and Methodology, pp. 175–187. Würzburg, Germany, Ergon Verlag.",
+    "ja": "Weggeman, M. (1996). Knowledge management: The modus operandi for a learning organization. In Schreinemakers, J., editor, Knowledge Management — Organization, Competence and Methodology, pp. 175–187. Würzburg, Germany, Ergon Verlag. ［訳題：知識管理：学習する組織の実践方法／収録書：知識管理―組織、能力、方法論］"
+  },
+  "unresolved": [],
+  "scope": "One independently reviewed bibliography display addition only. This approves the exact proposal for application; later integration/output tests remain the responsibility of the final integrator."
+}

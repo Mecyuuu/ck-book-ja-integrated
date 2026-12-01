@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp073-084",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0071-014",
+      "page": 71,
+      "kind": "paragraph",
+      "en": "OM-4: Example knowledge assets in the ice-cream domain The fourth worksheet, OM-4, gives a description of the main knowledge assets in the part of the organization we",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0072-017",
+      "page": 72,
+      "kind": "caption",
+      "en": "Table 3.12 Worksheet OM-2: Description of variant organization aspects of an ice-cream factory.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0072-032",
+      "page": 72,
+      "kind": "caption",
+      "en": "Figure 3.10 A typical organization structure of an ice-cream company.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0086-002",
+      "page": 86,
+      "kind": "heading",
+      "en": "Knowledge Management",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0086-007",
+      "page": 86,
+      "kind": "heading",
+      "en": "4.1 Introduction",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0086-008",
+      "page": 86,
+      "kind": "paragraph",
+      "en": "Organization and task analysis are knowledge-engineering activities that directly hook up with business administration and managerial aspects. A recent field that has emerged in business administration is knowledge management. It takes knowledge as a central subject for organizational decision-making in its own right, and attempts to deal with the management control issues regarding leveraging knowledge. In this chapter, we give a brief sketch of some central concepts in knowledge management and indicate how they are related to features of the CommonKADS methodology. To understand the basics is important for knowledge engineers and system builders, because knowledge engineering and knowledge management touch or even overlap each other at several points.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

@@ -1,0 +1,2379 @@
+{
+  "schema": "ck-global-proposal-v1",
+  "agent": "/root/restore_source_global",
+  "status": "pending_independent_review",
+  "scope": "全103反復短文群と各章末の同一見出しの横断校閲",
+  "source_candidates": "reports/consistency/latest-repeated-labels.json",
+  "source_candidates_sha256": "5e385b89dbe1f012661b410b6ec69eb902faea952e89e3436cc42d171d3b14c5",
+  "reviewed_groups": [
+    {
+      "group_index": 0,
+      "source": "view",
+      "unit_ids": [
+        "u0012-006",
+        "u0062-009",
+        "u0224-006",
+        "u0225-006",
+        "u0226-005",
+        "u0227-005",
+        "u0228-006"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "Web/アプリのメニューViewは表示、概念モデルのViewは観点。"
+    },
+    {
+      "group_index": 1,
+      "source": "go",
+      "unit_ids": [
+        "u0012-007",
+        "u0331-032",
+        "u0332-008",
+        "u0332-014"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "ブラウザ移動と推論実行のGoを区別。"
+    },
+    {
+      "group_index": 2,
+      "source": "stop",
+      "unit_ids": [
+        "u0012-018",
+        "u0081-010"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "ブラウザ読込の停止とプロセス終端を区別。"
+    },
+    {
+      "group_index": 3,
+      "source": "location",
+      "unit_ids": [
+        "u0012-020",
+        "u0114-007",
+        "u0225-015",
+        "u0227-113"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "画面の位置情報と領域型の場所を区別。"
+    },
+    {
+      "group_index": 4,
+      "source": "training",
+      "unit_ids": [
+        "u0024-027",
+        "u0055-016"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "組織の研修と学習処理の訓練を区別。"
+    },
+    {
+      "group_index": 5,
+      "source": "uml notations used in commonkads",
+      "unit_ids": [
+        "u0027-047",
+        "u0364-002",
+        "u0366-001",
+        "u0368-001",
+        "u0370-001",
+        "u0372-001",
+        "u0374-001",
+        "u0376-001",
+        "u0378-001",
+        "u0380-001",
+        "u0382-001",
+        "u0384-001",
+        "u0386-001",
+        "u0388-001",
+        "u0390-001",
+        "u0392-001"
+      ],
+      "decision": "unify",
+      "preferred_ja": "CommonKADSで使用するUML表記法",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 6,
+      "source": "use",
+      "unit_ids": [
+        "u0032-003",
+        "u0423-021"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "言語構文useと自然語の利用。"
+    },
+    {
+      "group_index": 7,
+      "source": "concept",
+      "unit_ids": [
+        "u0035-010",
+        "u0124-020",
+        "u0124-021",
+        "u0135-026",
+        "u0222-012",
+        "u0229-012",
+        "u0230-012"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "形式キーワードCONCEPTを説明する箇所は原名併記。"
+    },
+    {
+      "group_index": 8,
+      "source": "process",
+      "unit_ids": [
+        "u0046-012",
+        "u0048-007",
+        "u0072-007",
+        "u0090-005",
+        "u0222-015",
+        "u0229-015",
+        "u0230-015",
+        "u0237-020",
+        "u0261-007"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "形式構文PROCESSと自然語のプロセス。"
+    },
+    {
+      "group_index": 9,
+      "source": "process breakdown",
+      "unit_ids": [
+        "u0046-013",
+        "u0081-008"
+      ],
+      "decision": "unify",
+      "preferred_ja": "プロセス分解",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 10,
+      "source": "people",
+      "unit_ids": [
+        "u0046-014",
+        "u0048-009",
+        "u0072-009",
+        "u0224-034",
+        "u0226-032",
+        "u0227-094",
+        "u0261-009"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "組織資源としての人員、一般の人、人物クラス名を文脈で区別。"
+    },
+    {
+      "group_index": 11,
+      "source": "resources",
+      "unit_ids": [
+        "u0046-016",
+        "u0048-011",
+        "u0062-014",
+        "u0064-021",
+        "u0072-011",
+        "u0076-021",
+        "u0175-009",
+        "u0231-012",
+        "u0261-011",
+        "u0267-021"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "静的な資源と集合ロールresourcesを区別。"
+    },
+    {
+      "group_index": 12,
+      "source": "problems and opportunities worksheet om-1",
+      "unit_ids": [
+        "u0046-022",
+        "u0069-004",
+        "u0260-004"
+      ],
+      "decision": "unify",
+      "preferred_ja": "問題と機会のワークシートOM-1",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 13,
+      "source": "organizational context",
+      "unit_ids": [
+        "u0046-025",
+        "u0069-007",
+        "u0260-007"
+      ],
+      "decision": "unify",
+      "preferred_ja": "組織的文脈",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 14,
+      "source": "variant aspects worksheet om-2",
+      "unit_ids": [
+        "u0048-004",
+        "u0072-004",
+        "u0261-004"
+      ],
+      "decision": "unify",
+      "preferred_ja": "可変側面ワークシートOM-2",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 15,
+      "source": "decide about design type",
+      "unit_ids": [
+        "u0049-008",
+        "u0369-007"
+      ],
+      "decision": "unify",
+      "preferred_ja": "設計の種類を決定する",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 16,
+      "source": "process breakdown worksheet om-3",
+      "unit_ids": [
+        "u0050-004",
+        "u0073-004",
+        "u0264-004"
+      ],
+      "decision": "unify",
+      "preferred_ja": "プロセス分解ワークシートOM-3",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 17,
+      "source": "performed by",
+      "unit_ids": [
+        "u0050-007",
+        "u0073-007",
+        "u0264-007"
+      ],
+      "decision": "unify",
+      "preferred_ja": "実行主体",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 18,
+      "source": "where?",
+      "unit_ids": [
+        "u0050-008",
+        "u0073-008",
+        "u0264-008"
+      ],
+      "decision": "unify",
+      "preferred_ja": "場所",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 19,
+      "source": "significance",
+      "unit_ids": [
+        "u0050-011",
+        "u0073-011",
+        "u0264-011"
+      ],
+      "decision": "unify",
+      "preferred_ja": "重要度",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 20,
+      "source": "possessed by",
+      "unit_ids": [
+        "u0050-023",
+        "u0066-007",
+        "u0074-006",
+        "u0078-007",
+        "u0265-006",
+        "u0269-007"
+      ],
+      "decision": "unify",
+      "preferred_ja": "保有主体",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 21,
+      "source": "used in",
+      "unit_ids": [
+        "u0050-024",
+        "u0066-009",
+        "u0074-007",
+        "u0078-009",
+        "u0265-007",
+        "u0269-009"
+      ],
+      "decision": "unify",
+      "preferred_ja": "使用タスク",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 22,
+      "source": "right form?",
+      "unit_ids": [
+        "u0050-025",
+        "u0074-008",
+        "u0265-008"
+      ],
+      "decision": "unify",
+      "preferred_ja": "形態は適切か？",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 23,
+      "source": "right place?",
+      "unit_ids": [
+        "u0050-026",
+        "u0074-009",
+        "u0265-009"
+      ],
+      "decision": "unify",
+      "preferred_ja": "場所は適切か？",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 24,
+      "source": "right time?",
+      "unit_ids": [
+        "u0050-027",
+        "u0074-010",
+        "u0265-010"
+      ],
+      "decision": "unify",
+      "preferred_ja": "時期は適切か？",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 25,
+      "source": "right quality?",
+      "unit_ids": [
+        "u0050-028",
+        "u0074-011",
+        "u0265-011"
+      ],
+      "decision": "unify",
+      "preferred_ja": "品質は適切か？",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 26,
+      "source": "checklist for feasibility decision document: worksheet om-5",
+      "unit_ids": [
+        "u0051-004",
+        "u0075-004",
+        "u0266-004"
+      ],
+      "decision": "unify",
+      "preferred_ja": "実現可能性判断文書のチェックリスト：ワークシートOM-5",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 27,
+      "source": "business feasibility",
+      "unit_ids": [
+        "u0051-005",
+        "u0075-005",
+        "u0266-005"
+      ],
+      "decision": "unify",
+      "preferred_ja": "事業上の実現可能性",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 28,
+      "source": "technical feasibility",
+      "unit_ids": [
+        "u0051-013",
+        "u0075-007",
+        "u0079-005",
+        "u0266-007"
+      ],
+      "decision": "unify",
+      "preferred_ja": "技術上の実現可能性",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 29,
+      "source": "directorate",
+      "unit_ids": [
+        "u0056-003",
+        "u0262-005"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "社会保障局の局幹部と住宅組織の経営陣を文脈で区別。"
+    },
+    {
+      "group_index": 30,
+      "source": "secretary",
+      "unit_ids": [
+        "u0056-005",
+        "u0224-012",
+        "u0225-016"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "モデル内職務名と一般的な秘書役の自然な表記。"
+    },
+    {
+      "group_index": 31,
+      "source": "no",
+      "unit_ids": [
+        "u0059-005",
+        "u0225-020",
+        "u0264-016",
+        "u0264-022"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "肯否NoとNotification略称NOは別概念。"
+    },
+    {
+      "group_index": 32,
+      "source": "dm",
+      "unit_ids": [
+        "u0059-007",
+        "u0415-013"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "Decision MakingとDesign Modelの略称DMは別概念。"
+    },
+    {
+      "group_index": 33,
+      "source": "dependency and flow",
+      "unit_ids": [
+        "u0064-011",
+        "u0076-011",
+        "u0267-011"
+      ],
+      "decision": "unify",
+      "preferred_ja": "依存関係と流れ",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 34,
+      "source": "timing and control",
+      "unit_ids": [
+        "u0064-015",
+        "u0076-015",
+        "u0267-015"
+      ],
+      "decision": "unify",
+      "preferred_ja": "タイミングと制御",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 35,
+      "source": "quality and performance",
+      "unit_ids": [
+        "u0064-023",
+        "u0076-023",
+        "u0267-023"
+      ],
+      "decision": "unify",
+      "preferred_ja": "品質と性能",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 36,
+      "source": "name",
+      "unit_ids": [
+        "u0066-005",
+        "u0067-005",
+        "u0078-005",
+        "u0269-005",
+        "u0270-005",
+        "u0380-008",
+        "u0380-017"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "ワークシートの名称と人物属性nameを区別。"
+    },
+    {
+      "group_index": 37,
+      "source": "bottleneck / to be improved?",
+      "unit_ids": [
+        "u0066-015",
+        "u0078-014",
+        "u0269-014"
+      ],
+      "decision": "unify",
+      "preferred_ja": "ボトルネック／改善が必要か？",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 38,
+      "source": "formal, rigorous",
+      "unit_ids": [
+        "u0066-016",
+        "u0078-015",
+        "u0269-015"
+      ],
+      "decision": "unify",
+      "preferred_ja": "形式的、厳密",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 39,
+      "source": "empirical, quantitative",
+      "unit_ids": [
+        "u0066-017",
+        "u0078-016",
+        "u0269-017"
+      ],
+      "decision": "unify",
+      "preferred_ja": "実証的、定量的",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 40,
+      "source": "highly specialized, domain-specific",
+      "unit_ids": [
+        "u0066-019",
+        "u0078-020",
+        "u0269-019"
+      ],
+      "decision": "unify",
+      "preferred_ja": "高度に専門的、領域固有",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 41,
+      "source": "action-based",
+      "unit_ids": [
+        "u0066-021",
+        "u0078-024",
+        "u0269-022"
+      ],
+      "decision": "unify",
+      "preferred_ja": "行為に基づく",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 42,
+      "source": "uncertain, may be incorrect",
+      "unit_ids": [
+        "u0066-023",
+        "u0078-028",
+        "u0269-024"
+      ],
+      "decision": "unify",
+      "preferred_ja": "不確実で、誤っている可能性がある",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 43,
+      "source": "quickly changing",
+      "unit_ids": [
+        "u0066-024",
+        "u0078-030",
+        "u0269-025"
+      ],
+      "decision": "unify",
+      "preferred_ja": "急速に変化する",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 44,
+      "source": "hard to verify",
+      "unit_ids": [
+        "u0066-025",
+        "u0078-032",
+        "u0269-028"
+      ],
+      "decision": "unify",
+      "preferred_ja": "検証が難しい",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 45,
+      "source": "tacit, hard to transfer",
+      "unit_ids": [
+        "u0066-026",
+        "u0078-035",
+        "u0269-029"
+      ],
+      "decision": "unify",
+      "preferred_ja": "暗黙的で、移転が困難",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 46,
+      "source": "paper",
+      "unit_ids": [
+        "u0066-029",
+        "u0078-042",
+        "u0269-032"
+      ],
+      "decision": "unify",
+      "preferred_ja": "紙媒体",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 47,
+      "source": "electronic",
+      "unit_ids": [
+        "u0066-030",
+        "u0078-043",
+        "u0269-034"
+      ],
+      "decision": "unify",
+      "preferred_ja": "電子媒体",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 48,
+      "source": "action skill",
+      "unit_ids": [
+        "u0066-031",
+        "u0078-044",
+        "u0269-035"
+      ],
+      "decision": "unify",
+      "preferred_ja": "行為の技能",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 49,
+      "source": "limitations in time",
+      "unit_ids": [
+        "u0066-034",
+        "u0078-047",
+        "u0269-038"
+      ],
+      "decision": "unify",
+      "preferred_ja": "時間上の制限",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 50,
+      "source": "limitations in space",
+      "unit_ids": [
+        "u0066-035",
+        "u0078-048",
+        "u0269-039"
+      ],
+      "decision": "unify",
+      "preferred_ja": "空間上の制限",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 51,
+      "source": "limitations in access",
+      "unit_ids": [
+        "u0066-036",
+        "u0078-051",
+        "u0269-040"
+      ],
+      "decision": "unify",
+      "preferred_ja": "アクセス上の制限",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 52,
+      "source": "limitations in quality",
+      "unit_ids": [
+        "u0066-037",
+        "u0078-052",
+        "u0269-041"
+      ],
+      "decision": "unify",
+      "preferred_ja": "品質上の制限",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 53,
+      "source": "limitations in form",
+      "unit_ids": [
+        "u0066-038",
+        "u0078-055",
+        "u0269-042"
+      ],
+      "decision": "unify",
+      "preferred_ja": "形態上の制限",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 54,
+      "source": "impacts and changes in organization",
+      "unit_ids": [
+        "u0068-005",
+        "u0079-048",
+        "u0271-005"
+      ],
+      "decision": "unify",
+      "preferred_ja": "組織への影響と組織の変化",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 55,
+      "source": "task/agent-specific impacts and changes",
+      "unit_ids": [
+        "u0068-013",
+        "u0079-050",
+        "u0271-007"
+      ],
+      "decision": "unify",
+      "preferred_ja": "タスク／エージェント固有の影響と変化",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 56,
+      "source": "attitudes and commitments",
+      "unit_ids": [
+        "u0068-023",
+        "u0079-052",
+        "u0271-009"
+      ],
+      "decision": "unify",
+      "preferred_ja": "姿勢と関与の確約",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 57,
+      "source": "manufacturing",
+      "unit_ids": [
+        "u0070-004",
+        "u0074-013"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "プロセス名の製造と担当する製造部門を区別。"
+    },
+    {
+      "group_index": 58,
+      "source": "checklist for impact and improvement decision document: worksheet ota-1",
+      "unit_ids": [
+        "u0079-047",
+        "u0271-004"
+      ],
+      "decision": "unify",
+      "preferred_ja": "影響と改善の判断文書のチェックリスト：ワークシートOTA-1",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 59,
+      "source": "plan",
+      "unit_ids": [
+        "u0088-006",
+        "u0397-010",
+        "u0399-010"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "知識管理サイクルの動詞とプロジェクト管理フェーズ名を区別。"
+    },
+    {
+      "group_index": 60,
+      "source": "value",
+      "unit_ids": [
+        "u0090-006",
+        "u0222-014",
+        "u0229-014",
+        "u0230-014"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "価値valueと属性値valueは別語義。"
+    },
+    {
+      "group_index": 61,
+      "source": "requires",
+      "unit_ids": [
+        "u0095-009",
+        "u0151-010",
+        "u0222-024",
+        "u0229-024",
+        "u0230-024",
+        "u0391-005"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "図内関係名/推論上の必要条件/要求の動詞形を文脈で区別。"
+    },
+    {
+      "group_index": 62,
+      "source": "car",
+      "unit_ids": [
+        "u0112-004",
+        "u0112-010",
+        "u0112-014",
+        "u0135-020"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "構文例carの原識別子併記と概念名の自動車。"
+    },
+    {
+      "group_index": 63,
+      "source": "type",
+      "unit_ids": [
+        "u0114-010",
+        "u0325-011",
+        "u0327-011",
+        "u0328-011",
+        "u0329-011"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "製品種類とソフトウェア型を区別。"
+    },
+    {
+      "group_index": 64,
+      "source": "value: universal",
+      "unit_ids": [
+        "u0116-005",
+        "u0151-011",
+        "u0154-009",
+        "u0159-010",
+        "u0171-026",
+        "u0347-026"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "型と値の形式名を保つ注釈の程度の違い。"
+    },
+    {
+      "group_index": 65,
+      "source": "hypothesis",
+      "unit_ids": [
+        "u0124-008",
+        "u0127-010",
+        "u0128-013",
+        "u0135-015",
+        "u0157-003",
+        "u0157-010"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "形式ロール名hypothesisを例示する箇所の原名併記。"
+    },
+    {
+      "group_index": 66,
+      "source": "receive",
+      "unit_ids": [
+        "u0126-007",
+        "u0162-006",
+        "u0237-011"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信構文RECEIVEと自然語の受信。"
+    },
+    {
+      "group_index": 67,
+      "source": "diagnosis",
+      "unit_ids": [
+        "u0130-003",
+        "u0135-008",
+        "u0142-009",
+        "u0143-018"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "タスク識別子DIAGNOSISと自然語の診断。"
+    },
+    {
+      "group_index": 68,
+      "source": "construct",
+      "unit_ids": [
+        "u0135-003",
+        "u0227-119",
+        "u0237-005"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "構成要素constructと知識獲得画面の構成概念を文脈で区別。"
+    },
+    {
+      "group_index": 69,
+      "source": "role",
+      "unit_ids": [
+        "u0135-016",
+        "u0224-011",
+        "u0225-011",
+        "u0226-008",
+        "u0227-032",
+        "u0401-020",
+        "u0452-022",
+        "u0452-023"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "形式的ロールと組織の役割を区別。"
+    },
+    {
+      "group_index": 70,
+      "source": "task type",
+      "unit_ids": [
+        "u0143-003",
+        "u0144-003",
+        "u0471-070"
+      ],
+      "decision": "unify",
+      "preferred_ja": "タスク型",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 71,
+      "source": "object class",
+      "unit_ids": [
+        "u0143-015",
+        "u0151-008"
+      ],
+      "decision": "unify",
+      "preferred_ja": "対象クラス",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 72,
+      "source": "system state",
+      "unit_ids": [
+        "u0143-035",
+        "u0159-006",
+        "u0159-008"
+      ],
+      "decision": "unify",
+      "preferred_ja": "システム状態",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 73,
+      "source": "object",
+      "unit_ids": [
+        "u0149-005",
+        "u0455-011"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "UMLオブジェクトと一般対象を区別。"
+    },
+    {
+      "group_index": 74,
+      "source": "truth-value: boolean",
+      "unit_ids": [
+        "u0154-016",
+        "u0275-004"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "形式属性名truth-valueを明示する箇所の原語併記。"
+    },
+    {
+      "group_index": 75,
+      "source": "propose",
+      "unit_ids": [
+        "u0170-009",
+        "u0249-011",
+        "u0250-010",
+        "u0250-021"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "推論proposeと通信行為PROPOSE、元表の大文字小文字を保持。"
+    },
+    {
+      "group_index": 76,
+      "source": "group",
+      "unit_ids": [
+        "u0175-007",
+        "u0228-012",
+        "u0231-010"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "画面コマンドgroupの原語併記を保持。"
+    },
+    {
+      "group_index": 77,
+      "source": "assign",
+      "unit_ids": [
+        "u0175-010",
+        "u0180-010",
+        "u0228-013",
+        "u0231-013",
+        "u0268-017"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "画面コマンドassignの原語併記を保持。"
+    },
+    {
+      "group_index": 78,
+      "source": "schedule",
+      "unit_ids": [
+        "u0180-008",
+        "u0181-003",
+        "u0242-011"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "スケジュールというデータとスケジューリングという活動を区別。"
+    },
+    {
+      "group_index": 79,
+      "source": "focus",
+      "unit_ids": [
+        "u0194-011",
+        "u0227-117"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "対象の焦点と焦点化操作を区別。"
+    },
+    {
+      "group_index": 80,
+      "source": "knowledge-elicitation techniques",
+      "unit_ids": [
+        "u0204-002",
+        "u0206-001",
+        "u0208-001",
+        "u0210-001",
+        "u0212-001",
+        "u0214-001",
+        "u0216-001",
+        "u0218-001",
+        "u0220-001",
+        "u0222-001",
+        "u0224-001",
+        "u0226-001",
+        "u0228-001",
+        "u0230-001"
+      ],
+      "decision": "unify",
+      "preferred_ja": "知識獲得技法",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 81,
+      "source": "attributes",
+      "unit_ids": [
+        "u0222-021",
+        "u0224-009",
+        "u0225-009",
+        "u0229-021",
+        "u0230-021",
+        "u0408-040",
+        "u0423-005"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "構文キーワードattributesと自然語の属性。"
+    },
+    {
+      "group_index": 82,
+      "source": "arguments",
+      "unit_ids": [
+        "u0222-032",
+        "u0229-032",
+        "u0230-032",
+        "u0237-006"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "引数argumentsと論拠argumentsは別語義。"
+    },
+    {
+      "group_index": 83,
+      "source": "request",
+      "unit_ids": [
+        "u0249-006",
+        "u0250-007",
+        "u0250-024"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 84,
+      "source": "require",
+      "unit_ids": [
+        "u0249-007",
+        "u0250-006",
+        "u0250-025"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 85,
+      "source": "order",
+      "unit_ids": [
+        "u0249-008",
+        "u0250-004",
+        "u0250-022"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 86,
+      "source": "reject-td",
+      "unit_ids": [
+        "u0249-009",
+        "u0250-023",
+        "u0250-026"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 87,
+      "source": "offer",
+      "unit_ids": [
+        "u0249-012",
+        "u0250-011",
+        "u0250-018"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 88,
+      "source": "agree",
+      "unit_ids": [
+        "u0249-013",
+        "u0250-008",
+        "u0250-020"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 89,
+      "source": "reject-ta",
+      "unit_ids": [
+        "u0249-014",
+        "u0250-009",
+        "u0250-012"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 90,
+      "source": "ask",
+      "unit_ids": [
+        "u0249-016",
+        "u0250-019"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 91,
+      "source": "reply",
+      "unit_ids": [
+        "u0249-017",
+        "u0250-027"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 92,
+      "source": "report",
+      "unit_ids": [
+        "u0249-018",
+        "u0250-013",
+        "u0250-028"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 93,
+      "source": "inform",
+      "unit_ids": [
+        "u0249-019",
+        "u0250-005"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "通信行為表に示す原語の大文字小文字を原本通り保持し、日本語の名称はすでに一致。"
+    },
+    {
+      "group_index": 94,
+      "source": "residence assignment",
+      "unit_ids": [
+        "u0262-007",
+        "u0263-010",
+        "u0264-021",
+        "u0264-027",
+        "u0264-032",
+        "u0264-034"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "割当て活動と担当部門名を区別。"
+    },
+    {
+      "group_index": 95,
+      "source": "public service",
+      "unit_ids": [
+        "u0262-009",
+        "u0264-015"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "サービスと担当部門を区別。"
+    },
+    {
+      "group_index": 96,
+      "source": "d",
+      "unit_ids": [
+        "u0306-015",
+        "u0323-020"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "推論識別子Dと、画面上の終了メッセージ末尾の小文字dは別対象。後者の日本語「た」は前単位と一つの終了文を構成するため保持する。"
+    },
+    {
+      "group_index": 97,
+      "source": "new value for role \"norm\":",
+      "unit_ids": [
+        "u0322-052",
+        "u0322-056",
+        "u0323-041",
+        "u0323-051"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "u0322-052は独立承認された原OCR補正normsを維持。他のnormとの単純統一は不可。"
+    },
+    {
+      "group_index": 98,
+      "source": "processing",
+      "unit_ids": [
+        "u0366-004",
+        "u0375-004"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "処理という活動と処理中の状態を区別。"
+    },
+    {
+      "group_index": 99,
+      "source": "date: date",
+      "unit_ids": [
+        "u0379-023",
+        "u0391-011"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "date/Dateという型名と原表記の違いを保持。"
+    },
+    {
+      "group_index": 100,
+      "source": "likelihood of occurrence",
+      "unit_ids": [
+        "u0400-007",
+        "u0411-007"
+      ],
+      "decision": "unify",
+      "preferred_ja": "発生可能性",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 101,
+      "source": "rank of risk",
+      "unit_ids": [
+        "u0400-009",
+        "u0411-009"
+      ],
+      "decision": "unify",
+      "preferred_ja": "リスク順位",
+      "reason": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。"
+    },
+    {
+      "group_index": 102,
+      "source": "symbol",
+      "unit_ids": [
+        "u0421-017",
+        "u0421-019",
+        "u0421-021"
+      ],
+      "decision": "retain_contextual_variation",
+      "reason": "言語表のSymbolと構文例symbolの大小文字を保持。"
+    }
+  ],
+  "changes": [
+    {
+      "id": "u0027-047",
+      "field": "ja",
+      "before": "CommonKADSで用いるUML記法",
+      "after": "CommonKADSで使用するUML表記法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "UML Notations used in CommonKADS",
+      "source_en_sha256": "7385b2451c6f6ee9659addeb340f434ca54c1d03e2dea7448518951e71a782db",
+      "base_batch": "pp025-036",
+      "base_final_sha256": "f61ada4605f08f119857017cfc4ae72fef7b5eefc501eddc96b9ab036f789ce7",
+      "group_index": 5
+    },
+    {
+      "id": "u0046-013",
+      "field": "ja",
+      "before": "プロセスの分解",
+      "after": "プロセス分解",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Process Breakdown",
+      "source_en_sha256": "4ea7bf21dbc8473a4efeec4502a12b4f78eb79117368087e971b9e11d83b88e2",
+      "base_batch": "pp037-048",
+      "base_final_sha256": "690ea838aa6bc927965ce2b06aa33b6d25dee7eba7227692925180a94bb7e365",
+      "group_index": 9
+    },
+    {
+      "id": "u0260-007",
+      "field": "ja",
+      "before": "組織の文脈",
+      "after": "組織的文脈",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "ORGANIZATIONAL CONTEXT",
+      "source_en_sha256": "6856d9e7469ec697502e020703cc9503b789c94be1aeb4e8e497c8dacf7b18a2",
+      "base_batch": "pp253-264",
+      "base_final_sha256": "f4d8ca628366c4aebf5bfe7dd443fe4807fec75aa9195933fb43ec9c1d2da8e0",
+      "group_index": 13
+    },
+    {
+      "id": "u0261-004",
+      "field": "ja",
+      "before": "可変側面のワークシートOM-2",
+      "after": "可変側面ワークシートOM-2",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Variant Aspects Worksheet OM-2",
+      "source_en_sha256": "9de5ad99fd8530e100665662e160a672bc9f764bd72388a040eee6e8029df1f1",
+      "base_batch": "pp253-264",
+      "base_final_sha256": "f4d8ca628366c4aebf5bfe7dd443fe4807fec75aa9195933fb43ec9c1d2da8e0",
+      "group_index": 14
+    },
+    {
+      "id": "u0369-007",
+      "field": "ja",
+      "before": "設計の種類を決める",
+      "after": "設計の種類を決定する",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "decide  about design type",
+      "source_en_sha256": "d3d0f3b36614fd82e4e4ee3008ccdcad95518eb1a9a6b2471e50042543607628",
+      "base_batch": "pp361-372",
+      "base_final_sha256": "9d47dda82186851c4996823a6cd6190b6a6130a810b2ad82b6540f9832749371",
+      "group_index": 15
+    },
+    {
+      "id": "u0264-004",
+      "field": "ja",
+      "before": "プロセスの分解ワークシートOM-3",
+      "after": "プロセス分解ワークシートOM-3",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Process Breakdown Worksheet OM-3",
+      "source_en_sha256": "9f0d95e095a8973c07e943f4f84f3cd70a1c61aeefecf3126ba4311d2e3f863e",
+      "base_batch": "pp253-264",
+      "base_final_sha256": "f4d8ca628366c4aebf5bfe7dd443fe4807fec75aa9195933fb43ec9c1d2da8e0",
+      "group_index": 16
+    },
+    {
+      "id": "u0264-007",
+      "field": "ja",
+      "before": "実行者",
+      "after": "実行主体",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "PERFORMED BY",
+      "source_en_sha256": "e30eeef8a79d86be090b4de05879263bb367fa63cde5446013c6fda8b476761e",
+      "base_batch": "pp253-264",
+      "base_final_sha256": "f4d8ca628366c4aebf5bfe7dd443fe4807fec75aa9195933fb43ec9c1d2da8e0",
+      "group_index": 17
+    },
+    {
+      "id": "u0073-008",
+      "field": "ja",
+      "before": "場所はどこか？",
+      "after": "場所",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "WHERE?",
+      "source_en_sha256": "928b5c8507f618a90e0cf060024c5be02df84a1ef46fedae4aa285635f5854cf",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 18
+    },
+    {
+      "id": "u0073-011",
+      "field": "ja",
+      "before": "重要性",
+      "after": "重要度",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "SIGNIFICANCE",
+      "source_en_sha256": "d4ef36459edb92dd204732dfe0916019d2c015badbf77c62c3d45fbffc391e49",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 19
+    },
+    {
+      "id": "u0265-006",
+      "field": "ja",
+      "before": "保有者",
+      "after": "保有主体",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "POSSESSED BY",
+      "source_en_sha256": "015d53ddad6106f0847400d52ba6c5c272b71a042daf2899aff48bee6a1770ca",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 20
+    },
+    {
+      "id": "u0269-007",
+      "field": "ja",
+      "before": "保有者",
+      "after": "保有主体",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "POSSESSED BY",
+      "source_en_sha256": "015d53ddad6106f0847400d52ba6c5c272b71a042daf2899aff48bee6a1770ca",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 20
+    },
+    {
+      "id": "u0074-007",
+      "field": "ja",
+      "before": "使用先",
+      "after": "使用タスク",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "USED IN",
+      "source_en_sha256": "f101c435ebd121c71ff37cbc7625a1fce7743485c9c960d4c14dd3575470fda4",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 21
+    },
+    {
+      "id": "u0078-009",
+      "field": "ja",
+      "before": "使用先",
+      "after": "使用タスク",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "USED IN",
+      "source_en_sha256": "f101c435ebd121c71ff37cbc7625a1fce7743485c9c960d4c14dd3575470fda4",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 21
+    },
+    {
+      "id": "u0265-007",
+      "field": "ja",
+      "before": "使用するタスク",
+      "after": "使用タスク",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "USED IN",
+      "source_en_sha256": "f101c435ebd121c71ff37cbc7625a1fce7743485c9c960d4c14dd3575470fda4",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 21
+    },
+    {
+      "id": "u0269-009",
+      "field": "ja",
+      "before": "使用するタスク",
+      "after": "使用タスク",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "USED IN",
+      "source_en_sha256": "f101c435ebd121c71ff37cbc7625a1fce7743485c9c960d4c14dd3575470fda4",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 21
+    },
+    {
+      "id": "u0050-025",
+      "field": "ja",
+      "before": "適切な形態か",
+      "after": "形態は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT FORM?",
+      "source_en_sha256": "4ac9f7c014a602ac69e5a811af09af5dbfe83d14ea857a53ca1a8ba630e3a3d0",
+      "base_batch": "pp049-060",
+      "base_final_sha256": "208efcb1ed07f2020d74405be928d5faf3d5203fd65a0693c452711e63ff147e",
+      "group_index": 22
+    },
+    {
+      "id": "u0265-008",
+      "field": "ja",
+      "before": "適切な形態か？",
+      "after": "形態は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT FORM?",
+      "source_en_sha256": "4ac9f7c014a602ac69e5a811af09af5dbfe83d14ea857a53ca1a8ba630e3a3d0",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 22
+    },
+    {
+      "id": "u0050-026",
+      "field": "ja",
+      "before": "適切な場所か",
+      "after": "場所は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT PLACE?",
+      "source_en_sha256": "5196e881fbac1a3bae50003527373d487762a26ca6e7a5f429748c7cfec458cd",
+      "base_batch": "pp049-060",
+      "base_final_sha256": "208efcb1ed07f2020d74405be928d5faf3d5203fd65a0693c452711e63ff147e",
+      "group_index": 23
+    },
+    {
+      "id": "u0265-009",
+      "field": "ja",
+      "before": "適切な場所か？",
+      "after": "場所は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT PLACE?",
+      "source_en_sha256": "5196e881fbac1a3bae50003527373d487762a26ca6e7a5f429748c7cfec458cd",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 23
+    },
+    {
+      "id": "u0050-027",
+      "field": "ja",
+      "before": "適切な時点か",
+      "after": "時期は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT TIME?",
+      "source_en_sha256": "52f8be5713a7200595655307ca42a7f3c96c47a354e5cdaeab21c2e217e89d8d",
+      "base_batch": "pp049-060",
+      "base_final_sha256": "208efcb1ed07f2020d74405be928d5faf3d5203fd65a0693c452711e63ff147e",
+      "group_index": 24
+    },
+    {
+      "id": "u0265-010",
+      "field": "ja",
+      "before": "適切な時期か？",
+      "after": "時期は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT TIME?",
+      "source_en_sha256": "52f8be5713a7200595655307ca42a7f3c96c47a354e5cdaeab21c2e217e89d8d",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 24
+    },
+    {
+      "id": "u0050-028",
+      "field": "ja",
+      "before": "適切な品質か",
+      "after": "品質は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT QUALITY?",
+      "source_en_sha256": "22c6bf49384656ad3cd70d8c78fb1a4d3da0d5714c731545d8612cfda4a60826",
+      "base_batch": "pp049-060",
+      "base_final_sha256": "208efcb1ed07f2020d74405be928d5faf3d5203fd65a0693c452711e63ff147e",
+      "group_index": 25
+    },
+    {
+      "id": "u0265-011",
+      "field": "ja",
+      "before": "適切な品質か？",
+      "after": "品質は適切か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RIGHT QUALITY?",
+      "source_en_sha256": "22c6bf49384656ad3cd70d8c78fb1a4d3da0d5714c731545d8612cfda4a60826",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 25
+    },
+    {
+      "id": "u0075-004",
+      "field": "ja",
+      "before": "実現可能性の意思決定文書のチェックリスト：ワークシートOM-5",
+      "after": "実現可能性判断文書のチェックリスト：ワークシートOM-5",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Checklist for Feasibility Decision Document: Worksheet OM-5",
+      "source_en_sha256": "b50078c7d83bd3a6b9fd1baa63607f74f7618c85ca7439001206ae52dce2d368",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 26
+    },
+    {
+      "id": "u0266-005",
+      "field": "ja",
+      "before": "事業面の実現可能性",
+      "after": "事業上の実現可能性",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "BUSINESS FEASIBILITY",
+      "source_en_sha256": "413187d08bedd2c1218cab61a1dd02b8fddd3b611fb03facade794c9e35b0560",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 27
+    },
+    {
+      "id": "u0075-007",
+      "field": "ja",
+      "before": "技術的実現可能性",
+      "after": "技術上の実現可能性",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "TECHNICAL FEASIBILITY",
+      "source_en_sha256": "7ba7d858f910efe8ae6e391175b56d2934b677ad411a6d81e08d7ff5cfc4c675",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 28
+    },
+    {
+      "id": "u0079-005",
+      "field": "ja",
+      "before": "技術的実現可能性",
+      "after": "技術上の実現可能性",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Technical feasibility",
+      "source_en_sha256": "d3d61d461dea412e116132a2302252c5839c093682b95b13a8edcf37720b3bbe",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 28
+    },
+    {
+      "id": "u0266-007",
+      "field": "ja",
+      "before": "技術面の実現可能性",
+      "after": "技術上の実現可能性",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "TECHNICAL FEASIBILITY",
+      "source_en_sha256": "7ba7d858f910efe8ae6e391175b56d2934b677ad411a6d81e08d7ff5cfc4c675",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 28
+    },
+    {
+      "id": "u0267-011",
+      "field": "ja",
+      "before": "依存関係とフロー",
+      "after": "依存関係と流れ",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "DEPENDENCY AND FLOW",
+      "source_en_sha256": "227e5722434c4e6c83314e7c13919c7baf2aa12a4ff09c95a782db112d1b2b1d",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 33
+    },
+    {
+      "id": "u0064-015",
+      "field": "ja",
+      "before": "時間設定と制御",
+      "after": "タイミングと制御",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "TIMING AND CONTROL",
+      "source_en_sha256": "77b2b2fc559cde112e55a2038c6e947046c8fd4c331053ea0c6520044fccdba9",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 34
+    },
+    {
+      "id": "u0076-015",
+      "field": "ja",
+      "before": "実行時期と制御",
+      "after": "タイミングと制御",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "TIMING AND CONTROL",
+      "source_en_sha256": "77b2b2fc559cde112e55a2038c6e947046c8fd4c331053ea0c6520044fccdba9",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 34
+    },
+    {
+      "id": "u0076-023",
+      "field": "ja",
+      "before": "品質と実績",
+      "after": "品質と性能",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "QUALITY AND PERFORMANCE",
+      "source_en_sha256": "1be33433acd0aae010ca53136579da20b558ecc45d5b28ddccdfceafde9cf0dd",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 35
+    },
+    {
+      "id": "u0066-015",
+      "field": "ja",
+      "before": "ボトルネック／改善が必要か",
+      "after": "ボトルネック／改善が必要か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Bottleneck / to be improved?",
+      "source_en_sha256": "3f5025445077ab461e056fcd26825ca3e027089c851b2e832a20abe945e82691",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 37
+    },
+    {
+      "id": "u0078-014",
+      "field": "ja",
+      "before": "ボトルネックか／改善すべきか？",
+      "after": "ボトルネック／改善が必要か？",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Bottleneck / to be improved?",
+      "source_en_sha256": "3f5025445077ab461e056fcd26825ca3e027089c851b2e832a20abe945e82691",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 37
+    },
+    {
+      "id": "u0078-015",
+      "field": "ja",
+      "before": "形式的で厳密",
+      "after": "形式的、厳密",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Formal, rigorous",
+      "source_en_sha256": "56db010c674a5d2cd1d7a1e387636e53802ca3761e713f0fd8ea0acd4b5eb52a",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 38
+    },
+    {
+      "id": "u0078-016",
+      "field": "ja",
+      "before": "実証的で定量的",
+      "after": "実証的、定量的",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Empirical, quantitative",
+      "source_en_sha256": "e6247f390327115942486272ff3b55347e6a150d58dc3f40b0b32da41dc37dd4",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 39
+    },
+    {
+      "id": "u0078-020",
+      "field": "ja",
+      "before": "専門性が高く、領域に固有",
+      "after": "高度に専門的、領域固有",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Highly specialized, domain-specific",
+      "source_en_sha256": "732b0c5f0d8f795de0c386d74b52c48dce5e6b1e391f336469ca37065c7799a1",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 40
+    },
+    {
+      "id": "u0269-019",
+      "field": "ja",
+      "before": "専門性が高い、領域固有",
+      "after": "高度に専門的、領域固有",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Highly specialized, domain-specific",
+      "source_en_sha256": "732b0c5f0d8f795de0c386d74b52c48dce5e6b1e391f336469ca37065c7799a1",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 40
+    },
+    {
+      "id": "u0269-022",
+      "field": "ja",
+      "before": "行動に基づく",
+      "after": "行為に基づく",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Action-based",
+      "source_en_sha256": "e3396688370dfd256f18c30ce9f715afa9897ece8b46343c92d11428b9f4d3a4",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 41
+    },
+    {
+      "id": "u0078-028",
+      "field": "ja",
+      "before": "不確実で、誤りの可能性がある",
+      "after": "不確実で、誤っている可能性がある",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Uncertain, may be incorrect",
+      "source_en_sha256": "19c0ec790babce8895eb5425d783c8e6c9a8150fb174687b30759e329d027486",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 42
+    },
+    {
+      "id": "u0269-024",
+      "field": "ja",
+      "before": "不確実、誤っている可能性がある",
+      "after": "不確実で、誤っている可能性がある",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Uncertain, may be incorrect",
+      "source_en_sha256": "19c0ec790babce8895eb5425d783c8e6c9a8150fb174687b30759e329d027486",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 42
+    },
+    {
+      "id": "u0078-030",
+      "field": "ja",
+      "before": "変化が速い",
+      "after": "急速に変化する",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Quickly changing",
+      "source_en_sha256": "1e53ccb129ff0c98f7ffd91ae877bcc18c2ffa88ae0ec0b55bb9752ea56812ad",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 43
+    },
+    {
+      "id": "u0269-025",
+      "field": "ja",
+      "before": "変化が速い",
+      "after": "急速に変化する",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Quickly changing",
+      "source_en_sha256": "1e53ccb129ff0c98f7ffd91ae877bcc18c2ffa88ae0ec0b55bb9752ea56812ad",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 43
+    },
+    {
+      "id": "u0078-032",
+      "field": "ja",
+      "before": "検証が困難",
+      "after": "検証が難しい",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Hard to verify",
+      "source_en_sha256": "6416f02b1f767af27694a8d8263e94de9fb678e772902644326f67f4e255622f",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 44
+    },
+    {
+      "id": "u0066-026",
+      "field": "ja",
+      "before": "暗黙的で、伝えるのが難しい",
+      "after": "暗黙的で、移転が困難",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Tacit, hard to transfer",
+      "source_en_sha256": "ad72358a26b27824e5e98047291129b7664b62cc37199cbc5884cfc8e7cd0d66",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 45
+    },
+    {
+      "id": "u0269-029",
+      "field": "ja",
+      "before": "暗黙的、移転が難しい",
+      "after": "暗黙的で、移転が困難",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Tacit, hard to transfer",
+      "source_en_sha256": "ad72358a26b27824e5e98047291129b7664b62cc37199cbc5884cfc8e7cd0d66",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 45
+    },
+    {
+      "id": "u0066-029",
+      "field": "ja",
+      "before": "紙",
+      "after": "紙媒体",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Paper",
+      "source_en_sha256": "35045eff549e30b5bdf44abb9999f383d87bc54002b130fdcdd05315e188419e",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 46
+    },
+    {
+      "id": "u0269-032",
+      "field": "ja",
+      "before": "紙",
+      "after": "紙媒体",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Paper",
+      "source_en_sha256": "35045eff549e30b5bdf44abb9999f383d87bc54002b130fdcdd05315e188419e",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 46
+    },
+    {
+      "id": "u0066-030",
+      "field": "ja",
+      "before": "電子的",
+      "after": "電子媒体",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Electronic",
+      "source_en_sha256": "a284c4f1684aadafdf8d50fc232d831882ee957473e148922bb59dba21b5967b",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 47
+    },
+    {
+      "id": "u0269-034",
+      "field": "ja",
+      "before": "電子的",
+      "after": "電子媒体",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Electronic",
+      "source_en_sha256": "a284c4f1684aadafdf8d50fc232d831882ee957473e148922bb59dba21b5967b",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 47
+    },
+    {
+      "id": "u0066-031",
+      "field": "ja",
+      "before": "行動の技能",
+      "after": "行為の技能",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Action skill",
+      "source_en_sha256": "fff3f0587eb75a6d5b32b68559a8129e7a91fa861a2129d6246eb084e2491c00",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 48
+    },
+    {
+      "id": "u0269-035",
+      "field": "ja",
+      "before": "行動の技能",
+      "after": "行為の技能",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Action skill",
+      "source_en_sha256": "fff3f0587eb75a6d5b32b68559a8129e7a91fa861a2129d6246eb084e2491c00",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 48
+    },
+    {
+      "id": "u0078-047",
+      "field": "ja",
+      "before": "時間的な制約",
+      "after": "時間上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in time",
+      "source_en_sha256": "b4d5a6f7d2901f9afa2d0efb4b912ad2a0bb24aacdb3e8cac3120c5cae03e3c0",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 49
+    },
+    {
+      "id": "u0269-038",
+      "field": "ja",
+      "before": "時間的な制限",
+      "after": "時間上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in time",
+      "source_en_sha256": "b4d5a6f7d2901f9afa2d0efb4b912ad2a0bb24aacdb3e8cac3120c5cae03e3c0",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 49
+    },
+    {
+      "id": "u0078-048",
+      "field": "ja",
+      "before": "場所の制約",
+      "after": "空間上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in space",
+      "source_en_sha256": "8a7136c2970ebed01036647c96023f0b9343197ee86ec2d2fe853ef272015217",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 50
+    },
+    {
+      "id": "u0269-039",
+      "field": "ja",
+      "before": "空間的な制限",
+      "after": "空間上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in space",
+      "source_en_sha256": "8a7136c2970ebed01036647c96023f0b9343197ee86ec2d2fe853ef272015217",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 50
+    },
+    {
+      "id": "u0078-051",
+      "field": "ja",
+      "before": "アクセス上の制約",
+      "after": "アクセス上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in access",
+      "source_en_sha256": "2c0599c083e3b2de294806182aa7ab2dbde6b4de2a80e98ee0ed6923e72c1327",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 51
+    },
+    {
+      "id": "u0269-040",
+      "field": "ja",
+      "before": "アクセスの制限",
+      "after": "アクセス上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in access",
+      "source_en_sha256": "2c0599c083e3b2de294806182aa7ab2dbde6b4de2a80e98ee0ed6923e72c1327",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 51
+    },
+    {
+      "id": "u0078-052",
+      "field": "ja",
+      "before": "品質上の制約",
+      "after": "品質上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in quality",
+      "source_en_sha256": "1688c540df2f5c69c4432770bc906a3289620c60aa81f0f02b98574c3406156d",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 52
+    },
+    {
+      "id": "u0269-041",
+      "field": "ja",
+      "before": "品質の制限",
+      "after": "品質上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in quality",
+      "source_en_sha256": "1688c540df2f5c69c4432770bc906a3289620c60aa81f0f02b98574c3406156d",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 52
+    },
+    {
+      "id": "u0078-055",
+      "field": "ja",
+      "before": "形態上の制約",
+      "after": "形態上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in form",
+      "source_en_sha256": "b33bf51751e7d769dfd38d1b4ac32fa83fdb273844f0e5b417e4736d2ba01034",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 53
+    },
+    {
+      "id": "u0269-042",
+      "field": "ja",
+      "before": "形態の制限",
+      "after": "形態上の制限",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Limitations in form",
+      "source_en_sha256": "b33bf51751e7d769dfd38d1b4ac32fa83fdb273844f0e5b417e4736d2ba01034",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 53
+    },
+    {
+      "id": "u0068-005",
+      "field": "ja",
+      "before": "組織への影響と変更",
+      "after": "組織への影響と組織の変化",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "IMPACTS AND CHANGES IN ORGANIZATION",
+      "source_en_sha256": "6616b2d34a65a6c1d47f73c4910fbe43823dab3537645f1d3e8e37c3e1da493f",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 54
+    },
+    {
+      "id": "u0068-013",
+      "field": "ja",
+      "before": "タスク／エージェントに固有の影響と変更",
+      "after": "タスク／エージェント固有の影響と変化",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "TASK/AGENT-SPECIFIC IMPACTS AND CHANGES",
+      "source_en_sha256": "42430fb6078e71a3ed11d1285a3d820d7044eb45b8fd1616e733123b1c7b1716",
+      "base_batch": "pp061-072",
+      "base_final_sha256": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+      "group_index": 55
+    },
+    {
+      "id": "u0079-050",
+      "field": "ja",
+      "before": "タスク・エージェントに固有の影響と変化",
+      "after": "タスク／エージェント固有の影響と変化",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "TASK/AGENT-SPECIFIC IMPACTS AND CHANGES",
+      "source_en_sha256": "42430fb6078e71a3ed11d1285a3d820d7044eb45b8fd1616e733123b1c7b1716",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 55
+    },
+    {
+      "id": "u0079-052",
+      "field": "ja",
+      "before": "姿勢と関与への約束",
+      "after": "姿勢と関与の確約",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "ATTITUDES AND COMMITMENTS",
+      "source_en_sha256": "27dde3d42eed6bd3d4fc64e372b36ab7be4a4b5166d836109b59dc15e9a1e0fa",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 56
+    },
+    {
+      "id": "u0271-009",
+      "field": "ja",
+      "before": "態度と協力への意思",
+      "after": "姿勢と関与の確約",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "ATTITUDES AND COMMITMENTS",
+      "source_en_sha256": "27dde3d42eed6bd3d4fc64e372b36ab7be4a4b5166d836109b59dc15e9a1e0fa",
+      "base_batch": "pp265-276",
+      "base_final_sha256": "60700af30eceb87a6817741ff0342a773cd8bd0c0ba7e92a26c93ba3313bcdf2",
+      "group_index": 56
+    },
+    {
+      "id": "u0079-047",
+      "field": "ja",
+      "before": "影響と改善の意思決定文書のチェックリスト：ワークシートOTA-1",
+      "after": "影響と改善の判断文書のチェックリスト：ワークシートOTA-1",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Checklist for Impact and Improvement Decision Document: Worksheet OTA-1",
+      "source_en_sha256": "24661824942d4603ab7ec5b6a96d18f2a762f7516c391139a3ac91f6f4d852bb",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": 58
+    },
+    {
+      "id": "u0143-003",
+      "field": "ja",
+      "before": "タスクの型",
+      "after": "タスク型",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Task type",
+      "source_en_sha256": "7d3f5caf45e90e604d39be666376888e04565ff591a9bcf357e84699f5400d74",
+      "base_batch": "pp133-144",
+      "base_final_sha256": "afc363f61ecf9e135ec0b62a909178d87845dcecc12c6e664c4228b88a70a502",
+      "group_index": 70
+    },
+    {
+      "id": "u0144-003",
+      "field": "ja",
+      "before": "タスクの型",
+      "after": "タスク型",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Task type",
+      "source_en_sha256": "7d3f5caf45e90e604d39be666376888e04565ff591a9bcf357e84699f5400d74",
+      "base_batch": "pp133-144",
+      "base_final_sha256": "afc363f61ecf9e135ec0b62a909178d87845dcecc12c6e664c4228b88a70a502",
+      "group_index": 70
+    },
+    {
+      "id": "u0143-015",
+      "field": "ja",
+      "before": "対象のクラス",
+      "after": "対象クラス",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Object class",
+      "source_en_sha256": "7e74847bb5317004dea263aeb6d4af602efae3fb515fca5716415c9f89ab99a6",
+      "base_batch": "pp133-144",
+      "base_final_sha256": "afc363f61ecf9e135ec0b62a909178d87845dcecc12c6e664c4228b88a70a502",
+      "group_index": 71
+    },
+    {
+      "id": "u0143-035",
+      "field": "ja",
+      "before": "システムの状態",
+      "after": "システム状態",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "System state",
+      "source_en_sha256": "ea70af6da7f40e2b8b8712577f0783b484c93c7bbcc1967ac4bf4ad5ac8e6f43",
+      "base_batch": "pp133-144",
+      "base_final_sha256": "afc363f61ecf9e135ec0b62a909178d87845dcecc12c6e664c4228b88a70a502",
+      "group_index": 72
+    },
+    {
+      "id": "u0204-002",
+      "field": "ja",
+      "before": "知識獲得の技法",
+      "after": "知識獲得技法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Knowledge-Elicitation Techniques",
+      "source_en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "base_batch": "pp193-204",
+      "base_final_sha256": "99c72bb904b42ddb9f23cdedfc21aa826fae784a10ec5f6aeee0cee86e44ee12",
+      "group_index": 80
+    },
+    {
+      "id": "u0206-001",
+      "field": "ja",
+      "before": "知識獲得の技法",
+      "after": "知識獲得技法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Knowledge-Elicitation Techniques",
+      "source_en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "base_batch": "pp205-216",
+      "base_final_sha256": "b39e7caedbc336617a7883435e9a70738c78e4428a9d046438888842a5a3f1d2",
+      "group_index": 80
+    },
+    {
+      "id": "u0208-001",
+      "field": "ja",
+      "before": "知識獲得の技法",
+      "after": "知識獲得技法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Knowledge-Elicitation Techniques",
+      "source_en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "base_batch": "pp205-216",
+      "base_final_sha256": "b39e7caedbc336617a7883435e9a70738c78e4428a9d046438888842a5a3f1d2",
+      "group_index": 80
+    },
+    {
+      "id": "u0210-001",
+      "field": "ja",
+      "before": "知識獲得の技法",
+      "after": "知識獲得技法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Knowledge-Elicitation Techniques",
+      "source_en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "base_batch": "pp205-216",
+      "base_final_sha256": "b39e7caedbc336617a7883435e9a70738c78e4428a9d046438888842a5a3f1d2",
+      "group_index": 80
+    },
+    {
+      "id": "u0212-001",
+      "field": "ja",
+      "before": "知識獲得の技法",
+      "after": "知識獲得技法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Knowledge-Elicitation Techniques",
+      "source_en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "base_batch": "pp205-216",
+      "base_final_sha256": "b39e7caedbc336617a7883435e9a70738c78e4428a9d046438888842a5a3f1d2",
+      "group_index": 80
+    },
+    {
+      "id": "u0214-001",
+      "field": "ja",
+      "before": "知識獲得の技法",
+      "after": "知識獲得技法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Knowledge-Elicitation Techniques",
+      "source_en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "base_batch": "pp205-216",
+      "base_final_sha256": "b39e7caedbc336617a7883435e9a70738c78e4428a9d046438888842a5a3f1d2",
+      "group_index": 80
+    },
+    {
+      "id": "u0216-001",
+      "field": "ja",
+      "before": "知識獲得の技法",
+      "after": "知識獲得技法",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "Knowledge-Elicitation Techniques",
+      "source_en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "base_batch": "pp205-216",
+      "base_final_sha256": "b39e7caedbc336617a7883435e9a70738c78e4428a9d046438888842a5a3f1d2",
+      "group_index": 80
+    },
+    {
+      "id": "u0400-007",
+      "field": "ja",
+      "before": "発生の可能性",
+      "after": "発生可能性",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "LIKELIHOOD OF OCCURRENCE",
+      "source_en_sha256": "34768653c3ad0e6f7455ce5eb067bbb3548b3117b5322071d544c3f456fbecda",
+      "base_batch": "pp397-408",
+      "base_final_sha256": "09a56664288d7bba7110dc352f521dcbdece64d054588434bd90b90e0ca4e748",
+      "group_index": 100
+    },
+    {
+      "id": "u0400-009",
+      "field": "ja",
+      "before": "リスクの順位",
+      "after": "リスク順位",
+      "issue": "同じ原文のワークシート項目・モデル要素・見出しを再利用箇所で同じ参照名に統一する。意味と原文識別子は保持する。",
+      "source_en": "RANK OF RISK",
+      "source_en_sha256": "3844ee83d7afa3cff45219d42b768431b17de29d642cd9fa389647e02af24c25",
+      "base_batch": "pp397-408",
+      "base_final_sha256": "09a56664288d7bba7110dc352f521dcbdece64d054588434bd90b90e0ca4e748",
+      "group_index": 101
+    },
+    {
+      "id": "u0028-003",
+      "field": "ja",
+      "before": "1.6 文献解説と関連図書",
+      "after": "1.6 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "1.6 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "65cdcb72487188922ea28e508a08b21359447bfd518e730ab9eef29442550887",
+      "base_batch": "pp025-036",
+      "base_final_sha256": "f61ada4605f08f119857017cfc4ae72fef7b5eefc501eddc96b9ab036f789ce7",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0040-008",
+      "field": "ja",
+      "before": "2.7 文献解説と関連図書",
+      "after": "2.7 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "2.7 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "0f5b9ca2112fbab0454124a844305244298d11324b92f7003c0a9e659879215b",
+      "base_batch": "pp037-048",
+      "base_final_sha256": "690ea838aa6bc927965ce2b06aa33b6d25dee7eba7227692925180a94bb7e365",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0083-006",
+      "field": "ja",
+      "before": "3.8 文献に関する注記と関連文献",
+      "after": "3.8 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "3.8 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "d9ef2679ff0e83ce291178045c7cf18ab7c8b4820d1190235c78a8f45d8ee294",
+      "base_batch": "pp073-084",
+      "base_final_sha256": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0203-004",
+      "field": "ja",
+      "before": "7.8　文献解説と参考図書",
+      "after": "7.8 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "7.8 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "df460b615271c32c94152d8bfcc4e7fb84a268d89e266ce2e314fc9ed709efb5",
+      "base_batch": "pp193-204",
+      "base_final_sha256": "99c72bb904b42ddb9f23cdedfc21aa826fae784a10ec5f6aeee0cee86e44ee12",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0231-020",
+      "field": "ja",
+      "before": "8.7 文献解説とさらに学ぶための参考文献",
+      "after": "8.7 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "8.7 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "e0763c5647d39319b56737f5bcab4c0911bf2ee3efc7ff746cd5fa4c7b8c378d",
+      "base_batch": "pp229-240",
+      "base_final_sha256": "5f4d689e5abb54df8d5fd185d8f2395ecb438d3fdba60ee17ffe146b4ac2c81b",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0257-003",
+      "field": "ja",
+      "before": "9.9 文献に関する注記と関連文献",
+      "after": "9.9 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "9.9 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "742d5e972687c3fdedf47d8d5b349b4d3e87136288cc0377d0f7875926ba182d",
+      "base_batch": "pp253-264",
+      "base_final_sha256": "f4d8ca628366c4aebf5bfe7dd443fe4807fec75aa9195933fb43ec9c1d2da8e0",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0311-007",
+      "field": "ja",
+      "before": "11.9 文献注記と参考文献",
+      "after": "11.9 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "11.9 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "c8505fa20fc0deba1cfa7e758b5b433f8bb0a7893185789bfc0353f56873a36b",
+      "base_batch": "pp301-312",
+      "base_final_sha256": "dd3dbb2155a4021646b42e74af992d8a218fac1ed3d0aab36af6542374649d8d",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0331-034",
+      "field": "ja",
+      "before": "12.3 文献に関する注記と参考文献",
+      "after": "12.3 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "12.3 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "8b22bf6600a664e0f4a19c14e2a4f24cc94b9a8970f00ec49d2c12368515364c",
+      "base_batch": "pp325-336",
+      "base_final_sha256": "f0913a68acd6ea67c489db2be5f7609b8aab45eccb69c9d3d0d098e305b24d7d",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0362-003",
+      "field": "ja",
+      "before": "13.5 文献案内と参考文献",
+      "after": "13.5 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "13.5 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "0a02f085cef6641e4d65be00051d703f00719eba9da1f86ceb1c97346019cae2",
+      "base_batch": "pp361-372",
+      "base_final_sha256": "9d47dda82186851c4996823a6cd6190b6a6130a810b2ad82b6540f9832749371",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0393-005",
+      "field": "ja",
+      "before": "14.8 文献に関する注記と参考文献",
+      "after": "14.8 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "14.8 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "5d541046e5f191651780a3210b53c6185996f586083f284ccd9ce81024ac306a",
+      "base_batch": "pp385-396",
+      "base_final_sha256": "f051cd291cb72096080354e311dd0f995e286979449f4a44c80c042b069c97dd",
+      "group_index": "bibliographical_heading"
+    },
+    {
+      "id": "u0417-009",
+      "field": "ja",
+      "before": "15.8 文献案内と参考文献",
+      "after": "15.8 文献解説と参考文献",
+      "issue": "各章末の同一英語見出しBibliographical Notes and Further Readingを、本文と目次で同じ日本語名称に統一する。",
+      "source_en": "15.8 Bibliographical Notes and Further Reading",
+      "source_en_sha256": "9952087b195ba0286ef7e152d9cf2eeeaca4e2ca582a6d900c52ac3d56c44e65",
+      "base_batch": "pp409-420",
+      "base_final_sha256": "5fcff5fb43e708d7c9b5d10e1fabc7e6df927a7e099799f99b6a5bd1a20c2e4a",
+      "group_index": "bibliographical_heading"
+    }
+  ],
+  "deferred_existing_proposals": [
+    "u0046-022",
+    "u0048-004"
+  ],
+  "source_read_evidence": [
+    "c60b69",
+    "992297"
+  ],
+  "created_at": "2026-12-01T09:59:02.219746+00:00"
+}

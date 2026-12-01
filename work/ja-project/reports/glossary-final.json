@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "baseline_entries": 517,
+  "entries": 547,
+  "new_entries": [
+    "knowledge management cycle",
+    "agents / organizational roles",
+    "value chain",
+    "information push",
+    "ice-cream product development process",
+    "observation",
+    "observed value",
+    "car-state",
+    "boolean",
+    "gas-dial",
+    "battery-dial",
+    "fuse-inspection",
+    "engine-behavior",
+    "relation tuple",
+    "relation treated as an object",
+    "instantiation",
+    "user interface",
+    "domain type",
+    "case data",
+    "knowledge-model validation",
+    "simulation through a mock-up system",
+    "online protocol analysis",
+    "checking elicited knowledge",
+    "expert typology",
+    "knowledge-elicitation method",
+    "Prolog implementation architecture",
+    "Aion implementation architecture",
+    "inference implementation class",
+    "task implementation class",
+    "Concept (model suite viewpoint)"
+  ],
+  "existing_entry_corrections": [
+    "application assessment",
+    "application domain schema",
+    "cardinality",
+    "communication model",
+    "communication type",
+    "component",
+    "hacker",
+    "interface",
+    "knowledge model",
+    "knowledge refinement",
+    "model suite"
+  ],
+  "additional_relation_edges": [
+    {
+      "en": "design element",
+      "type": "supertype_of",
+      "target_en": "component"
+    },
+    {
+      "en": "design element",
+      "type": "supertype_of",
+      "target_en": "parameter"
+    },
+    {
+      "en": "component",
+      "type": "subtype_of",
+      "target_en": "design element"
+    },
+    {
+      "en": "component",
+      "type": "part_of",
+      "target_en": "assembly"
+    },
+    {
+      "en": "parameter",
+      "type": "subtype_of",
+      "target_en": "design element"
+    },
+    {
+      "en": "unit",
+      "type": "part_of",
+      "target_en": "job"
+    },
+    {
+      "en": "domain-specific conceptualization",
+      "type": "component_of",
+      "target_en": "domain schema"
+    },
+    {
+      "en": "domain-specific conceptualization",
+      "type": "contrasts_with",
+      "target_en": "method-specific conceptualization"
+    },
+    {
+      "en": "method-specific conceptualization",
+      "type": "component_of",
+      "target_en": "domain schema"
+    },
+    {
+      "en": "method-specific conceptualization",
+      "type": "contrasts_with",
+      "target_en": "domain-specific conceptualization"
+    }
+  ],
+  "relations": 514,
+  "relationship_labels": 67,
+  "category_labels": 192,
+  "unresolved_relation_targets": [],
+  "missing_labels": [],
+  "inputs_sha256": {
+    "standards/glossary-base-reviewed-517.json": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969",
+    "corpus/units.json": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+    "reviews/global/restore-linking-terms-final.json": "d0e9a1e3db67ac42db6fcd9eb37eaaf31e36a3e82a04b78ea15b2dda1c7036c2",
+    "standards/proposals/review_global_linking_terms.json": "a99f106bb97198eee808759e972619c9b05a0b562713f5c88393d9e211d56817",
+    "standards/proposals/root_glossary_linking_terms.json": "865f3adf62928a8db7434958b1dbdf489454c2347b4c2b1f2d8edfdbcb1ba718",
+    "standards/proposals/review_global_linking_terms_2.json": "45ac1737d4fdbd231903c7dbd278110ab80064cd68418454af9b54da7ff3d736",
+    "standards/proposals/root_glossary_linking_terms_2.json": "66192dfa96a477c64592adcb16165a7b51a0ad543b5eb750a4eb25b34491415e",
+    "workflow/restore-glossary-corrections-proposal.json": "f3bf363df054644e75c4a1de1f86541665cee0c659a6757bc4efd524f9fe9bc4",
+    "reviews/global/restore-glossary-corrections-source.json": "93ff73a697e7e6f680a7d99c41b700280503ba29c6938daa8e2a4cd28d705acb",
+    "reviews/global/restore-glossary-corrections-final.json": "f2fc3ebae460d4ecce99922d95a34be40f9aa61f2384547a70ec48407a6c151c",
+    "workflow/restore-glossary-labels-proposal.json": "67420eedae2a724a104ec3d77e98875192179acb453868e176e78a08a86f77b1",
+    "reviews/global/restore-glossary-labels-source.json": "baa2364dca9b21d3d0d41d4dc3fa4bcc71edba08679b8044e7ba7415509e4ed3",
+    "workflow/restore-concepts-flow/glossary-labels.txt": "9c037927a029b348419e72c13f8e92cac22a61056043d31de9297abb933155bc"
+  },
+  "check_only": false,
+  "output_sha256": "5f998dd237aa8e590bc62936fab39a2798bb36ea3d79967e34f870c4fc45ac78"
+}

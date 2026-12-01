@@ -1,0 +1,14 @@
+[
+  {
+    "item_id": "p0283-flow-005",
+    "unit_order": [
+      "u0283-010",
+      "u0283-008",
+      "u0283-009"
+    ],
+    "proposed_by": "/root",
+    "status": "pending_independent_source_review",
+    "basis": "Original PDF283 visually read; all three fragments share y~561.61, left x values 143.76,284.64,349.84. Source paint order was different; corpus remains unchanged.",
+    "purpose": "Table/flow reading order only; preserve all original SVG geometry and IDs."
+  }
+]

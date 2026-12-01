@@ -1,0 +1,1903 @@
+{
+  "packet_id": "pp349-360",
+  "stage": "final_proofreading",
+  "status": "complete",
+  "agent": "/root/proof_029_030",
+  "source_path": "corpus/packets/pages-349-360-compact.json",
+  "source_hash": "db9c5df58ce814f6cd5dd1d44f46b3201f671885dc099bbd078a4999d1a7af9a",
+  "source_full_path": "corpus/packets/pages-349-360.json",
+  "source_full_hash": "3a12b1fdaa4a9fe229474902a64a366e85d6afe9a781b7b87da45ae63a23d448",
+  "source_corpus_hash": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "revised_hash": "c9e79680357b596695f6fe2ca89f3dab38d1677dbc31db737e0188945cf73fe1",
+  "final_hash": "f09431678624a0b9114e48c6a37d8abbb0f71f7a8fb133bd41de159d81599dab",
+  "source_review_path": "reviews/source/pp349-360.json",
+  "source_review_hash": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+  "reviewed_ids": [
+    "u0349-001",
+    "u0349-002",
+    "u0349-003",
+    "u0349-004",
+    "u0349-005",
+    "u0349-006",
+    "u0349-007",
+    "u0349-008",
+    "u0349-009",
+    "u0349-010",
+    "u0349-011",
+    "u0349-012",
+    "u0349-013",
+    "u0349-014",
+    "u0349-015",
+    "u0349-016",
+    "u0349-017",
+    "u0349-018",
+    "u0349-019",
+    "u0349-020",
+    "u0350-001",
+    "u0350-002",
+    "u0350-003",
+    "u0350-004",
+    "u0350-005",
+    "u0350-006",
+    "u0350-007",
+    "u0350-008",
+    "u0350-009",
+    "u0350-010",
+    "u0350-011",
+    "u0350-012",
+    "u0350-013",
+    "u0350-014",
+    "u0351-001",
+    "u0351-002",
+    "u0351-003",
+    "u0351-004",
+    "u0351-005",
+    "u0351-006",
+    "u0351-007",
+    "u0351-008",
+    "u0351-009",
+    "u0351-010",
+    "u0351-011",
+    "u0351-012",
+    "u0351-013",
+    "u0351-014",
+    "u0351-015",
+    "u0351-016",
+    "u0351-017",
+    "u0351-018",
+    "u0351-019",
+    "u0351-020",
+    "u0351-021",
+    "u0351-022",
+    "u0352-001",
+    "u0352-002",
+    "u0352-003",
+    "u0352-004",
+    "u0352-005",
+    "u0352-006",
+    "u0352-007",
+    "u0352-008",
+    "u0352-009",
+    "u0352-010",
+    "u0352-011",
+    "u0352-012",
+    "u0352-013",
+    "u0352-014",
+    "u0352-015",
+    "u0353-001",
+    "u0353-002",
+    "u0353-003",
+    "u0353-004",
+    "u0353-005",
+    "u0353-006",
+    "u0353-007",
+    "u0353-008",
+    "u0353-009",
+    "u0353-010",
+    "u0353-011",
+    "u0353-012",
+    "u0353-013",
+    "u0353-014",
+    "u0353-015",
+    "u0353-016",
+    "u0354-001",
+    "u0354-002",
+    "u0354-003",
+    "u0354-004",
+    "u0354-005",
+    "u0354-006",
+    "u0354-007",
+    "u0354-008",
+    "u0354-009",
+    "u0354-010",
+    "u0354-011",
+    "u0354-012",
+    "u0354-013",
+    "u0354-014",
+    "u0354-015",
+    "u0354-016",
+    "u0354-017",
+    "u0354-018",
+    "u0354-019",
+    "u0354-020",
+    "u0354-021",
+    "u0354-022",
+    "u0354-023",
+    "u0354-024",
+    "u0354-025",
+    "u0354-026",
+    "u0355-001",
+    "u0355-002",
+    "u0355-003",
+    "u0355-004",
+    "u0355-005",
+    "u0355-006",
+    "u0355-007",
+    "u0355-008",
+    "u0355-009",
+    "u0355-010",
+    "u0355-011",
+    "u0355-012",
+    "u0355-013",
+    "u0355-014",
+    "u0355-015",
+    "u0355-016",
+    "u0355-017",
+    "u0355-018",
+    "u0356-001",
+    "u0356-002",
+    "u0356-003",
+    "u0356-004",
+    "u0356-005",
+    "u0356-006",
+    "u0356-007",
+    "u0356-008",
+    "u0356-009",
+    "u0356-010",
+    "u0356-011",
+    "u0356-012",
+    "u0356-013",
+    "u0356-014",
+    "u0356-015",
+    "u0356-016",
+    "u0356-017",
+    "u0356-018",
+    "u0356-019",
+    "u0356-020",
+    "u0356-021",
+    "u0356-022",
+    "u0356-023",
+    "u0356-024",
+    "u0356-025",
+    "u0356-026",
+    "u0356-027",
+    "u0356-028",
+    "u0356-029",
+    "u0356-030",
+    "u0356-031",
+    "u0357-001",
+    "u0357-002",
+    "u0357-003",
+    "u0357-004",
+    "u0357-005",
+    "u0357-006",
+    "u0357-007",
+    "u0357-008",
+    "u0357-009",
+    "u0357-010",
+    "u0357-011",
+    "u0357-012",
+    "u0357-013",
+    "u0357-014",
+    "u0357-015",
+    "u0357-016",
+    "u0357-017",
+    "u0357-018",
+    "u0357-019",
+    "u0357-020",
+    "u0357-021",
+    "u0357-022",
+    "u0358-001",
+    "u0358-002",
+    "u0358-003",
+    "u0358-004",
+    "u0358-005",
+    "u0358-006",
+    "u0358-007",
+    "u0358-008",
+    "u0358-009",
+    "u0358-010",
+    "u0358-011",
+    "u0358-012",
+    "u0358-013",
+    "u0358-014",
+    "u0358-015",
+    "u0358-016",
+    "u0359-001",
+    "u0359-002",
+    "u0359-003",
+    "u0359-004",
+    "u0359-005",
+    "u0359-006",
+    "u0359-007",
+    "u0359-008",
+    "u0359-009",
+    "u0359-010",
+    "u0360-001",
+    "u0360-002",
+    "u0360-003",
+    "u0360-004",
+    "u0360-005",
+    "u0360-006",
+    "u0360-007",
+    "u0360-008",
+    "u0360-009",
+    "u0360-010",
+    "u0360-011",
+    "u0360-012",
+    "u0360-013"
+  ],
+  "reviewed_unit_count": 223,
+  "read_evidence": [
+    {
+      "pdf_pages": [
+        349,
+        352
+      ],
+      "ids": [
+        "u0349-001",
+        "u0349-002",
+        "u0349-003",
+        "u0349-004",
+        "u0349-005",
+        "u0349-006",
+        "u0349-007",
+        "u0349-008",
+        "u0349-009",
+        "u0349-010",
+        "u0349-011",
+        "u0349-012",
+        "u0349-013",
+        "u0349-014",
+        "u0349-015",
+        "u0349-016",
+        "u0349-017",
+        "u0349-018",
+        "u0349-019",
+        "u0349-020",
+        "u0350-001",
+        "u0350-002",
+        "u0350-003",
+        "u0350-004",
+        "u0350-005",
+        "u0350-006",
+        "u0350-007",
+        "u0350-008",
+        "u0350-009",
+        "u0350-010",
+        "u0350-011",
+        "u0350-012",
+        "u0350-013",
+        "u0350-014",
+        "u0351-001",
+        "u0351-002",
+        "u0351-003",
+        "u0351-004",
+        "u0351-005",
+        "u0351-006",
+        "u0351-007",
+        "u0351-008",
+        "u0351-009",
+        "u0351-010",
+        "u0351-011",
+        "u0351-012",
+        "u0351-013",
+        "u0351-014",
+        "u0351-015",
+        "u0351-016",
+        "u0351-017",
+        "u0351-018",
+        "u0351-019",
+        "u0351-020",
+        "u0351-021",
+        "u0351-022",
+        "u0352-001",
+        "u0352-002",
+        "u0352-003",
+        "u0352-004",
+        "u0352-005",
+        "u0352-006",
+        "u0352-007",
+        "u0352-008",
+        "u0352-009",
+        "u0352-010",
+        "u0352-011",
+        "u0352-012",
+        "u0352-013",
+        "u0352-014",
+        "u0352-015"
+      ],
+      "unit_count": 71,
+      "source_path": "corpus/packets/pages-349-360-compact.json",
+      "revised_path": "translations/revised/pp349-360.json",
+      "method": "英語原文とrevisedのja全文・notes・保持理由を同時に表示し、一単位ずつ独立実読対照。全件実読をID検査や文字列検査で代用していない。"
+    },
+    {
+      "pdf_pages": [
+        353,
+        356
+      ],
+      "ids": [
+        "u0353-001",
+        "u0353-002",
+        "u0353-003",
+        "u0353-004",
+        "u0353-005",
+        "u0353-006",
+        "u0353-007",
+        "u0353-008",
+        "u0353-009",
+        "u0353-010",
+        "u0353-011",
+        "u0353-012",
+        "u0353-013",
+        "u0353-014",
+        "u0353-015",
+        "u0353-016",
+        "u0354-001",
+        "u0354-002",
+        "u0354-003",
+        "u0354-004",
+        "u0354-005",
+        "u0354-006",
+        "u0354-007",
+        "u0354-008",
+        "u0354-009",
+        "u0354-010",
+        "u0354-011",
+        "u0354-012",
+        "u0354-013",
+        "u0354-014",
+        "u0354-015",
+        "u0354-016",
+        "u0354-017",
+        "u0354-018",
+        "u0354-019",
+        "u0354-020",
+        "u0354-021",
+        "u0354-022",
+        "u0354-023",
+        "u0354-024",
+        "u0354-025",
+        "u0354-026",
+        "u0355-001",
+        "u0355-002",
+        "u0355-003",
+        "u0355-004",
+        "u0355-005",
+        "u0355-006",
+        "u0355-007",
+        "u0355-008",
+        "u0355-009",
+        "u0355-010",
+        "u0355-011",
+        "u0355-012",
+        "u0355-013",
+        "u0355-014",
+        "u0355-015",
+        "u0355-016",
+        "u0355-017",
+        "u0355-018",
+        "u0356-001",
+        "u0356-002",
+        "u0356-003",
+        "u0356-004",
+        "u0356-005",
+        "u0356-006",
+        "u0356-007",
+        "u0356-008",
+        "u0356-009",
+        "u0356-010",
+        "u0356-011",
+        "u0356-012",
+        "u0356-013",
+        "u0356-014",
+        "u0356-015",
+        "u0356-016",
+        "u0356-017",
+        "u0356-018",
+        "u0356-019",
+        "u0356-020",
+        "u0356-021",
+        "u0356-022",
+        "u0356-023",
+        "u0356-024",
+        "u0356-025",
+        "u0356-026",
+        "u0356-027",
+        "u0356-028",
+        "u0356-029",
+        "u0356-030",
+        "u0356-031"
+      ],
+      "unit_count": 91,
+      "source_path": "corpus/packets/pages-349-360-compact.json",
+      "revised_path": "translations/revised/pp349-360.json",
+      "method": "英語原文とrevisedのja全文・notes・保持理由を同時に表示し、一単位ずつ独立実読対照。全件実読をID検査や文字列検査で代用していない。"
+    },
+    {
+      "pdf_pages": [
+        357,
+        360
+      ],
+      "ids": [
+        "u0357-001",
+        "u0357-002",
+        "u0357-003",
+        "u0357-004",
+        "u0357-005",
+        "u0357-006",
+        "u0357-007",
+        "u0357-008",
+        "u0357-009",
+        "u0357-010",
+        "u0357-011",
+        "u0357-012",
+        "u0357-013",
+        "u0357-014",
+        "u0357-015",
+        "u0357-016",
+        "u0357-017",
+        "u0357-018",
+        "u0357-019",
+        "u0357-020",
+        "u0357-021",
+        "u0357-022",
+        "u0358-001",
+        "u0358-002",
+        "u0358-003",
+        "u0358-004",
+        "u0358-005",
+        "u0358-006",
+        "u0358-007",
+        "u0358-008",
+        "u0358-009",
+        "u0358-010",
+        "u0358-011",
+        "u0358-012",
+        "u0358-013",
+        "u0358-014",
+        "u0358-015",
+        "u0358-016",
+        "u0359-001",
+        "u0359-002",
+        "u0359-003",
+        "u0359-004",
+        "u0359-005",
+        "u0359-006",
+        "u0359-007",
+        "u0359-008",
+        "u0359-009",
+        "u0359-010",
+        "u0360-001",
+        "u0360-002",
+        "u0360-003",
+        "u0360-004",
+        "u0360-005",
+        "u0360-006",
+        "u0360-007",
+        "u0360-008",
+        "u0360-009",
+        "u0360-010",
+        "u0360-011",
+        "u0360-012",
+        "u0360-013"
+      ],
+      "unit_count": 61,
+      "source_path": "corpus/packets/pages-349-360-compact.json",
+      "revised_path": "translations/revised/pp349-360.json",
+      "method": "英語原文とrevisedのja全文・notes・保持理由を同時に表示し、一単位ずつ独立実読対照。全件実読をID検査や文字列検査で代用していない。"
+    }
+  ],
+  "changes": [],
+  "prior_changes_rechecked": [
+    {
+      "id": "u0349-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0349-005",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0349-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0349-013",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0349-016",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0349-018",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0349-019",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0350-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0350-008",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0350-009",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0350-010",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "actorと並ぶunitは割当て／スケジューリングの作業単位である。数量の単位と区別する修正は妥当。"
+    },
+    {
+      "id": "u0350-013",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0350-014",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0351-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0351-004",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0351-005",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "監視のdiscrepancyを軽微／重大に分類する例であり、既採用語の逸脱に整合する。"
+    },
+    {
+      "id": "u0351-007",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0351-014",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0351-015",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "独立した知識集約型タスクと単純な推論の区別、十分条件の要否、複数候補クラスという条件はいずれも保たれている。"
+    },
+    {
+      "id": "u0351-016",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0351-017",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0351-018",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0352-004",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0352-005",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0352-006",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "complaintsからpotential faultsを導くのは観測を説明しうる故障候補の生成であり、故障確率の計算ではない。修正は被覆の役割を正しく表す。"
+    },
+    {
+      "id": "u0352-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0352-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0352-012",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0353-004",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0353-005",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0353-006",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0353-007",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0353-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0353-012",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0353-016",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "planningはタスク型であり、出力としてのplanと区別して計画立案とする修正は妥当。"
+    },
+    {
+      "id": "u0353-016",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0354-008",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "生成検査法という採用語に統一し、盲目的な生成とcoverがgenerateの特殊な形である関係は保持される。"
+    },
+    {
+      "id": "u0354-008",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0354-009",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0354-010",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0354-019",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0354-021",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0354-022",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0354-023",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0355-005",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0355-006",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "複数の語義から意味を絞った定義を選ぶという意味を保持し、特定のタスクには限定しないという留保とも整合する。"
+    },
+    {
+      "id": "u0355-007",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0355-008",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0355-014",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0355-015",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0355-017",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0356-008",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0356-009",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0356-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0356-017",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0356-019",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0356-020",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0356-030",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "予測は独立した知識集約型タスクになりうる、という可能性と次の単位との一文の接続を保つ。"
+    },
+    {
+      "id": "u0357-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0357-004",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0357-013",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0357-014",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0357-015",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0358-004",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "knowledge-intensiveがselect推論を修飾することを保ち、整列をその繰返し呼出しとしてモデル化する可能性も保持する。"
+    },
+    {
+      "id": "u0358-004",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0358-005",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0358-006",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0358-012",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0358-013",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "このOperation欄は推論の入出力と処理の記述であり、処理内容への統一は適切。後続本文・断片結合の意味は変わらない。"
+    },
+    {
+      "id": "u0358-015",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "原文のhard requirementsの採用語ハード要求に統一し、内部と外部の制約という範囲は変えていない。"
+    },
+    {
+      "id": "u0358-016",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "生成検査法への用語統一は、適用する手法に最もよく現れるという頻度の限定と、ちょうど1回成功することを保持する。"
+    },
+    {
+      "id": "u0358-016",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0359-005",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "知識集約型アプリケーションという採用語に統一し、組織の複数タスク型が重なる例を保持する。"
+    },
+    {
+      "id": "u0359-008",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0359-009",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0359-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0360-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0360-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0360-012",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "知識モデルが一つの特定の知識集約型タスクを扱うという前提を保ち、複数のタスク型の組合せの問いへ自然につながる。"
+    }
+  ],
+  "boundary_checks": [
+    {
+      "from": "u0348-010",
+      "to": "u0349-003",
+      "sentence_continues": false,
+      "finding": "標準推論集合の有用性を述べる仮定と、そのような集合はまだ存在しないという冒頭の留保が整合。",
+      "adjacent_translation_path": "translations/revised/pp337-348.json",
+      "adjacent_translation_hash": "0d3c7f52e505a1dd9b5f2f5f82a1ff985cd46f485a2720f248934f5f864bba68",
+      "adjacent_id": "u0348-010",
+      "adjacent_translation_snapshot": "推論は、知識モデルの重要な構成要素であり、推論過程を組み立てる基本要素として機能する。当初から、これらの基本要素の標準的な集合を得ることに関心が持たれてきた。ここには、設計タスクとの類似がある。第6章で指摘したように、設計タスクを自動化できるのは、設計が、あらかじめ定義された、十分に大きな粒度の基本要素から構成される場合に限られる。知識工学そのものにも、おおむね同じことがいえる。推論の標準的な集合があれば、知識モデリングの問題は、はるかに容易なタスクとなるであろう。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0349-012",
+      "to": "u0349-013",
+      "sentence_continues": true,
+      "finding": "NEW-＋SOLUTIONをNEW-SOLUTIONとして一つの制御基本要素に復元し、ループで同一入力から複数解を得る説明を接続。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0349-020",
+      "to": "u0350-003",
+      "sentence_continues": true,
+      "finding": "body tempera-＋tureを復元。『体温が』→『38.0 °Cを超える場合』で接続し、38.0超という厳密な不等条件を保持。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0351-022",
+      "to": "u0352-003",
+      "sentence_continues": true,
+      "finding": "領域知識が、二つの数値を等しいとみなす区間についての知識を提供するという一文を接続。Compareの記号値equal/not-equalと数値の差の説明を混同しない。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0352-015",
+      "to": "u0353-003",
+      "sentence_continues": false,
+      "finding": "Critiqueの制御上の振る舞いから計算手法・備考へ同じカタログ項目が続く。次のEvaluate見出しまでを一つの推論項目として扱う。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0353-016",
+      "to": "u0354-003",
+      "sentence_continues": false,
+      "finding": "Generate項目が次頁の制御上の振る舞いへ続く。同じ入力からの複数解と、全解集合を一度に返す場合の一回成功を区別。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0354-026",
+      "to": "u0355-003",
+      "sentence_continues": false,
+      "finding": "Matchの例から静的知識へ同じ項目が継続。複数の規準の値から一つの決定を得る照合の意味を保持。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0355-018",
+      "to": "u0356-003",
+      "sentence_continues": false,
+      "finding": "Operationalizeが次頁の制御上の振る舞いへ続き、複数の操作化案を提案するのが望ましいという推奨を保持。266 hertzは前頁の原表記どおり。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0356-030",
+      "to": "u0356-031",
+      "sentence_continues": true,
+      "finding": "in its own＋rightの意味を日本語で一文として接続。予測が独立した知識集約型タスクにもなるという可能性を保持。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0357-022",
+      "to": "u0358-003",
+      "sentence_continues": false,
+      "finding": "Sortの制御上の振る舞いから次頁の備考へ項目が続く。計算手法→制御上の振る舞いというこの項目の原順序を入れ替えない。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0358-003",
+      "to": "u0358-004",
+      "sentence_continues": true,
+      "finding": "fla-＋vorを復元し、計算処理的な名前だが専門家の推論パターンを表すという対比を接続。整列と知識集約型select推論の反復との対応を保持。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0359-010",
+      "to": "u0360-003",
+      "sentence_continues": true,
+      "finding": "A task template＋is in fact a package of methods tailored to a task typeを接続。PSMよりタスクテンプレートの粒度が大きい理由と、知識技術者による手法構成の条件を保持。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0360-013",
+      "to": "u0361-015",
+      "sentence_continues": false,
+      "finding": "PDF360末の上位タスクの定義は完結文。PDF361の『この上位タスクのタスク手法』がその構成要素となるタスクの組合せ方を定義する。型の下位型関係ではなく機能分解の関係である。図13.10のcaptionもPDF360の二サブタスク・一伝達関数と一致。",
+      "adjacent_translation_path": "translations/draft/pp361-372.json",
+      "adjacent_translation_hash": "f55ab17fc1a71336a5f5205e53826233fa8547553ccb7fa1012e02c6b5ff2804",
+      "adjacent_id": "u0361-015",
+      "adjacent_translation_snapshot": "そして、この上位タスクのタスク手法で、問題全体を解決するために各タスクをどのように組み合わせる必要があるかを定義する。",
+      "independently_rechecked": true
+    }
+  ],
+  "boundaries": {
+    "checked": true,
+    "detail_field": "boundary_checks",
+    "context_before_and_after_read": true,
+    "adjacent_stage_at_check": "pp325-336とpp361-372にはrevised/finalがまだなく、現存するdraftの実ファイル全文を読み、スナップショットとhashの一致を確認した。",
+    "downstream_note": "隣接packetのfinal化時には記録した接続と対照する。"
+  },
+  "visual_source_checks": [
+    {
+      "pdf_page": 349,
+      "figure_or_content": "カタログ導入・Abstract",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0349.png",
+      "finding": "NEW-SOLUTIONの二行分割と8記述項目の説明、Abstractの出力二通りと体温例の次頁継続を確認。"
+    },
+    {
+      "pdf_page": 350,
+      "figure_or_content": "Abstract・Assign",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0350.png",
+      "finding": "38.0 °C超、抽象化結果の追加、Assignの主体／作業単位への資源割当て、失敗可能性と同じ入力から複数解、compute／ASSIGNMENTの区別を確認。"
+    },
+    {
+      "pdf_page": 351,
+      "figure_or_content": "Classify・Compare",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0351.png",
+      "finding": "必要十分な特徴、Grey Reinet、ちょうど1解、分類推論と独立タスクの区別、equal／not-equal／数値差と次頁への静的知識の続き方を確認。"
+    },
+    {
+      "pdf_page": 352,
+      "figure_or_content": "Compare・Cover・Critique",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0352.png",
+      "finding": "Compareの終端、Coverの原因候補と複数解、Critiqueの構成設計テンプレートにおける1回成功と複数出力の可能性を確認。"
+    },
+    {
+      "pdf_page": 353,
+      "figure_or_content": "Critique・Evaluate・Generate",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0353.png",
+      "finding": "Critiqueの備考の終端、Evaluateの規準と真理値・任意の動的入力、Generateの分析型／合成型での知識と出力の相違を確認。"
+    },
+    {
+      "pdf_page": 354,
+      "figure_or_content": "Generate・Group・Match",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0354.png",
+      "finding": "全解集合を1回で返す場合、Groupの2要素以上と選好・競合、Matchの結合結果への導出を確認。"
+    },
+    {
+      "pdf_page": 355,
+      "figure_or_content": "Match・Modify・Operationalize",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0355.png",
+      "finding": "各カタログの切れ目、Modifyの任意の変更行動入力と1出力、Operationalizeの266 hertzという原表記を確認。"
+    },
+    {
+      "pdf_page": 356,
+      "figure_or_content": "Operationalize・Propose・Predict",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0356.png",
+      "finding": "操作化案が複数あることが望ましいという推奨、Proposeが解の一部を生成すること、Predictの将来時点・定量／定性・独立タスクの可能性を確認。"
+    },
+    {
+      "pdf_page": 357,
+      "figure_or_content": "Select・Sort",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0357.png",
+      "finding": "集合／リスト・部分集合／部分リスト、無作為順、Sortが同じ要素を並べること、計算手法→制御上の振る舞いの原順序を確認。"
+    },
+    {
+      "pdf_page": 358,
+      "figure_or_content": "Sort・Specify・Verify",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0358.png",
+      "finding": "Sortの備考継続、Specifyの新しい対象、Verifyの真理値と失敗時のみの任意の違反名を確認。"
+    },
+    {
+      "pdf_page": 361,
+      "figure_or_content": "範囲外文脈：図13.10・上位タスク",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0361.png",
+      "finding": "GENERATION-STRATEGYの2サブタスクと1つのobtain型伝達関数を図とcaptionで確認。本文のthis supertaskがPDF360末の上位タスクを受けることを確認。"
+    }
+  ],
+  "source_notes_preserved": [
+    {
+      "id": "u0355-017",
+      "status": "source_unit_preserved",
+      "finding": "266 hertzを原画像で確認し、266ヘルツとして保持。MHzへの変更や補完はしていない。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    }
+  ],
+  "context_checks": {
+    "file": "workflow/context/pp349-360.json",
+    "hash": "f6ea01be15ed3a3bb5144a21ee3745e16b9360b67b8a0e3bc526bac979c73080",
+    "before_and_after_read": true,
+    "draft_author": "/root",
+    "source_reviewer": "/root/review_029_030",
+    "independent_final_proofreader": "/root/proof_029_030"
+  },
+  "term_review": {
+    "glossary_file": "standards/glossary.json",
+    "glossary_hash": "f051ba7e74dd529082e38bd576efddeb47c7a5615af0b933f213d5dea96dc9bb",
+    "proposal_file": "standards/proposals/review_029_030_terms.json",
+    "proposal_hash": "e3b0989f40a42b8905ab9e5a6e91e6c319fad646ba6481fd2a9da1b1d02a4dd0",
+    "reviewed_terms": 9,
+    "finding": "9語の定義・原文ID・概念関係を独立に対照。empirical-validation patternの反復への余分な含意の除去、NMFのシミュレーション環境という精密化を含めて妥当と判断。採用訳Operation=処理内容、unit=作業単位、knowledge-intensive=知識集約型、discrepancy=逸脱、apartment=集合住宅の住戸を文脈内で再確認。"
+  },
+  "display_groups": [
+    {
+      "name_en": "Abstract",
+      "heading_id": "u0349-018",
+      "body_ids": [
+        "u0349-019",
+        "u0349-020",
+        "u0350-003",
+        "u0350-004",
+        "u0350-005",
+        "u0350-006",
+        "u0350-007"
+      ],
+      "pdf_pages": [
+        349,
+        350
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 349,
+          "ids": [
+            "u0349-019",
+            "u0349-020"
+          ]
+        },
+        {
+          "pdf_page": 350,
+          "ids": [
+            "u0350-003",
+            "u0350-004",
+            "u0350-005",
+            "u0350-006",
+            "u0350-007"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Assign",
+      "heading_id": "u0350-008",
+      "body_ids": [
+        "u0350-009",
+        "u0350-010",
+        "u0350-011",
+        "u0350-012",
+        "u0350-013",
+        "u0350-014"
+      ],
+      "pdf_pages": [
+        350
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 350,
+          "ids": [
+            "u0350-009",
+            "u0350-010",
+            "u0350-011",
+            "u0350-012",
+            "u0350-013",
+            "u0350-014"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Classify",
+      "heading_id": "u0351-003",
+      "body_ids": [
+        "u0351-004",
+        "u0351-005",
+        "u0351-006",
+        "u0351-007",
+        "u0351-008",
+        "u0351-009",
+        "u0351-010",
+        "u0351-011",
+        "u0351-012",
+        "u0351-013",
+        "u0351-014",
+        "u0351-015"
+      ],
+      "pdf_pages": [
+        351
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 351,
+          "ids": [
+            "u0351-004",
+            "u0351-005",
+            "u0351-006",
+            "u0351-007",
+            "u0351-008",
+            "u0351-009",
+            "u0351-010",
+            "u0351-011",
+            "u0351-012",
+            "u0351-013",
+            "u0351-014",
+            "u0351-015"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Compare",
+      "heading_id": "u0351-016",
+      "body_ids": [
+        "u0351-017",
+        "u0351-018",
+        "u0351-019",
+        "u0351-020",
+        "u0351-021",
+        "u0351-022",
+        "u0352-003"
+      ],
+      "pdf_pages": [
+        351,
+        352
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 351,
+          "ids": [
+            "u0351-017",
+            "u0351-018",
+            "u0351-019",
+            "u0351-020",
+            "u0351-021",
+            "u0351-022"
+          ]
+        },
+        {
+          "pdf_page": 352,
+          "ids": [
+            "u0352-003"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Cover",
+      "heading_id": "u0352-004",
+      "body_ids": [
+        "u0352-005",
+        "u0352-006",
+        "u0352-007",
+        "u0352-008",
+        "u0352-009",
+        "u0352-010"
+      ],
+      "pdf_pages": [
+        352
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 352,
+          "ids": [
+            "u0352-005",
+            "u0352-006",
+            "u0352-007",
+            "u0352-008",
+            "u0352-009",
+            "u0352-010"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Critique",
+      "heading_id": "u0352-011",
+      "body_ids": [
+        "u0352-012",
+        "u0352-013",
+        "u0352-014",
+        "u0352-015",
+        "u0353-003",
+        "u0353-004",
+        "u0353-005"
+      ],
+      "pdf_pages": [
+        352,
+        353
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 352,
+          "ids": [
+            "u0352-012",
+            "u0352-013",
+            "u0352-014",
+            "u0352-015"
+          ]
+        },
+        {
+          "pdf_page": 353,
+          "ids": [
+            "u0353-003",
+            "u0353-004",
+            "u0353-005"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Evaluate",
+      "heading_id": "u0353-006",
+      "body_ids": [
+        "u0353-007",
+        "u0353-008",
+        "u0353-009",
+        "u0353-010"
+      ],
+      "pdf_pages": [
+        353
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 353,
+          "ids": [
+            "u0353-007",
+            "u0353-008",
+            "u0353-009",
+            "u0353-010"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Generate",
+      "heading_id": "u0353-011",
+      "body_ids": [
+        "u0353-012",
+        "u0353-013",
+        "u0353-014",
+        "u0353-015",
+        "u0353-016",
+        "u0354-003",
+        "u0354-004",
+        "u0354-005",
+        "u0354-006",
+        "u0354-007",
+        "u0354-008"
+      ],
+      "pdf_pages": [
+        353,
+        354
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 353,
+          "ids": [
+            "u0353-012",
+            "u0353-013",
+            "u0353-014",
+            "u0353-015",
+            "u0353-016"
+          ]
+        },
+        {
+          "pdf_page": 354,
+          "ids": [
+            "u0354-003",
+            "u0354-004",
+            "u0354-005",
+            "u0354-006",
+            "u0354-007",
+            "u0354-008"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Group",
+      "heading_id": "u0354-009",
+      "body_ids": [
+        "u0354-010",
+        "u0354-011",
+        "u0354-012",
+        "u0354-013",
+        "u0354-014",
+        "u0354-015",
+        "u0354-016",
+        "u0354-017",
+        "u0354-018",
+        "u0354-019",
+        "u0354-020",
+        "u0354-021"
+      ],
+      "pdf_pages": [
+        354
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 354,
+          "ids": [
+            "u0354-010",
+            "u0354-011",
+            "u0354-012",
+            "u0354-013",
+            "u0354-014",
+            "u0354-015",
+            "u0354-016",
+            "u0354-017",
+            "u0354-018",
+            "u0354-019",
+            "u0354-020",
+            "u0354-021"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Match",
+      "heading_id": "u0354-022",
+      "body_ids": [
+        "u0354-023",
+        "u0354-024",
+        "u0354-025",
+        "u0354-026",
+        "u0355-003",
+        "u0355-004",
+        "u0355-005",
+        "u0355-006"
+      ],
+      "pdf_pages": [
+        354,
+        355
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 354,
+          "ids": [
+            "u0354-023",
+            "u0354-024",
+            "u0354-025",
+            "u0354-026"
+          ]
+        },
+        {
+          "pdf_page": 355,
+          "ids": [
+            "u0355-003",
+            "u0355-004",
+            "u0355-005",
+            "u0355-006"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Modify",
+      "heading_id": "u0355-007",
+      "body_ids": [
+        "u0355-008",
+        "u0355-009",
+        "u0355-010",
+        "u0355-011",
+        "u0355-012",
+        "u0355-013"
+      ],
+      "pdf_pages": [
+        355
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 355,
+          "ids": [
+            "u0355-008",
+            "u0355-009",
+            "u0355-010",
+            "u0355-011",
+            "u0355-012",
+            "u0355-013"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Operationalize",
+      "heading_id": "u0355-014",
+      "body_ids": [
+        "u0355-015",
+        "u0355-016",
+        "u0355-017",
+        "u0355-018",
+        "u0356-003",
+        "u0356-004",
+        "u0356-005",
+        "u0356-006",
+        "u0356-007"
+      ],
+      "pdf_pages": [
+        355,
+        356
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 355,
+          "ids": [
+            "u0355-015",
+            "u0355-016",
+            "u0355-017",
+            "u0355-018"
+          ]
+        },
+        {
+          "pdf_page": 356,
+          "ids": [
+            "u0356-003",
+            "u0356-004",
+            "u0356-005",
+            "u0356-006",
+            "u0356-007"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Propose",
+      "heading_id": "u0356-008",
+      "body_ids": [
+        "u0356-009",
+        "u0356-010",
+        "u0356-011",
+        "u0356-012",
+        "u0356-013",
+        "u0356-014",
+        "u0356-015",
+        "u0356-016",
+        "u0356-017",
+        "u0356-018"
+      ],
+      "pdf_pages": [
+        356
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 356,
+          "ids": [
+            "u0356-009",
+            "u0356-010",
+            "u0356-011",
+            "u0356-012",
+            "u0356-013",
+            "u0356-014",
+            "u0356-015",
+            "u0356-016",
+            "u0356-017",
+            "u0356-018"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Predict",
+      "heading_id": "u0356-019",
+      "body_ids": [
+        "u0356-020",
+        "u0356-021",
+        "u0356-022",
+        "u0356-023",
+        "u0356-024",
+        "u0356-025",
+        "u0356-026",
+        "u0356-027",
+        "u0356-028",
+        "u0356-029",
+        "u0356-030",
+        "u0356-031"
+      ],
+      "pdf_pages": [
+        356
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 356,
+          "ids": [
+            "u0356-020",
+            "u0356-021",
+            "u0356-022",
+            "u0356-023",
+            "u0356-024",
+            "u0356-025",
+            "u0356-026",
+            "u0356-027",
+            "u0356-028",
+            "u0356-029",
+            "u0356-030",
+            "u0356-031"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Select",
+      "heading_id": "u0357-003",
+      "body_ids": [
+        "u0357-004",
+        "u0357-005",
+        "u0357-006",
+        "u0357-007",
+        "u0357-008",
+        "u0357-009",
+        "u0357-010",
+        "u0357-011",
+        "u0357-012",
+        "u0357-013"
+      ],
+      "pdf_pages": [
+        357
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 357,
+          "ids": [
+            "u0357-004",
+            "u0357-005",
+            "u0357-006",
+            "u0357-007",
+            "u0357-008",
+            "u0357-009",
+            "u0357-010",
+            "u0357-011",
+            "u0357-012",
+            "u0357-013"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Sort",
+      "heading_id": "u0357-014",
+      "body_ids": [
+        "u0357-015",
+        "u0357-016",
+        "u0357-017",
+        "u0357-018",
+        "u0357-019",
+        "u0357-020",
+        "u0357-021",
+        "u0357-022",
+        "u0358-003",
+        "u0358-004"
+      ],
+      "pdf_pages": [
+        357,
+        358
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 357,
+          "ids": [
+            "u0357-015",
+            "u0357-016",
+            "u0357-017",
+            "u0357-018",
+            "u0357-019",
+            "u0357-020",
+            "u0357-021",
+            "u0357-022"
+          ]
+        },
+        {
+          "pdf_page": 358,
+          "ids": [
+            "u0358-003",
+            "u0358-004"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Specify",
+      "heading_id": "u0358-005",
+      "body_ids": [
+        "u0358-006",
+        "u0358-007",
+        "u0358-008",
+        "u0358-009",
+        "u0358-010",
+        "u0358-011"
+      ],
+      "pdf_pages": [
+        358
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 358,
+          "ids": [
+            "u0358-006",
+            "u0358-007",
+            "u0358-008",
+            "u0358-009",
+            "u0358-010",
+            "u0358-011"
+          ]
+        }
+      ]
+    },
+    {
+      "name_en": "Verify",
+      "heading_id": "u0358-012",
+      "body_ids": [
+        "u0358-013",
+        "u0358-014",
+        "u0358-015",
+        "u0358-016"
+      ],
+      "pdf_pages": [
+        358
+      ],
+      "page_segments": [
+        {
+          "pdf_page": 358,
+          "ids": [
+            "u0358-013",
+            "u0358-014",
+            "u0358-015",
+            "u0358-016"
+          ]
+        }
+      ]
+    }
+  ],
+  "display_group_verification": {
+    "independently_verified": true,
+    "source_images_inspected": true,
+    "count": 18,
+    "unit_order_and_page_attribution_checked": true,
+    "joined_japanese_and_field_meaning_checked": true,
+    "finding": "全18推論について、見出し・body_ids・page_segmentsを原画像と原文／訳文で一つずつ確認。処理内容から備考までを推論単位で連続表示し、項目名を視覚的に区別する。Sortの計算手法と制御上の振る舞いの順を維持する。"
+  },
+  "unresolved": [],
+  "checks": {
+    "all_target_ids_once": true,
+    "every_source_and_revised_unit_read": true,
+    "meaning_subjects_negation_conditions_modality_checked": true,
+    "numbers_units_references_checked": true,
+    "type_hierarchy_part_whole_and_functional_decomposition_distinguished": true,
+    "japanese_plain_style_and_complete_figure_labels_checked": true,
+    "prior_changes_rechecked": true,
+    "code_and_protected_source_exact": true,
+    "source_exact_unit_count": 12,
+    "code_natural_language_notes_checked": true,
+    "all_existing_source_notes_preserved": true,
+    "all_latin_retention_has_reason": true,
+    "no_unpermitted_empty_translations": true,
+    "ja_short_count": 0,
+    "actual_diff_matches_changes": true,
+    "final_translation_array_identical_to_revised": true,
+    "frozen_corpus_and_prior_stages_unchanged": true,
+    "display_groups_independently_verified": true,
+    "final_target_html_render_verified": false
+  },
+  "source_exact_ids_checked": [
+    "u0349-002",
+    "u0350-002",
+    "u0351-002",
+    "u0352-002",
+    "u0353-002",
+    "u0354-002",
+    "u0355-002",
+    "u0356-002",
+    "u0357-002",
+    "u0358-002",
+    "u0359-002",
+    "u0360-002"
+  ],
+  "summary": {
+    "reviewed_units": 223,
+    "changed_units": 0,
+    "changed_fields": 0,
+    "prior_source_changes_rechecked": 79,
+    "prior_ja_changes_rechecked": 32,
+    "prior_notes_changes_rechecked": 0,
+    "prior_retention_reason_changes_rechecked": 47,
+    "source_exact_units_checked": 12,
+    "unresolved_translation_issues": 0
+  },
+  "review_scope_note": "著者rootおよびsource reviewer review_029_030とは独立したfinal再校正。全原文・revised・notes・保持理由を一単位ずつ実読した。追加の翻訳修正は不要と判断し、翻訳配列はrevisedと完全に同一。stageとagentだけをfinal工程へ変更した。原書由来の疑義は注記を保ち、原文を補正していない。原画像と表示結合の論理は確認したが、完成した日本語HTMLのレンダリング検証はこの工程の対象外。",
+  "mechanical_verification": {
+    "tool_chunk_id": "8eb483",
+    "source_draft_revised_hashes_match_source_receipts": true,
+    "source_receipt_change_log_matches_draft_to_revised_diff": true,
+    "catalog_ids_contiguous_and_page_segments_complete": true,
+    "verification_note": "機械検査は全414単位の実読対照を終えた後に実施し、意味判断の代用としていない。"
+  },
+  "frozen_input_hashes": {
+    "corpus/units.json": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+    "workflow/worker-instructions.txt": "28fa5c2beaf0eddd66205433b4066ee015deb1e82eeb398ad80fcf712ca215fd",
+    "standards/style-guide.txt": "3bd5d2d093501863c89158e71e11b677d6f7b7fc68b3d3d3d4917863b14261eb",
+    "standards/glossary.json": "f051ba7e74dd529082e38bd576efddeb47c7a5615af0b933f213d5dea96dc9bb",
+    "standards/proposals/review_029_030_terms.json": "e3b0989f40a42b8905ab9e5a6e91e6c319fad646ba6481fd2a9da1b1d02a4dd0",
+    "corpus/packets/pages-349-360-compact.json": "db9c5df58ce814f6cd5dd1d44f46b3201f671885dc099bbd078a4999d1a7af9a",
+    "corpus/packets/pages-349-360.json": "3a12b1fdaa4a9fe229474902a64a366e85d6afe9a781b7b87da45ae63a23d448",
+    "translations/draft/pp349-360.json": "893b339dc5211e92ee660a38147ddc7bca5cf77b6765351e54d5561c620943f4",
+    "translations/revised/pp349-360.json": "c9e79680357b596695f6fe2ca89f3dab38d1677dbc31db737e0188945cf73fe1",
+    "reviews/source/pp349-360.json": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "workflow/context/pp349-360.json": "f6ea01be15ed3a3bb5144a21ee3745e16b9360b67b8a0e3bc526bac979c73080"
+  },
+  "completed_at": "2026-11-30T11:08:34.143678+00:00",
+  "display_requirements": {
+    "requires_grouping": true,
+    "catalog_entry_count": 18,
+    "finding": "PDF349–358のカタログ本文は原PDFの行断片からなり、一つの翻訳単位に複数の項目名が入る場合もある。各推論の見出しと本文を対応付け、body_idsを原順で連続表示する必要がある。単位ごとに独立段落へすると日本語の文が途中で切れる。",
+    "ja_joiner": "",
+    "keep_unit_ids_and_pdf_page_attribution": true,
+    "page_view": "page_segmentsの原頁帰属を維持し、改ページ先が同じ推論項目の続きであることを示す。頁番号や柱を本文の間に挿入して結合しない。",
+    "catalog_fields": "処理内容、例、静的知識、典型的なタスク型、使用されるテンプレート、制御上の振る舞い、計算手法、備考の項目境界は視覚的に区別する。Sortの計算手法と制御上の振る舞いの原順序は保持する。",
+    "extra_same_page_group": [
+      "u0349-012",
+      "u0349-013"
+    ],
+    "source_order_change_needed": false,
+    "final_target_render_verified": false,
+    "independently_confirmed_by": "/root/proof_029_030"
+  },
+  "saved_verification_evidence": {
+    "tool_chunk_id": "1e3ff7",
+    "finding": "保存済みfinalのID順、reviewed_ids、read_evidenceの被覆、翻訳配列とrevisedの完全一致、final_hashと凍結入力hashを再確認。4指針、全18カタログの結合後の冒頭・末尾、および336→337・360→361の連結本文を再読した。未解決の翻訳上の問題はない。"
+  }
+}

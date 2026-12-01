@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp109-120",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0108-009",
+      "page": 108,
+      "kind": "heading",
+      "en": "5.4.1 Domain-Schema Specification",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0108-010",
+      "page": 108,
+      "kind": "paragraph",
+      "en": "The knowledge model provides a set of modelling constructs to specify a domain schema of an application. Most constructs are similar to the ones encountered in modern O-O data models. In particular we follow as much as possible the notations provided by the UML class diagram. A synopsis of the class-diagram notation can be found in Section 14.4. As the UML description is written as a self-contained section, there is some overlap with the descriptions in this chapter.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0108-011",
+      "page": 108,
+      "kind": "paragraph",
+      "en": "In addition to the class diagram, constructs are included to cover modelling aspects that are specific to knowledge-intensive systems. In practice, the three main modelling constructs are CONCEPT, RELATION, and RULE TYPE. In addition, several other constructs",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0121-007",
+      "page": 121,
+      "kind": "caption",
+      "en": "Figure 5.14 The knowledge base “car-network” contains instances of the rule types state-dependency and manifestation-rule.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0121-008",
+      "page": 121,
+      "kind": "heading",
+      "en": "5.5 Inference Knowledge",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0121-009",
+      "page": 121,
+      "kind": "paragraph",
+      "en": "Domain knowledge is described as a static information/knowledge structure of the application domain. In the inference knowledge we describe how these static structures can be used to carry out a reasoning process. The main ingredients of the inference knowledge are the inferences, the knowledge roles, and the transfer functions.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

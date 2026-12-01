@@ -1,0 +1,5742 @@
+{
+  "packet_id": "pp457-468",
+  "page_start": 457,
+  "page_end": 468,
+  "source_words": 3928,
+  "target_ids": [
+    "u0458-001",
+    "u0458-002",
+    "u0458-003",
+    "u0458-004",
+    "u0458-005",
+    "u0458-006",
+    "u0458-007",
+    "u0458-008",
+    "u0458-009",
+    "u0458-010",
+    "u0458-011",
+    "u0458-012",
+    "u0458-013",
+    "u0458-014",
+    "u0458-015",
+    "u0458-016",
+    "u0458-017",
+    "u0458-018",
+    "u0458-019",
+    "u0458-020",
+    "u0458-021",
+    "u0458-022",
+    "u0459-001",
+    "u0459-002",
+    "u0459-003",
+    "u0459-004",
+    "u0459-005",
+    "u0459-006",
+    "u0459-007",
+    "u0459-008",
+    "u0459-009",
+    "u0459-010",
+    "u0459-011",
+    "u0459-012",
+    "u0459-013",
+    "u0459-014",
+    "u0459-015",
+    "u0459-016",
+    "u0459-017",
+    "u0459-018",
+    "u0459-019",
+    "u0459-020",
+    "u0459-021",
+    "u0459-022",
+    "u0459-023",
+    "u0459-024",
+    "u0459-025",
+    "u0459-026",
+    "u0459-027",
+    "u0459-028",
+    "u0459-029",
+    "u0460-001",
+    "u0460-002",
+    "u0460-003",
+    "u0460-004",
+    "u0460-005",
+    "u0460-006",
+    "u0460-007",
+    "u0460-008",
+    "u0460-009",
+    "u0460-010",
+    "u0460-011",
+    "u0460-012",
+    "u0460-013",
+    "u0460-014",
+    "u0460-015",
+    "u0460-016",
+    "u0460-017",
+    "u0460-018",
+    "u0460-019",
+    "u0460-020",
+    "u0460-021",
+    "u0460-022",
+    "u0460-023",
+    "u0460-024",
+    "u0460-025",
+    "u0460-026",
+    "u0460-027",
+    "u0460-028",
+    "u0461-001",
+    "u0461-002",
+    "u0461-003",
+    "u0461-004",
+    "u0461-005",
+    "u0461-006",
+    "u0461-007",
+    "u0461-008",
+    "u0461-009",
+    "u0461-010",
+    "u0461-011",
+    "u0461-012",
+    "u0461-013",
+    "u0461-014",
+    "u0461-015",
+    "u0461-016",
+    "u0461-017",
+    "u0461-018",
+    "u0461-019",
+    "u0461-020",
+    "u0461-021",
+    "u0461-022",
+    "u0461-023",
+    "u0461-024",
+    "u0461-025",
+    "u0461-026",
+    "u0461-027",
+    "u0461-028",
+    "u0461-029",
+    "u0461-030",
+    "u0462-001",
+    "u0462-002",
+    "u0462-003",
+    "u0462-004",
+    "u0462-005",
+    "u0462-006",
+    "u0462-007",
+    "u0462-008",
+    "u0462-009",
+    "u0462-010",
+    "u0462-011",
+    "u0462-012",
+    "u0462-013",
+    "u0462-014",
+    "u0462-015",
+    "u0462-016",
+    "u0462-017",
+    "u0462-018",
+    "u0462-019",
+    "u0462-020",
+    "u0462-021",
+    "u0462-022",
+    "u0462-023",
+    "u0462-024",
+    "u0462-025",
+    "u0462-026",
+    "u0462-027",
+    "u0462-028",
+    "u0463-001",
+    "u0463-002",
+    "u0463-003",
+    "u0463-004",
+    "u0464-001",
+    "u0464-002",
+    "u0464-003",
+    "u0464-004",
+    "u0464-005",
+    "u0464-006",
+    "u0464-007",
+    "u0464-008",
+    "u0464-009",
+    "u0464-010",
+    "u0464-011",
+    "u0464-012",
+    "u0464-013",
+    "u0464-014",
+    "u0464-015",
+    "u0464-016",
+    "u0464-017",
+    "u0464-018",
+    "u0464-019",
+    "u0464-020",
+    "u0464-021",
+    "u0464-022",
+    "u0464-023",
+    "u0464-024",
+    "u0464-025",
+    "u0464-026",
+    "u0464-027",
+    "u0464-028",
+    "u0464-029",
+    "u0464-030",
+    "u0464-031",
+    "u0464-032",
+    "u0464-033",
+    "u0464-034",
+    "u0464-035",
+    "u0464-036",
+    "u0464-037",
+    "u0464-038",
+    "u0464-039",
+    "u0464-040",
+    "u0464-041",
+    "u0464-042",
+    "u0464-043",
+    "u0464-044",
+    "u0464-045",
+    "u0464-046",
+    "u0464-047",
+    "u0464-048",
+    "u0464-049",
+    "u0464-050",
+    "u0464-051",
+    "u0464-052",
+    "u0464-053",
+    "u0464-054",
+    "u0464-055",
+    "u0464-056",
+    "u0464-057",
+    "u0464-058",
+    "u0464-059",
+    "u0464-060",
+    "u0464-061",
+    "u0464-062",
+    "u0464-063",
+    "u0464-064",
+    "u0464-065",
+    "u0464-066",
+    "u0464-067",
+    "u0464-068",
+    "u0464-069",
+    "u0464-070",
+    "u0464-071",
+    "u0464-072",
+    "u0464-073",
+    "u0464-074",
+    "u0464-075",
+    "u0464-076",
+    "u0464-077",
+    "u0464-078",
+    "u0464-079",
+    "u0464-080",
+    "u0464-081",
+    "u0464-082",
+    "u0464-083",
+    "u0464-084",
+    "u0464-085",
+    "u0464-086",
+    "u0465-001",
+    "u0465-002",
+    "u0465-003",
+    "u0465-004",
+    "u0465-005",
+    "u0465-006",
+    "u0465-007",
+    "u0465-008",
+    "u0465-009",
+    "u0465-010",
+    "u0465-011",
+    "u0465-012",
+    "u0465-013",
+    "u0465-014",
+    "u0465-015",
+    "u0465-016",
+    "u0465-017",
+    "u0465-018",
+    "u0465-019",
+    "u0465-020",
+    "u0465-021",
+    "u0465-022",
+    "u0465-023",
+    "u0465-024",
+    "u0465-025",
+    "u0465-026",
+    "u0465-027",
+    "u0465-028",
+    "u0465-029",
+    "u0465-030",
+    "u0465-031",
+    "u0465-032",
+    "u0465-033",
+    "u0465-034",
+    "u0465-035",
+    "u0465-036",
+    "u0465-037",
+    "u0465-038",
+    "u0465-039",
+    "u0465-040",
+    "u0465-041",
+    "u0465-042",
+    "u0465-043",
+    "u0465-044",
+    "u0465-045",
+    "u0465-046",
+    "u0465-047",
+    "u0465-048",
+    "u0465-049",
+    "u0465-050",
+    "u0465-051",
+    "u0465-052",
+    "u0465-053",
+    "u0465-054",
+    "u0465-055",
+    "u0465-056",
+    "u0465-057",
+    "u0465-058",
+    "u0465-059",
+    "u0465-060",
+    "u0465-061",
+    "u0465-062",
+    "u0465-063",
+    "u0465-064",
+    "u0465-065",
+    "u0465-066",
+    "u0465-067",
+    "u0465-068",
+    "u0465-069",
+    "u0465-070",
+    "u0465-071",
+    "u0465-072",
+    "u0465-073",
+    "u0465-074",
+    "u0465-075",
+    "u0465-076",
+    "u0465-077",
+    "u0465-078",
+    "u0465-079",
+    "u0465-080",
+    "u0465-081",
+    "u0465-082",
+    "u0465-083",
+    "u0465-084",
+    "u0465-085",
+    "u0465-086",
+    "u0465-087",
+    "u0465-088",
+    "u0465-089",
+    "u0465-090",
+    "u0465-091",
+    "u0465-092",
+    "u0465-093",
+    "u0465-094",
+    "u0465-095",
+    "u0465-096",
+    "u0465-097",
+    "u0465-098",
+    "u0465-099",
+    "u0465-100",
+    "u0465-101",
+    "u0465-102",
+    "u0465-103",
+    "u0466-001",
+    "u0466-002",
+    "u0466-003",
+    "u0466-004",
+    "u0466-005",
+    "u0466-006",
+    "u0466-007",
+    "u0466-008",
+    "u0466-009",
+    "u0466-010",
+    "u0466-011",
+    "u0466-012",
+    "u0466-013",
+    "u0466-014",
+    "u0466-015",
+    "u0466-016",
+    "u0466-017",
+    "u0466-018",
+    "u0466-019",
+    "u0466-020",
+    "u0466-021",
+    "u0466-022",
+    "u0466-023",
+    "u0466-024",
+    "u0466-025",
+    "u0466-026",
+    "u0466-027",
+    "u0466-028",
+    "u0466-029",
+    "u0466-030",
+    "u0466-031",
+    "u0466-032",
+    "u0466-033",
+    "u0466-034",
+    "u0466-035",
+    "u0466-036",
+    "u0466-037",
+    "u0466-038",
+    "u0466-039",
+    "u0466-040",
+    "u0466-041",
+    "u0466-042",
+    "u0466-043",
+    "u0466-044",
+    "u0466-045",
+    "u0466-046",
+    "u0466-047",
+    "u0466-048",
+    "u0466-049",
+    "u0466-050",
+    "u0466-051",
+    "u0466-052",
+    "u0466-053",
+    "u0466-054",
+    "u0466-055",
+    "u0466-056",
+    "u0466-057",
+    "u0466-058",
+    "u0466-059",
+    "u0466-060",
+    "u0466-061",
+    "u0466-062",
+    "u0466-063",
+    "u0466-064",
+    "u0466-065",
+    "u0466-066",
+    "u0466-067",
+    "u0466-068",
+    "u0466-069",
+    "u0466-070",
+    "u0466-071",
+    "u0466-072",
+    "u0466-073",
+    "u0466-074",
+    "u0466-075",
+    "u0466-076",
+    "u0466-077",
+    "u0466-078",
+    "u0466-079",
+    "u0466-080",
+    "u0466-081",
+    "u0466-082",
+    "u0466-083",
+    "u0466-084",
+    "u0466-085",
+    "u0466-086",
+    "u0466-087",
+    "u0466-088",
+    "u0466-089",
+    "u0466-090",
+    "u0466-091",
+    "u0466-092",
+    "u0466-093",
+    "u0466-094",
+    "u0466-095",
+    "u0466-096",
+    "u0466-097",
+    "u0466-098",
+    "u0466-099",
+    "u0466-100",
+    "u0467-001",
+    "u0467-002",
+    "u0467-003",
+    "u0467-004",
+    "u0467-005",
+    "u0467-006",
+    "u0467-007",
+    "u0467-008",
+    "u0467-009",
+    "u0467-010",
+    "u0467-011",
+    "u0467-012",
+    "u0467-013",
+    "u0467-014",
+    "u0467-015",
+    "u0467-016",
+    "u0467-017",
+    "u0467-018",
+    "u0467-019",
+    "u0467-020",
+    "u0467-021",
+    "u0467-022",
+    "u0467-023",
+    "u0467-024",
+    "u0467-025",
+    "u0467-026",
+    "u0467-027",
+    "u0467-028",
+    "u0467-029",
+    "u0467-030",
+    "u0467-031",
+    "u0467-032",
+    "u0467-033",
+    "u0467-034",
+    "u0467-035",
+    "u0467-036",
+    "u0467-037",
+    "u0467-038",
+    "u0467-039",
+    "u0467-040",
+    "u0467-041",
+    "u0467-042",
+    "u0467-043",
+    "u0467-044",
+    "u0467-045",
+    "u0467-046",
+    "u0467-047",
+    "u0467-048",
+    "u0467-049",
+    "u0467-050",
+    "u0467-051",
+    "u0467-052",
+    "u0467-053",
+    "u0467-054",
+    "u0467-055",
+    "u0467-056",
+    "u0467-057",
+    "u0467-058",
+    "u0467-059",
+    "u0467-060",
+    "u0467-061",
+    "u0467-062",
+    "u0467-063",
+    "u0467-064",
+    "u0467-065",
+    "u0467-066",
+    "u0467-067",
+    "u0467-068",
+    "u0467-069",
+    "u0467-070",
+    "u0467-071",
+    "u0467-072",
+    "u0467-073",
+    "u0467-074",
+    "u0467-075",
+    "u0467-076",
+    "u0467-077",
+    "u0467-078",
+    "u0467-079",
+    "u0467-080",
+    "u0467-081",
+    "u0467-082",
+    "u0467-083",
+    "u0467-084",
+    "u0467-085",
+    "u0467-086",
+    "u0467-087",
+    "u0467-088",
+    "u0467-089",
+    "u0467-090",
+    "u0467-091",
+    "u0467-092",
+    "u0467-093",
+    "u0467-094",
+    "u0467-095",
+    "u0467-096",
+    "u0467-097",
+    "u0467-098",
+    "u0467-099",
+    "u0467-100",
+    "u0467-101",
+    "u0468-001",
+    "u0468-002",
+    "u0468-003",
+    "u0468-004",
+    "u0468-005",
+    "u0468-006",
+    "u0468-007",
+    "u0468-008",
+    "u0468-009",
+    "u0468-010",
+    "u0468-011",
+    "u0468-012",
+    "u0468-013",
+    "u0468-014",
+    "u0468-015",
+    "u0468-016",
+    "u0468-017",
+    "u0468-018",
+    "u0468-019",
+    "u0468-020",
+    "u0468-021",
+    "u0468-022",
+    "u0468-023",
+    "u0468-024",
+    "u0468-025",
+    "u0468-026",
+    "u0468-027",
+    "u0468-028",
+    "u0468-029",
+    "u0468-030",
+    "u0468-031",
+    "u0468-032",
+    "u0468-033",
+    "u0468-034",
+    "u0468-035",
+    "u0468-036",
+    "u0468-037",
+    "u0468-038",
+    "u0468-039",
+    "u0468-040",
+    "u0468-041",
+    "u0468-042",
+    "u0468-043",
+    "u0468-044",
+    "u0468-045",
+    "u0468-046",
+    "u0468-047",
+    "u0468-048",
+    "u0468-049",
+    "u0468-050",
+    "u0468-051",
+    "u0468-052",
+    "u0468-053",
+    "u0468-054",
+    "u0468-055",
+    "u0468-056",
+    "u0468-057",
+    "u0468-058",
+    "u0468-059",
+    "u0468-060",
+    "u0468-061",
+    "u0468-062",
+    "u0468-063",
+    "u0468-064",
+    "u0468-065",
+    "u0468-066",
+    "u0468-067",
+    "u0468-068",
+    "u0468-069",
+    "u0468-070",
+    "u0468-071",
+    "u0468-072",
+    "u0468-073",
+    "u0468-074",
+    "u0468-075",
+    "u0468-076",
+    "u0468-077",
+    "u0468-078",
+    "u0468-079",
+    "u0468-080",
+    "u0468-081",
+    "u0468-082",
+    "u0468-083",
+    "u0468-084",
+    "u0468-085",
+    "u0468-086",
+    "u0468-087",
+    "u0468-088",
+    "u0468-089",
+    "u0468-090",
+    "u0468-091",
+    "u0468-092",
+    "u0468-093",
+    "u0468-094",
+    "u0468-095",
+    "u0468-096",
+    "u0468-097",
+    "u0468-098",
+    "u0468-099",
+    "u0468-100",
+    "u0468-101"
+  ],
+  "context_before": [
+    {
+      "id": "u0456-019",
+      "page": 456,
+      "en": "substate",
+      "context_only": true
+    },
+    {
+      "id": "u0456-020",
+      "page": 456,
+      "en": "substate",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0458-001",
+      "page": 458,
+      "kind": "heading",
+      "en": "References",
+      "en_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "protected": false
+    },
+    {
+      "id": "u0458-002",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Aben, M. (1995). Formal Methods in Knowledge Engineering. Ph.D. thesis, University of Amsterdam, Faculty of Psychology.",
+      "en_sha256": "f429c5c0057760b936f53f7901d6abbcca3cbf0388427afbf030ed5fbecbbcdf",
+      "protected": false
+    },
+    {
+      "id": "u0458-003",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Akkermans, J. M., Gustavsson, R., and Ygge, F. (1998). An integrated structured analysis approach to intelligent agent communication. In Cuena, J., editor, Proceedings IFIP 1998 World Computer Congress, IT&KNOWS Conference, London. Chapman & Hall.",
+      "en_sha256": "9bcebdb0ffffe115df924260081d18f4f591edde7e60b696fc0b95005c6cc904",
+      "protected": false
+    },
+    {
+      "id": "u0458-004",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Akkermans, J. M., Ygge, F., and Gustavsson, R. (1996). Homebots: Intelligent decentralized services for energy management. In Schreinemakers, J., editor, Knowledge Management – Organization, Competence and Method-",
+      "en_sha256": "77d0011d4ae70f4673206af30c1e8ec898796aa150764f6ebd7516d2f73ab767",
+      "protected": false,
+      "continuation_to": "u0458-005"
+    },
+    {
+      "id": "u0458-005",
+      "page": 458,
+      "kind": "text_fragment",
+      "en": "ology, pp. 128–142. Würzburg, Germany, Ergon Verlag.",
+      "en_sha256": "600f012cc3fa04cb8cf0fc5c4724c4d7cf0e0ee2ed65bb723c0dbc489b471fe2",
+      "protected": false,
+      "continuation_from": "u0458-004"
+    },
+    {
+      "id": "u0458-006",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Angele, J., Fensel, D., Landes, D., and Studer, R. (1998). Developing knowledge-based systems with MIKE. Journal of Automated Software Engineering.",
+      "en_sha256": "a8da1266de3fcbeaad3e072c137eacaca4fb3c73b2f8b47a92351073043db907",
+      "protected": false
+    },
+    {
+      "id": "u0458-007",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Argyris, C. (1993). Knowledge for Action. San Francisco, Jossey-Bass.",
+      "en_sha256": "026f145bc92ccf9d192d4dc00614390efe47ce648afe6eb5a323cfcaedadd014",
+      "protected": false
+    },
+    {
+      "id": "u0458-008",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Ben-Natan, R. (1995). CORBA: A Guide to Common Object Request Broker Architecture. New York, McGraw-Hill.",
+      "en_sha256": "4c8dad05314482419a394351010c5038d8fd6a02292b36dd94942db143c6f69c",
+      "protected": false
+    },
+    {
+      "id": "u0458-009",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Benjamins, V. R. (1993). Problem Solving Methods for Diagnosis. Ph.D. thesis, University of Amsterdam, Amsterdam.",
+      "en_sha256": "186b929e395c35460917646a2c6cedd7baddd1b026e1d6ecb444753cb48a86d9",
+      "protected": false
+    },
+    {
+      "id": "u0458-010",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Benjamins, V. R. and Fensel, D. (1998). Editorial. International Journal of Human-Computer Studies, 49(5).",
+      "en_sha256": "42aaee6cca207f620e958dd0e97d873cf629c9fa5edfe8451065b9a671941a4b",
+      "protected": false
+    },
+    {
+      "id": "u0458-011",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Benus, B. and de Hoog, R. (1994). Knowledge management with CommonKADS models. In Liebowitz, J., editor, Moving Towards Expert Systems Globally in the 21st Century, pp. 193–200.",
+      "en_sha256": "586589cb1948eb1a8d367ebfaa9b75528f89b2328c92f87bd88dbd4a24464ec5",
+      "protected": false
+    },
+    {
+      "id": "u0458-012",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Boehm, B. (1981). Software Engineering Economics. Englewood Cliffs, NJ, Prentice-Hall.",
+      "en_sha256": "0e7ea6c5506101086da2e4471c56131189db664b8c8c3fc252d7ddeae8b70325",
+      "protected": false
+    },
+    {
+      "id": "u0458-013",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Boehm, B. (1988). A spiral model of software development and enhancement. Computer, May:61–72.",
+      "en_sha256": "588a85d180c63b19b19abf5cdb0b2722ade80636088285f0193aa2ed4a95ac13",
+      "protected": false
+    },
+    {
+      "id": "u0458-014",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Booch, G. (1994). Object-Oriented Analysis and Design with Applications. Redwood City, CA, Benjamin Cummings.",
+      "en_sha256": "41bf741d8db63975200f751067c08da869316c759d5982032889c09c039fcc3b",
+      "protected": false
+    },
+    {
+      "id": "u0458-015",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Booch, G., Rumbaugh, J., and Jacobson, I. (1998). The Unified Modelling Language User Guide. Reading, MA, Addison-Wesley.",
+      "en_sha256": "e256ce1ac8fb83ad5b8d0db67298a691ddbcc694ddfb7b1146db798ee7df39d0",
+      "protected": false
+    },
+    {
+      "id": "u0458-016",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Bradshaw, J. (1997). Software Agents. Cambridge, MA, MIT Press.",
+      "en_sha256": "cf34d613b64208fdb162bd0410cd79c7278e59c578a2a995ebd54bb9f2599db3",
+      "protected": false
+    },
+    {
+      "id": "u0458-017",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Brazier, F., van Lange, P. H., Treur, J., Wijgaards, N. J. E., and Willems, M. (1996). Modelling an elevator design task in DESIRE: the VT example. International Journal of Human-Computer Studies, 44(3/4):469–520.",
+      "en_sha256": "9b3d8ff0e09abf576936da6e3ce658629c2b832c60752856f0d87dc2cc910236",
+      "protected": false
+    },
+    {
+      "id": "u0458-018",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Breuker, J. A. and Van de Velde, W., editors (1994). The CommonKADS Library for Expertise Modelling. Amsterdam, IOS Press.",
+      "en_sha256": "dfcaf874f75f674b9ada55436457503ceefa0d408b64181ac4de6ed90c33ea94",
+      "protected": false
+    },
+    {
+      "id": "u0458-019",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Breuker, J. A., Wielinga, B. J., van Someren, M. W., de Hoog, R., Schreiber, A. Th., de Greef, P., Bredeweg, B., Wielemaker, J., Billault, J. P., Davoodi, M., and Hayward, S. A. (1987). Model Driven Knowledge Acquisition: Interpretation Models. ESPRIT Project P1098 Deliverable D1 (task A1), University of Amsterdam and STL Ltd.",
+      "en_sha256": "f6e70a4bc4bfd2a6ec8cb5117debcdfbead31d724d7609e3c8619498fa8e9946",
+      "protected": false
+    },
+    {
+      "id": "u0458-020",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Carbonell, J. G., editor (1989). Machine Learning: Paradigms and Methods. Cambridge, MA, MIT Press.",
+      "en_sha256": "ec901114a89e729b56a7eb616f063bcb020d02fdd0f294f52bf5647c8dbfdee9",
+      "protected": false
+    },
+    {
+      "id": "u0458-021",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Chandrasekaran, B. (1988). Generic tasks as building blocks for knowledge-based systems: The diagnosis and routine design examples. The Knowledge Engineering Review, 3(3):183–210.",
+      "en_sha256": "94bbec12efcd5a8f1e51c9fafcb10ba5e41c7c01b10ec0a263abc0bc0eb92568",
+      "protected": false
+    },
+    {
+      "id": "u0458-022",
+      "page": 458,
+      "kind": "paragraph",
+      "en": "Chandrasekaran, B. (1990). Design problem solving: A task analysis. AI Magazine, 11:59–71.",
+      "en_sha256": "f7166a28164f7f8a15e968921ad665ef51d9f144ee36d40bca7c71480ebc9b30",
+      "protected": false
+    },
+    {
+      "id": "u0459-001",
+      "page": 459,
+      "kind": "running_header",
+      "en": "References",
+      "en_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "protected": false
+    },
+    {
+      "id": "u0459-002",
+      "page": 459,
+      "kind": "page_number",
+      "en": "442",
+      "en_sha256": "5627b4a8f9efbd8fbdadaf4177824186f8c734f320935c88e926bc027af6c50f",
+      "protected": true
+    },
+    {
+      "id": "u0459-003",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Chandrasekaran, B. and Johnson, T. R. (1993). Generic tasks and task structures: History, critique and new directions,. In David, J. M., Krivine, J. P., and Simmons, R., editors, Second Generation Expert Systems. Berlin, Springer-Verlag.",
+      "en_sha256": "bd9a7540bb16a3779bdefa1d25caa33edf920115d89c5c3afa568ccb38e3a969",
+      "protected": false
+    },
+    {
+      "id": "u0459-004",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Checkland, P. and Scholes, J. (1990). Soft Systems Methodology in Action. Chichester, UK, Wiley.",
+      "en_sha256": "1ea6885b6156bb784634d202172a8d6903645832fc98bfc8eeacf0d8db0973f4",
+      "protected": false
+    },
+    {
+      "id": "u0459-005",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Chi, M. T. H., Feltovich, P., and Glaser, R. (1981). Categorization and representation of physics problems by experts and novices. Cognitive Science, 5:121–152.",
+      "en_sha256": "caeddabd9eaf2d0f35cdeb339d8fb357d67ff7d0d23e920b889be14918a4b97a",
+      "protected": false
+    },
+    {
+      "id": "u0459-006",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Chi, M. T. H., Glaser, R., and Farr, M. (1988). The Nature of Expertise. Hillsdale, NJ, Erlbaum.",
+      "en_sha256": "6b72bd14e93da00d3904c36f4bef7f88a43b319435f60ed25d229a8cbee033ae",
+      "protected": false
+    },
+    {
+      "id": "u0459-007",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Clancey, W. J. (1985). Heuristic classification. Artificial Intelligence, 27:289–350.",
+      "en_sha256": "fbb592807079e4eb2f87378d2459c1e14a2e2a27c2f92684a75472c4ff2be5c0",
+      "protected": false
+    },
+    {
+      "id": "u0459-008",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Cleaves, D. A. (1987). Cognitive biases and corrective techniques: proposals for improving elicitation procedures for knowledge based systems. International Journal of Human-Computer Studies, 27:155–166.",
+      "en_sha256": "1147de80236f7ca532775b207b8484559eac61685d3d82261ee98ddc4083e610",
+      "protected": false
+    },
+    {
+      "id": "u0459-009",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Davenport, T. and Prusak, L. (1998). Working Knowledge. Boston, Harvard Business School Press.",
+      "en_sha256": "b2aebe821c950f7846ab00d4e8e149ad3df7b26d3fa437baea8ed3fe49829655",
+      "protected": false
+    },
+    {
+      "id": "u0459-010",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "de Hoog, R., Benus, B., Vogler, M., and Metselaar, C. (1996). The CommonKADS organization model: content, usage and computer support. Expert Systems With Applications, 11(1):29–40.",
+      "en_sha256": "57b2a40e231254d4453982501e12c9fc74ea07e10559d430eaf279801346a17d",
+      "protected": false
+    },
+    {
+      "id": "u0459-011",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Drucker, P. (1993). Post-Capitalist Society. Oxford, UK, Butterworth-Heinemann.",
+      "en_sha256": "4da3e8406993e65b7afda5c73721eb4aaa3c9fa1d5b57e0b6ab6934a6c6f0a33",
+      "protected": false
+    },
+    {
+      "id": "u0459-012",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "D’Souza, D. F. and Wills, A. C. (1998). Objects, Components and Frameworks with UML: The Catalysis Approach. Reading, MA, Addison-Wesley.",
+      "en_sha256": "9327770253f9b30a17ce8030981e916f15c0c108cf6b3118b9c58379b20c77a3",
+      "protected": false
+    },
+    {
+      "id": "u0459-013",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Edvinsson, L. and Malone, M. S. (1997). Intellectual Capital. New York, Harper Business.",
+      "en_sha256": "3da9a2269781b60c2cf088898ef144d88c1ba83f45bfcb799981c7e809de63ec",
+      "protected": false
+    },
+    {
+      "id": "u0459-014",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Ericsson, K. A. and Simon, H. A. (1993). Protocol Analysis: Verbal Reports as Data, revised edition. Cambridge, MA, MIT Press.",
+      "en_sha256": "7bb116b62f35f7fbbeadfafd67988f4761b6cb5d2d9f75a626eb271625050019",
+      "protected": false
+    },
+    {
+      "id": "u0459-015",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Eriksson, H.-E. and Penker, M. (1998). UML Toolkit. New York, Wiley.",
+      "en_sha256": "e5316a01f108c86cbccbc08ca3d4052ba085704ccb160070f746e03c8470e3b2",
+      "protected": false
+    },
+    {
+      "id": "u0459-016",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Feltovich, P., Ford, K., and Hoffman, R. (1997). Expertise in Context – Human and Machine. Cambridge, MA, MIT Press.",
+      "en_sha256": "66fc3f48cd5905e6e0588c876c34b5db026e9ee08d0fbec8ead99e1db3321782",
+      "protected": false
+    },
+    {
+      "id": "u0459-017",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Fensel, D. and van Harmelen, F. (1994). A comparison of languages which operationalise and formalise KADS models of expertise. The Knowledge Engineering Review, 9:105–146.",
+      "en_sha256": "31e15ab1ebbb0d7b82020b8e7d3581e15916355b0905c548f37d9ef01360ae5a",
+      "protected": false
+    },
+    {
+      "id": "u0459-018",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Fletcher, S. (1997). Analysing Competence – Tools and Techniques for Analyzing Jobs, Roles and Functions. London, Kogan-Page.",
+      "en_sha256": "ef15a22a31f84fd57886e61bf60307139f8164104fd840e6237b2c88bcd7f84f",
+      "protected": false
+    },
+    {
+      "id": "u0459-019",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Gaines, B. R. (1997). Using explicit ontologies in KBS development. International Journal of Human-Computer Studies, 45(2).",
+      "en_sha256": "3914b3c2f31655ad3aea6f66812ab863be0158bd35568b04a0999125919dcfc5",
+      "protected": false
+    },
+    {
+      "id": "u0459-020",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Gamma, E., Helm, R., Johnson, R., and Vlissides, J. (1995). Design Patterns: Elements of Reusable Object-Oriented Software. Reading, MA, Addison-Wesley.",
+      "en_sha256": "2e22cce3d296c578a2f3a83b5174dca00195a76ee5214d540b78766d4b11618a",
+      "protected": false
+    },
+    {
+      "id": "u0459-021",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Goldberg, A. (1990). Information models, views, and controllers. Dr. Dobbs Journal, July:54–61.",
+      "en_sha256": "146536b8b165e4e6e5ebf282dd1794986b9d637240848b7f6fff51352afdc844",
+      "protected": false
+    },
+    {
+      "id": "u0459-022",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Gruber, T. R. (1993). A translation approach to portable ontology specifications. Knowledge Acquisition, 5:199– 220.",
+      "en_sha256": "2d0eaa951001d8ef32d607d0c47d089470d750a3ac0ec37f8846726b87b82010",
+      "protected": false
+    },
+    {
+      "id": "u0459-023",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Gruber, T. R. (1994). Towards principles for the design of ontologies used for knowledge sharing. In Guarino, N. and Poli, R., editors, Formal Ontology in Conceptual Analysis and Knowledge Representation. Boston, Kluwer.",
+      "en_sha256": "79a1088b7c1dd589af5c36aef65bbeb5f30f487232228a47c55669a852ccb751",
+      "protected": false
+    },
+    {
+      "id": "u0459-024",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Guarino, N. (1995). Formal ontology in the information technology. International Journal of Human-Computer Studies, 43(5/6).",
+      "en_sha256": "3f4b24589e7ea85585d90acde039a52e88298df0720153f05c08de4d5bbcff3a",
+      "protected": false
+    },
+    {
+      "id": "u0459-025",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Haddadi, A. (1995). Communication and Cooperation in Agent Systems. Berlin, Springer-Verlag.",
+      "en_sha256": "76292a85892be31a265a42fe8e4747c6c2c665d15509d149d4ab1e48881a983a",
+      "protected": false
+    },
+    {
+      "id": "u0459-026",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Hall, E. (1998). Managing Risk – Methods for Software Systems Development. Reading, MA, Addison-Wesley.",
+      "en_sha256": "a6de59170daa49d006890925f1dd1dd5df0f639d50e83fd874dd241511f572de",
+      "protected": false
+    },
+    {
+      "id": "u0459-027",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Harrison, M. (1994). Diagnosing Organizations — Methods, Models and Processes. Thousand Oaks, CA, Sage Publications.",
+      "en_sha256": "0301bdcceaef63c32cdac2667ae1ba1e1fcbb21548bef5637a2d866348a794ae",
+      "protected": false
+    },
+    {
+      "id": "u0459-028",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Hayes-Roth, F., Waterman, D. A., and Lenat, D. B. (1983). Building Expert Systems. New York, Addison-Wesley.",
+      "en_sha256": "b3a049723f6e6f13a9cfc55f99aef8c48d30f948eaa7e87f8c9b6c1f9c1b169d",
+      "protected": false
+    },
+    {
+      "id": "u0459-029",
+      "page": 459,
+      "kind": "paragraph",
+      "en": "Hori, M. (1998). Scheduling knowledge model in CommonKADS. Technical Report Research Report RT0233,",
+      "en_sha256": "4d4c78c43c77ada5b8221b9f10a25b000683c705e29b3da60ac958341d6d15a4",
+      "protected": false
+    },
+    {
+      "id": "u0460-001",
+      "page": 460,
+      "kind": "running_header",
+      "en": "References",
+      "en_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "protected": false
+    },
+    {
+      "id": "u0460-002",
+      "page": 460,
+      "kind": "page_number",
+      "en": "443",
+      "en_sha256": "6d05621ab7cb7b4fb796ca2ffbe1a141e0d4319d3deb6a05322b9de85d69b923",
+      "protected": true
+    },
+    {
+      "id": "u0460-003",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Tokyo Research Laboratory, IBM Japan.",
+      "en_sha256": "2b2c88ff320ea506fbfe14eb887de85a972bf85bcedb55c556706e4f11f34171",
+      "protected": false
+    },
+    {
+      "id": "u0460-004",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Hori, M., Nakamura, Y., Satoh, H., Maruyama, K., Hama, T., Honda, Takenaka, T., and Sekine, F. (1995). Knowledge-level analysis for eliciting composable scheduling knowledge. Artificial Intelligence in Engineering, 9(4):253–264.",
+      "en_sha256": "0ff86846538b8e83d9b9924e4f8c86442c1a1879d10b5c00a2567fce29bfbbfd",
+      "protected": false
+    },
+    {
+      "id": "u0460-005",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Hori, M. and Yoshida, T. (1998). Domain-oriented library of scheduling methods: Design principle and real-life application. International Journal of Human-Computer Studies, 49(5):601–626.",
+      "en_sha256": "376238f9f3d82884a8488ab838c8fdfb41d9f67dea2bce589e51b880610de1d1",
+      "protected": false
+    },
+    {
+      "id": "u0460-006",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Jacobson, I., Christerson, M., Jonsson, P., and Overgaard, G. (1992). Object-Oriented Software Engineering. Reading, MA, Addison-Wesley.",
+      "en_sha256": "381b9de8b7316ce6bba236eb244feb4aea6271c18ca3a5d2fa3a4c31b34e09ef",
+      "protected": false
+    },
+    {
+      "id": "u0460-007",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Johansson, H. J., McHugh, P., Pendlebury, A. J., and III, W. A. W. (1993). Business Process Reengineering. New York, Wiley.",
+      "en_sha256": "24734a7627cfb1628c926cdd2279a2cf1c831e5cb181e4ea09156ac73f052d3f",
+      "protected": false
+    },
+    {
+      "id": "u0460-008",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Johnson, L. and Johnson, N. (1987). Knowledge elicitation involving teach-back interviewing. In Kidd, A., editor, Knowledge Elicitation for Expert Systems: A Practical Handbook. New York, Plenum Press.",
+      "en_sha256": "0bfa0bbb134c81ac6b76410a8397d9035a191e2379750645de2a07964608fe9d",
+      "protected": false
+    },
+    {
+      "id": "u0460-009",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Kahneman, D., Slovic, P., and Tversky, A., editors (1982). Judgement Under Uncertainty: Heuristics and Biases. New York, Cambridge University Press.",
+      "en_sha256": "b851304df5ae1b93a954405a35ae5097d4832440551e6035fc7f85b00a33bb5e",
+      "protected": false
+    },
+    {
+      "id": "u0460-010",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Kelly, G. A. (1955). The Psychology of Personal Constructs. New York, Norton.",
+      "en_sha256": "8376e6a1710aa2cc46b187a053a561ab2a5ed6f0ef880c687b977f5dd59bbdc2",
+      "protected": false
+    },
+    {
+      "id": "u0460-011",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Kirwan, B. and Ainsworth, L. (1992). A Guide to Task Analysis. London, Taylor & Francis.",
+      "en_sha256": "9fc43bb9c8c86fa536e305b83a400e1bc7fbdca135ca265019928f4c2b8a4d2c",
+      "protected": false
+    },
+    {
+      "id": "u0460-012",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Klinker, G., Bhola, C., Dallemagne, G., Marques, D., and McDermott, J. (1991). Usable and reusable programming constructs. Knowledge Acquisition, 3:117–136.",
+      "en_sha256": "110321855d9c38c3f3814bde4b82c25c1484517396652dec3c9577f6ef3e2e85",
+      "protected": false
+    },
+    {
+      "id": "u0460-013",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Linster, M. (1994). Sisyphus’91/92: Models of problem solving. International Journal of Human Computer Studies, 40(3).",
+      "en_sha256": "0a6640fc2257c7fc382df5b64c4053f7e5e1cc48faa7ca64949f99369f542d8f",
+      "protected": false
+    },
+    {
+      "id": "u0460-014",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Marcus, S., editor (1988). Automatic Knowledge Acquisition for Expert Systems. Boston, Kluwer.",
+      "en_sha256": "56acb22ce81cc3522178b3976037aed94e05d285081e7314ff6852da2482b44a",
+      "protected": false
+    },
+    {
+      "id": "u0460-015",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Martin, B., Subramanian, G., and Yaverbaum, G. (1996). Benefits from expert systems: An exploratory investigation. Expert Systems With Applications, 11(1):53–58.",
+      "en_sha256": "67c70346b9f29b39438309f26509864a9340d5159ca6ff4021f7ee6c003d07e7",
+      "protected": false
+    },
+    {
+      "id": "u0460-016",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Martin, J. (1990). Information Engineering. Englewood Cliffs, NJ, Prentice-Hall. Three volumes. See especially Vol. 2: Planning and Analysis.",
+      "en_sha256": "d2e1d1b0fcd56d82d3113a68a9dbffe58265f165e27b692e23bde1eb044c0795",
+      "protected": false
+    },
+    {
+      "id": "u0460-017",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "McGraw, K. L. and Harrison-Briggs, K. (1989). Knowledge Acquisition: Principles and Guidelines. Prentice-Hall International.",
+      "en_sha256": "8db469d03495741971d03d776d5b317d62ba10b7bac094d6c6c81558b597e15f",
+      "protected": false
+    },
+    {
+      "id": "u0460-018",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Meyer, M. A. and Booker, J. M. (1991). Eliciting and Analyzing Expert Judgement: A Practical Guide, Vol. 5 of Knowledge-Based Systems. London, Academic Press.",
+      "en_sha256": "7f047ff6b3bfe98d715016a77735aab216dca48ce24b8f4c99e9b5381d5d6a3a",
+      "protected": false
+    },
+    {
+      "id": "u0460-019",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Michalski, R. S., Carbonell, J. G., and Mitchell, T. M., editors (1983). Machine Learning: An Artificial Intelligence Approach. Berlin, Springer-Verlag.",
+      "en_sha256": "8ba0366219715356d93ed21cb304839e746d67969f5f46477637ec80b81cc31d",
+      "protected": false
+    },
+    {
+      "id": "u0460-020",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Mintzberg, H. and Quinn, J. (1992). The Strategy Process – Concepts and Contexts. Englewood Cliffs, NJ, Prentice-Hall.",
+      "en_sha256": "ef0817afbdcb50f26e1adc6b3c0417da45cd2c6603fadfba1cc3a37d3e2f72ee",
+      "protected": false
+    },
+    {
+      "id": "u0460-021",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Motta, E., Stutt, A., Zdrahal, Z., O’Hara, K., and Shadbolt, N. R. (1996). Solving VT in VITAL: a study in model construction and reuse. International Journal of Human-Computer Studies, 44(3/4):333–372.",
+      "en_sha256": "1a5ee3b238a744eaa5c5dd69091b8f7e8c26d7816ae1107e059965c039b7e627",
+      "protected": false
+    },
+    {
+      "id": "u0460-022",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Newell, A. (1982). The knowledge level. Artificial Intelligence, 18:87–127.",
+      "en_sha256": "d765853acef01a04c16445563d8684069a06916f21b87a2504049d38664f3287",
+      "protected": false
+    },
+    {
+      "id": "u0460-023",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Nielsen, J. (1998). Usability Engineering. San Diego, Academic Press.",
+      "en_sha256": "bab9d517f2cd4b8e3b81dc64315a245c9c436f1f4131b1b01bfff389139ab743",
+      "protected": false
+    },
+    {
+      "id": "u0460-024",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Nonaka, I. and Takeuchi, H. (1995). The Knowledge-Creating Company. Oxford, UK, Oxford University Press.",
+      "en_sha256": "ad0fee92c078a25a9b2a4c04ed1ff18fbe25ba84e9c27a6ead6f96e6ac2527f8",
+      "protected": false
+    },
+    {
+      "id": "u0460-025",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Parnas, D. L. and Clements, P. C. (1986). A rational design process: How and why to fake it. IEEE Transactions on Software Engineering, 12:251–257.",
+      "en_sha256": "05fa2b7d8196ddc9a4a6d778290f8daa6dfb7cf3067c3b48948e8c10419d2a61",
+      "protected": false
+    },
+    {
+      "id": "u0460-026",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Peratec (1994). Total Quality Management. London, UK, Chapman & Hall.",
+      "en_sha256": "4ad5bf2a37c4c433b53dd2d4b1ba2d9a75a46c333993857b86c9e7f715c397a1",
+      "protected": false
+    },
+    {
+      "id": "u0460-027",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Porter, M. (1985). Competitive Advantage. New York, Free Press.",
+      "en_sha256": "d41c754711d394215b7b9f9f48b9c2d3ca1a71232e3fd0dedae3be9164d7290a",
+      "protected": false
+    },
+    {
+      "id": "u0460-028",
+      "page": 460,
+      "kind": "paragraph",
+      "en": "Post, W., Koster, R. W., Sramek, M., Schreiber, A. Th., Zocca, V., and de Vries, B. (1996). FreeCall: A system",
+      "en_sha256": "5337f335ac688491f6cd09107a7c66aef787286f053d0bfb0d975b69cf54bf94",
+      "protected": false,
+      "continuation_to": "u0461-003"
+    },
+    {
+      "id": "u0461-001",
+      "page": 461,
+      "kind": "running_header",
+      "en": "References",
+      "en_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "protected": false
+    },
+    {
+      "id": "u0461-002",
+      "page": 461,
+      "kind": "page_number",
+      "en": "444",
+      "en_sha256": "3538a1ef2e113da64249eea7bd068b585ec7ce5df73b2d1e319d8c9bf47eb314",
+      "protected": true
+    },
+    {
+      "id": "u0461-003",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "for emergency-call handling support. Methods of Information in Medicine, 35(3):242–255.",
+      "en_sha256": "7b1008ee712b43d54c258bf77d86e9045ce6610dd520dd4f7fd29de29b94ed57",
+      "protected": false,
+      "continuation_from": "u0460-028"
+    },
+    {
+      "id": "u0461-004",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Post, W., Wielinga, B. J., de Hoog, R., and Schreiber, A. Th. (1997). Organizational modeling in CommonKADS: The emergency medical service. IEEE Intelligent Systems, 12(6):46–52.",
+      "en_sha256": "7af26dec477c3bf89b3f79038ba25d2c5104b5c70c96dfec6c286bf99a0f72bd",
+      "protected": false
+    },
+    {
+      "id": "u0461-005",
+      "page": 461,
+      "kind": "text_fragment",
+      "en": "Puppe, F. (1990). Problemlösungsmethoden in Expertensystemen. Studienreihe Informatik. Berlin, Springer-",
+      "en_sha256": "4369fb1975dc3997dd695d77f1c5b0db251a224b8124092524faf4686e8e8e73",
+      "protected": false,
+      "continuation_to": "u0461-006"
+    },
+    {
+      "id": "u0461-006",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Verlag.",
+      "en_sha256": "215a657b9d10f5ecea4535a4b6f98130eae4a98729d7c9ee095c6e27227e6b5d",
+      "protected": false,
+      "continuation_from": "u0461-005"
+    },
+    {
+      "id": "u0461-007",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Quinn, J. (1992). Intelligent Enterprise. New York, Free Press.",
+      "en_sha256": "967314fdc24e32169c02145ec7428bb50e8acac409f1322a79f3aa2a268513c9",
+      "protected": false
+    },
+    {
+      "id": "u0461-008",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Ricketts, I. (1998). Managing your Software Project. London, Springer-Verlag.",
+      "en_sha256": "20e03b037616bbe6644c13cdfab4e7112ecbd5de3788d67ccabb702f6926219a",
+      "protected": false
+    },
+    {
+      "id": "u0461-009",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Rumbaugh, J., Blaha, M., Premerlani, W., Eddy, F., and Lorensen, W. (1991). Object-Oriented Modelling and Design. Englewood Cliffs, NJ, Prentice Hall.",
+      "en_sha256": "6af0e9969293ea53fc2259d86433f4638a82192777dd6eb2d8328b7a101339b6",
+      "protected": false
+    },
+    {
+      "id": "u0461-010",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Runkel, J. R., Birmingham, W. P., and Balkany, A. (1996). Solving VT by reuse. International Journal of Human-Computer Studies, 44(3/4):403–434.",
+      "en_sha256": "0e9007c3c45d073389b59099eebeb88cb4ad01c3252a845ae388a82b05a8710b",
+      "protected": false
+    },
+    {
+      "id": "u0461-011",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Schein, E. (1992). Organizational Culture and Leadership. San Francisco, Jossey-Bass.",
+      "en_sha256": "d75d85604e0e44ffda42560cfeb86e29c71779500b2c15dd83335d2cba44079f",
+      "protected": false
+    },
+    {
+      "id": "u0461-012",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Schreiber, A. Th. (1994). Applying KADS to the office assignment domain. International Journal of Human-Computer Studies, 40(2):349–377.",
+      "en_sha256": "bcbacc03001bf445482d7281701f21b3a5260d8ba4d33669b2a7f163390beb9f",
+      "protected": false
+    },
+    {
+      "id": "u0461-013",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Schreiber, A. Th. and Birmingham, W. P. (1996). The Sisyphus-VT initiative. International Journal of Human-Computer Studies, 43(3/4).",
+      "en_sha256": "171d89a363969ce8791d4d6ea00b72e153a757888d651c73b57f65433106f23c",
+      "protected": false
+    },
+    {
+      "id": "u0461-014",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Schweickert, R., Burton, A. M., Taylor, N. K., Corlett, E. N., Shadbolt, N. R., and Hedgecock, A. P. (1987). Comparing knowledge elicitation techniques: A case study. Artificial Intelligence Review, 1:245–253.",
+      "en_sha256": "28eb43c765732d4a8cfa1edbe16fce280c015b6905b58b67a3a40e012153de8c",
+      "protected": false
+    },
+    {
+      "id": "u0461-015",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Scott-Morgan, P. (1994). The Unwritten Rules of the Game. New York, McGraw-Hill.",
+      "en_sha256": "8e71801da3c9670b69ba756948247cad8e8f3a37ab7ea930bfbf7cde9eb2003e",
+      "protected": false
+    },
+    {
+      "id": "u0461-016",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Shadbolt, N. R. and Burton, A. M. (1989). Empirical studies in knowledge elicitation. SIGART Special Issue on Knowledge Acquisition, ACM, 108:15–18.",
+      "en_sha256": "357865d7409c48c98d1c102f1c9d2c40251056e46527c06a24afb7c301f80099",
+      "protected": false
+    },
+    {
+      "id": "u0461-017",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Shaw, M. L. G. and Gaines, B. R. (1987). An interactive knowledge elicitation technique using personal construct technology. In Kidd, A. L., editor, Knowledge Acquisition for Expert Systems: A Practical Handbook, New York. Plenum Press.",
+      "en_sha256": "9004dfeb9ce242be7e1ade2b018091e81e312f314fcdbc00479520d6a5cc19c0",
+      "protected": false
+    },
+    {
+      "id": "u0461-018",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Sommerville, I. (1995). Software Engineering. Harlow, UK, Addison-Wesley.",
+      "en_sha256": "e6175bf3df84b92c2f9593e6fc9f5f44b74fabb9f20a07a3f6f85feaa031072b",
+      "protected": false
+    },
+    {
+      "id": "u0461-019",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Sommerville, I. and Sawyer, P. (1997). Requirements Engineering – A Good Practice Guide. Chichester, UK, Wiley.",
+      "en_sha256": "c2f012e25983c3ca61eeba0b1cdb91b991d107f985c1a68bdddd5048d822dcec",
+      "protected": false
+    },
+    {
+      "id": "u0461-020",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Spencer, L. M. and Spencer, S. M. (1993). Competence at Work. New York, Wiley.",
+      "en_sha256": "41858d459f8ded6130009047ca0aba03aac3b5aa8d2fff245661c62e09e281bb",
+      "protected": false
+    },
+    {
+      "id": "u0461-021",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Steels, L. (1990). Components of expertise. AI Magazine, Summer.",
+      "en_sha256": "427f2ca97f47154b70bb98dd01e50f0603f2da54543335f79e87b1c1a735b14f",
+      "protected": false
+    },
+    {
+      "id": "u0461-022",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Steels, L. (1993). The componential framework and its role in reusability. In David, J.-M., Krivine, J.-P., and Simmons, R., editors, Second Generation Expert Systems, pp. 273–298. Berlin, Springer-Verlag.",
+      "en_sha256": "0d4cda014e2bff222deef2d92815278e0b9f70384cb44c83ed758ad9367d34e0",
+      "protected": false
+    },
+    {
+      "id": "u0461-023",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Stefik, M. (1993). Introduction to Knowledge Systems. Los Altos, CA. Morgan Kaufmann.",
+      "en_sha256": "4d56f02ff83c567be0ddb9f2db7de0459be80aacba661689a7f8da0cf70c2969",
+      "protected": false
+    },
+    {
+      "id": "u0461-024",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Stewart, T. (1997). Intellectual Capital – The New Wealth of Organizations. London, Nicholas Brealey.",
+      "en_sha256": "5b692b7a6002d768485f7ffaab78c4fd5396be3d5b9c44d2ab58a7d288e2ca2c",
+      "protected": false
+    },
+    {
+      "id": "u0461-025",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Studer, R., Benjamins, V. R., and Fensel, D. (1998). Knowledge engineering: Principles and methods. Data & Knowledge Engineering, 25:161–198.",
+      "en_sha256": "19543cefe138545949d7f7134cbff5594cfe3714cbc996ba288661bb458ada7e",
+      "protected": false
+    },
+    {
+      "id": "u0461-026",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Sveiby, K. E. (1997). The New Organizational Wealth: Managing and Measuring Knowledge Based Assets. San Fransisco, Berrett-Koehler.",
+      "en_sha256": "56d02984c31154b306ba82a871a98ad44bfaf98508a049e4ca70305938301166",
+      "protected": false
+    },
+    {
+      "id": "u0461-027",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "ten Teije, A., van Harmelen, F., Schreiber, A. Th., and Wielinga, B. J. (1998). Construction of psm as parametric design. International Journal of Human-Computer Studies, 49:363–389.",
+      "en_sha256": "482914bff448956dc16c1b39ccdca82e35578705118d1414870fa4399d54d903",
+      "protected": false
+    },
+    {
+      "id": "u0461-028",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Tissen, R., Andriessen, D., and Deprez, F. (1998). Value-Based Knowledge Management. Amsterdam, Addison-Wesley.",
+      "en_sha256": "bf16ed3491ca5889ae3016b5e6c34d3be7fdc578513452ad13d798d04b252608",
+      "protected": false
+    },
+    {
+      "id": "u0461-029",
+      "page": 461,
+      "kind": "paragraph",
+      "en": "Tu, S. W., Eriksson, H., Gennari, J. H., Shahar, Y., and Musen, M. A. (1995). Ontology-based configuration",
+      "en_sha256": "33b86c2d6491f18f19ea3b7ffba7cd8c0826a41b8b76d1be6e81c7ced5c5de95",
+      "protected": false,
+      "continuation_to": "u0461-030"
+    },
+    {
+      "id": "u0461-030",
+      "page": 461,
+      "kind": "text_fragment",
+      "en": "of problem-solving methods and generation of knowledge acquisition tools: The application of PROTÉGÉ-II to",
+      "en_sha256": "2a4d6bb94dd777904149b2807d8f44ecce4e82174aa0d8a3b68411f426effb18",
+      "protected": false,
+      "continuation_from": "u0461-029",
+      "continuation_to": "u0462-003"
+    },
+    {
+      "id": "u0462-001",
+      "page": 462,
+      "kind": "running_header",
+      "en": "References",
+      "en_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "protected": false
+    },
+    {
+      "id": "u0462-002",
+      "page": 462,
+      "kind": "page_number",
+      "en": "445",
+      "en_sha256": "0e12831a7047f759733b21f028525039607350b1b1b4fe904595427e72ea0d9b",
+      "protected": true
+    },
+    {
+      "id": "u0462-003",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "protocol-based decision support. Artificial Intelligence in Medicine, 7(5).",
+      "en_sha256": "e5e7ad1330af064c802bbb57b545fcb1d073769d4ff2529cb1c9bedb96a12e83",
+      "protected": false,
+      "continuation_from": "u0461-030"
+    },
+    {
+      "id": "u0462-004",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "van der Spek, R. and de Hoog, R. (1994). A framework for a knowledge management methodology. In Wiig, K., editor, Knowledge Management Methods. Practical Approaches to Managing Knowledge, pp. 379–393. Arlington, TX, Schema Press.",
+      "en_sha256": "8477d2f3ca69217bef78daf1bbbb432a0dad8318b4cfe14c87dc9179122d37a0",
+      "protected": false
+    },
+    {
+      "id": "u0462-005",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "van der Spek, R. and Spijkervet, A. (1994). Knowledge management. dealing intelligently with knowledge. Technical report, CIBIT, Utrecht, the Netherlands.",
+      "en_sha256": "5d335b239d801d47d8cb0960bd72d063040ad3df3d37984e18d6f3396b47e7c5",
+      "protected": false
+    },
+    {
+      "id": "u0462-006",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "van Harmelen, F. (1998). Applying rule-base anomalies to KADS inference structures. Decision Support Systems, 21(4):271–280.",
+      "en_sha256": "ffeeb90419a1c616e33a03bf0cc3860bb5a9aaf02aabc7d544b241aab3a7eeb8",
+      "protected": false
+    },
+    {
+      "id": "u0462-007",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "van Harmelen, F., Wielinga, B. J., Bredeweg, B., Schreiber, A. Th., Karbach, W., Reinders, M., Voss, A., Akker-",
+      "en_sha256": "cacb28a40dfeecde669c739dee6f64fa702d92fffd1f86d04f8a8497203ca949",
+      "protected": false,
+      "continuation_to": "u0462-008"
+    },
+    {
+      "id": "u0462-008",
+      "page": 462,
+      "kind": "text_fragment",
+      "en": "mans, J. M., Bartsch-Spörl, B., and Vinkhuyzen, E. (1992). Knowledge-level reflection. In Pape, B. L. and",
+      "en_sha256": "c306c9ab5cbf2b77a9abf7548199c4a9002c984540e576837ed38e9334615bfc",
+      "protected": false,
+      "continuation_from": "u0462-007",
+      "continuation_to": "u0462-009"
+    },
+    {
+      "id": "u0462-009",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Steels, L., editors, Enhancing the Knowledge Engineering Process – Contributions from ESPRIT, pp. 175–204. Amsterdam, Elsevier Science.",
+      "en_sha256": "a81fae9daddd41602ddef8b9d8fbab4149f36a5d49822308d67e1b44f968932c",
+      "protected": false,
+      "continuation_from": "u0462-008"
+    },
+    {
+      "id": "u0462-010",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "van Someren, M. W., Barnard, Y., and Sandberg, J. A. C. (1993). The Think-Aloud Method. London, Academic Press.",
+      "en_sha256": "babdf916a10dcc7bac89d254e1ee3cb0ea10772f2b138b3001a797a2b8544781",
+      "protected": false
+    },
+    {
+      "id": "u0462-011",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Vanwelkenhuysen, J. and Rademakers, P. (1990). Mapping knowledge-level analysis onto a computational framework. In Aiello, L., editor, Proceedings ECAI–90, pp. 681–686, London. Pitman.",
+      "en_sha256": "da9abd14a7132e4debda79b5eef95be0d2025e47a6c301f8298e4a9fe4ece3f0",
+      "protected": false
+    },
+    {
+      "id": "u0462-012",
+      "page": 462,
+      "kind": "text_fragment",
+      "en": "Waern, A., Höök, K., Gustavsson, R., and Holm, P. (1993). The CommonKADS Communication Model. Es-",
+      "en_sha256": "cdc24e8e6d6740f62197b45334461f3e300a0032a7c8e3ff633051b761aa1fc7",
+      "protected": false,
+      "continuation_to": "u0462-013"
+    },
+    {
+      "id": "u0462-013",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "prit Project P5248 Deliverable KADS-II/M3/SICS/TR/003, Swedish Institute of Computer Science, Stockholm. Available from the CommonKADS Website.",
+      "en_sha256": "092fab9593efd0a71ebe0b7c1407695fc4a0bf5aa18f408ef1b61f74e50f9197",
+      "protected": false,
+      "continuation_from": "u0462-012"
+    },
+    {
+      "id": "u0462-014",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Watson, G. (1994). Business Systems Engineering. New York, Wiley.",
+      "en_sha256": "8c40f5b8824f13e35c449e62dd98cd734373ec1f55b015e00f4ccc30c259cefd",
+      "protected": false
+    },
+    {
+      "id": "u0462-015",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Weggeman, M. (1996). Knowledge management: The modus operandi for a learning organization. In Schreinemakers, J., editor, Knowledge Management — Organization, Competence and Methodology, pp. 175–187.",
+      "en_sha256": "2bb6dfb5580b63f363bf63303dc40e843fc1b336bb650c2fe178e2c0ad14a350",
+      "protected": false
+    },
+    {
+      "id": "u0462-016",
+      "page": 462,
+      "kind": "text_fragment",
+      "en": "Würzburg, Germany, Ergon Verlag.",
+      "en_sha256": "7a01def8cd2ab3f758a96e79de13834d799746effa840f616d9d56302b737a46",
+      "protected": false
+    },
+    {
+      "id": "u0462-017",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wielemaker, J. (1994). SWI-Prolog 1.9: Reference Manual. University of Amsterdam, Social Science Informatics, Amsterdam. For information see: www.swi.psy.uva.nl/usr/jan/SWI-Prolog.html.",
+      "en_sha256": "c497686918037758a443c567870b484dbbb579a80215fed0f624b2a3298fa5e2",
+      "protected": false
+    },
+    {
+      "id": "u0462-018",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wielinga, B. J., Sandberg, J. A. C., and Schreiber, A. Th. (1997). Methods and techniques for knowledge management: What has knowledge engineering to offer? Expert Systems With Applications, 13(1):73–84.",
+      "en_sha256": "9f7471d885d286b58ff6400b7292ab27f57a5a8cf7ae4861eae23b610026a120",
+      "protected": false
+    },
+    {
+      "id": "u0462-019",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wielinga, B. J. and Schreiber, A. Th. (1997). Configuration design problem solving. IEEE Expert, 12(2).",
+      "en_sha256": "a5c32e0a25b808886be96a45d480ea19eabd7ef8c51752cb392f8d842a0e9246",
+      "protected": false
+    },
+    {
+      "id": "u0462-020",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wielinga, B. J., Schreiber, A. Th., and Breuker, J. A. (1992). KADS: A modelling approach to knowledge engineering. Knowledge Acquisition, 4(1):5–53. Reprinted in: Buchanan, B. and Wilkins, D. editors (1992), Readings in Knowledge Acquisition and Learning, San Mateo, CA, Morgan Kaufmann, pp. 92–116.",
+      "en_sha256": "f9ac09469c04eeef70b5fd498d315c956ab4ab57c3f1cefa18fed9f5ee6ab79d",
+      "protected": false
+    },
+    {
+      "id": "u0462-021",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wiig, K. (1996). Knowledge Management Methods: Practical Approaches to Managing Knowledge. Arlington, TX, Schema Press.",
+      "en_sha256": "eee6a2258640d6c1d161a0107018446499947f47e7e53140dd8388741b9c1fbb",
+      "protected": false
+    },
+    {
+      "id": "u0462-022",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wiig, K., de Hoog, R., and van der Spek, R. (1997a). Knowledge management (special issue). Expert Systems With Applications, 13(1).",
+      "en_sha256": "2496fdccf6a1b293a988787083d67629d5acb4800d983249701129f204ffe3db",
+      "protected": false
+    },
+    {
+      "id": "u0462-023",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wiig, K., de Hoog, R., and van der Spek, R. (1997b). Supporting knowledge management: selection of methods and techniques. Expert Systems With Applications, 13(1):15–27.",
+      "en_sha256": "584db625b1ab2513bfeb213465b1a56fbdc4448223b05b46a0b1153b32bc7011",
+      "protected": false
+    },
+    {
+      "id": "u0462-024",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wolf, M. and Reimer, U., editors (1996). Proceedings of PAKM ’9, Basel.",
+      "en_sha256": "4048db693d52ba119c3a6f23e65ceab0c75c097920a129f3fa722f9998673b00",
+      "protected": false
+    },
+    {
+      "id": "u0462-025",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Wong, B., Chong, J., and Park, J. (1994). Utilization and benefits of expert systems: A study of large American industrial corporations. International Journal of Operations & Production Management, 14(1):38–49.",
+      "en_sha256": "5d0b58c4c1c42d65d6cf96e198004fea1d20b0847745b151c0bf97f17e443d1e",
+      "protected": false
+    },
+    {
+      "id": "u0462-026",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Ygge, F. (1998). Market-Oriented Programming and its Application to Power Load Management. Ph.D. thesis, Lund University, Sweden.",
+      "en_sha256": "c69c38c5dfb25b10be5a91e69fbb260bd52c1b7498d22d4c119ac45a22c3a815",
+      "protected": false
+    },
+    {
+      "id": "u0462-027",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Yourdon, E. (1989). Modern Structured Analysis. Englewood Cliffs, NJ, Prentice Hall.",
+      "en_sha256": "350260edc1800630fb4503c155229f2dae79d48762fa96c045867cf163fd4a33",
+      "protected": false
+    },
+    {
+      "id": "u0462-028",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Zuboff, S. (1987). In the Age of the Smart Machine. New York, Free Press.",
+      "en_sha256": "0e5600f1e1d346b11a61ccf5c28e7a335de7bc95d4d06c7801ab0a560ba3ca38",
+      "protected": false
+    },
+    {
+      "id": "u0463-001",
+      "page": 463,
+      "kind": "running_header",
+      "en": "Index",
+      "en_sha256": "39c3be1198a2fddf18d03608348d9cfaf8823d2dda4d5ff13fdb851bd15d29ea",
+      "protected": false
+    },
+    {
+      "id": "u0463-002",
+      "page": 463,
+      "kind": "page_number",
+      "en": "446",
+      "en_sha256": "75c3e223190bf1a1fa2af808d1dfcdffe33727d57eb0028b5a52ad893480eeb9",
+      "protected": true
+    },
+    {
+      "id": "u0463-003",
+      "page": 463,
+      "kind": "paragraph",
+      "en": "Zweben, M., Davis, E., Daun, B., and Deale, M. J. (1993). Scheduling and rescheduling with iterative repair. IEEE Transactions on Systems, Man, and Cybernetics, 23(6):1588–1596.",
+      "en_sha256": "bb69c695ca5f66787f40d7bab194abbd57501568a1b20eda5c54dc6c1476cc0e",
+      "protected": false
+    },
+    {
+      "id": "u0463-004",
+      "page": 463,
+      "kind": "paragraph",
+      "en": "Zweben, M. and Fox, M. S. (1994). Intelligent Scheduling. San Mateo, CA, Morgan Kaufmann Publishers.",
+      "en_sha256": "f250327eed3affb2500109c3c3403ad40b33414ffefabcf5533b89b45693c366",
+      "protected": false
+    },
+    {
+      "id": "u0464-001",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Index",
+      "en_sha256": "39c3be1198a2fddf18d03608348d9cfaf8823d2dda4d5ff13fdb851bd15d29ea",
+      "protected": false
+    },
+    {
+      "id": "u0464-002",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Entries in sans serif represent references to infer-",
+      "en_sha256": "d61ac7d4afaa9687360709b43f53cd70cd2c27c7dd64cf6a6bf1ddb349cd4186",
+      "protected": false
+    },
+    {
+      "id": "u0464-003",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "ences or transfer functions.",
+      "en_sha256": "7d39f52f643e9331d6a427302570c35f458fa668506bc13c712074d42e96ee6c",
+      "protected": false
+    },
+    {
+      "id": "u0464-004",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Aben M., 179, 331, 345",
+      "en_sha256": "339fa5b5ea3cda69f1dce3a03eca2e66519913f512bcdcd47460207a23008796",
+      "protected": false
+    },
+    {
+      "id": "u0464-005",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "abstract, 265, 332",
+      "en_sha256": "baee76c48ca0e763aa56b500a7c13d62ec24b0c5523091e23c3c0268ec33fe6c",
+      "protected": false
+    },
+    {
+      "id": "u0464-006",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "abstraction, 260",
+      "en_sha256": "2ad1ff0e083cdb7fb3a2622ec788287ff8f9407d0c9921a3a0b8974fc8603335",
+      "protected": false
+    },
+    {
+      "id": "u0464-007",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "accompanying measure, 49",
+      "en_sha256": "766fc9bebe5d1b03c8516090ea7089ecd8fc70fddbb8dea67a313477ca4ba066",
+      "protected": false
+    },
+    {
+      "id": "u0464-008",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "action, 354, 355",
+      "en_sha256": "91e49f981b8fea57e3492df51402ab8ac617ad33168f24906d95756a307dc95d",
+      "protected": false
+    },
+    {
+      "id": "u0464-009",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "activity, 354",
+      "en_sha256": "f1b67684f5953a720e2576bd7719c38863d3b48c57dfbb5c9b9a172789088cbb",
+      "protected": false
+    },
+    {
+      "id": "u0464-010",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "in knowledge-model construction, 167",
+      "en_sha256": "fc93f174e9b81a2e41c3d892237d284909d599e77de90572951f44ba3fa36454",
+      "protected": false
+    },
+    {
+      "id": "u0464-011",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "activity diagram, 46, 116, 244, 348, 438",
+      "en_sha256": "628d771ee9037dbd529a9429097c56b5724fca42e32f296e061f346852b86910",
+      "protected": false
+    },
+    {
+      "id": "u0464-012",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "CAS example, 373",
+      "en_sha256": "656c65b3fb9a3b3e833a254a6d59e052d6a87462e2a3c3b6ce2ba535e561673c",
+      "protected": false
+    },
+    {
+      "id": "u0464-013",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "of business process, 30",
+      "en_sha256": "bd87365eedfc084890e07f1329133e7ac5fc14d53a6ab445482983064fafe28f",
+      "protected": false
+    },
+    {
+      "id": "u0464-014",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "activity state, 349",
+      "en_sha256": "509910fcd59ea63e530e069075cace4c9568390842aa3afba823f77002fd6850",
+      "protected": false
+    },
+    {
+      "id": "u0464-015",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "actor, 369",
+      "en_sha256": "f93d5d2d2e47fa0cd0268bfd7399a16da154744c433f449636cc187bc489d7a5",
+      "protected": false
+    },
+    {
+      "id": "u0464-016",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "adaptability, 274",
+      "en_sha256": "fd9d17b722a670545b0bf12eec06c5b0c10536f5c968d30d473a321842e7bb3d",
+      "protected": false
+    },
+    {
+      "id": "u0464-017",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "agent, 22, 77, 215, 369",
+      "en_sha256": "a2fd5c15023d23df2b3df0be4f1340b6f5187de0bb2a8660b2fec787e73e92d7",
+      "protected": false
+    },
+    {
+      "id": "u0464-018",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "capability, 228",
+      "en_sha256": "bf44376a19c11c4cfa520d513d571294cfd59ea93828031a93e779a680e7770b",
+      "protected": false
+    },
+    {
+      "id": "u0464-019",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "competence, 48",
+      "en_sha256": "a7905f0ff8594ce9c801d1fe17e6fe9f8a3d9e465bd888455b60e350d44959f1",
+      "protected": false
+    },
+    {
+      "id": "u0464-020",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "role, 48",
+      "en_sha256": "a523f5abcb38677ee8dd063954a640fbb06ba6f6889ca968d1e1be82c4b15397",
+      "protected": false
+    },
+    {
+      "id": "u0464-021",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "agent model, 18, 48, 218, 238, 368",
+      "en_sha256": "5391265d1c2789b64bef9498e8b3722b2a22e1198a1a7df411a1f243aab27183",
+      "protected": false
+    },
+    {
+      "id": "u0464-022",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "housing example, 253",
+      "en_sha256": "420f0ba9f0a7809290926357125e91982512612964a52a3603551ac186af6b73",
+      "protected": false
+    },
+    {
+      "id": "u0464-023",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "ice-cream example, 58",
+      "en_sha256": "b783c7cd9abf8297083d18ab9893c3896ac7c2b41beafd7838bba412a8a175df",
+      "protected": false
+    },
+    {
+      "id": "u0464-024",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "aggregate, 92",
+      "en_sha256": "0cc3c4961e80e30ce040a6dedb72931c18dbb54c8229cb8edecab86b83b7420a",
+      "protected": false
+    },
+    {
+      "id": "u0464-025",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "aggregate state, 357",
+      "en_sha256": "046fc3f8624ff57edbf5e89dda4fdf86fa89fc68edc8498244c7ce413c54d336",
+      "protected": false
+    },
+    {
+      "id": "u0464-026",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "aggregation, 364, 366",
+      "en_sha256": "5455c06b1327d962a00204c101b73541ff4c2f35fbd4bfc190ea9fde7dc25193",
+      "protected": false
+    },
+    {
+      "id": "u0464-027",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Ainsworth L., 67",
+      "en_sha256": "40614412464783e22ffb7dca0d7960128309ac2fda6a1fc1d9e9210c9a1611db",
+      "protected": false
+    },
+    {
+      "id": "u0464-028",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Akkermans J. M., 240, 345",
+      "en_sha256": "dfa2c9fb5ff15b59283dc8260d52e942a7f331ded26f389c4b65ca7940d4a6dc",
+      "protected": false
+    },
+    {
+      "id": "u0464-029",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "AM-1, 49, 50, 253",
+      "en_sha256": "6701ebe8e26ef86655fc526580893461fb6e3e6f79a9bf813bf3d568d6d780e8",
+      "protected": false
+    },
+    {
+      "id": "u0464-030",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "analysis-design mapping, 289",
+      "en_sha256": "0b0aaa7e7fb603b774c070e3a54c713034ddd97cf67f9eac44478155ec4da923",
+      "protected": false
+    },
+    {
+      "id": "u0464-031",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "analytic tasks, 125",
+      "en_sha256": "e92f0d2b97d89b1b04e26a7e949c9100cbf52e9041e0a22909e611c5ff3a7b86",
+      "protected": false
+    },
+    {
+      "id": "u0464-032",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Andriessen D., 82, 83",
+      "en_sha256": "1f2e6529ef4aa08c06b3ce2412bfbc6369378088a5d5bb53ab46f3df1f19af8f",
+      "protected": false
+    },
+    {
+      "id": "u0464-033",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Angele J., 120, 186, 313",
+      "en_sha256": "91b265d827b6334cad94e8d9fa6b512200631dca3ccd0812b0e2e6caaefa36fe",
+      "protected": false
+    },
+    {
+      "id": "u0464-034",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "annotation, 370, 371",
+      "en_sha256": "1a505ea40b37414b613eb50107918592b8d2efab0f58835f54d379ba45286ed9",
+      "protected": false
+    },
+    {
+      "id": "u0464-035",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "antecedent, 100",
+      "en_sha256": "56c7dea697e1d91680bb0eb47219d2bf53e45402b76503d03955b1eabcc17bc7",
+      "protected": false
+    },
+    {
+      "id": "u0464-036",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "application, 23",
+      "en_sha256": "674ff6339e28c482e2f8c70e54d1e07ce9626e18b5d35f88d6eabb59dba26817",
+      "protected": false
+    },
+    {
+      "id": "u0464-037",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "application design, 275, 288",
+      "en_sha256": "aa22aadbf92eea52cde018a807e2a260bb769ff19e55e56e7b7b7684a14e1927",
+      "protected": false
+    },
+    {
+      "id": "u0464-038",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "application domain, 23",
+      "en_sha256": "71538d0a92ca2be5a0e994fbb64caa1d24c3a41e90529ec2014420283f31b0d4",
+      "protected": false
+    },
+    {
+      "id": "u0464-039",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "application model (in MVC), 277",
+      "en_sha256": "bd711ea88b172a92693b61b41401fbdf7ae09d7c6c5cde97d6e5b68c9b321b49",
+      "protected": false
+    },
+    {
+      "id": "u0464-040",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "application task, 23",
+      "en_sha256": "382ee4da71ae9695e56f194d759be192257fc559d2e7e4ac1edc83bba3de3c29",
+      "protected": false
+    },
+    {
+      "id": "u0464-041",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "architecture, 273, 296",
+      "en_sha256": "b0b7391321febf9835ffb4c8340f1bc91fc97de980f7df588787e5b5813a1d43",
+      "protected": false
+    },
+    {
+      "id": "u0464-042",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "components specification, 275",
+      "en_sha256": "9458f97add42d5af3acf9dd5b3b0975c57f6b665f1e1eb5e299dbe87384a23cf",
+      "protected": false
+    },
+    {
+      "id": "u0464-043",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "design, 275",
+      "en_sha256": "e3762fbac29f0b6aa8c16917c9a1cc4cc7b41ea055eefbc0940286440ff937bd",
+      "protected": false
+    },
+    {
+      "id": "u0464-044",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "distributed, 293",
+      "en_sha256": "5a391a0d4b6d1ccd268eb17b93a5ca25a3474f9ba68e8802bc182fa1d8de98e9",
+      "protected": false
+    },
+    {
+      "id": "u0464-045",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "for CommonKADS, 277",
+      "en_sha256": "2a7200daae08575eb81c3471dafcd3bf5623b3462168c2d4d51493a1968aa969",
+      "protected": false
+    },
+    {
+      "id": "u0464-046",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "implementation in Aion, 305",
+      "en_sha256": "b2df238249ce758e22d450de1277bba10f48362c05030ae2e1f5292c6fc896a3",
+      "protected": false
+    },
+    {
+      "id": "u0464-047",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "implementation in Prolog, 297",
+      "en_sha256": "3d4de5aba290a2b033de9aaf68c1b841fbd46343592fce4a3eb201d67cb3e870",
+      "protected": false
+    },
+    {
+      "id": "u0464-048",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Model-View-Controller, 277",
+      "en_sha256": "98459c0ac3aaf9895cab14b6c3434b1172e46015c13f830037a621cd0c7bfa1f",
+      "protected": false
+    },
+    {
+      "id": "u0464-049",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "argument, 94",
+      "en_sha256": "c8cd2ab3bc06517b1ae8dc40910f0babc45c76c2cf1b643b63232129241c8c97",
+      "protected": false
+    },
+    {
+      "id": "u0464-050",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "argument role, 361",
+      "en_sha256": "837df2e6240ad85d7e218d5aab2f52927551575a5f6c9abb8855c0cd13530faf",
+      "protected": false
+    },
+    {
+      "id": "u0464-051",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Argyris C., 66",
+      "en_sha256": "9fd22bebc13231e3404e58242685a7825da5f6f68a69e996b35979f396f8a993",
+      "protected": false
+    },
+    {
+      "id": "u0464-052",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "assessment, 126, 133–138, 242, 254",
+      "en_sha256": "8cfefe72cdf4cf3eb1d7c941b48a94317a540ad53eb0530d8c76ce740b16935d",
+      "protected": false
+    },
+    {
+      "id": "u0464-053",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "assign, 211, 333",
+      "en_sha256": "9867bd812c4d1929822371d27c49488ab66564095ccddf435648af525d0241a8",
+      "protected": false
+    },
+    {
+      "id": "u0464-054",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "assignment, 127, 155–158",
+      "en_sha256": "f3ec0ad34e456733d494089c9512ef4ed1efaaaef0c2e8117dffa7dcd4d17b89",
+      "protected": false
+    },
+    {
+      "id": "u0464-055",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "association, 360, 370",
+      "en_sha256": "5401853c665e70886a7de7ef0352e2ce9903cc52f467249100a62f92dd07947b",
+      "protected": false
+    },
+    {
+      "id": "u0464-056",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "association class, 361",
+      "en_sha256": "adf9ca33210f5788d27792885dcffe6f2b33b343f6dc1c4987ea2c39b5ad1e7e",
+      "protected": false
+    },
+    {
+      "id": "u0464-057",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "asynchronous control, 354",
+      "en_sha256": "4f1b37128f47c4045aada24fe40d25860b1b2801024d5be40f1c64a5364e76f0",
+      "protected": false
+    },
+    {
+      "id": "u0464-058",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "attribute, 92, 359, 408",
+      "en_sha256": "b9451b2cce5917ad0b1a8441de0bb2dd869a5d8964076f474d3e16c8c8a10d73",
+      "protected": false
+    },
+    {
+      "id": "u0464-059",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "axioms, 407",
+      "en_sha256": "b05e74cf943c5fa698f7bbebb0ba68e522bf7730d83ceec2cdb1bc353623d025",
+      "protected": false
+    },
+    {
+      "id": "u0464-060",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Balkany A., 120",
+      "en_sha256": "b39a4dbdfa9442075c069a9b2c1633121ee9acf6fc5bc54801d1c38ced3b531a",
+      "protected": false
+    },
+    {
+      "id": "u0464-061",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Barnard Y., 214",
+      "en_sha256": "504fdb293bc5b8dfe265762d15bb3c43a3a92a91ecda18ba7c8efcfaf0b1bf75",
+      "protected": false
+    },
+    {
+      "id": "u0464-062",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Bartsch-Spörl B., 345",
+      "en_sha256": "f65c0cd2c30438146a51cdb33119595c75e46ae30e14f817f124ea2e90d6899c",
+      "protected": false
+    },
+    {
+      "id": "u0464-063",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Ben-Natan R., 294",
+      "en_sha256": "7357c56bfc53ebad3b0ffa555c3ab959be9f273a82e12b2ee454281051e80d6b",
+      "protected": false
+    },
+    {
+      "id": "u0464-064",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Benjamins V. R., 23, 141, 166, 179, 345",
+      "en_sha256": "8d88f1b30132a48790ccccbb0b756e8c869035ce2d62201bcd283a2f6a2ef854",
+      "protected": false
+    },
+    {
+      "id": "u0464-065",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Benus B., 66, 83",
+      "en_sha256": "7e143fed884b1e553923be14f7f8018c47e6ec4df0e84a34ee4c7fd5b0a82157",
+      "protected": false
+    },
+    {
+      "id": "u0464-066",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Bhola C., 345",
+      "en_sha256": "6083a39a26818701c33e0cc5dec0dafaf457c8a35d4ba5a086ca5b77e0893beb",
+      "protected": false
+    },
+    {
+      "id": "u0464-067",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "bias, 190",
+      "en_sha256": "530f31a213b5f6c12a2664608a7ea35d4298d76a2d30d8a992c7264048825cf4",
+      "protected": false
+    },
+    {
+      "id": "u0464-068",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Billault J. P., 166, 345",
+      "en_sha256": "8067cb13f50084da190ef8f7701b18db5ef95ad92c85d88bb00eb8d3b65f923a",
+      "protected": false
+    },
+    {
+      "id": "u0464-069",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "binary association, 360",
+      "en_sha256": "69dc72321ecadbb88bc0e3169b341f1ab3bd68b9b49dfb2c915bfcfe37193a60",
+      "protected": false
+    },
+    {
+      "id": "u0464-070",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "binary relation, 94, 410",
+      "en_sha256": "dd6b0cf3e953f81b3b976d390ee658d8e292fb6eff09327a641e97be5c0a3ae4",
+      "protected": false
+    },
+    {
+      "id": "u0464-071",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Birmingham W. P., 23, 120, 329, 331",
+      "en_sha256": "6dabc1c41d2c249d5f5740d26d774365988b62f526165766c4d43fadf6bea8dc",
+      "protected": false
+    },
+    {
+      "id": "u0464-072",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Blaha M., 121, 347",
+      "en_sha256": "f055908a0f1f9187fb4a1dc9899f0e170ec74b13b7908f895f0f4ce3ef0f17ad",
+      "protected": false
+    },
+    {
+      "id": "u0464-073",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Boehm B., 400",
+      "en_sha256": "88a6ea6d5d7f9c55cae13eadbd980f35330f0a6f516a348bfb934428eba55410",
+      "protected": false
+    },
+    {
+      "id": "u0464-074",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Booch G., 121, 347, 376",
+      "en_sha256": "31b745159045c4f1ea8732a6dd5ba312c869a2a3cc38cd1fb150cd49397b60c7",
+      "protected": false
+    },
+    {
+      "id": "u0464-075",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Booker J. M., 191, 214",
+      "en_sha256": "cca891755c2ad66261884d861aae80e39a8aa49dfca4b85181e97666a1be1468",
+      "protected": false
+    },
+    {
+      "id": "u0464-076",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "boolean, 360",
+      "en_sha256": "35744f4c8eceebd1eb6b5f6ada377c03670f0ef8450eff7464e4282637a88cc6",
+      "protected": false
+    },
+    {
+      "id": "u0464-077",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Bradshaw J., 240",
+      "en_sha256": "c81a851701e7f0772d0e5fe7f51b3735fda339b6dad093a3ec392045acde089a",
+      "protected": false
+    },
+    {
+      "id": "u0464-078",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Brazier F., 120",
+      "en_sha256": "3c2900fab33c2a888b873f6f084b3513cdc5f8dd1616e5ef6cc76fe864602b9e",
+      "protected": false
+    },
+    {
+      "id": "u0464-079",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Bredeweg B., 166, 345",
+      "en_sha256": "ca44add66f71d62ac546e338999369698011b951f21f2ff7970ee52e9c27ac9c",
+      "protected": false
+    },
+    {
+      "id": "u0464-080",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Breuker J. A., 23, 166, 254, 345",
+      "en_sha256": "cc6ff8961656724822c96f6b55511dcd8800fb1c65854eda5834f90d0d42712f",
+      "protected": false
+    },
+    {
+      "id": "u0464-081",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Burton A. M., 191, 196",
+      "en_sha256": "661a2fe3dd115155c9385f5bd62433737bfa7b6ab3a34f05416997055f725e77",
+      "protected": false
+    },
+    {
+      "id": "u0464-082",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "business feasibility, 35",
+      "en_sha256": "f0973c6014b7237408dba2da37432d126efd980a9fdd86cfc470578d1e7e8dd4",
+      "protected": false
+    },
+    {
+      "id": "u0464-083",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "business process, 31, 77, 348",
+      "en_sha256": "a203733f39b9e197277749c32238e5193c7840dca892e24e569742509ce3f601",
+      "protected": false
+    },
+    {
+      "id": "u0464-084",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "business process improvement, 25",
+      "en_sha256": "b930fded366a10f89df5767745af69b46a294baaf079bde6cdc8e86304a44845",
+      "protected": false
+    },
+    {
+      "id": "u0464-085",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "Carbonell J. G., 201",
+      "en_sha256": "5f8934f81252d70cf9029e20d56ebaeb335717e7e95a56545b408c1753385a79",
+      "protected": false
+    },
+    {
+      "id": "u0464-086",
+      "page": 464,
+      "kind": "index_entry",
+      "en": "cardinality, 94, 361, 418",
+      "en_sha256": "3618fdf7557f5364c0f0bab52ea571418eddfd616b0d25778011452b70414d00",
+      "protected": false
+    },
+    {
+      "id": "u0465-001",
+      "page": 465,
+      "kind": "running_header",
+      "en": "Index",
+      "en_sha256": "39c3be1198a2fddf18d03608348d9cfaf8823d2dda4d5ff13fdb851bd15d29ea",
+      "protected": false
+    },
+    {
+      "id": "u0465-002",
+      "page": 465,
+      "kind": "page_number",
+      "en": "448",
+      "en_sha256": "a4ecdd704d258aa841bb3f9a1e3b0cafc59bd88810e542f8e7a0519809d78fe7",
+      "protected": true
+    },
+    {
+      "id": "u0465-003",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "of an attribute, 93",
+      "en_sha256": "e13b27d9a605f4d740342f5296727fa3b8283505ebaba7544c2d6cf7a0a1ab53",
+      "protected": false
+    },
+    {
+      "id": "u0465-004",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "case study",
+      "en_sha256": "2dbbb2155262c50113163b639973d53c51cb665b67e698667a5d5136ef148aab",
+      "protected": false
+    },
+    {
+      "id": "u0465-005",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "course administration support, 371",
+      "en_sha256": "f4fcf31b09bd13bf3eeebd428b2c2900a78168b7567b2709180be4598de1df6f",
+      "protected": false
+    },
+    {
+      "id": "u0465-006",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Homebots, 220",
+      "en_sha256": "d01566585808b22680ec080ada2ac61800b1bc327afd112626a2170c26da9e72",
+      "protected": false
+    },
+    {
+      "id": "u0465-007",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "housing application, 241",
+      "en_sha256": "e1cc8a3b87c39975d0395f98289adb10424eb4afe8025a357936d09517cd712d",
+      "protected": false
+    },
+    {
+      "id": "u0465-008",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "ice-cream product development, 50",
+      "en_sha256": "3c998ad330aad458d43583f25772259b1463dc9fbd235468946e1e0ff7863460",
+      "protected": false
+    },
+    {
+      "id": "u0465-009",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "nuclear reactor noise analysis, 392",
+      "en_sha256": "f98bd3ababb413252446cb331eaace04f7bd18587985fd583ffacfc15fa1aef8",
+      "protected": false
+    },
+    {
+      "id": "u0465-010",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "office assignment, 201",
+      "en_sha256": "36c9ee2d2756c46324205fb8910c074b2a902d8cca512e333a8898e19ca0a709",
+      "protected": false
+    },
+    {
+      "id": "u0465-011",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "social security services, 36",
+      "en_sha256": "e49631fada0908f20b74ce1119d7ef2a025123b3a4fec8b09bb8c12703570c72",
+      "protected": false
+    },
+    {
+      "id": "u0465-012",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Catalysis, 348",
+      "en_sha256": "602f1536cbbf0ad6eeba30c78dbf6525f2c612b7e09bdc757764307924eb10d1",
+      "protected": false
+    },
+    {
+      "id": "u0465-013",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Chandrasekaran B., 23, 120, 150, 335",
+      "en_sha256": "f1d74e6b0df3a46861bba8f30cedf1388762f656701a4c4f131bb57de784039e",
+      "protected": false
+    },
+    {
+      "id": "u0465-014",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Checkland P., 66",
+      "en_sha256": "9d197ad3713e0cfe4b01fd1e0e64934378db9c70212715d1930e765996b464e0",
+      "protected": false
+    },
+    {
+      "id": "u0465-015",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Chi M. T. H., 196, 214",
+      "en_sha256": "94577edeb1e3b4e681aba7f215adf5c3336390d9700111d54df668097af9a8ff",
+      "protected": false
+    },
+    {
+      "id": "u0465-016",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Chong J., 9",
+      "en_sha256": "8f31c87d3847cc8fc35296606bd6df658e262786d1382196d2d1be63867f995b",
+      "protected": false
+    },
+    {
+      "id": "u0465-017",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Christerson M., 347",
+      "en_sha256": "c0e4baabf57a2942c6a2c5779d615c3cc89ffa7952a254b560d67b8606ab7e3f",
+      "protected": false
+    },
+    {
+      "id": "u0465-018",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Clancey W. J., 166, 179",
+      "en_sha256": "7c546ead036f7610cea463c95978afabec23042d85b7e4578f37dafb0cf47ae7",
+      "protected": false
+    },
+    {
+      "id": "u0465-019",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "class, 359, 370, 407",
+      "en_sha256": "e82ad2e43a3e1bc66ce55c5223407608f8bf11a39029405a6061bed723aa86c8",
+      "protected": false
+    },
+    {
+      "id": "u0465-020",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "class diagram, 46, 90, 91, 357, 437",
+      "en_sha256": "7bfcc06bd3a2a6edf944f8d6f7e653b8a5d421030eebf2bd9240b894fcbc5bf5",
+      "protected": false
+    },
+    {
+      "id": "u0465-021",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "CAS example, 373",
+      "en_sha256": "656c65b3fb9a3b3e833a254a6d59e052d6a87462e2a3c3b6ce2ba535e561673c",
+      "protected": false
+    },
+    {
+      "id": "u0465-022",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "class object, 366",
+      "en_sha256": "ba5e689d56954292e0348e15c2676a1780f50f1f392fa78d98397024ab93eb0a",
+      "protected": false
+    },
+    {
+      "id": "u0465-023",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "classification, 125, 129–133",
+      "en_sha256": "39a9481c8c68b7f36f8879d778bb4295f07955e60f68d3f400047a3e4bef8f52",
+      "protected": false
+    },
+    {
+      "id": "u0465-024",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "classify, 334",
+      "en_sha256": "9b4b2ab1c79162a287029207ae3bf580cceab81bb650f90c1056405e0b079d6a",
+      "protected": false
+    },
+    {
+      "id": "u0465-025",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Cleaves D. A., 191",
+      "en_sha256": "565f15a46599c9560d1f40da38395a0ea06190a8b9115f09a60f3fb66cd44f04",
+      "protected": false
+    },
+    {
+      "id": "u0465-026",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Clements P. C., 276",
+      "en_sha256": "a2ba56c1dcf4a5ca139627d8feb127373b9e9b7e9d3443a13e8eca8eecfc3b76",
+      "protected": false
+    },
+    {
+      "id": "u0465-027",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "CM-1, 227–229, 234, 269",
+      "en_sha256": "b0638836cf8afa54f5f4e6740b9349c98b1bd958b731e6b707aeabb043e7d256",
+      "protected": false
+    },
+    {
+      "id": "u0465-028",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "CM-2, 230, 231, 235",
+      "en_sha256": "2ef0fd96312cea6d5c8fac0a329bd42d9aa0c6f0fccd746b44d6773b87302cf7",
+      "protected": false
+    },
+    {
+      "id": "u0465-029",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "coding scheme, 197, 211",
+      "en_sha256": "a974a4782802e21aa3dfd5eba258cf57794ef14e99d606faadae1f02689d7af5",
+      "protected": false
+    },
+    {
+      "id": "u0465-030",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "cognitive bias, 190",
+      "en_sha256": "ed95a05cdbe5bcaa93218aae89661a23dced99a55a979177f58ef6267122ef42",
+      "protected": false
+    },
+    {
+      "id": "u0465-031",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "CommonKADS, 13",
+      "en_sha256": "c0eaa89e412562c64fd914ade8d6618cfda7a39dc5978273826c940f9764dae3",
+      "protected": false
+    },
+    {
+      "id": "u0465-032",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "CommonKADS website, xi, 91",
+      "en_sha256": "cb0a0589aac00f0318a1d7a76e8bee5cd3653205f3ea6371ad024614462c9617",
+      "protected": false
+    },
+    {
+      "id": "u0465-033",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "communication model, 19, 66, 215, 354",
+      "en_sha256": "c43f6c57a94e3705ce33e1b5f61a4510250b2e74b8d7bd0b1fe3a11adb83ebdf",
+      "protected": false
+    },
+    {
+      "id": "u0465-034",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "balancing, 238",
+      "en_sha256": "e7d7c0f6d883b5c78204546e3a78e8462165f803ccde3850fcabf2d1ffde8bc9",
+      "protected": false
+    },
+    {
+      "id": "u0465-035",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "housing example, 268",
+      "en_sha256": "6b339261945dc8b28f4402c6727c41ccb05d59c5de9c7bc83a6dd0ddef036fe9",
+      "protected": false
+    },
+    {
+      "id": "u0465-036",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "input information, 217",
+      "en_sha256": "51e9257e3b75ffadc63cecb6c6664b245e9a4c83e0e77c7472236f30363eb7dd",
+      "protected": false
+    },
+    {
+      "id": "u0465-037",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "communication plan, 217, 238, 354",
+      "en_sha256": "639ca7bbcbec280883cb4aeff9acab23830097c0d73a9c831bd926537d8ec66e",
+      "protected": false
+    },
+    {
+      "id": "u0465-038",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "example, 225",
+      "en_sha256": "737cf843588762dd6573fbe12a517deae96bbc9eb00faa74d6f9deb7b53279c1",
+      "protected": false
+    },
+    {
+      "id": "u0465-039",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "walk-through, 236",
+      "en_sha256": "85bacac424fae7f26c8668a30a800e683f85daa482337436b04efb26eb2ec74d",
+      "protected": false
+    },
+    {
+      "id": "u0465-040",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "communication type, 231",
+      "en_sha256": "b4a7f42679560f350af9a2328d1b85b325d1c8a388b536fb9f36997bda77daa8",
+      "protected": false
+    },
+    {
+      "id": "u0465-041",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "patterns, 233",
+      "en_sha256": "78a4f4a7b28f61f9d16726eb9772cafc8aa6694daacac2500f7cb8080a61bb01",
+      "protected": false
+    },
+    {
+      "id": "u0465-042",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "compare, 115, 334",
+      "en_sha256": "2c56456d32796d12d18be602f9ca2001d995f991f9b36d27129e5bf3a5027d86",
+      "protected": false
+    },
+    {
+      "id": "u0465-043",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "completeness, 318",
+      "en_sha256": "0a4469a589fb104c751b98acd3a8e4ae161766ea1c5f6e84b063d9ee4d26d413",
+      "protected": false
+    },
+    {
+      "id": "u0465-044",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Components of Expertise, 23, 121",
+      "en_sha256": "cf645ee57a3b42cd5fe3bc50075c7c6805984ffbbee340818de10484011e44d1",
+      "protected": false
+    },
+    {
+      "id": "u0465-045",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "composition, 364",
+      "en_sha256": "92dade5063266d43d6ee0b2d56a8e1d970a65aa431e597702faf2e0cbb981dda",
+      "protected": false
+    },
+    {
+      "id": "u0465-046",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "computational method, 332",
+      "en_sha256": "2f117b57e10d9622c246603335da6d7e5e71bfae8b4fbd9f2fa611bac2a2dbdd",
+      "protected": false
+    },
+    {
+      "id": "u0465-047",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "compute, 152, 333",
+      "en_sha256": "31686d4a9efb6acf904d4bf680cf6c2ce3ee7cef086a5846416be2c8dd318b9e",
+      "protected": false
+    },
+    {
+      "id": "u0465-048",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "concept, 91, 92, 407",
+      "en_sha256": "2c9f86025cc8e0848791956e9c946e2d5ecc825f0fd104451955f2848a91cf62",
+      "protected": false
+    },
+    {
+      "id": "u0465-049",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "attribute, 92",
+      "en_sha256": "d8210b4eab6a561e8352bad48514e2e277d65e8b81adbe5146950d9ac319c33c",
+      "protected": false
+    },
+    {
+      "id": "u0465-050",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "graphical representation, 93",
+      "en_sha256": "d1acf04d77fcc4c117c6ac3ee2551ecd5ac3354d5d196030399f9cc5add9abb1",
+      "protected": false
+    },
+    {
+      "id": "u0465-051",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "concept instance, see instance",
+      "en_sha256": "db789817813f218e5348955328caa39194dc92a728069e28dec79bb7c6255faf",
+      "protected": false
+    },
+    {
+      "id": "u0465-052",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "concept sorting, 199",
+      "en_sha256": "bb443710499e3e50d6368af399a40de9500563c3755e447030664a5fc859e254",
+      "protected": false
+    },
+    {
+      "id": "u0465-053",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "example, 206",
+      "en_sha256": "d73f01d357ae5b9c97f4c531e4995b6f8122539f3ce4bd849a0de45206cfbe53",
+      "protected": false
+    },
+    {
+      "id": "u0465-054",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "conceptualization, 174",
+      "en_sha256": "6febb60f79848d803ace557d20812a98a93b5ae705d18b19e90adaa005fb4763",
+      "protected": false
+    },
+    {
+      "id": "u0465-055",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "concurrency, 350",
+      "en_sha256": "f4802f2816b9ac10ea348ec2a59f16e5b348bbc8bbea5f137e5272f021bb06c7",
+      "protected": false
+    },
+    {
+      "id": "u0465-056",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "configuration design, 127, 149–155",
+      "en_sha256": "ec8a21620ba677a43df3023d61fa31a7c10e8d2a4a5f0217ba39ce5c08995aba",
+      "protected": false
+    },
+    {
+      "id": "u0465-057",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "connection symbol, 101",
+      "en_sha256": "527dbe034b3bb079e2b17c28f06c142a7e6bad2dca2dbfe123056a31b738c428",
+      "protected": false
+    },
+    {
+      "id": "u0465-058",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "consequent, 100",
+      "en_sha256": "37f09e962521c0bccdf075c8658652db57956c98a4d3c6539c6c3552c2cde575",
+      "protected": false
+    },
+    {
+      "id": "u0465-059",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "constraint, 408",
+      "en_sha256": "d424904ecf0db3ca7b5a858ac808cfa5b97150e95a51fbd12857d38de9e1fef0",
+      "protected": false
+    },
+    {
+      "id": "u0465-060",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "context modelling, 25–67",
+      "en_sha256": "10b2cdf3b98fa13cebd0cbde2fc4810196c5693c95e2340cd2bc6d7ca83a8290",
+      "protected": false
+    },
+    {
+      "id": "u0465-061",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "road map, 64",
+      "en_sha256": "c5484656e360f428a0c57c7f82d771bf33c36041c9a5204bd1871d330922c05d",
+      "protected": false
+    },
+    {
+      "id": "u0465-062",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "contrived technique, 191",
+      "en_sha256": "bbd12ecfeaf0413671379bd5176b68118ad0d7ee20a4bea298d04d4ac6ae88dc",
+      "protected": false
+    },
+    {
+      "id": "u0465-063",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "control structure, 114, 178, 349, 415",
+      "en_sha256": "86aa0d61851c2c9a6ac707e41190468f6380dc8c492a01a1ed29c9e19b6fa740",
+      "protected": false
+    },
+    {
+      "id": "u0465-064",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "control view, 46",
+      "en_sha256": "47ddb02fa1446ac4b2f0f03738a0b060bdf9b3f9716b3cf75ae443c56dbb3a0c",
+      "protected": false
+    },
+    {
+      "id": "u0465-065",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "controller, 277, 282, 290",
+      "en_sha256": "b22d66e485d45014af3f1868c101f62ca0f0331571dd7424c4c669e9d3d4057c",
+      "protected": false
+    },
+    {
+      "id": "u0465-066",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "CORBA, 294",
+      "en_sha256": "b73fa49ea28d7beb095b196727ab3a3ea16926df3196a0b193dc08775db8b840",
+      "protected": false
+    },
+    {
+      "id": "u0465-067",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Corlett E. N., 191",
+      "en_sha256": "7f26696fb85376635ac3fcdd2ad0c749e5242a52d0d22a2e4705d7fcc5d438a1",
+      "protected": false
+    },
+    {
+      "id": "u0465-068",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "course administration support case study, 371",
+      "en_sha256": "7a03ac5cf653cb6ede685c4ddf522ce66dcf34ad0d275f08b0575389a4d11707",
+      "protected": false
+    },
+    {
+      "id": "u0465-069",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "cover, 105, 110, 114, 115, 143, 182, 335, 337",
+      "en_sha256": "7e5c31b3bb0f175aa21b4d1122aedfefb0e214222429e8fa262da1fd0c7a8c4f",
+      "protected": false
+    },
+    {
+      "id": "u0465-070",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "critique, 152, 335, 336",
+      "en_sha256": "e5fd498bc3951a259de7a8cfbda507d7b3c382676e46a67f741bdad7edaad46e",
+      "protected": false
+    },
+    {
+      "id": "u0465-071",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "cyclic process, 349",
+      "en_sha256": "68956a3fcbb68ae6eb124c7f975e0e07d7773e713a5d51bdf4e1c502d43b716a",
+      "protected": false
+    },
+    {
+      "id": "u0465-072",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "D’Souza D. F., 308, 347",
+      "en_sha256": "35f0aba3c83ac36d89963802826b8436ad9503d9540cb8a92b33b6307f480f9b",
+      "protected": false
+    },
+    {
+      "id": "u0465-073",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Dallemagne G., 345",
+      "en_sha256": "73f6f22b99080496494fa62f85add1c83944ff2f243d5d9c24f591deeca1f172",
+      "protected": false
+    },
+    {
+      "id": "u0465-074",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "data, 3",
+      "en_sha256": "14a188a20aa69a8ed301ff1d58139339858ad9afa02dc934327751fbd0d2fbea",
+      "protected": false
+    },
+    {
+      "id": "u0465-075",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "data model, 89",
+      "en_sha256": "4b1f272a70b193edb26d2bdfdcf539e91d7860c1339978a1f64f9dbe7021c20c",
+      "protected": false
+    },
+    {
+      "id": "u0465-076",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "data-flow diagram, 106, 111, 352",
+      "en_sha256": "c13d210971dd71eb68b5f76a9163ab02bbb874d17ff1a2e91320e3a50b32aced",
+      "protected": false
+    },
+    {
+      "id": "u0465-077",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "data-function debate, 119",
+      "en_sha256": "71f222dbf459de67adc4da452482930051396e9cdef6b677d580da51cb425f5f",
+      "protected": false
+    },
+    {
+      "id": "u0465-078",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "date, 360",
+      "en_sha256": "4c8811dadaea97b7fde2e0e7cf2a6062b41af9287c6702961750b84caf0a362e",
+      "protected": false
+    },
+    {
+      "id": "u0465-079",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Daun B., 163",
+      "en_sha256": "4026d8976be0063f9dde63c2134d693ba1b10703fb3f52d1e5465a5295781794",
+      "protected": false
+    },
+    {
+      "id": "u0465-080",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Davenport T., 83",
+      "en_sha256": "283c364b0f8986eeae3e95610d32b4cfc16ba8c21786ae8f7a77f684554cc8c0",
+      "protected": false
+    },
+    {
+      "id": "u0465-081",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Davis E., 163",
+      "en_sha256": "3a24113e84a838dad1c9c2499cf8d3a543e31078b0bebd000fcd1b8fe2b4b386",
+      "protected": false
+    },
+    {
+      "id": "u0465-082",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Davoodi M., 166, 345",
+      "en_sha256": "216b65965f6888191b9007f23c8e4a6e5635c98a3ec5873161bf41e3e3a1f85f",
+      "protected": false
+    },
+    {
+      "id": "u0465-083",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Deale M. J., 163",
+      "en_sha256": "f2e22c7cf146427398beafa4556af8082371418e0d73ac9cd07c4ae85a6196ff",
+      "protected": false
+    },
+    {
+      "id": "u0465-084",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "decision, 349",
+      "en_sha256": "ded5ae95bb4368eebc714b7d10e428b7f5bbaa8c454ec8cdb8363299d505decc",
+      "protected": false
+    },
+    {
+      "id": "u0465-085",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "deliverable, 388",
+      "en_sha256": "b7b04de92c897bb29a484c0879d2f16db401c56e45c75e7d1c4fe05e1d871466",
+      "protected": false
+    },
+    {
+      "id": "u0465-086",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "Deprez F., 82, 83",
+      "en_sha256": "7363cef4691b070fc4df67f231caeb0e4509f7828b0a5980474914ec271083a4",
+      "protected": false
+    },
+    {
+      "id": "u0465-087",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "design, 127",
+      "en_sha256": "5115a3e2b76ca0e0160c09ace19e03ae37e8e9babbefbd91515d583e326745d3",
+      "protected": false
+    },
+    {
+      "id": "u0465-088",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "of interface, 287",
+      "en_sha256": "b1d9f5cb6c27b5d812983ce17968b17744c95d24b4b68baec384199969163f8c",
+      "protected": false
+    },
+    {
+      "id": "u0465-089",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "design model, 19, 238, 271",
+      "en_sha256": "d2d81c6121e91da4d7dc7973991584b21a74c91e4665b7c63ec7987061e36fa2",
+      "protected": false
+    },
+    {
+      "id": "u0465-090",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "design pattern, 124",
+      "en_sha256": "2b297a0ce9c768266b14d30f77638165fabb76c078ff64ae94f5ea8edf1e185d",
+      "protected": false
+    },
+    {
+      "id": "u0465-091",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "design process, 275",
+      "en_sha256": "06cc7100277265075b0213d1c7f73559f58d0eef2cf0b9a47341f258b112cae9",
+      "protected": false
+    },
+    {
+      "id": "u0465-092",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "design quality, 274",
+      "en_sha256": "c299b4f1950e34dcf7796a280f7b86e19dcf2e65a2c81afd276fb75141d80acf",
+      "protected": false
+    },
+    {
+      "id": "u0465-093",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "DESIRE, 121",
+      "en_sha256": "da22c7b2a3ab1a3410fbb9db4a99e9521a4746102500d4e42f6f92ec02fb142f",
+      "protected": false
+    },
+    {
+      "id": "u0465-094",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "developer, 20",
+      "en_sha256": "10928842280e7848e8c652d696d772ce87742e1f6033ff275ca36b3f0887844d",
+      "protected": false
+    },
+    {
+      "id": "u0465-095",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "de Greef P., 166, 345",
+      "en_sha256": "b8b5a928a71cde598bc4e27246572aab1603059044676fba8ca2fa695f8f0832",
+      "protected": false
+    },
+    {
+      "id": "u0465-096",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "de Hoog R., 65, 66, 76, 82, 83, 166, 345",
+      "en_sha256": "9a647452ce8fd48cf22f448df388fea82932dcad896dd9e05e57a7f69bec054c",
+      "protected": false
+    },
+    {
+      "id": "u0465-097",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "de Vries B., 291, 293",
+      "en_sha256": "d6e2daccc891aa98d7060636ac6d686b57d8e14a058d834ca2d0e8a16628ca5b",
+      "protected": false
+    },
+    {
+      "id": "u0465-098",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "DFD, see data-flow diagram",
+      "en_sha256": "4bcc26da381b3ad252dfa80bef21e7cf8de4670434fd84c7b5f5ad67f83aa027",
+      "protected": false
+    },
+    {
+      "id": "u0465-099",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "diagnosis, 126, 138–143",
+      "en_sha256": "e1d5e2ca381ccf058fb01345c31b2efc29ad8bd7ffab3f858f70162ca32035ce",
+      "protected": false
+    },
+    {
+      "id": "u0465-100",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "dialogue, 217",
+      "en_sha256": "3d584da86af9c7a8561f1b1987bedef8ae7d540c57b8a613e324ad2cadf71301",
+      "protected": false
+    },
+    {
+      "id": "u0465-101",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "dialogue diagram, 217, 227",
+      "en_sha256": "6119e823ddcf6b35b6e44d5c2eef094835abeec321690fa5788f1565cba4dafd",
+      "protected": false
+    },
+    {
+      "id": "u0465-102",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "example, 225",
+      "en_sha256": "737cf843588762dd6573fbe12a517deae96bbc9eb00faa74d6f9deb7b53279c1",
+      "protected": false
+    },
+    {
+      "id": "u0465-103",
+      "page": 465,
+      "kind": "index_entry",
+      "en": "DIDS, 121",
+      "en_sha256": "917f64f9a3026e534bf89d017f91fe70139998d24bffbb2ffc752181ee973859",
+      "protected": false
+    },
+    {
+      "id": "u0466-001",
+      "page": 466,
+      "kind": "running_header",
+      "en": "Index",
+      "en_sha256": "39c3be1198a2fddf18d03608348d9cfaf8823d2dda4d5ff13fdb851bd15d29ea",
+      "protected": false
+    },
+    {
+      "id": "u0466-002",
+      "page": 466,
+      "kind": "page_number",
+      "en": "449",
+      "en_sha256": "4a30a219a9d7663fdd35c0a5df49c8d55018f13a0c53e10dd8efe8f7e4cc5d89",
+      "protected": true
+    },
+    {
+      "id": "u0466-003",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "dimension, 320",
+      "en_sha256": "46f2deb30bed8e483fe45cb9e25035a15c767434b35395a1ac044ee076495271",
+      "protected": false
+    },
+    {
+      "id": "u0466-004",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "disjointedness, 318",
+      "en_sha256": "a72cbcc1b78d3f9a672c13dcae0d203b0f0051b7d16cb5f2c210d39a08cda37f",
+      "protected": false
+    },
+    {
+      "id": "u0466-005",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "DM-1, 281",
+      "en_sha256": "5c0a34c6cab76c56150eda1d72793a65945b7da694366fd56f430937529265e3",
+      "protected": false
+    },
+    {
+      "id": "u0466-006",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "DM-2, 283",
+      "en_sha256": "3237876ec99a27c1e74ba12f4563a6028d2fd5818917dee6805c7febfe2dd416",
+      "protected": false
+    },
+    {
+      "id": "u0466-007",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "DM-3, 290",
+      "en_sha256": "38079418e86acc56ebd2072346a61d7b97b04f1601a7304673ff4b70b16d9f1d",
+      "protected": false
+    },
+    {
+      "id": "u0466-008",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "DM-4, 292",
+      "en_sha256": "5a355268190448a26cd2a79b262873c25528a1fd39ffe1a79d793d302228da20",
+      "protected": false
+    },
+    {
+      "id": "u0466-009",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain, 22",
+      "en_sha256": "f3f24fa0c792e72375c0263f9629825f4251ecfaa7d6bf05bac20d66bfb15727",
+      "protected": false
+    },
+    {
+      "id": "u0466-010",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain conceptualization, 174, 255",
+      "en_sha256": "917950f0de2b5acc0ed3949775c4d93acb66ef78ba8950e256a0d450c1f63a29",
+      "protected": false
+    },
+    {
+      "id": "u0466-011",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain construct, 406",
+      "en_sha256": "3878568752494f4577dce10cdb4caf6866cc58368f3157703c99181017e8b749",
+      "protected": false
+    },
+    {
+      "id": "u0466-012",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain familiarization, 170, 254",
+      "en_sha256": "00709ebd0ab129f3b85a3e7957443357645089ec657b016c81abeafb391420da",
+      "protected": false
+    },
+    {
+      "id": "u0466-013",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain knowledge, 89, 91, 260, 406",
+      "en_sha256": "e82fc5ce53792177f27f3300b31961065d9a72f4cb6bac66648d99f7c421e9f6",
+      "protected": false
+    },
+    {
+      "id": "u0466-014",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "guidelines, 180",
+      "en_sha256": "dca527e34e745b222002f553f802283579c5b325c15b073acff8e431104336cf",
+      "protected": false
+    },
+    {
+      "id": "u0466-015",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "scope, 181",
+      "en_sha256": "5604511f0c884031286daceb1595b17ca75c52f5fe5ee8585a84d5a637e09840",
+      "protected": false
+    },
+    {
+      "id": "u0466-016",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain schema, 91, 406, 435, 436",
+      "en_sha256": "b7a106ce75621c2f1b74a97d424f33604768c4d683d7883cc4b02398a9333792",
+      "protected": false
+    },
+    {
+      "id": "u0466-017",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "creation, 204",
+      "en_sha256": "495c665d39cf3f89487d7ae8cef16cf70c29b049db0c29da7b2cf891aa71861b",
+      "protected": false
+    },
+    {
+      "id": "u0466-018",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "generalization, 328",
+      "en_sha256": "48981acb16d3024d83974b257a512eaff7bf5497efdde48893a39179cd564958",
+      "protected": false
+    },
+    {
+      "id": "u0466-019",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "housing example, 262",
+      "en_sha256": "fb0966848f676185f472e8fb3af78cc216313c6fbd43c4929c112430651a14e3",
+      "protected": false
+    },
+    {
+      "id": "u0466-020",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "modularization, 327",
+      "en_sha256": "edb58014b218c271cffb6ba5bcd4172d50cde18cb1d944384aff0229116415f6",
+      "protected": false
+    },
+    {
+      "id": "u0466-021",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "multiple, 331",
+      "en_sha256": "4633f3ca586a8af4c8ba37e66c870bbdffe370ea949bc11f02b037acb1a01d54",
+      "protected": false
+    },
+    {
+      "id": "u0466-022",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "specification, 91",
+      "en_sha256": "a4ce21450d765d00681ef56139f9632b08b543cfb7ad37808882ffccc98fc370",
+      "protected": false
+    },
+    {
+      "id": "u0466-023",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "types, 328",
+      "en_sha256": "1195f43e097b8de11ea34bc93791bcaa78ef003c64c5c9e154b2710b5625115b",
+      "protected": false
+    },
+    {
+      "id": "u0466-024",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain-specific conceptualization, 174",
+      "en_sha256": "52b76e03865cca7c2cad37247351a44857b7d20cb9c938799ec98fdcbd5a1050",
+      "protected": false
+    },
+    {
+      "id": "u0466-025",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "domain-specific schema, 329",
+      "en_sha256": "c4597f071fffcda16c7d04e5867c8cbb5eaf45a9d0341a5672f59c0cc1590506",
+      "protected": false
+    },
+    {
+      "id": "u0466-026",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Drucker P., 9, 82",
+      "en_sha256": "87b042047193806d507120d23ab44871983d261af8f745a6f42614bc3f4cd58a",
+      "protected": false
+    },
+    {
+      "id": "u0466-027",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "dynamic role, 105",
+      "en_sha256": "8625859715ebbb4cad02e9bb5ebe4a3bebaace7f3306a6f0b846a2b32cfba185",
+      "protected": false
+    },
+    {
+      "id": "u0466-028",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "design, 286, 291",
+      "en_sha256": "b94dad6b405ece2be512c3f3aceaac2b441b9487aaacaf1c9915eb3b01045e69",
+      "protected": false
+    },
+    {
+      "id": "u0466-029",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "dynamic view, 46",
+      "en_sha256": "2daaa251a135837c444a36e14a9b65af4affd86984e06cc4a0722c8ecb714ddb",
+      "protected": false
+    },
+    {
+      "id": "u0466-030",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Eddy F., 121, 347",
+      "en_sha256": "937f79815a632751562cfb2f6514c14d497c973536b63aad073e11eeaa3bbe3c",
+      "protected": false
+    },
+    {
+      "id": "u0466-031",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Edvinsson L., 82",
+      "en_sha256": "8b928c547a2c56e0c7eaa475136a847b330722c6499605d7a70b858c77395376",
+      "protected": false
+    },
+    {
+      "id": "u0466-032",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "effort distribution, 390",
+      "en_sha256": "fa977ba7f3b40ce41337244c90f271e772fd47d3062a505adfc509995f597880",
+      "protected": false
+    },
+    {
+      "id": "u0466-033",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "elicitation, 187",
+      "en_sha256": "5480b36ce54b1a855725fd518c81a7cd6af55a8993f389d15c4c6110ea03ef6f",
+      "protected": false
+    },
+    {
+      "id": "u0466-034",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "elicitation techniques, 191",
+      "en_sha256": "b0840f48052d3c4b11acd18585263e456fd07756e2211896580a563745bf76ca",
+      "protected": false
+    },
+    {
+      "id": "u0466-035",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "end-user interface, 287",
+      "en_sha256": "69f36be1e57626e5abf15bf08c3ae76781759c14c6b95e781050945419220ac0",
+      "protected": false
+    },
+    {
+      "id": "u0466-036",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "entity, 407",
+      "en_sha256": "25bfa6b636b6ca0bfcd7506fbafbedbea5e420aaa4d08648aad290f43d78734b",
+      "protected": false
+    },
+    {
+      "id": "u0466-037",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "entry action, 354",
+      "en_sha256": "c095af402e029a148bf3fe2e7d37bed6785ce112ea1e979d48ee276f3757a223",
+      "protected": false
+    },
+    {
+      "id": "u0466-038",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "equation, 409, 417, 418",
+      "en_sha256": "36c9afc6e68a0c66c993a023e99cdbb22233d9588a929da9755126507e39d220",
+      "protected": false
+    },
+    {
+      "id": "u0466-039",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Ericsson K. A., 197",
+      "en_sha256": "4775c2e04cf9d472c73fdcef3b5283702d83a38f1c7e9a0b0fb9606ce01f8cee",
+      "protected": false
+    },
+    {
+      "id": "u0466-040",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Eriksson H., 23, 120",
+      "en_sha256": "c0717ecf4a0d96bcdeab214a0274aaadde5dccf24f9cf21d92185b018f440c5e",
+      "protected": false
+    },
+    {
+      "id": "u0466-041",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Eriksson H.-E., 66, 376",
+      "en_sha256": "e6bc37f3333a3a7ccdb6a74e3349a6816b486bfd70cd2aeaac98f647636c79e6",
+      "protected": false
+    },
+    {
+      "id": "u0466-042",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "evaluate, 265, 266, 301, 336",
+      "en_sha256": "bd3124c7a7275bc9e52344257025290a9113e1c50e99c4f4960bc541d0a6ae5d",
+      "protected": false
+    },
+    {
+      "id": "u0466-043",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "event, 355",
+      "en_sha256": "9aaf9509a15cc2299a497c23a4e6039a48052ce29c43d084619fe04822074de2",
+      "protected": false
+    },
+    {
+      "id": "u0466-044",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "event handler, 283",
+      "en_sha256": "5da605e2c849d323468d412a0e57eb17cfa147465ff0e20546e1581f4b6bf96b",
+      "protected": false
+    },
+    {
+      "id": "u0466-045",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "event-based action, 354",
+      "en_sha256": "a2e5a52eafb5a2f49428651caca5215499e991da6d17ea2ad71cc0d6a79d790a",
+      "protected": false
+    },
+    {
+      "id": "u0466-046",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "evolutionary approach, 379",
+      "en_sha256": "2aaa89399e38a0cd74aa224e28e285a2ad9c529c08a9c1e8d4adb7330b4db765",
+      "protected": false
+    },
+    {
+      "id": "u0466-047",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "exit action, 354",
+      "en_sha256": "6a516e115579c49529ca2c08fb083d1de4f1c97d4c52627bd2ddf167f23f1a00",
+      "protected": false
+    },
+    {
+      "id": "u0466-048",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "expert interface, 287",
+      "en_sha256": "e3c190e0a708cd85979292595c65dca8c109c88e44fd14d108bc02ef59858071",
+      "protected": false
+    },
+    {
+      "id": "u0466-049",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "expert system, 23",
+      "en_sha256": "8be29cf949776df163be7994e9a3e9ae29c215851a043c67195d136289d07069",
+      "protected": false
+    },
+    {
+      "id": "u0466-050",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "expert types, 189",
+      "en_sha256": "723012626d7b90ae849a72fe0e78feded5394ae5e8d01f77348f473eb374636a",
+      "protected": false
+    },
+    {
+      "id": "u0466-051",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "expertise model, see knowledge model",
+      "en_sha256": "8cb58d5b3d89b812f0c77ec1d1d0d1747800ffeefc59bd70ae839016773b52ed",
+      "protected": false
+    },
+    {
+      "id": "u0466-052",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "explanation, 274",
+      "en_sha256": "ed8754c54d61366f3c06e3d7049d7e6263497fc6ae09e0234c1f2adda5589350",
+      "protected": false
+    },
+    {
+      "id": "u0466-053",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "expressions, 103, 264",
+      "en_sha256": "4eccbeb51b72bbaa9829ba0d15b7111fccb037a52ece5a2bb9d0e9e59b7822c7",
+      "protected": false
+    },
+    {
+      "id": "u0466-054",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "external event, 354",
+      "en_sha256": "2a2fd1cb9a2f460b92fc265d2e3d7c84a1068402dbad57bb72ef356d4402efe8",
+      "protected": false
+    },
+    {
+      "id": "u0466-055",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Farr M., 214",
+      "en_sha256": "ca5d2f680ca1161344ac36416a926f0dbc8aa56a88ae09995bccb6753cf25745",
+      "protected": false
+    },
+    {
+      "id": "u0466-056",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "feasibility, 26, 43",
+      "en_sha256": "1e9ca55d5ee00c7d2e995ba45e874d508b04f082af9dae0db0838a55fd3980df",
+      "protected": false
+    },
+    {
+      "id": "u0466-057",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "business, 43",
+      "en_sha256": "ac836a2a1e5d86c75ba1a007c68c06d2391b2ee30b24679dae80c0237be2d188",
+      "protected": false
+    },
+    {
+      "id": "u0466-058",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "decision document, 35",
+      "en_sha256": "cebfaa1605db8a4b836e8020781b65b6e764aafa777bac10f69ff6aeb0be6c82",
+      "protected": false
+    },
+    {
+      "id": "u0466-059",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "economic, 35",
+      "en_sha256": "f8466ccca72eb2e396d18f85dcfe366c6b06e1fb243f705195ac40472979b935",
+      "protected": false
+    },
+    {
+      "id": "u0466-060",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "project, 35, 44",
+      "en_sha256": "e7b5fbb7f7612c71ac2b1cc1e3868045d84ef5e9e132d16dfe19b7403591e1fd",
+      "protected": false
+    },
+    {
+      "id": "u0466-061",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "technical, 35, 44",
+      "en_sha256": "48027f6178c4f14c9c7be5f29125a174ddaabe603b1b01d33b34c41ba159b178",
+      "protected": false
+    },
+    {
+      "id": "u0466-062",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "feasibility study, 27",
+      "en_sha256": "35ed75313d2a486cd8e156c9f18d12c3899b0b7f40a621c6b986adbc5c77573f",
+      "protected": false
+    },
+    {
+      "id": "u0466-063",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Feltovich P., 9, 196",
+      "en_sha256": "2bdddec88ad7bbb6aa22249a4182bb29b8e23a6f4d84611fec621e94b021f44c",
+      "protected": false
+    },
+    {
+      "id": "u0466-064",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Fensel D., 23, 120, 186, 313, 345",
+      "en_sha256": "c6a489fa7984e45983cf1690535cfa4a2e026e449b9978aa386c046728e60b43",
+      "protected": false
+    },
+    {
+      "id": "u0466-065",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Fletcher S., 67",
+      "en_sha256": "bd6bfcbb4ef0463c6018ad14dc56d216dbc132ab516a4c8723aded52612743d5",
+      "protected": false
+    },
+    {
+      "id": "u0466-066",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Ford K., 9",
+      "en_sha256": "d507a668831761aa0b2840a4a01ae90e38aa7e5c9a78946b72aaef98544b05f7",
+      "protected": false
+    },
+    {
+      "id": "u0466-067",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Fox M. S., 164",
+      "en_sha256": "5c547c792451f2e4e41e11e081b45194039f3be2994fe26217ee86af6c95d3a0",
+      "protected": false
+    },
+    {
+      "id": "u0466-068",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "framework, 308",
+      "en_sha256": "abb9ac4a201fa89cfcbe13c2ac6e527a624a65f35091a56bb44edd17fbe61285",
+      "protected": false
+    },
+    {
+      "id": "u0466-069",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "function-data decoupling, 106",
+      "en_sha256": "f22f821a2ca191a8a1f544bf18bd3ab30e11e27ae7917088428a1190119ef4dd",
+      "protected": false
+    },
+    {
+      "id": "u0466-070",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "functional decomposition, 89, 90",
+      "en_sha256": "0aaece3b245b2dd90b080ae7e406b98d1b2810ad7f07e10dd7fca0796862c6f4",
+      "protected": false
+    },
+    {
+      "id": "u0466-071",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "functional view, 46",
+      "en_sha256": "f5a98f28937e45841a4e14d3cc6c49dc88d03855cc23beb221f24129a86a2c24",
+      "protected": false
+    },
+    {
+      "id": "u0466-072",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Gaines B. R., 200, 344",
+      "en_sha256": "49b8dac4e8bfb9ebe0758ae10f5d9499ad91833b610bb1d0e9a2eec1b8e16eeb",
+      "protected": false
+    },
+    {
+      "id": "u0466-073",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Gamma E., 124, 166, 309",
+      "en_sha256": "ab8b485db67e755381f7e98b0ea81a28842ba992637a9544648a3ff8c5f6748e",
+      "protected": false
+    },
+    {
+      "id": "u0466-074",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Gantt chart, 394",
+      "en_sha256": "1e387040e42cbeafe93296131a4e1f054beac102f4163b3956e23fcf5786db9b",
+      "protected": false
+    },
+    {
+      "id": "u0466-075",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "generalization, 363, 366, 369",
+      "en_sha256": "cdc6ba43f5fa98d9e142e45841245d087ed8b2ec0724b7a3110f73da4f4c4e5e",
+      "protected": false
+    },
+    {
+      "id": "u0466-076",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "generate, 147, 159, 336, 337",
+      "en_sha256": "377c76c0afbbe759ce346403dc01abd7094410a5d5e2da18eb03ca3c78c96b0e",
+      "protected": false
+    },
+    {
+      "id": "u0466-077",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "generic domain schema, 329",
+      "en_sha256": "a9cea24c89fe9da1d78ee4b492e2951af9f33c2f1915eacb6ac5ae9a039e21fa",
+      "protected": false
+    },
+    {
+      "id": "u0466-078",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Generic Tasks, 23, 121",
+      "en_sha256": "89694be220a19cb2a20d78212a7bbd3bd9a868ef05eb77b891883757be03802c",
+      "protected": false
+    },
+    {
+      "id": "u0466-079",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Gennari J. H., 23, 120",
+      "en_sha256": "9c6f91f459842dec9290bee1b09542ee4028defd7e04f477e3f8bbfd2bd96683",
+      "protected": false
+    },
+    {
+      "id": "u0466-080",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Glaser R., 196, 214",
+      "en_sha256": "904d33efe52aeac4d51c0f8b4152fc108704bea5e5c2d21d8fd6ebe52aa542e6",
+      "protected": false
+    },
+    {
+      "id": "u0466-081",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "glossary, 168, 185",
+      "en_sha256": "0b1c147d084f6c70bd575b4057c063af6c7feada2c2b1c3e55fedd245cffb0fa",
+      "protected": false
+    },
+    {
+      "id": "u0466-082",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "goal, 112, 113",
+      "en_sha256": "a0067d9bb0cec123759f8cbb94d76c2efcf8faf2d0bbd47e14108f3c92b5844b",
+      "protected": false
+    },
+    {
+      "id": "u0466-083",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Goldberg A., 277",
+      "en_sha256": "9225c4106eb8485e4ec8c76dcc2073a5c0f89c34d7270ad66d74a93f59da8a11",
+      "protected": false
+    },
+    {
+      "id": "u0466-084",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "group, 211, 337",
+      "en_sha256": "97fb1c0910ed922f026fe84a7722a980e0d25d91908751e1cff6fb2895484cd5",
+      "protected": false
+    },
+    {
+      "id": "u0466-085",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Gruber T. R., 345",
+      "en_sha256": "17a37f5dd658c37f30885fd0aafb04c68640077ad21ec5ec9e06014ce198151f",
+      "protected": false
+    },
+    {
+      "id": "u0466-086",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "guard, 355",
+      "en_sha256": "582adcda0291a69721844e6f01c9db5b46495af4f15086404df6f8dc3adac550",
+      "protected": false
+    },
+    {
+      "id": "u0466-087",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Guarino N., 344",
+      "en_sha256": "3be3622f39343c3e7f86605d061e92e6aebde1fbb6397d46ace2489a0601c065",
+      "protected": false
+    },
+    {
+      "id": "u0466-088",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "guideline, 167",
+      "en_sha256": "f681bd58774a00d368c7a67609c76a8c95ae2090b1ff6cabc68a710fe3690fcf",
+      "protected": false
+    },
+    {
+      "id": "u0466-089",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Gustavsson R., 240",
+      "en_sha256": "cf5fe1ac19cc0afc6efc94af60a6721793dbeb3d716a96c2e2ba9717865db4d3",
+      "protected": false
+    },
+    {
+      "id": "u0466-090",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Haddadi A., 240",
+      "en_sha256": "4fbc224e5081ec93297b98d2e272fe2ff75d85bb34d8679b84c1ac50526a7a24",
+      "protected": false
+    },
+    {
+      "id": "u0466-091",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Hall E., 400",
+      "en_sha256": "249f51e84b0e1803c723895c5052875699f7f3c3b2e48271f943e52b2a7491ca",
+      "protected": false
+    },
+    {
+      "id": "u0466-092",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Hama T., 164",
+      "en_sha256": "8037307ab768cdf27c89fed1ef0c39c8d0fbb70dc319e7cd5f0290a727693fd0",
+      "protected": false
+    },
+    {
+      "id": "u0466-093",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Harrison M., 67",
+      "en_sha256": "a733792fa4f3fb6d1b5fb0071bee615bf1c0d82d7100e2e5a24d733ffcfc5f47",
+      "protected": false
+    },
+    {
+      "id": "u0466-094",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Harrison-Briggs K., 214",
+      "en_sha256": "0adacb075c2ea66cf057da9a4ab2b1c067adb388faf601884e34eb171d48b9ef",
+      "protected": false
+    },
+    {
+      "id": "u0466-095",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "has-part, 321, 407",
+      "en_sha256": "2aa15c08cdc81b8f5cbc41c99f5814a5b938937441c6c0a20ed22f17bfe52fe9",
+      "protected": false
+    },
+    {
+      "id": "u0466-096",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "has-solution, 116",
+      "en_sha256": "e62b5075ca5e6d7bb6d65383c4b6909ece6470360a0a9aa87b3621d2cdbaf410",
+      "protected": false
+    },
+    {
+      "id": "u0466-097",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Hayes-Roth F., 166",
+      "en_sha256": "251a1bd72729910994eb1b28d0afa7ca5153d4b6d038c768f90ab12f33fedc9e",
+      "protected": false
+    },
+    {
+      "id": "u0466-098",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Hayward S. A., 166, 345",
+      "en_sha256": "91a0ec7983cdf9cc4ac045dae4c0b6f7b5d4c5353dc9205628a30a24342b2aae",
+      "protected": false
+    },
+    {
+      "id": "u0466-099",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Hedgecock A. P., 191",
+      "en_sha256": "f18648f2ffeb5525fb4af6124e0466bd30b567b90915b26d3e6f8d08a221fa5e",
+      "protected": false
+    },
+    {
+      "id": "u0466-100",
+      "page": 466,
+      "kind": "index_entry",
+      "en": "Helm R., 124, 166, 309",
+      "en_sha256": "95066b475d711705d69c58e3819216040c8d6e0533ead8adfc226e37df4d47b6",
+      "protected": false
+    },
+    {
+      "id": "u0467-001",
+      "page": 467,
+      "kind": "running_header",
+      "en": "Index",
+      "en_sha256": "39c3be1198a2fddf18d03608348d9cfaf8823d2dda4d5ff13fdb851bd15d29ea",
+      "protected": false
+    },
+    {
+      "id": "u0467-002",
+      "page": 467,
+      "kind": "page_number",
+      "en": "450",
+      "en_sha256": "83151157c10d85af7c84657c71c3e3603d955160f0526fce672481da83a2e090",
+      "protected": true
+    },
+    {
+      "id": "u0467-003",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "heuristic, 188",
+      "en_sha256": "a177d9de7865d4b2dad7f024f11b62f9c46104b6e92fdd5c8ee39c95bbf82636",
+      "protected": false
+    },
+    {
+      "id": "u0467-004",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Hoffman R., 9",
+      "en_sha256": "7a56a9411c6d49333de5033308d585becfda7b7e7ee230c3512c95b6b862716c",
+      "protected": false
+    },
+    {
+      "id": "u0467-005",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Hollywood principle, 308",
+      "en_sha256": "4df74e12c2ef322eda81ff61eb39efd811c2d3d687d9ed3f4db1f91848be0411",
+      "protected": false
+    },
+    {
+      "id": "u0467-006",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Holm P., 240",
+      "en_sha256": "e0c266569da309c98f5c67fca394379cd5969b0271cc9e434dce660a3048a6aa",
+      "protected": false
+    },
+    {
+      "id": "u0467-007",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Homebots case study, 220",
+      "en_sha256": "d6cc20d6de96382fe270f02f03e25d1f892dbf762480cbb8d1c9a29f64433f91",
+      "protected": false
+    },
+    {
+      "id": "u0467-008",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Honda Takenaka T., 164",
+      "en_sha256": "cbbc6e8f98e294619f8d6753f70b9f32209912bab775f9fd07c6da0900bb2e54",
+      "protected": false
+    },
+    {
+      "id": "u0467-009",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Hori M., 161, 164, 165",
+      "en_sha256": "11072ae933080de7f4be80516f51af55959262547a509700192116deea8afe32",
+      "protected": false
+    },
+    {
+      "id": "u0467-010",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "housing case study, 241",
+      "en_sha256": "4636292f3fb75d70c864277bb7a9804bb82bc9ec342c638c9afb2f2567245c0c",
+      "protected": false
+    },
+    {
+      "id": "u0467-011",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Höök K., 240",
+      "en_sha256": "ccb869c856409578738c80176879b11dca7795a6de6fa436dc974287d640e7cb",
+      "protected": false
+    },
+    {
+      "id": "u0467-012",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "ice-cream product development case study, 50",
+      "en_sha256": "75596cf5218658fe58b5d8cf9a5c84035f39a80c668d7da2b81d7af823feb3e5",
+      "protected": false
+    },
+    {
+      "id": "u0467-013",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "impact and improvements study, 27",
+      "en_sha256": "308d68f3ff0e59dc608fd334c3bddf889f209fe529482e47665ad33ad416083f",
+      "protected": false
+    },
+    {
+      "id": "u0467-014",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "implementation platform, 275, 279",
+      "en_sha256": "441000c5123edfac31e6cace9935ae1731a590146a72db7c240fe79dce87f64a",
+      "protected": false
+    },
+    {
+      "id": "u0467-015",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "implicit universal quantification, 326",
+      "en_sha256": "e0a46ff252582d145ce310c901f161f3b7134ff019bf6aeffd1a50d3dd586f31",
+      "protected": false
+    },
+    {
+      "id": "u0467-016",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "import mechanism, 327",
+      "en_sha256": "9d7e847b4d5f24ed71880fdca29704b2f52811bf58ae16a8043e8af1053d5859",
+      "protected": false
+    },
+    {
+      "id": "u0467-017",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference, 89, 104, 414",
+      "en_sha256": "e9d4e40e85251f9cc296774d15c5c72e00ff7a647c72304560b10a1177a97c78",
+      "protected": false
+    },
+    {
+      "id": "u0467-018",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "abstract, 265, 332",
+      "en_sha256": "baee76c48ca0e763aa56b500a7c13d62ec24b0c5523091e23c3c0268ec33fe6c",
+      "protected": false
+    },
+    {
+      "id": "u0467-019",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "assign, 211, 333",
+      "en_sha256": "9867bd812c4d1929822371d27c49488ab66564095ccddf435648af525d0241a8",
+      "protected": false
+    },
+    {
+      "id": "u0467-020",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "classify, 334",
+      "en_sha256": "9b4b2ab1c79162a287029207ae3bf580cceab81bb650f90c1056405e0b079d6a",
+      "protected": false
+    },
+    {
+      "id": "u0467-021",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "compare, 115, 334",
+      "en_sha256": "2c56456d32796d12d18be602f9ca2001d995f991f9b36d27129e5bf3a5027d86",
+      "protected": false
+    },
+    {
+      "id": "u0467-022",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "compute, 152, 333",
+      "en_sha256": "31686d4a9efb6acf904d4bf680cf6c2ce3ee7cef086a5846416be2c8dd318b9e",
+      "protected": false
+    },
+    {
+      "id": "u0467-023",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "cover, 105, 110, 114, 115, 143, 182, 335, 337",
+      "en_sha256": "7e5c31b3bb0f175aa21b4d1122aedfefb0e214222429e8fa262da1fd0c7a8c4f",
+      "protected": false
+    },
+    {
+      "id": "u0467-024",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "critique, 152, 335, 336",
+      "en_sha256": "e5fd498bc3951a259de7a8cfbda507d7b3c382676e46a67f741bdad7edaad46e",
+      "protected": false
+    },
+    {
+      "id": "u0467-025",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "evaluate, 265, 266, 301, 336",
+      "en_sha256": "bd3124c7a7275bc9e52344257025290a9113e1c50e99c4f4960bc541d0a6ae5d",
+      "protected": false
+    },
+    {
+      "id": "u0467-026",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "generate, 147, 159, 336, 337",
+      "en_sha256": "377c76c0afbbe759ce346403dc01abd7094410a5d5e2da18eb03ca3c78c96b0e",
+      "protected": false
+    },
+    {
+      "id": "u0467-027",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "group, 211, 337",
+      "en_sha256": "97fb1c0910ed922f026fe84a7722a980e0d25d91908751e1cff6fb2895484cd5",
+      "protected": false
+    },
+    {
+      "id": "u0467-028",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "match, 182, 265, 304, 337",
+      "en_sha256": "369895599f2806963ea49ea1be7108cccbedf3504ed7217edb103e2b3ee09aac",
+      "protected": false
+    },
+    {
+      "id": "u0467-029",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "modify, 165, 338",
+      "en_sha256": "b65b4d59eaf3bf7c8e01f801a152b5c0b2fb293ada85a18f600a7ed878863f6e",
+      "protected": false
+    },
+    {
+      "id": "u0467-030",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "operationalize, 338",
+      "en_sha256": "6a1a9882bffcba383a888ae6f3f4ea1fa17da90ebc92fbea5e59c82ec17dce8e",
+      "protected": false
+    },
+    {
+      "id": "u0467-031",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "predict, 111, 115, 182, 339",
+      "en_sha256": "e36f339e2a13976904ebff14c078b5559452af4cf1bb5a860692f7dd794cd10c",
+      "protected": false
+    },
+    {
+      "id": "u0467-032",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "propose, 339",
+      "en_sha256": "ed8affd8a76e516550e732f2b6ee4e0c3a19acacbd0ddffc73e64c84b337d20b",
+      "protected": false
+    },
+    {
+      "id": "u0467-033",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "select, 140, 141, 165, 179, 265, 340, 341",
+      "en_sha256": "8b924d8a412b0040ab62787dd95c6575e1fc21afefdffb5b6f0c4dd6a1159b79",
+      "protected": false
+    },
+    {
+      "id": "u0467-034",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "select-subset, 211",
+      "en_sha256": "76fa5d448c747296d7c1650a839729057e94f48c48003dda615dcf57a33fa8c0",
+      "protected": false
+    },
+    {
+      "id": "u0467-035",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "sort, 340",
+      "en_sha256": "159081d4c654bd7343ff97b237b73e0375e923726bc0c1f2c527a57d19a4b692",
+      "protected": false
+    },
+    {
+      "id": "u0467-036",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "specify, 132, 143, 265, 341",
+      "en_sha256": "ec9037f532b04fe49e446127953c04557cfa1cadd15e7d813c785f584a3313f5",
+      "protected": false
+    },
+    {
+      "id": "u0467-037",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "verify, 341",
+      "en_sha256": "6571904f120f3526d822f763f6bedbaceacd89a00ac9b1ecbf8d660d25e74a64",
+      "protected": false
+    },
+    {
+      "id": "u0467-038",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference capability, 109",
+      "en_sha256": "59c972ce32ea007301287c2ffa88747e5ba1ea744bc0783e50fb9d1f60484662",
+      "protected": false
+    },
+    {
+      "id": "u0467-039",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference catalog, 332",
+      "en_sha256": "7db603f84599710e4af3010f1b2a1834699844d8c0c5abbad220b702b4db49c5",
+      "protected": false
+    },
+    {
+      "id": "u0467-040",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference design, 285",
+      "en_sha256": "621a060ffd31f39689a441c251bb3000535c5982dc3522019a2bee75fae9b463",
+      "protected": false
+    },
+    {
+      "id": "u0467-041",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference implementation, 300",
+      "en_sha256": "05feff2fe2cf1e85812538932f08822cbbd9af00082768862004590ae16dcad4",
+      "protected": false
+    },
+    {
+      "id": "u0467-042",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference knowledge, 89, 104, 264, 412",
+      "en_sha256": "276be2bb23e1c4ff932f8fd4ff029d80c12e32f7e7639d49e89b9e1e7eaf9042",
+      "protected": false
+    },
+    {
+      "id": "u0467-043",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "guidelines, 179",
+      "en_sha256": "8fb9caec7515833a9e932e773e6493d047d6bcdbe413a836ad5b4c8e3031fa0e",
+      "protected": false
+    },
+    {
+      "id": "u0467-044",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference method, 285, 291",
+      "en_sha256": "2b2c626c8987dd62e92b9c303f586a6b031e67c1b2c4157d2b67576e5e3c7f95",
+      "protected": false
+    },
+    {
+      "id": "u0467-045",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference specification, 105",
+      "en_sha256": "5c3d683ce17eaf66c9755b4bcbe23c9668f687bfc97bf8d6e736d17d4eadebea",
+      "protected": false
+    },
+    {
+      "id": "u0467-046",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference standardization, 331",
+      "en_sha256": "e8da7f6da1e6b75adfa47e1b00ad37fdf677373edc2572b422e3ce2f8c3a0e29",
+      "protected": false
+    },
+    {
+      "id": "u0467-047",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference step, see inference",
+      "en_sha256": "95f1d9ec1197e936e0df7f3d69adb5d9cc4fc73dbf8b0eb46ec4d05d504fbefe",
+      "protected": false
+    },
+    {
+      "id": "u0467-048",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference structure, 109, 434",
+      "en_sha256": "17638141a5a94c8a677bab0083337545fe5439e853135bd27901de0487b27f34",
+      "protected": false
+    },
+    {
+      "id": "u0467-049",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "annotated, 111, 255",
+      "en_sha256": "1b3f569316c78b11ba92c6fc5caf6a935b2389cc316d78f00d11d3f3d7c98a59",
+      "protected": false
+    },
+    {
+      "id": "u0467-050",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "application assessment, 255",
+      "en_sha256": "17cec6ffa4e057baf17dc17df82b20cd7b38546560024c62868b6eee68c40dab",
+      "protected": false
+    },
+    {
+      "id": "u0467-051",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "car diagnosis, 109",
+      "en_sha256": "5c5827bd27d89911b07d1e36a0bcd49d82f69e815df5282adb4a64c4c944382d",
+      "protected": false
+    },
+    {
+      "id": "u0467-052",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "level of detail, 175",
+      "en_sha256": "6420d2d737dec672b337eff5de0314552ebd5729871673c6579771c3f733c84f",
+      "protected": false
+    },
+    {
+      "id": "u0467-053",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "provisional, 177",
+      "en_sha256": "e16efd70ca90303e9cfa42a44f98c5d5ce0f7f214aec4c1dc2f6510ffb1effde",
+      "protected": false
+    },
+    {
+      "id": "u0467-054",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "static role in, 110",
+      "en_sha256": "151af18e168caaaafcc596c51f3bd1c7711d1669bbba4d7ca4fdc8e3a4328dc9",
+      "protected": false
+    },
+    {
+      "id": "u0467-055",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference typology, 179",
+      "en_sha256": "58f00c63e066031582ba20e6ecc7547c9b0e0d853fd74de9507604ba798ee0f7",
+      "protected": false
+    },
+    {
+      "id": "u0467-056",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inference-domain mapping, 108",
+      "en_sha256": "042aa9576dab5bbf318d14e4b140233b18d918e55c664d729ec0af361f2ceb59",
+      "protected": false
+    },
+    {
+      "id": "u0467-057",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "information, 3, 85",
+      "en_sha256": "d886c78141d7dfd3ab8556133ddb1aae64c1db56aeb4068f9fbfaa5b3b017b99",
+      "protected": false
+    },
+    {
+      "id": "u0467-058",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "information exchange specification, 228, 229",
+      "en_sha256": "66c34d98f832cb891294cf21ae54d110d0d5bf80a59409e58940c51910c68475",
+      "protected": false
+    },
+    {
+      "id": "u0467-059",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "information source, 170",
+      "en_sha256": "c05fa643f95c0eb75b82469ac5ec14a4dca012bc0bedfda45976c215b5220c06",
+      "protected": false
+    },
+    {
+      "id": "u0467-060",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "information structure, 46",
+      "en_sha256": "6f52cd0a95d9f8cf67d51011fd6ce65244e2950e42cc2adb60c001e6cc1c6050",
+      "protected": false
+    },
+    {
+      "id": "u0467-061",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "instance, 183, 411",
+      "en_sha256": "e5faa1dbf9ad110ac0288799d43bf9e32451ab7b42a5f668a5a6e9fe667ba9ba",
+      "protected": false
+    },
+    {
+      "id": "u0467-062",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "integer, 360",
+      "en_sha256": "98fdb7611557b930f3a5b916c868942e3448d87eedfb58183b3c76bfdf41d86a",
+      "protected": false
+    },
+    {
+      "id": "u0467-063",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "interaction, 369",
+      "en_sha256": "53b4da1a4802f332dee4f830a52f66185b47d242e597a5563de563530a47cea3",
+      "protected": false
+    },
+    {
+      "id": "u0467-064",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "interpretation model, 166, 177",
+      "en_sha256": "dbe8b3d2b766da3aa7fc383b1da4a0be51b32b9b8b52d0f16d41ae07ffef5621",
+      "protected": false
+    },
+    {
+      "id": "u0467-065",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "interview, 192",
+      "en_sha256": "c575bfd7f78a6aff12a374748841d3c1319f352df5d5c6ac6d9d13283fd7b1d3",
+      "protected": false
+    },
+    {
+      "id": "u0467-066",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "structured, 192",
+      "en_sha256": "bc477ec1cdc673e1284c6a914b33b6cf6e87183c5df8fb39678de57f93d65ada",
+      "protected": false
+    },
+    {
+      "id": "u0467-067",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "unstructured, 192",
+      "en_sha256": "f6e5481fe73c6e37d0582cb407d9e8050e0c49e966b9605039de7f93eaabae47",
+      "protected": false
+    },
+    {
+      "id": "u0467-068",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "inverse, 96",
+      "en_sha256": "5193fdac6ba975aa12a3a709f5e430c912e0cb3ccd678756029a2873c13718ed",
+      "protected": false
+    },
+    {
+      "id": "u0467-069",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Jacobson I., 121, 347, 376",
+      "en_sha256": "4b04b7a8ebfb938c10444ece84bff47a2185c007090238df3af76298f5949257",
+      "protected": false
+    },
+    {
+      "id": "u0467-070",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Johansson H. J., 66",
+      "en_sha256": "cef9ee6dfa2e39fcffaf628a958667883eb4ff10dd3755a0d1c16a7d55c1b170",
+      "protected": false
+    },
+    {
+      "id": "u0467-071",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Johnson L., 194",
+      "en_sha256": "8df611676e978425cbf7bc0242b6a38721d06c89da726af1a4182819aa69adc5",
+      "protected": false
+    },
+    {
+      "id": "u0467-072",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Johnson N., 194",
+      "en_sha256": "09d1e7479a0b1534d58f3a2fef0ece85facf9bb7a5ba851a06adf37e74d28357",
+      "protected": false
+    },
+    {
+      "id": "u0467-073",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Johnson R., 124, 166, 309",
+      "en_sha256": "6328a09d1ed527d02d40f091e81e0ce0ec94f499bd72be9ec5562dc6e2e3be57",
+      "protected": false
+    },
+    {
+      "id": "u0467-074",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Johnson T. R., 23",
+      "en_sha256": "f2480c4e7579f9fddecbcad82d0e00c0679dc6aca7112a2c915bc6880271e929",
+      "protected": false
+    },
+    {
+      "id": "u0467-075",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Jonsson P., 347",
+      "en_sha256": "4d38f7f8f637343f93581f88b570777d3ec4a05d7b768469fc373d6647f2047e",
+      "protected": false
+    },
+    {
+      "id": "u0467-076",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "KADS project, 166",
+      "en_sha256": "e68d77c85dbe65a01700ba1e56556c42a6e1a4c3a84ac469c83c72b70a070016",
+      "protected": false
+    },
+    {
+      "id": "u0467-077",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Kahneman D., 191",
+      "en_sha256": "62c4d6d180545f2329caab579ef04e745c773e35f5fd5b89e81f8cb5b3bdd4f5",
+      "protected": false
+    },
+    {
+      "id": "u0467-078",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Karbach W., 345",
+      "en_sha256": "dd183e798d51a89a7ff81558acaf884c34f960707f62b874d09aa3b0bc4874ef",
+      "protected": false
+    },
+    {
+      "id": "u0467-079",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "KBS, 23",
+      "en_sha256": "d7c8e8e26b61b1c3328b9b914b4dd91d062e62bc947373e718645ce9535b38ca",
+      "protected": false
+    },
+    {
+      "id": "u0467-080",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Kelly G. A., 200",
+      "en_sha256": "37f07772223b1cfb21430e899a88e4d0ca98a2b81a861fc93978e1718e3fc825",
+      "protected": false
+    },
+    {
+      "id": "u0467-081",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Kirwan B., 67",
+      "en_sha256": "e8ff1efc85e69ec62b844e24b3dfcc10e41271ac9f25da74600aa24b68743dc0",
+      "protected": false
+    },
+    {
+      "id": "u0467-082",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "Klinker G., 345",
+      "en_sha256": "4d9c7801adbca764a86ede52264f2ab419b3d69ded723524fd72a2077fe5d61e",
+      "protected": false
+    },
+    {
+      "id": "u0467-083",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "KM-1, 185, 186",
+      "en_sha256": "6df0ea98b42f4b82a9127d001b6616fbfedeb2dc068a2cb54811e2d941fcd46e",
+      "protected": false
+    },
+    {
+      "id": "u0467-084",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge, 3, 86",
+      "en_sha256": "ef7e35300df3f42f17a2978bb46dc6d06cd37f07d0b97a9b3319235eefb97ea3",
+      "protected": false
+    },
+    {
+      "id": "u0467-085",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "as a resource, 76",
+      "en_sha256": "b4fefa149652e3625877b7fe6446e6ba800e7a043d94a5f9eca11c88977f1680",
+      "protected": false
+    },
+    {
+      "id": "u0467-086",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "creation, 70",
+      "en_sha256": "a861542b74d57ea918ab3ba4d96706e9124bf3f077be5da56f94beb4155bc75f",
+      "protected": false
+    },
+    {
+      "id": "u0467-087",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "explicit vs. tacit, 69",
+      "en_sha256": "eefc3070d9c7d12a974a9d1da8b1d31593a284b5ae944a005c52e39f2176d476",
+      "protected": false
+    },
+    {
+      "id": "u0467-088",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "nature, 85",
+      "en_sha256": "8f3148e7d9e39f0d29ade7380e1ecbaac387c73bbf53cfcd65a962a22521b590",
+      "protected": false
+    },
+    {
+      "id": "u0467-089",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "repository, 73",
+      "en_sha256": "9014a7a803b00619e44fc64466d2a77562e2c008ffafa8b30a33fd9d52a5ceaa",
+      "protected": false
+    },
+    {
+      "id": "u0467-090",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "user, 21",
+      "en_sha256": "21634b97d2c83dff8a9e944a21825c3dcc9a49bad406efaf0089a9d05e981ffb",
+      "protected": false
+    },
+    {
+      "id": "u0467-091",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge acquisition, 103",
+      "en_sha256": "acbd7ca6269711e2235b57142e393a22b3759492949318b5e7e5c7bc9e032229",
+      "protected": false
+    },
+    {
+      "id": "u0467-092",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge analyst, 20",
+      "en_sha256": "37bb2699041faa1aa206fa26c4d3e140f8a14e56826dfe7fb6267ff2181bb365",
+      "protected": false
+    },
+    {
+      "id": "u0467-093",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge asset, 32, 72, 77",
+      "en_sha256": "056351c210407b605aefb80f20c0301d84d2ca50d33db71b618956e569431834",
+      "protected": false
+    },
+    {
+      "id": "u0467-094",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge base, 91, 101, 263, 268, 410, 411",
+      "en_sha256": "32cbeffce3db3ea217f949295a1d7d6f6c702c3ba4fe5e547c5191a3cca06fee",
+      "protected": false
+    },
+    {
+      "id": "u0467-095",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "contents, 183",
+      "en_sha256": "32249137ce50b590c15b933d3996cee6099b66bc70ef36600eb1009720667606",
+      "protected": false
+    },
+    {
+      "id": "u0467-096",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "design, 286",
+      "en_sha256": "cbf998332fee2fe388afde45dd47e87e13dd54e980719a588df4f1b6de32708c",
+      "protected": false
+    },
+    {
+      "id": "u0467-097",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "types of rules in, 327",
+      "en_sha256": "79049ea494664c42158246b947f999de013a38423a073fb906217626e0aef26b",
+      "protected": false
+    },
+    {
+      "id": "u0467-098",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge category, 89",
+      "en_sha256": "34e61b0640e52cb0206e550c1205dee64ed5cc86dc46240101ce58a17024837f",
+      "protected": false
+    },
+    {
+      "id": "u0467-099",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge elicitation, 187",
+      "en_sha256": "288dc719ab2b2b57eb7aa509065615f8e369751b85c96115fc10c4bb6b153e0d",
+      "protected": false
+    },
+    {
+      "id": "u0467-100",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge engineer, 20, 171",
+      "en_sha256": "136172d2976885af4e6ebc59c5a38fae1aefd87bceb9d8b168b5dfb5a6f3cfae",
+      "protected": false
+    },
+    {
+      "id": "u0467-101",
+      "page": 467,
+      "kind": "index_entry",
+      "en": "knowledge engineering, ix, 3",
+      "en_sha256": "ec4595167d60999217120e3c1a57e681c7ec8fd6a66502a6eeb2e45101294053",
+      "protected": false
+    },
+    {
+      "id": "u0468-001",
+      "page": 468,
+      "kind": "running_header",
+      "en": "Index",
+      "en_sha256": "39c3be1198a2fddf18d03608348d9cfaf8823d2dda4d5ff13fdb851bd15d29ea",
+      "protected": false
+    },
+    {
+      "id": "u0468-002",
+      "page": 468,
+      "kind": "page_number",
+      "en": "451",
+      "en_sha256": "caa1aedb2a6ce96b39b9fde1a49e1ebcb431b6da4586da0aef56df9b78221d60",
+      "protected": true
+    },
+    {
+      "id": "u0468-003",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "benefits, 7",
+      "en_sha256": "9fc0e4021ba9b6fd67970c141b70cb2b86eb2708918d5122ef2d2d9be5f4bca8",
+      "protected": false
+    },
+    {
+      "id": "u0468-004",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "principles, 15",
+      "en_sha256": "88c0ef21e70db96bd9cfc1b066789eec1ea63cf601fd0f955d633e4e9f1a4068",
+      "protected": false
+    },
+    {
+      "id": "u0468-005",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "relation with knowledge management, 82",
+      "en_sha256": "c725d643b409e4fe8b462e1d5768b0325ed3e3adb613ded72dd16356372407f1",
+      "protected": false
+    },
+    {
+      "id": "u0468-006",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "roles in, 20",
+      "en_sha256": "e58d79f94057c2c3be4a1b0486886c62586c2657180f0b27671a9be41b13c0b4",
+      "protected": false
+    },
+    {
+      "id": "u0468-007",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "survey, 23",
+      "en_sha256": "c33a9004b9f2fcc34370b38e3567bf6c15beba6f71982e09edb5339bcb7dc66e",
+      "protected": false
+    },
+    {
+      "id": "u0468-008",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge identification, 168",
+      "en_sha256": "551313d50beb0430c771d1971e48b570bb422e2b32c740610785282058d2602f",
+      "protected": false
+    },
+    {
+      "id": "u0468-009",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge item, 170",
+      "en_sha256": "4de0bf13be0a1a2a77e47c87a3474696d762bf16182b3bf5810742a91b3342e5",
+      "protected": false
+    },
+    {
+      "id": "u0468-010",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge management, ix",
+      "en_sha256": "e1bd2776f22925319a49676f83935bf6dcfa22060cd2c9815b1be94e09d105dc",
+      "protected": false
+    },
+    {
+      "id": "u0468-011",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "act activity, 81",
+      "en_sha256": "573e952dd4e885d6db712aaa2ca955fd019879aaa70bc051064c45908668942b",
+      "protected": false
+    },
+    {
+      "id": "u0468-012",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "activities, 76",
+      "en_sha256": "0d66f3603b217cc94e269d94698a642fcb57dc56f5a3e1599f3de55fee4bf24c",
+      "protected": false
+    },
+    {
+      "id": "u0468-013",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "conceptualize activity, 79",
+      "en_sha256": "6e86acc3dc3be9da6aebb41cac089b6bfd9e184d9132f6ea24949db1b721f7d8",
+      "protected": false
+    },
+    {
+      "id": "u0468-014",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "cycle, 71",
+      "en_sha256": "48154d5cb41f598ee494c83ad1dfc05de57e0b5185540a4bffda9d8284e5dafb",
+      "protected": false
+    },
+    {
+      "id": "u0468-015",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "reflect activity, 80",
+      "en_sha256": "94d2f95dbd41b4dd2f285ab8d157f6c3e2578a71a83aeb0ae13f84ce49edd9ba",
+      "protected": false
+    },
+    {
+      "id": "u0468-016",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "relation with knowledge engineering, 82",
+      "en_sha256": "bd93041fb9b846bdf1b0efe246dcf9502ae25e9cd7d460ecc66cbe68ae2ec302",
+      "protected": false
+    },
+    {
+      "id": "u0468-017",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "strategy, 72",
+      "en_sha256": "edff3ccbb13ab037667a522c3f5387c7adfa282ad468284d7ea9487139d33b98",
+      "protected": false
+    },
+    {
+      "id": "u0468-018",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge manager, 22, 79, 342",
+      "en_sha256": "ac33518e6976d0b31ae62d6174b89753dc539172f14ac51d70f57ab540c97d33",
+      "protected": false
+    },
+    {
+      "id": "u0468-019",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge model, 19, 66, 85–121, 218, 238, 358,",
+      "en_sha256": "5631339572a52122783438d211c397ac656a4ef37df3b472d89816c7c092d9df",
+      "protected": false
+    },
+    {
+      "id": "u0468-020",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "405",
+      "en_sha256": "a73b320dc0d3a57c03f897eb28ca91e623c5ee635db59476ba3178c90b94019f",
+      "protected": true
+    },
+    {
+      "id": "u0468-021",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "documentation, 184",
+      "en_sha256": "685b23d3a079b10dd6d23e7329ae52f90d06161f447581d23399adbca4d7a013",
+      "protected": false
+    },
+    {
+      "id": "u0468-022",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "example specification, 419",
+      "en_sha256": "9c5cae68fb417ce9248acb9812c918fd4ac117e6173d8414ec000cade7cb8d34",
+      "protected": false
+    },
+    {
+      "id": "u0468-023",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "maintenance, 184",
+      "en_sha256": "acee447e08402598de8c584260ccba880fefa7ced8fa1d9cca79ee27207f2f87",
+      "protected": false
+    },
+    {
+      "id": "u0468-024",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "overview, 89",
+      "en_sha256": "93a58352ae3d86bac35d90fbbee0dd4b645ddb8df2cdea332f401172eff1ac63",
+      "protected": false
+    },
+    {
+      "id": "u0468-025",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "refinement, 168",
+      "en_sha256": "fe3ea48241e79cfc091d956eb5ac8db65a83b9f89828e87f59d5cc1b90add73e",
+      "protected": false
+    },
+    {
+      "id": "u0468-026",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "relation to other models, 88",
+      "en_sha256": "66bf2750749204558d0ad247b06b4c8851750e290924e0491f39bedab8989807",
+      "protected": false
+    },
+    {
+      "id": "u0468-027",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "reuse, 172",
+      "en_sha256": "05aa2da9a85d96e06d706482e219b4344c1d0d6376a20faca1a45aa511276664",
+      "protected": false
+    },
+    {
+      "id": "u0468-028",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "specification, 168, 175",
+      "en_sha256": "4474be19abf685518b2ecb2758cd5407a6f48db108ade73617446f186be3a587",
+      "protected": false
+    },
+    {
+      "id": "u0468-029",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "typographic conventions, 117",
+      "en_sha256": "8657d74435fea3fd76573abb10f4dbe0a1bef0e60ab7e67b881083d1c47b2446",
+      "protected": false
+    },
+    {
+      "id": "u0468-030",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "validation, 181",
+      "en_sha256": "5f39bc0a90b1bac23384016f828e63fe92d7865d963d4b0ba028bf5ca6fe4ccf",
+      "protected": false
+    },
+    {
+      "id": "u0468-031",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge orientation, 28",
+      "en_sha256": "e3d3d769a8113414cac7bc6db08370ae5439de5d69617f29e831f04057ecc7e4",
+      "protected": false
+    },
+    {
+      "id": "u0468-032",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge provider, 20, 187",
+      "en_sha256": "8dcf83ac50f8aefd15a9fb261ca80d3d62103d4e5ad31eefa20ba7c9c01bd4dd",
+      "protected": false
+    },
+    {
+      "id": "u0468-033",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge refinement, 168, 268",
+      "en_sha256": "78c8fe54810dd1f04f22f569939e3e0b6d63d358c0d71a4a7fa30d28e5910e38",
+      "protected": false
+    },
+    {
+      "id": "u0468-034",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge reuse, 331",
+      "en_sha256": "a52ad978619eadf96cbedc96ba1bb3629f15fae6138d4d8c7351029a03eca856",
+      "protected": false
+    },
+    {
+      "id": "u0468-035",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge role, 105, 414",
+      "en_sha256": "41286e32bc9d242bc8d4e2f3d996712510c7068bf87294c3062bfcec5471d6da",
+      "protected": false
+    },
+    {
+      "id": "u0468-036",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge sharing, 331",
+      "en_sha256": "637276005c02d9e73bf54ed6730e7190c5ac4ef552c6ba64b931a461d126cd98",
+      "protected": false
+    },
+    {
+      "id": "u0468-037",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge specialist, 20",
+      "en_sha256": "5fad923f4c194c090f8ad26b5c0ae4bb4a8315586d6d18f390b2fcf3e959306f",
+      "protected": false
+    },
+    {
+      "id": "u0468-038",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge specification, 168",
+      "en_sha256": "04efeddabaf6a6e3b83336a3807417d230b43c5b15226e852166f4219abc753c",
+      "protected": false
+    },
+    {
+      "id": "u0468-039",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge system, 23, 79",
+      "en_sha256": "e477b77251aebec8a30cb1e11bd98372b937d1a0dc4812148f1beeae9ea1b200",
+      "protected": false
+    },
+    {
+      "id": "u0468-040",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "failure, 26",
+      "en_sha256": "3f9000ae7e2e97ad436a20f1dedabd6e44ad9f7a1bd47a96a2322e59ea190cfa",
+      "protected": false
+    },
+    {
+      "id": "u0468-041",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "history, 13",
+      "en_sha256": "371fe7f79d5da5fe98903ff3325e0bf096c2002841014eff1f35fe359fa5bad4",
+      "protected": false
+    },
+    {
+      "id": "u0468-042",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge-based system, 23",
+      "en_sha256": "8c5e41815426ec9f8341bdd3acd6e13222fed4047612a2e033ac063ff042d9d5",
+      "protected": false
+    },
+    {
+      "id": "u0468-043",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge-level principle, 16",
+      "en_sha256": "c0502f959f443fb158bebf78ae6d12558a3a9742f2d7326fd3094af8dcb54054",
+      "protected": false
+    },
+    {
+      "id": "u0468-044",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge-system developer, 20",
+      "en_sha256": "2a3a2a845a6a9a02e1c91f44f85a6f44fb69ccd74d748df1dc244ecf65c4d692",
+      "protected": false
+    },
+    {
+      "id": "u0468-045",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "knowledge-value chain, 72",
+      "en_sha256": "24f4bda6c9566435085e4a4aa7859abe34d233c5a13698f5565860213d06eff5",
+      "protected": false
+    },
+    {
+      "id": "u0468-046",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Koster R. W., 291, 293",
+      "en_sha256": "b051af5a14efc8dbfb84fd209f7d4855fa3a1e0646bb0a1d80ec3f0c792f8e90",
+      "protected": false
+    },
+    {
+      "id": "u0468-047",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "laddering, 199",
+      "en_sha256": "fc59525a7a2d06edff4d9873e1f004e97e234919c78abbea04e3761e681c9f7c",
+      "protected": false
+    },
+    {
+      "id": "u0468-048",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "example, 206",
+      "en_sha256": "d73f01d357ae5b9c97f4c531e4995b6f8122539f3ce4bd849a0de45206cfbe53",
+      "protected": false
+    },
+    {
+      "id": "u0468-049",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Landes D., 120, 186, 313",
+      "en_sha256": "e1c8cbaf42c3f2f55f3c839a715cd1804e8ec16d660ffd5391cc9c91a1e3a9da",
+      "protected": false
+    },
+    {
+      "id": "u0468-050",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Lenat D. B., 166",
+      "en_sha256": "8e7c44af4e52e3ca2078f25f169d6929b39044e42dfb92837da4ff9cfef4843f",
+      "protected": false
+    },
+    {
+      "id": "u0468-051",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "lexicon, 168",
+      "en_sha256": "7f2d3578d5f484dcfca66313bf8af7b8000f7c77381cd21fa7a99834b7d35c6d",
+      "protected": false
+    },
+    {
+      "id": "u0468-052",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "life-cycle model, 381",
+      "en_sha256": "3a0434dcd66445fff3b5ba5fda10c95e09b660d51c57455e4756701d92dff0a9",
+      "protected": false
+    },
+    {
+      "id": "u0468-053",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Linster M., 23, 120, 214",
+      "en_sha256": "f08a275a028e5564f606b431d6ce05410579f1d8adf1c993c6d791fcc8bf4388",
+      "protected": false
+    },
+    {
+      "id": "u0468-054",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Lorensen W., 121, 347",
+      "en_sha256": "57c42e87cac76e9ae59bd7e5fda5eeaab3ee54cea77114e9395d5fd8a4bdfaeb",
+      "protected": false
+    },
+    {
+      "id": "u0468-055",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "maintainability, 274",
+      "en_sha256": "ab37356f12e0b896104262b458d5d085fd316849f450b7c4570578e8b8881ee7",
+      "protected": false
+    },
+    {
+      "id": "u0468-056",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "maintenance, 184",
+      "en_sha256": "acee447e08402598de8c584260ccba880fefa7ced8fa1d9cca79ee27207f2f87",
+      "protected": false
+    },
+    {
+      "id": "u0468-057",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Malone M. S., 82",
+      "en_sha256": "81f629aeafb2d32af3f6c956679636e3d6b97687f67c769601f3af1383eff433",
+      "protected": false
+    },
+    {
+      "id": "u0468-058",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Marcus S., 23, 120",
+      "en_sha256": "b631e762f0bec4722b8f6f90094983d99bdf02018dc4ed680c2cd52f3ce25881",
+      "protected": false
+    },
+    {
+      "id": "u0468-059",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Marques D., 345",
+      "en_sha256": "e411f2fe25f673d2b1ff9324ec6a471da41e5ae0463cecc7cfe6f1599f626c8b",
+      "protected": false
+    },
+    {
+      "id": "u0468-060",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Martin B., 9",
+      "en_sha256": "ce0eb336d6715026ce3b6481aca220fce66347a2a2fdc62bfcf2fb73d747440c",
+      "protected": false
+    },
+    {
+      "id": "u0468-061",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Martin J., 66",
+      "en_sha256": "b11d44ad30a209a3347161ab43813ca59e5843d628f09fc7fc0eade1e2dfdc1e",
+      "protected": false
+    },
+    {
+      "id": "u0468-062",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Maruyama K., 164",
+      "en_sha256": "34b83f0e8201934902d9511bb82b46a9c55d447d208120a88c4e0601849fe6ea",
+      "protected": false
+    },
+    {
+      "id": "u0468-063",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "match, 182, 265, 304, 337",
+      "en_sha256": "369895599f2806963ea49ea1be7108cccbedf3504ed7217edb103e2b3ee09aac",
+      "protected": false
+    },
+    {
+      "id": "u0468-064",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "mathematical formulas, 324",
+      "en_sha256": "62e4aaa22de39c8bab09c2f0cee284693df608fe36c272231b62f58d591a8761",
+      "protected": false
+    },
+    {
+      "id": "u0468-065",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "mathematical model, 409",
+      "en_sha256": "cd53bdfa55d2c3ca9a6283abf07bd0c8cc7a00bf2999d92299ddd80d9deeaaf5",
+      "protected": false
+    },
+    {
+      "id": "u0468-066",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "McDermott J., 345",
+      "en_sha256": "531d87a85d45b63271a77a3c7885042b014cae75e178300324246e3a0a58a3d5",
+      "protected": false
+    },
+    {
+      "id": "u0468-067",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "McGraw K. L., 214",
+      "en_sha256": "7955a1c1205dc7fd7372ccc087b35c8d7f5e7f6dc54f7d3e0652c4fe02015c94",
+      "protected": false
+    },
+    {
+      "id": "u0468-068",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "McHugh P., 66",
+      "en_sha256": "b69c2802adb8cabb6b0bccc67d26bf03966a10a88307a2a69bc17cc4cdb8e329",
+      "protected": false
+    },
+    {
+      "id": "u0468-069",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "media, 238",
+      "en_sha256": "3a3c98c146b057d68d6a719ab3c1a7f4df6ba541474cb13b1a03f4199663ab93",
+      "protected": false
+    },
+    {
+      "id": "u0468-070",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "message, 228",
+      "en_sha256": "cab7d4a3ffc1b5f8280b6055f21b7d761eca3e1404b1e4103be0ff8abac81498",
+      "protected": false
+    },
+    {
+      "id": "u0468-071",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "patterns, 233",
+      "en_sha256": "78a4f4a7b28f61f9d16726eb9772cafc8aa6694daacac2500f7cb8080a61bb01",
+      "protected": false
+    },
+    {
+      "id": "u0468-072",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "typology, 230",
+      "en_sha256": "9652bb7e3c78a1aa3590205d40e32c730b1678bd4e85e1f47c95f33857b0a2fe",
+      "protected": false
+    },
+    {
+      "id": "u0468-073",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "method-specific conceptualization, 174",
+      "en_sha256": "bcc5a779d09a81b5fbfe25e1f1a011ea1522979d9fa56b3bc99398fb73b12038",
+      "protected": false
+    },
+    {
+      "id": "u0468-074",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "method-specific domain schema, 329",
+      "en_sha256": "bad7f8f5e1fe2e9897ba74790b64cdd1092bce1deb066f4ef8b066f089f5890b",
+      "protected": false
+    },
+    {
+      "id": "u0468-075",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "methodological pyramid, 14",
+      "en_sha256": "72c677c8c11704a2dc8353c90aefcd363de5330e597d00807609b72ea5baacc6",
+      "protected": false
+    },
+    {
+      "id": "u0468-076",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "methodology, 14",
+      "en_sha256": "dc0be93e689c96de161542505548eaf7f6ade7dff334d20ce56004152f9dceaf",
+      "protected": false
+    },
+    {
+      "id": "u0468-077",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Metselaar C., 66",
+      "en_sha256": "a32aea76ffa644bfcaa67eff51d4700a165db5a4bfe9a50c6fba2a14c337c3c1",
+      "protected": false
+    },
+    {
+      "id": "u0468-078",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Meyer M. A., 191, 214",
+      "en_sha256": "a116853affd58002cb0962280f5138fcd1b66b5d0ffc108c65e6e4989901cf06",
+      "protected": false
+    },
+    {
+      "id": "u0468-079",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Michalski R. S., 201",
+      "en_sha256": "c5b2eebe1e396ebcdf550f914d75f6f9df284f57e08264cc044e0a1045665bde",
+      "protected": false
+    },
+    {
+      "id": "u0468-080",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "middle-in development, 175",
+      "en_sha256": "1080cf73c038102002b605235dafb5104869c3c1189312035f118293c824daf1",
+      "protected": false
+    },
+    {
+      "id": "u0468-081",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "middle-out development, 175",
+      "en_sha256": "4b4788b158540484e993b2d2b7ffe00fd8d5b2eedab3d8dd780a83af9f13ce01",
+      "protected": false
+    },
+    {
+      "id": "u0468-082",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "MIKE, 121, 186, 314",
+      "en_sha256": "885f017aff6025704c53699abff0ca1db6a460c481e91ecdd96f612c1099f619",
+      "protected": false
+    },
+    {
+      "id": "u0468-083",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "mining view, 15",
+      "en_sha256": "8ac66738228505182b795daf2d932873341062a33397fc58cd26ad929fdafbdd",
+      "protected": false
+    },
+    {
+      "id": "u0468-084",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Mintzberg H., 66",
+      "en_sha256": "fac8f7a5d35bd0963b697b511427235a971a1125865d8317dad93e84b3fb32f9",
+      "protected": false
+    },
+    {
+      "id": "u0468-085",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Mitchell T. M., 201",
+      "en_sha256": "4dcef9d1c3bf5c3cc45697944e85d4d834494701e3b91f99ccf9d7d611a4e404",
+      "protected": false
+    },
+    {
+      "id": "u0468-086",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "model state, 384",
+      "en_sha256": "cc4f5446bb32b3a61a2f0020ad6e074f631cb879afdff6ef6af13513db8076db",
+      "protected": false
+    },
+    {
+      "id": "u0468-087",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "model suite, 17, 381",
+      "en_sha256": "a3a1f74e4ba68efba38b7454f5be9d0769ae6cda002a04050b49ee25a6b3865b",
+      "protected": false
+    },
+    {
+      "id": "u0468-088",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Model-View-Controller architecture, 277",
+      "en_sha256": "177976c936d03d4fd0949a718ddd6d103a81a4bcd9104ff1d9be8fa5d64d8779",
+      "protected": false
+    },
+    {
+      "id": "u0468-089",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "modelling, 128",
+      "en_sha256": "64273638d1cf599b4ead432d526659084a3731db41e158d2a90c7c26bf29785e",
+      "protected": false
+    },
+    {
+      "id": "u0468-090",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "modify, 165, 338",
+      "en_sha256": "b65b4d59eaf3bf7c8e01f801a152b5c0b2fb293ada85a18f600a7ed878863f6e",
+      "protected": false
+    },
+    {
+      "id": "u0468-091",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "monitor activity, 382",
+      "en_sha256": "473c45ec20689520b53d018ce1567c82bc1d89ac0c7fb3eec1999a399189e50f",
+      "protected": false
+    },
+    {
+      "id": "u0468-092",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "monitoring, 126, 143–145",
+      "en_sha256": "c25f9685a6f046588fb52e1b6febd17865df0b33172dc5d26912dfc9910f212f",
+      "protected": false
+    },
+    {
+      "id": "u0468-093",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Motta E., 153",
+      "en_sha256": "9f36442d506f49c735d8b827cfffa57f6698e6b9dc665224d29b5918216ff59b",
+      "protected": false
+    },
+    {
+      "id": "u0468-094",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "multiple experts, 170",
+      "en_sha256": "8ebdba604bf93f70e9b4c4faa29273dad1824bf8f46448187a75bd9d25e0bed0",
+      "protected": false
+    },
+    {
+      "id": "u0468-095",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "multiplicity, see cardinality",
+      "en_sha256": "913a0e95bf93a545f28d559f9c9cfbea4c3d9c72994a47535d824c20bbddf60c",
+      "protected": false
+    },
+    {
+      "id": "u0468-096",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Musen M. A., 23, 120",
+      "en_sha256": "bd78a9ad30f16499ee37ac5dc55a92bdb191ea95da01d622b375c8068d2f9c03",
+      "protected": false
+    },
+    {
+      "id": "u0468-097",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "MVC, see Model-View-Controller",
+      "en_sha256": "d84bb7bff4317dad73d0a2a36d388a61f4d6bb3814b3dfbe72346bf3f1280ddb",
+      "protected": false
+    },
+    {
+      "id": "u0468-098",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Nakamura Y., 164",
+      "en_sha256": "6b54fb40d3dff9c764553ca9e4351dd304f96e1689c4fe4468d84b040bcc3748",
+      "protected": false
+    },
+    {
+      "id": "u0468-099",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "natural technique, 191",
+      "en_sha256": "933d2c0b0fe672d26e3df87bfc3b062b3ce82ba387ee448d49dba812a2c7c306",
+      "protected": false
+    },
+    {
+      "id": "u0468-100",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "new-solution, 116",
+      "en_sha256": "f1d5c7e893607cbcf4900dae2836b95f7706f06620669134e34d571e13ffd961",
+      "protected": false
+    },
+    {
+      "id": "u0468-101",
+      "page": 468,
+      "kind": "index_entry",
+      "en": "Newell A., 16",
+      "en_sha256": "22b1d08f33ab9931de97b5e5850b6da9f2f1905714c1481532cbae76780e0ec3",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0469-003",
+      "page": 469,
+      "en": "Nielsen J., 237",
+      "context_only": true
+    },
+    {
+      "id": "u0469-004",
+      "page": 469,
+      "en": "NMF, 324",
+      "context_only": true
+    }
+  ]
+}

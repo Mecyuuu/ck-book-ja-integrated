@@ -1,0 +1,1464 @@
+{
+  "packet_id": "pp145-156",
+  "page_start": 145,
+  "page_end": 156,
+  "source_words": 3451,
+  "target_ids": [
+    "u0145-001",
+    "u0145-002",
+    "u0145-003",
+    "u0145-004",
+    "u0145-005",
+    "u0145-006",
+    "u0145-007",
+    "u0145-008",
+    "u0145-009",
+    "u0145-010",
+    "u0145-011",
+    "u0146-001",
+    "u0146-002",
+    "u0146-003",
+    "u0146-004",
+    "u0146-005",
+    "u0146-006",
+    "u0146-007",
+    "u0146-008",
+    "u0146-009",
+    "u0146-010",
+    "u0146-011",
+    "u0146-012",
+    "u0146-013",
+    "u0146-014",
+    "u0147-001",
+    "u0147-002",
+    "u0147-003",
+    "u0147-004",
+    "u0147-005",
+    "u0147-006",
+    "u0147-007",
+    "u0147-008",
+    "u0147-009",
+    "u0147-010",
+    "u0147-011",
+    "u0147-012",
+    "u0148-001",
+    "u0148-002",
+    "u0148-003",
+    "u0148-004",
+    "u0148-005",
+    "u0148-006",
+    "u0148-007",
+    "u0149-001",
+    "u0149-002",
+    "u0149-003",
+    "u0149-004",
+    "u0149-005",
+    "u0149-006",
+    "u0149-007",
+    "u0149-008",
+    "u0149-009",
+    "u0149-010",
+    "u0149-011",
+    "u0149-012",
+    "u0149-013",
+    "u0149-014",
+    "u0149-015",
+    "u0149-016",
+    "u0150-001",
+    "u0150-002",
+    "u0150-003",
+    "u0150-004",
+    "u0150-005",
+    "u0150-006",
+    "u0150-007",
+    "u0150-008",
+    "u0150-009",
+    "u0150-010",
+    "u0150-011",
+    "u0150-012",
+    "u0150-013",
+    "u0150-014",
+    "u0151-001",
+    "u0151-002",
+    "u0151-003",
+    "u0151-004",
+    "u0151-005",
+    "u0151-006",
+    "u0151-007",
+    "u0151-008",
+    "u0151-009",
+    "u0151-010",
+    "u0151-011",
+    "u0151-012",
+    "u0151-013",
+    "u0151-014",
+    "u0151-015",
+    "u0151-016",
+    "u0151-017",
+    "u0152-001",
+    "u0152-002",
+    "u0152-003",
+    "u0152-004",
+    "u0152-005",
+    "u0152-006",
+    "u0152-007",
+    "u0152-008",
+    "u0153-001",
+    "u0153-002",
+    "u0153-003",
+    "u0153-004",
+    "u0153-005",
+    "u0153-006",
+    "u0153-007",
+    "u0153-008",
+    "u0153-009",
+    "u0153-010",
+    "u0153-011",
+    "u0153-012",
+    "u0153-013",
+    "u0153-014",
+    "u0153-015",
+    "u0153-016",
+    "u0153-017",
+    "u0154-001",
+    "u0154-002",
+    "u0154-003",
+    "u0154-004",
+    "u0154-005",
+    "u0154-006",
+    "u0154-007",
+    "u0154-008",
+    "u0154-009",
+    "u0154-010",
+    "u0154-011",
+    "u0154-012",
+    "u0154-013",
+    "u0154-014",
+    "u0154-015",
+    "u0154-016",
+    "u0154-017",
+    "u0154-018",
+    "u0154-019",
+    "u0154-020",
+    "u0154-021",
+    "u0154-022",
+    "u0154-023",
+    "u0155-001",
+    "u0155-002",
+    "u0155-003",
+    "u0155-004",
+    "u0155-005",
+    "u0155-006",
+    "u0155-007",
+    "u0155-008",
+    "u0155-009",
+    "u0155-010",
+    "u0155-011",
+    "u0155-012",
+    "u0155-013",
+    "u0155-014",
+    "u0156-001",
+    "u0156-002",
+    "u0156-003",
+    "u0156-004",
+    "u0156-005"
+  ],
+  "context_before": [
+    {
+      "id": "u0144-046",
+      "page": 144,
+      "en": "Synthesis tasks Design is a synthetic task in which the system to be constructed is some physical artifact. An example design task is the design of a car. Design tasks in general can include creative design of components, as is usual in car design. Creative design is too hard a nut to crack for current knowledge technology. In order for system construction to be feasible, we generally have to assume that all components of the artifact are predefined. This subtype of design is called configuration design. Building a boat from a set of Lego blocks is a well-known example of a configuration-design task. Another example is the configuration of a computer system.",
+      "context_only": true
+    },
+    {
+      "id": "u0144-047",
+      "page": 144,
+      "en": "Assignment is a relatively simple synthetic task, in which we have two sets of objects between which we have to create a (partial) mapping. Examples are the allocation of offices to employees or of airplanes to gates. The assignment has to be consistent with constraints",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0145-001",
+      "page": 145,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0145-002",
+      "page": 145,
+      "kind": "page_number",
+      "en": "128",
+      "en_sha256": "2747b7c718564ba5f066f0523b03e17f6a496b06851333d2d59ab6d863225848",
+      "protected": true
+    },
+    {
+      "id": "u0145-003",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "(“Boeing 747 cannot be placed on gates 35–38”) as well as conform with preferences (“KLM airplanes should be parked in Terminal 1”).",
+      "en_sha256": "0abc1dcf5cd6179980a5bf55104169a9fbdae9cd7c8731de3bc453828d3a4470",
+      "protected": false
+    },
+    {
+      "id": "u0145-004",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "Planning shares many features with design, the main difference being the type of system being constructed. Whereas design is concerned with physical object construction, planning is concerned with activities and their time dependencies. Examples of planning tasks are travel planning and the planning of building activities. Again, automation of planning tasks is usually only feasible if the basic plan elements are predefined. Because of their similarity, design models can sometimes be used for planning and vice versa.",
+      "en_sha256": "4fe12f4e75f1ef35a00de2969fdb597094bb3ac41c3eea50a417635db3f90cef",
+      "protected": false
+    },
+    {
+      "id": "u0145-005",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "Scheduling often follows planning. Planning delivers a sequence of activities; in scheduling, such sequences of activities (“jobs”) need to be allocated to resources during a certain time interval. The output is a mapping between activities and time slots, while obeying constraints (“A should be before B”) and conforming as much as possible with the preferences (“lectures by C should preferably be on Friday”). Scheduling is therefore closely related to assignment, the major distinction being the time-oriented character of scheduling. Examples of scheduling are the scheduling of lectures at a university department and job-shop scheduling in a process line of a factory.",
+      "en_sha256": "99075b465a38cebe2cdc343e8639c69b25d1729fd65f1b69ef66beb2edd8d822",
+      "protected": false
+    },
+    {
+      "id": "u0145-006",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "For completeness, we mention modelling as a synthetic task type. In modelling, we construct an abstract description of a system in order to explain or predict certain system properties or phenomena. Knowledge modelling itself is an example of a modelling task. Another example is the construction of a simulation model of a nuclear accident. Modelling tasks are seldom automated in a system, but are sometimes used in the context of knowledge management. A real-life example we have been involved with is the construction of a knowledge model of the modelling expertise of a retiring expert in nuclear accident simulations.",
+      "en_sha256": "1895de4d7bba1898b1319f80f19ca55a8f785ed1fb3ba9d9aa50dd050a839920",
+      "protected": false
+    },
+    {
+      "id": "u0145-007",
+      "page": 145,
+      "kind": "heading",
+      "en": "6.2 A Small Task Template Catalog",
+      "en_sha256": "d9e35d904b2a25b98a3376fee9994b412397e7d48d1cbd57f29df1e5b255b034",
+      "protected": false
+    },
+    {
+      "id": "u0145-008",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "In this chapter we have included a small task template catalog of relatively simple knowledge-intensive tasks. The templates were selected because they have proved useful in prior knowledge-engineering projects.",
+      "en_sha256": "a8ef8cb54685aef1db61b98b1c5d8b2f3d395b0098162485bb536404c7cf5da6",
+      "protected": false
+    },
+    {
+      "id": "u0145-009",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "The catalog contains task templates for classification, diagnosis, assessment, monitoring, configuration design, assignment, planning, and scheduling. Each task template description consists of the following parts:",
+      "en_sha256": "5f5aebda961565b9237a8cb3c2567014cb98536ab702548edb645a402b61c807",
+      "protected": false
+    },
+    {
+      "id": "u0145-010",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "General characterization Describes typical features of a task: goal, input, output, terminology. Also, some remarks are made about the relation with other task types.",
+      "en_sha256": "f19bb3a3f6ca3408624ed81c626b5c74a0110f459f4af3e624380c3f54b006ac",
+      "protected": false
+    },
+    {
+      "id": "u0145-011",
+      "page": 145,
+      "kind": "paragraph",
+      "en": "Default method A method for a task type is described in terms of roles, subfunctions, and a description of the internal control (through a control structure). We show an inference structure for the functions at the lowest level of decomposition. However, the reader should be aware that these inferences are of a provisional nature, as in practice it might well be necessary to decompose one or more inferences and thus to view them as tasks with",
+      "en_sha256": "0f1269cd07339724fb115195b5d275c68af7b8f78a9540eabbdef1eb105ed233",
+      "protected": false,
+      "continuation_to": "u0146-003"
+    },
+    {
+      "id": "u0146-001",
+      "page": 146,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0146-002",
+      "page": 146,
+      "kind": "page_number",
+      "en": "129",
+      "en_sha256": "6566230e3a3ce3774c1bbc7c18b590ae0f457bbcd511e90e3e7dca2a02e7addc",
+      "protected": true
+    },
+    {
+      "id": "u0146-003",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "internal complexity (see also the discussion in Chapter 5 of the distinction between tasks and inferences).",
+      "en_sha256": "5a47aa01546e12efa067f486ed738c0c4f7cbd27af1008bb331bd18f6b885d0c",
+      "protected": false,
+      "continuation_from": "u0145-011"
+    },
+    {
+      "id": "u0146-004",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "Method variations Some frequently occurring variations of the default method are described. For example, in the default classification method an abstraction task could be included. We do not show the changed diagrams and specifications for each variation, but these should be straightforward to construct.",
+      "en_sha256": "c6214be3a6c2aee252bfe797a8a48b22474e8f388cfccff949980a2e6d71b417",
+      "protected": false
+    },
+    {
+      "id": "u0146-005",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "Typical domain schema Each method makes assumptions about the nature of the underlying domain knowledge. For example, the classification method we describe makes assumptions about knowledge linking classes to observed features. We describe these assumptions in a tentative domain schema. Please note that the word “domain” in this latter term should be regarded with some caution: the schema can, by definition, contain no domain-specific types! The schema can best be viewed as requirements on the domain schema that the knowledge engineer has to construct for the application. The issue of the relation between a method-related domain schema and a domain-specific schema is discussed in more detail in Chapter 13.",
+      "en_sha256": "c2e1364560f45857487e630818c0371eb35a8ed21c0a4489b1b9d9f18c7882ea",
+      "protected": false
+    },
+    {
+      "id": "u0146-006",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "The major part of this chapter presents the catalog of templates. At the end we come back to the issue of using these templates in an application.",
+      "en_sha256": "93cafdee7d53553cf9124350cee797dd62a5d17328012f8e603690d36e401fd8",
+      "protected": false
+    },
+    {
+      "id": "u0146-007",
+      "page": 146,
+      "kind": "heading",
+      "en": "6.3 Classification",
+      "en_sha256": "6f699adfaeed682aef8a49dd1d20575995b17d41a06fc059fdc542bbf36ac4fe",
+      "protected": false
+    },
+    {
+      "id": "u0146-008",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "General characterization",
+      "en_sha256": "4397d499d3c204eecf5d5ae2130c531ad7465fd33f4d47bf015f9e2901ad9457",
+      "protected": false
+    },
+    {
+      "id": "u0146-009",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "Goal Classification is concerned with establishing the correct class (or",
+      "en_sha256": "e3c2b7eb61f8172a009bc2fedde7cdcbd7c906fa37fa12f7fb85fe7f96ef8cce",
+      "protected": false
+    },
+    {
+      "id": "u0146-010",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "category) for an object. The object should be available for inspection. The classification is based on characteristics of the object. Typical example Classification of an apple. Classification of the minerals in a rock.",
+      "en_sha256": "30982c4575164d3d550d43edee6f47568490f57aa4d49c55e62d8b702791b061",
+      "protected": false
+    },
+    {
+      "id": "u0146-011",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "Terminology Object: the object of which one wants to find the class or cate-",
+      "en_sha256": "9978704b9a26a52de4f088feebad92eba1e237cbf00b2934bf26ef5e17437cca",
+      "protected": false
+    },
+    {
+      "id": "u0146-012",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "gory, e.g., a certain apple. Class: a group of objects that share similar characteristics, e.g., a Granny Smith apple. Attribute: a characteristic that can either be observed or inferred, e.g., the color of an apple. Feature: an attribute-value pair that holds for a certain object, e.g., “color = green.”",
+      "en_sha256": "6c22a36992d11d8a9dd9caa4653046e75914a147e4641c5c96ad5f23fa91157b",
+      "protected": false
+    },
+    {
+      "id": "u0146-013",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "Input The object of which the class needs to be established. Output The class(es) found. Features Classification is one of the simplest analytic tasks, for which",
+      "en_sha256": "02566587ba4edf4c8589d1290fe62143673eaf5859f8ef1e53e09d5264bf25e6",
+      "protected": false
+    },
+    {
+      "id": "u0146-014",
+      "page": 146,
+      "kind": "paragraph",
+      "en": "many methods exist. Other analytic tasks can sometimes be reduced to a classification problem. Especially for diagnosis is this",
+      "en_sha256": "7d5a38b6b197bccef8ef8cfaed73383487be719a64584102219f00fc28ddd1c0",
+      "protected": false,
+      "continuation_to": "u0147-003"
+    },
+    {
+      "id": "u0147-001",
+      "page": 147,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0147-002",
+      "page": 147,
+      "kind": "page_number",
+      "en": "130",
+      "en_sha256": "38d66d9692ac590000a91b03a88da1c88d51fab2b78f63171f553ecc551a0c6f",
+      "protected": true
+    },
+    {
+      "id": "u0147-003",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "often done. Full diagnosis requires knowledge about causal behavior, but if one can simplify this to direct associations between symptoms and malfunctions, then it takes the form of a classification problem.",
+      "en_sha256": "4816db741b64e6b58ee1f8757b139f7b92e0e8b48abd796a9f1378a64bae70a0",
+      "protected": false,
+      "continuation_from": "u0146-014"
+    },
+    {
+      "id": "u0147-004",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "Default method A first decision one has to make is whether one chooses a data-driven or a solution-driven method. The data-driven approach starts off with some initial features, which are used to generate a set of candidate solutions. A solution-driven method starts with the full set of possible solutions and tries to reduce this set on the basis of the information that comes in.",
+      "en_sha256": "3978ed8444f8d2439ebf073688b171acccc2be1701f0a784390e9f8cb14668c7",
+      "protected": false
+    },
+    {
+      "id": "u0147-005",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "In most applications the solution-driven approach works best. In the first step we generate a full set of candidate solutions, e.g., all potential apple classes. Then we prune this set by gathering information about the object. We specify a characteristic that we are interested in, and obtain its value. On the basis of this new information, we eliminate candidate solutions that are inconsistent with this information. We repeat this process until we have no further means of reducing the candidate set.",
+      "en_sha256": "8d6359fe65a48347118f944d81b95718a65dfb03cb7b658683c514ba1db6853e",
+      "protected": false
+    },
+    {
+      "id": "u0147-006",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "The specification of this method is shown in Figure 6.2. The first while loop generates the set of candidate solutions. The second while loop prunes this set by obtaining new information. The method finishes if one of the following three conditions is true (see the condition of the second while loop):",
+      "en_sha256": "0312e6ee2724297b8275226f29960e516e09b894fb20a6047d1791770cfba9ac",
+      "protected": false
+    },
+    {
+      "id": "u0147-007",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "1. A single candidate remains. This class becomes the solution.",
+      "en_sha256": "355345d9dfd67e7180d0eb11d23e1ef35a1ca8a34fd82c87d1190d0cef84ce64",
+      "protected": false
+    },
+    {
+      "id": "u0147-008",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "2. The candidate set is empty. No solution is found.",
+      "en_sha256": "8aaf09d8b4384bf824dfaedcd42ebf220442cca30bd148d3008b93c62870d4b2",
+      "protected": false
+    },
+    {
+      "id": "u0147-009",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "3. No more attributes remain for which a value can be obtained. A partial solution is found in the form of the remaining set of candidates.",
+      "en_sha256": "3b26e8b5ff812dd764d0be29a5b32b9ad33ec1e1710bb03668302bec098be232",
+      "protected": false
+    },
+    {
+      "id": "u0147-010",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "Figure 6.3 shows the corresponding inference structure. Three inferences are used in this method plus a transfer function for obtaining the attribute value:",
+      "en_sha256": "687af1720757600457645fa30077eb83bb619c5f07ac3ce3228c62fb6083835a",
+      "protected": false
+    },
+    {
+      "id": "u0147-011",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "• Generate candidate In the simplest case, this step is just a look-up in the knowledge base of the potential candidate solutions.",
+      "en_sha256": "b9e14ea8cb1250305465773ba38c3d57527c72b8cef9f5741fb7ba88dbb7c663",
+      "protected": false
+    },
+    {
+      "id": "u0147-012",
+      "page": 147,
+      "kind": "paragraph",
+      "en": "• Specify attribute There are several ways of realizing this inference. The simplest way is to just do a random selection. This can work well, especially if the “cost” of obtaining information is low. Often however, a more knowledge-intensive attribute specification is required. One possibility is to define an explicit attribute ordering as is the case in a decision tree. This requires domain knowledge of the form “if attribute a has value x then ask about attribute b.” Often, experts can provide this type of attribute-ordering information. The specification knowledge then takes the form of a decision tree. A more comprehensive approach is to compute the attribute that has the highest information potential. Several algorithms for this exist. This last approach can be very efficient but may lead to system behavior that (although theoretically optimal) is alien to users and experts.",
+      "en_sha256": "753bc19a33eb790b0f31951db2ef7860a9bf54a729325f0aa1d85f44cba0a849",
+      "protected": false
+    },
+    {
+      "id": "u0148-001",
+      "page": 148,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0148-002",
+      "page": 148,
+      "kind": "page_number",
+      "en": "131",
+      "en_sha256": "eeca91fd439b6d5e827e8fda7fee35046f2def93508637483f6be8a2df7a4392",
+      "protected": true
+    },
+    {
+      "id": "u0148-003",
+      "page": 148,
+      "kind": "code",
+      "en": "TASK classification;\nROLES:\nINPUT: object: \"Object that needs to be classified\";\nOUTPUT: candidate-classes: \"Classes consistent with the object\";\nEND TASK classification;",
+      "en_sha256": "6b69aaae0bebd0a724b6b855704faf8f4a9f52e2a7ebdeeb056dd07cebe1bae2",
+      "protected": true
+    },
+    {
+      "id": "u0148-004",
+      "page": 148,
+      "kind": "code",
+      "en": "TASK-METHOD prune-candidate-set;\nREALIZES: classification;\nDECOMPOSITION:\nINFERENCES: generate, specify, match;\nTRANSFER-FUNCTIONS: obtain;\nROLES:\nINTERMEDIATE:\nclass: \"object class\";\nattribute: \"a descriptor for the object\";\nnew-feature: \"a newly obtained attribute-value pair\" ;\ncurrent-feature-se: \"the collection of features obtained\";\ntruth-value: \"indicates whether the class is consistent with\nobject features obtained during the reasoning process\";\nCONTROL-STRUCTURE:\nWHILE NEW-SOLUTION generate(object -> class) DO\ncandidate-classes := class ADD candidate-classes;\nEND WHILE\nWHILE NEW-SOLUTION specify(candidate-classes -> attribute)\nAND SIZE candidate-classes > 1 DO\nobtain(attribute -> new-feature);\ncurrent-feature-set := new-feature ADD current-feature-set;\nFOR-EACH class IN candidate-classes DO\nmatch(class + current-feature-set -> truth-value);\nIF truth-value == false\nTHEN\ncandidate-classes := candidate-classes SUBTRACT class;\nEND IF\nEND FOR-EACH\nEND WHILE\nEND TASK-METHOD prune-candidate-set;",
+      "en_sha256": "4e9787f944e3497b847cf45f5d77b166c04ec01a35d98bc5bbce806d1c733ba0",
+      "protected": true
+    },
+    {
+      "id": "u0148-005",
+      "page": 148,
+      "kind": "caption",
+      "en": "Figure 6.2 Pruning method for classification.",
+      "en_sha256": "682cc116756e890903a417460d5dd6398005295eb2d7fd79f87197eea20062aa",
+      "protected": false
+    },
+    {
+      "id": "u0148-006",
+      "page": 148,
+      "kind": "paragraph",
+      "en": "• Obtain feature Usually, one should allow the user to enter an “unknown” value. Also, sometimes there is domain knowledge that suggests that certain attributes should always be obtained together.",
+      "en_sha256": "ba591e9b292a62219f4d2c712a56560e8ac59c7bd4fbec6dccff68878af0e1cc",
+      "protected": false
+    },
+    {
+      "id": "u0148-007",
+      "page": 148,
+      "kind": "paragraph",
+      "en": "• Match This inference is executed for every candidate, and produces a truth value indicating whether the candidate class is consistent with the information collected so far. The inference should be able to handle an “unknown” value for certain attributes. The normal approach is that every candidate is consistent with an “unknown” value.",
+      "en_sha256": "cd7e9dce49e4dada163b972179f1f64655c2b9ddcfb8d2f71346c054bf35e039",
+      "protected": false
+    },
+    {
+      "id": "u0149-001",
+      "page": 149,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0149-002",
+      "page": 149,
+      "kind": "page_number",
+      "en": "132",
+      "en_sha256": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6",
+      "protected": true
+    },
+    {
+      "id": "u0149-003",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "specify",
+      "en_sha256": "a0aa99c86e2c4dd6e56c1b23929cb84bf97cc7f18bc4f2cf5b15890f0f4a0e82",
+      "protected": false
+    },
+    {
+      "id": "u0149-004",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "attribute",
+      "en_sha256": "a92bfd02c450af0360dea55f99018b267c91eb4d4dbe50142135af7282c612e6",
+      "protected": false
+    },
+    {
+      "id": "u0149-005",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "object",
+      "en_sha256": "2958d416d08aa5a472d7b509036cb7eafd542add84527e66a145ea64cb4cdc75",
+      "protected": false
+    },
+    {
+      "id": "u0149-006",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "generate",
+      "en_sha256": "24cacf5004bf68ae9daad19a5bba391d85ad1cb0b31366e89aec86fad0ab16cb",
+      "protected": false
+    },
+    {
+      "id": "u0149-007",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "candidate",
+      "en_sha256": "dda18a0e21ae47c53b4309434cbc02ae8bf764fa83a6defbb719431242722aa7",
+      "protected": false
+    },
+    {
+      "id": "u0149-008",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "obtain",
+      "en_sha256": "cf3c3437a865359b6bdba561df9b47b9286f32dcb62351b3335b386c762f505f",
+      "protected": false
+    },
+    {
+      "id": "u0149-009",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "match",
+      "en_sha256": "4945a70fa7f9c13fe1931a3372ac5798140d42eba74d0dd805a4a216ed3a8142",
+      "protected": false
+    },
+    {
+      "id": "u0149-010",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "feature",
+      "en_sha256": "2ad562319767157087dda0dec6391f4479f8a04869ab0cc8d3a9c3637dae73b5",
+      "protected": false
+    },
+    {
+      "id": "u0149-011",
+      "page": 149,
+      "kind": "figure_label",
+      "en": "truth value",
+      "en_sha256": "97944fd6a54fd393946553f7b711af3790ad071d83f26fc4cc4dcc939ab89649",
+      "protected": false
+    },
+    {
+      "id": "u0149-012",
+      "page": 149,
+      "kind": "caption",
+      "en": "Figure 6.3 Inferences structure for the pruning classification method.",
+      "en_sha256": "4fd88122e8349725f8ae3f0c9c96e3e8643267c271f3726e49191bd8412f376f",
+      "protected": false
+    },
+    {
+      "id": "u0149-013",
+      "page": 149,
+      "kind": "paragraph",
+      "en": "Method variations",
+      "en_sha256": "8829f14fae91a6adba5c80b63b587065692f69213ddc6a87425453905841068f",
+      "protected": false
+    },
+    {
+      "id": "u0149-014",
+      "page": 149,
+      "kind": "paragraph",
+      "en": "• Limited candidate generation If the full set of candidate solutions is too large, one adds a small data-driven element into the method by giving a small set of features as input to the generate step, with the idea that only those candidates are considered that are consistent with these initial data. In most cases the choice of this initial set will be quite straightforward. This set can either contain a fixed set of attributes or be dependent on the context (e.g., the location where the object is found).",
+      "en_sha256": "24e5753626e43a4d3247dd3ecd40c4ec921efbdb660515251f7f1996faa9647b",
+      "protected": false
+    },
+    {
+      "id": "u0149-015",
+      "page": 149,
+      "kind": "paragraph",
+      "en": "• User control over attribute selection In some applications we have seen that users want to control the order in which new information is provided. In this case, the attribute produced by the specify inference can be used as a suggestion to the user, who has the final control over the information to be provided. This can be achieved by changing the control flow slightly. Replace the obtain function in the second while loop of the control structure (see Figure 6.2) with the following two transfer-function invocations:",
+      "en_sha256": "0d360ba9986d1ee7ac272f00c50e7373ce83f430a0517e8ec506f07a2014d19e",
+      "protected": false
+    },
+    {
+      "id": "u0149-016",
+      "page": 149,
+      "kind": "paragraph",
+      "en": "1. A present function that shows the user the suggested new information item (i.e., a certain attribute).",
+      "en_sha256": "659d8557d2e4fe908781e55e8d187b749520d48c9e79d4ca6c5eda21e67c7712",
+      "protected": false
+    },
+    {
+      "id": "u0150-001",
+      "page": 150,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0150-002",
+      "page": 150,
+      "kind": "page_number",
+      "en": "133",
+      "en_sha256": "d2f483672c0239f6d7dd3c9ecee6deacbcd59185855625902a8b1c1a3bd67440",
+      "protected": true
+    },
+    {
+      "id": "u0150-003",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "2. A receive function that “reads in” the new feature. It can be different from the one suggested.",
+      "en_sha256": "aa1599b5525d499fdd8df7b49898e2e1c53f8db94fed1db262ab20a54d32b859",
+      "protected": false
+    },
+    {
+      "id": "u0150-004",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "• Hierarchical search through class structure In some domains, natural subtype hierarchies of classes exist. Such a hierarchy can be exploited in two ways:",
+      "en_sha256": "000ae1c49f7174012dba200b4ff5a73bf655c2eb29e4b4ae61de958e10c70293",
+      "protected": false
+    },
+    {
+      "id": "u0150-005",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "1. The hierarchy is used for attribute selection, because the supertypes often suggest attributes that discriminate between disjunct sets of candidates. The supertypes themselves are not used in the candidate set.",
+      "en_sha256": "dac31439fc5a2dbc09b7d94a0585c7632e239e80c73ad243868f497142257d50",
+      "protected": false
+    },
+    {
+      "id": "u0150-006",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "2. The hierarchy is used to guide the pruning process. Supertypes are incorporated in the candidate set. If a supertype is ruled out, all its subtypes are also ruled out.",
+      "en_sha256": "b8225357021d3afab9f58dcae458dc08a65cf63d577f83849b8d7efc6ce53d6c",
+      "protected": false
+    },
+    {
+      "id": "u0150-007",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "Typical domain schema Figure 6.4 shows a sort of minimal domain schema for classification. The object-type is the overall category to which the objects to be classified belong, e.g., apple or rock. The object type is linked to multiple object-classes that represent the categories that will act as output of the classification task, e.g., a James Grieves apple or a granite rock. An object type can be characterized by a number of attributes, such as color, shape, composition, and so on. The main knowledge category used in classification is specified in the class-constraint rule type, which allows us to define dependencies between object classes and attribute values, e.g., the object class James Grieves restricts the value of the color attribute to green or yellow-green.",
+      "en_sha256": "a71219cadafcae6349aa0d23e20a029bad2298f2f9f7c5b09c59b0f5dbde96c9",
+      "protected": false
+    },
+    {
+      "id": "u0150-008",
+      "page": 150,
+      "kind": "heading",
+      "en": "6.4 Assessment",
+      "en_sha256": "0df104d8b6c8c46338ebd7ee8bbdeddcf0636c986116ea0ac318be3d702a18dc",
+      "protected": false
+    },
+    {
+      "id": "u0150-009",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "General characterization",
+      "en_sha256": "4397d499d3c204eecf5d5ae2130c531ad7465fd33f4d47bf015f9e2901ad9457",
+      "protected": false
+    },
+    {
+      "id": "u0150-010",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "Goal Find a decision category for a case based on a set of domain-",
+      "en_sha256": "6eb77c02de710770ecda5db158dc43bb1d066581977ceb53261fd365f9a83253",
+      "protected": false
+    },
+    {
+      "id": "u0150-011",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "specific norms. Typical example Decide whether a person gets a loan she applied for.",
+      "en_sha256": "59aff29d7c1c40215e4c48d02942816eb299e2c732a94da5c9d96ccbf01a1431",
+      "protected": false
+    },
+    {
+      "id": "u0150-012",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "Terminology Case: the case to be assessed, e.g., data about the lender and the",
+      "en_sha256": "85a654a1abae14ed356b23dd63eafdc5f3e929bf9b7298e5f997ef2979d98338",
+      "protected": false
+    },
+    {
+      "id": "u0150-013",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "requested loan. Decision category: e.g., eligible-for-loan yes or no. Norms: domain knowledge that is used in making the decision, e.g., rules relating income to the amount requested. Input Data about the case (always), case-specific norms (sometimes). Output A decision category. Features The structure of assessment can look very much like monitoring.",
+      "en_sha256": "6026646a2bde5845f500464ae00f38b6fcf72e740d6eefc372305339ee39dd57",
+      "protected": false
+    },
+    {
+      "id": "u0150-014",
+      "page": 150,
+      "kind": "paragraph",
+      "en": "There are two main differences. First, in monitoring there is always a time aspect: assessment is done at one particular point in time, while in monitoring the task is performed at intervals. Second, the output is different. Monitoring delivers a discrepancy and not a decision category. This second difference is rather",
+      "en_sha256": "1aeadcc3caa13c602cc0ff2320ff8efdb9039adc9e6b682313863738cf2d7d27",
+      "protected": false
+    },
+    {
+      "id": "u0151-001",
+      "page": 151,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0151-002",
+      "page": 151,
+      "kind": "page_number",
+      "en": "134",
+      "en_sha256": "5d389f5e2e34c6b0bad96581c22cee0be36dcf627cd73af4d4cccacd9ef40cc3",
+      "protected": true
+    },
+    {
+      "id": "u0151-003",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "object type",
+      "en_sha256": "017a1661cefe5ebc4d2f6431a8875884402cbbc478eb457ae999b23e2e708173",
+      "protected": false
+    },
+    {
+      "id": "u0151-004",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "has-attribute",
+      "en_sha256": "62c287f83ee29b89d785a471a0bbecced52a6bd9201ab5584a4dfcd055b74ca4",
+      "protected": false
+    },
+    {
+      "id": "u0151-005",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "class-of",
+      "en_sha256": "6f80509f4d161394d0b78cd885325a21debfeb84539617b28c3aa631a73287d4",
+      "protected": false
+    },
+    {
+      "id": "u0151-006",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "2+",
+      "en_sha256": "6d6233cc8ad87c8bc722f73ec1e571951087d0f252d88ddbd0fce12e5337ba60",
+      "protected": true
+    },
+    {
+      "id": "u0151-007",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0151-008",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "object class",
+      "en_sha256": "32013c7ecacc63aa8d2acd6a7a6d9d11388ec57bd0e9d91a916ba5f3ec8f7e08",
+      "protected": false
+    },
+    {
+      "id": "u0151-009",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "attribute",
+      "en_sha256": "a92bfd02c450af0360dea55f99018b267c91eb4d4dbe50142135af7282c612e6",
+      "protected": false
+    },
+    {
+      "id": "u0151-010",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "requires",
+      "en_sha256": "b9014eaab626647d8cbb266e1e87c18be0ddd847def16bfbd4e25f7097555d88",
+      "protected": false
+    },
+    {
+      "id": "u0151-011",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "value: universal",
+      "en_sha256": "ff6dc41780cd3b82569bee18513116151fca238d2abd72f01067b468c14d0b6c",
+      "protected": false
+    },
+    {
+      "id": "u0151-012",
+      "page": 151,
+      "kind": "figure_label",
+      "en": "class constraint",
+      "en_sha256": "ee8dcc7f0fcfa0ec9d3ad6edf857eb0d8248acb35036c812f6376130219e6ba0",
+      "protected": false
+    },
+    {
+      "id": "u0151-013",
+      "page": 151,
+      "kind": "caption",
+      "en": "Figure 6.4 Typical domain schema for classification tasks.",
+      "en_sha256": "7278ca5aaac6ea47e2b80bb7f8b221fe8992a1fb8900ec606e32137008021126",
+      "protected": false
+    },
+    {
+      "id": "u0151-014",
+      "page": 151,
+      "kind": "paragraph",
+      "en": "subtle and often not so clear. With some effort one could view monitoring as a succession of assessment tasks in which previous results are used again in a new assessment cycle.",
+      "en_sha256": "8b5031e4c19598019368ed6dcae1db4a7e0c8c348062f86f55aab573c7b084d1",
+      "protected": false
+    },
+    {
+      "id": "u0151-015",
+      "page": 151,
+      "kind": "paragraph",
+      "en": "Default method In Chapter 10 we will see an example of an assessment method. It turns out that this assessment model is, with some variations, widely applicable to simple assessment tasks. The method specification is shown in Figure 6.5. It contains the following inferences:",
+      "en_sha256": "840a9ac5609ba754219681c77698ce9c9f4f215028942b8d120daefaa7c97e02",
+      "protected": false
+    },
+    {
+      "id": "u0151-016",
+      "page": 151,
+      "kind": "paragraph",
+      "en": "• Abstract case Almost always, some of the case data need to be abstracted. For example, in the housing application (see Chapter 10) the age and household type of the applicant need to be abstracted. The abstractions required are determined by the data used in the norms (see further). Abstraction is modelled here as an inference that is repeated until no more abstractions can be made. The abstracted features are added to the case.",
+      "en_sha256": "a0de3e8b6014749268456877d9dd58c6139a28e43105b9f911e912f1a6a369c3",
+      "protected": false
+    },
+    {
+      "id": "u0151-017",
+      "page": 151,
+      "kind": "paragraph",
+      "en": "• Specify norms After abstraction, the first step that needs to be taken is to find the norms or criteria that can be used for this case. In most assessment tasks the norms used are at least partially dependent on the case, and the case thus acts as an input role",
+      "en_sha256": "e773e00324d24c8f364823ffdb4ed4eaace027a22b2aaece16854602bfd5c4c7",
+      "protected": false
+    },
+    {
+      "id": "u0152-001",
+      "page": 152,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0152-002",
+      "page": 152,
+      "kind": "page_number",
+      "en": "135",
+      "en_sha256": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513",
+      "protected": true
+    },
+    {
+      "id": "u0152-003",
+      "page": 152,
+      "kind": "code",
+      "en": "TASK assessment;\nROLES:\nINPUT: case-description: \"The case to be assessed\";\nOUTPUT: decision: \"the result of assessing the case\";\nEND TASK assessment;",
+      "en_sha256": "3cd7776eed0274e411cc3755acc34525dbd4f5617cdeec905cd1cbb4854e6f3a",
+      "protected": true
+    },
+    {
+      "id": "u0152-004",
+      "page": 152,
+      "kind": "code",
+      "en": "TASK-METHOD assessment-with-abstraction;\nREALIZES: assessment;\nDECOMPOSITION:\nINFERENCES: abstract, specify, select, evaluate, match;\nROLES:\nINTERMEDIATE:\nabstracted-case: \"The raw data plus the abstractions\";\nnorms: \"The full set of assessment norms\";\nnorm: \"A single assessment norm\";\nnorm-value: \"Truth value of a norm for this case\";\nevaluation-results: \"List of evaluated norms\";\nCONTROL-STRUCTURE:\nWHILE\nHAS-SOLUTION abstract(case-description -> abstracted-case)\nDO\ncase-description := abstracted-case;\nEND WHILE\nspecify(abstracted-case -> norms);\nREPEAT\nselect(norms -> norm);\nevaluate(abstracted-case + norm -> norm-value);\nevaluation-results := norm-value ADD evaluation-results;\nUNTIL\nHAS-SOLUTION match(evaluation-results -> decision);\nEND REPEAT\nEND TASK-METHOD assessment-with-abstraction;",
+      "en_sha256": "b3aab78a223d85db41914743f83f059c99a284c116ffa65aef067d3d866d0e89",
+      "protected": true
+    },
+    {
+      "id": "u0152-005",
+      "page": 152,
+      "kind": "caption",
+      "en": "Figure 6.5 Method for assessment.",
+      "en_sha256": "f3659363edbf6961fac39462e8f0ef55d331fae1fefccee4b3ab6ddd4879a79b",
+      "protected": false
+    },
+    {
+      "id": "u0152-006",
+      "page": 152,
+      "kind": "paragraph",
+      "en": "for this inference. An example of a norm in a loan assessment application would be “loan amount matches income.”",
+      "en_sha256": "c96e0298e812075bd8e874098af481125cf5655e9903b294b64be1e68e565e35",
+      "protected": false
+    },
+    {
+      "id": "u0152-007",
+      "page": 152,
+      "kind": "paragraph",
+      "en": "• Select norm From the set of norms generated by the previous inference, one norm needs to be selected for evaluation. In the simplest case, this selection is done at random. Often however, there is domain knowledge available that indicates an ordering of norms evaluation. This knowledge can be used to guide the selection. It is not necessary for the selection knowledge to be complete: the system can always fall back on random selection as the default method.",
+      "en_sha256": "b165bd73d109386264b2515f3dd126ca19a4586cbaae131c13cae50a7af9d3d8",
+      "protected": false
+    },
+    {
+      "id": "u0152-008",
+      "page": 152,
+      "kind": "paragraph",
+      "en": "• Evaluate norm Evaluate the selected norm with respect to the case data. This function produces a truth value for the norm, e.g., “loan amount matches income is false.” This function is usually a quite straightforward computation.",
+      "en_sha256": "4b56dfb4f1694a348bde8a38ffd5009b1b4028269061770d815533f34b257524",
+      "protected": false
+    },
+    {
+      "id": "u0153-001",
+      "page": 153,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0153-002",
+      "page": 153,
+      "kind": "page_number",
+      "en": "136",
+      "en_sha256": "36ebe205bcdfc499a25e6923f4450fa8d48196ceb4fa0ce077d9d8ec4a36926d",
+      "protected": true
+    },
+    {
+      "id": "u0153-003",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "case",
+      "en_sha256": "bbfcd4160a1e8674dac62292ae48be4785262ad7078f9ec11b74a254ce70fa06",
+      "protected": false
+    },
+    {
+      "id": "u0153-004",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "abstract",
+      "en_sha256": "c59ddd3f7ba697a4b82003cd37637cd7fc3aac92cb9c6e4b308809dd9409e65c",
+      "protected": false
+    },
+    {
+      "id": "u0153-005",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "abstracted case",
+      "en_sha256": "8cebe79d7f376198fd406ce2347fde5d6b87032a15bc874b45ac8d038dd87561",
+      "protected": false
+    },
+    {
+      "id": "u0153-006",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "norms",
+      "en_sha256": "9e5e0d654783ba873fb4b825c92486ec4323a00da69170648bea131000b7cf78",
+      "protected": false
+    },
+    {
+      "id": "u0153-007",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "specify",
+      "en_sha256": "a0aa99c86e2c4dd6e56c1b23929cb84bf97cc7f18bc4f2cf5b15890f0f4a0e82",
+      "protected": false
+    },
+    {
+      "id": "u0153-008",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "select",
+      "en_sha256": "b1a36d25d9633ed2ac04939fcb614ccb2b513243c148f18694592ae037f9d35f",
+      "protected": false
+    },
+    {
+      "id": "u0153-009",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "evaluate",
+      "en_sha256": "10aca1d8b724381a8cbeb66e3dba3007ed1e40b0c2d9cca3448a22689311b936",
+      "protected": false
+    },
+    {
+      "id": "u0153-010",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "norm",
+      "en_sha256": "733859c1fc6b9331793b2952dde66f89cdd4d513d04d59d7b07bd3912098e79b",
+      "protected": false
+    },
+    {
+      "id": "u0153-011",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "norm value",
+      "en_sha256": "c3808055f923c7a6bf6dd118956bd0938aded931a87ba2b5241b12ee76392a03",
+      "protected": false
+    },
+    {
+      "id": "u0153-012",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "decision",
+      "en_sha256": "86ae35d58a6aa3b5742df94ef9d7162219f0106a911ae1954c1f0604aaec805d",
+      "protected": false
+    },
+    {
+      "id": "u0153-013",
+      "page": 153,
+      "kind": "figure_label",
+      "en": "match",
+      "en_sha256": "4945a70fa7f9c13fe1931a3372ac5798140d42eba74d0dd805a4a216ed3a8142",
+      "protected": false
+    },
+    {
+      "id": "u0153-014",
+      "page": 153,
+      "kind": "caption",
+      "en": "Figure 6.6 Inference structure of the assessment method.",
+      "en_sha256": "c29ba526f8d724c831b8f76abee64a0e40fc3cd40242cc34973323d05ff65440",
+      "protected": false
+    },
+    {
+      "id": "u0153-015",
+      "page": 153,
+      "kind": "paragraph",
+      "en": "• Match to see whether a solution can be found This inference checks whether the results of the evaluation lead to a decision. Sometimes, the truth value of one norm is sufficient to arrive at a decision. For example, if in the housing application in Chapter 10 one of the four norms turns out to be false for a certain case, the decision found by the match function is “not eligible for this house.”",
+      "en_sha256": "c9ccbe6f87f2707ee1ffac9cfee9c7ef9c178dd836ab8f9cac743d7187da361d",
+      "protected": false
+    },
+    {
+      "id": "u0153-016",
+      "page": 153,
+      "kind": "paragraph",
+      "en": "The inferences described are shown graphically in the inference structure of Figure 6.6.",
+      "en_sha256": "b97b14331093feea3b7cb88e5cc40ce580c7f0ec1bf0bb2eabb7aa23877702f7",
+      "protected": false
+    },
+    {
+      "id": "u0153-017",
+      "page": 153,
+      "kind": "paragraph",
+      "en": "Method variations One variation of assessment is demonstrated by the application in Chapter 10: some norms might be case-specific. For example, in the housing application (see Chapter 10) some norms were residence-specific, and could therefore not be part of the knowledge base. The method adaptations are relatively simple: make sure the case-",
+      "en_sha256": "899c2a329f269b9b3977fe9828c6cb479a6ff0b3d3bb680d0a850de82859e177",
+      "protected": false
+    },
+    {
+      "id": "u0154-001",
+      "page": 154,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0154-002",
+      "page": 154,
+      "kind": "page_number",
+      "en": "137",
+      "en_sha256": "d80eae6e96d148b3b2abbbc6760077b66c4ea071f847dab573d507a32c4d99a5",
+      "protected": true
+    },
+    {
+      "id": "u0154-003",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "case",
+      "en_sha256": "bbfcd4160a1e8674dac62292ae48be4785262ad7078f9ec11b74a254ce70fa06",
+      "protected": false
+    },
+    {
+      "id": "u0154-004",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "abstraction rule",
+      "en_sha256": "feead6ca2c7b85c4ce3a6dc91f398b689cc635b90006993228a24e3a8aa81bf8",
+      "protected": false
+    },
+    {
+      "id": "u0154-005",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "case datum",
+      "en_sha256": "e7cc858c91e44fb3346ed068928c5827695631e5c23d7801fdcc8b89c8de14eb",
+      "protected": false
+    },
+    {
+      "id": "u0154-006",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "case datum",
+      "en_sha256": "e7cc858c91e44fb3346ed068928c5827695631e5c23d7801fdcc8b89c8de14eb",
+      "protected": false
+    },
+    {
+      "id": "u0154-007",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "has abstraction",
+      "en_sha256": "9be8f98ccfa822801c4ebc84169f11940aed7d3a74dd54db58665c8dff9e4428",
+      "protected": false
+    },
+    {
+      "id": "u0154-008",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0154-009",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "value: universal",
+      "en_sha256": "ff6dc41780cd3b82569bee18513116151fca238d2abd72f01067b468c14d0b6c",
+      "protected": false
+    },
+    {
+      "id": "u0154-010",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0154-011",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "implies",
+      "en_sha256": "0762224abb8c8ee326236613ed6576567ec48153801c2310d1c6abbdf1c90418",
+      "protected": false
+    },
+    {
+      "id": "u0154-012",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "requirement",
+      "en_sha256": "f8dcb7a13bf4991a7d7969ea1c8add149e79b13ae91c0e6c13994da38eb3636a",
+      "protected": false
+    },
+    {
+      "id": "u0154-013",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "decision",
+      "en_sha256": "86ae35d58a6aa3b5742df94ef9d7162219f0106a911ae1954c1f0604aaec805d",
+      "protected": false
+    },
+    {
+      "id": "u0154-014",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "norm",
+      "en_sha256": "733859c1fc6b9331793b2952dde66f89cdd4d513d04d59d7b07bd3912098e79b",
+      "protected": false
+    },
+    {
+      "id": "u0154-015",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "indicates",
+      "en_sha256": "b4a4d44648cd8578bb09d9f60abceb670d174fd478c369695be9a5b17a365e9d",
+      "protected": false
+    },
+    {
+      "id": "u0154-016",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "truth-value: boolean",
+      "en_sha256": "1aa9b03a336ebec5c97817c9fa18f252be599460dcc7d2dff02f63f7f052de44",
+      "protected": false
+    },
+    {
+      "id": "u0154-017",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0154-018",
+      "page": 154,
+      "kind": "figure_label",
+      "en": "decision rule",
+      "en_sha256": "f0290836db8b77592b809fd03c50fe050232dec23a7c25cfff460d57d72c4312",
+      "protected": false
+    },
+    {
+      "id": "u0154-019",
+      "page": 154,
+      "kind": "caption",
+      "en": "Figure 6.7 Domain schema for the assessment method.",
+      "en_sha256": "66bf6e334d778953e19fd28452a3aefa7f7e661c0fe10847f77e67794da582e3",
+      "protected": false
+    },
+    {
+      "id": "u0154-020",
+      "page": 154,
+      "kind": "paragraph",
+      "en": "specific norms are introduced as an additional task input, and act as additional input to the specify and/or evaluate functions. This variation is depicted in Figure 10.5.",
+      "en_sha256": "c983adbd049ac6fed6bfdeaee8ce8c8587add5e04302d89f613337f05ec65ea7",
+      "protected": false
+    },
+    {
+      "id": "u0154-021",
+      "page": 154,
+      "kind": "paragraph",
+      "en": "In some applications case abstraction is not needed, and can therefore be left out. This usually does not mean that there is no abstraction, but that the input data are already provided in an abstracted form!",
+      "en_sha256": "adebffc4588b34b49a9570bd550513f3e061f918c21eeeef61cae8ff1f52ed6b",
+      "protected": false
+    },
+    {
+      "id": "u0154-022",
+      "page": 154,
+      "kind": "paragraph",
+      "en": "Another variation already mentioned above is the knowledge-intensiveness of the norm-selection function. This can be done randomly, or be guided by heuristic or statistical knowledge (e.g., “highest predictive value”). A smart selection order can be a key to efficient realization of complex assessment problems. Another issue is that norm-evaluation order is typically dictated by human expertise, and is only acceptable if done in a way understandable to experts.",
+      "en_sha256": "f81a42ac2affb593eaf007bc5dccf4d1f679ac7b412817095bf2aada7602cef9",
+      "protected": false
+    },
+    {
+      "id": "u0154-023",
+      "page": 154,
+      "kind": "paragraph",
+      "en": "Typical domain schema An overview of this assessment domain schema is given in Figure 6.7. There are four main information and knowledge types used in the default method:",
+      "en_sha256": "6e089bec23745b8b739f51b7938ecba9cbc0ab686f8ef915678e0feaf8d8bb6d",
+      "protected": false
+    },
+    {
+      "id": "u0155-001",
+      "page": 155,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0155-002",
+      "page": 155,
+      "kind": "page_number",
+      "en": "138",
+      "en_sha256": "d6a4031733610bb080d0bfa794fcc9dbdcff74834aeaab7c6b927e21e9754037",
+      "protected": true
+    },
+    {
+      "id": "u0155-003",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "1. Specification of case data: this is often a combination of features of two domain types, e.g., the applicant and the requested loan (in the loan assessment domain).",
+      "en_sha256": "0795b1c6b133b535e0228fded85e4a62ec931e90f7a27201917e9b8aa5dda795",
+      "protected": false
+    },
+    {
+      "id": "u0155-004",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "2. Case abstraction knowledge: specifies dependencies between case data (see the has-abstraction rule type in Figure 6.7).",
+      "en_sha256": "dd945487de78b60328916ee22d96236bb43362b55e231b09fed971a75c9e2ac6",
+      "protected": false
+    },
+    {
+      "id": "u0155-005",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "3. Norm-evaluation knowledge: specifies logical dependencies between case data and norms. As discussed, norm-ordering knowledge can be added as well.",
+      "en_sha256": "72511d5e43d54a30914e525b3cf255a8efa98e4db6b5f6b2ca87744dc853aadf",
+      "protected": false
+    },
+    {
+      "id": "u0155-006",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "4. Decision knowledge: specifies the decision options that can act as task output, as well as logical dependencies between norm values and a particular decision.",
+      "en_sha256": "d3ac82c9b4dbace5d0373b2e822a6299b9471695d34baa42df67553a3d6fc6d9",
+      "protected": false
+    },
+    {
+      "id": "u0155-007",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "This schema is phrased in domain-neutral terms. For a particular application these types have to mapped onto domain-specific types. For example, the case data have to be linked to domain types that represent the case, e.g., a loan-applicant and a loan.",
+      "en_sha256": "725220f8a8343c5a4fc5b6abf0cb27f5846f74d4a698fc866666c40837f907e9",
+      "protected": false
+    },
+    {
+      "id": "u0155-008",
+      "page": 155,
+      "kind": "heading",
+      "en": "6.5 Diagnosis",
+      "en_sha256": "d4e6cc1533551a6b1bc704038729bde4f9414579d9438d3d9a91225601187d0c",
+      "protected": false
+    },
+    {
+      "id": "u0155-009",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "General characterization",
+      "en_sha256": "4397d499d3c204eecf5d5ae2130c531ad7465fd33f4d47bf015f9e2901ad9457",
+      "protected": false
+    },
+    {
+      "id": "u0155-010",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "Goal Find the fault that causes a system to malfunction Typical example Diagnosis of a technical device, such as a copier.",
+      "en_sha256": "8dfc11e821be5912098587346ee3a3fbfaa836cfef07ca4f18ed74c2ecf794f9",
+      "protected": false
+    },
+    {
+      "id": "u0155-011",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "Terminology Complaint/symptom: the data that initiate a diagnostic process",
+      "en_sha256": "94398374f81aa3a214b9987df6315a10a26b211955e825401c38a9a9dab16ea8",
+      "protected": false
+    },
+    {
+      "id": "u0155-012",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "Hypothesis: a potential solution (thus a fault) Differential: the set of active hypotheses Finding(s)/evidence: additional data about the system being diagnosed Fault: the solution found by the diagnostic reasoning process. The nature of the fault representation varies, e.g., an internal system state, a component, a causal chain, or a heuristic label. Input Symptoms and/or complaints Output Fault(s) plus the evidence gathered for the fault(s) Features In principle, a diagnosis task should always have some model of",
+      "en_sha256": "2c84b55d802163ac7e6600ced116802eaea583cb988252e068c6f000ec81310a",
+      "protected": false
+    },
+    {
+      "id": "u0155-013",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "the behavior of the system being diagnosed. Sometimes however, a diagnosis task is reduced to a classification task by replacing the behavioral model with direct associations between symptoms and faults. In the default method we assume that the underlying domain knowledge contains an (albeit quite simple) causal model of system behavior.",
+      "en_sha256": "94d01308dfea42f31ff7983badecbe1f0bd074e6cf58368c2b532224dc9f7dca",
+      "protected": false
+    },
+    {
+      "id": "u0155-014",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "Default method The default method is somewhat different from the method used in the car-diagnosis application of Chapter 5. The method assumes a simple causal model in which symptoms and potential faults are placed in a causal network, and in which internal system states act as intermediate nodes. The network also contains causal links that indicate typical findings for some state (see the domain schema further on).",
+      "en_sha256": "97b0c11a509e59204b819836f135d3dd0cb49e5415ea0776a5ccac91caf79d65",
+      "protected": false
+    },
+    {
+      "id": "u0156-001",
+      "page": 156,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0156-002",
+      "page": 156,
+      "kind": "page_number",
+      "en": "139",
+      "en_sha256": "8d27ba37c5d810106b55f3fd6cdb35842007e88754184bfc0e6035f9bcede633",
+      "protected": true
+    },
+    {
+      "id": "u0156-003",
+      "page": 156,
+      "kind": "code",
+      "en": "TASK diagnosis;\nROLES:\nINPUT:\ncomplaint: \"Finding that initiates the diagnostic process\";\nOUTPUT:\nfaults: \"the faults that could have caused the complaint\";\nevidence: \"the evidence gathered during diagnosis\";\nEND TASK diagnosis;",
+      "en_sha256": "36addf007327b66a40f3e5b87fefe05fca503d632f1a792daa09451194a4a1f5",
+      "protected": true
+    },
+    {
+      "id": "u0156-004",
+      "page": 156,
+      "kind": "code",
+      "en": "TASK-METHOD causal-covering;\nREALIZES: diagnosis;\nDECOMPOSITION:\nINFERENCES: cover, select, specify, verify;\nTRANSFER-FUNCTIONS: obtain;\nROLES:\nINTERMEDIATE:\ndifferential: \"active candidate solutions\";\nhypothesis: \"candidate solution\";\nresult: \"boolean indicating result of the test\";\nexpected-finding: \"data one would normally expect to find\";\nactual-finding: \"the data actually observed in practice\";\nCONTROL-STRUCTURE:\nWHILE NEW-SOLUTION cover(complaint -> hypothesis) DO\ndifferential := hypothesis ADD differential;\nEND WHILE\nREPEAT\nselect(differential -> hypothesis);\nspecify(hypothesis -> observable);\nobtain(observable -> finding);\nevidence := finding ADD evidence;\nFOR-EACH hypothesis IN differential DO\nverify(hypothesis + evidence -> result);\nIF result == false\nTHEN differential := differential SUBTRACT hypothesis;\nEND IF\nEND FOR-EACH\nUNTIL\nSIZE differential <= 1 OR \"no more observables left\";\nEND REPEAT\nfaults := differential;\nEND TASK-METHOD causal-covering;",
+      "en_sha256": "a3a67bb736898e849d7944936d581b488eaa593560d64aae1aa9b740d91a2880",
+      "protected": true
+    },
+    {
+      "id": "u0156-005",
+      "page": 156,
+      "kind": "caption",
+      "en": "Figure 6.8 Default causal-covering method for the diagnosis task.",
+      "en_sha256": "33f6b4d280b00659055a35e636abd33171774bfacb39f3aa328f120c6a33bd34",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0157-003",
+      "page": 157,
+      "en": "hypothesis",
+      "context_only": true
+    },
+    {
+      "id": "u0157-004",
+      "page": 157,
+      "en": "specify",
+      "context_only": true
+    }
+  ]
+}

@@ -1,0 +1,1570 @@
+{
+  "packet_id": "pp277-288",
+  "page_start": 277,
+  "page_end": 288,
+  "source_words": 3092,
+  "target_ids": [
+    "u0277-001",
+    "u0277-002",
+    "u0277-003",
+    "u0277-004",
+    "u0277-005",
+    "u0277-006",
+    "u0277-007",
+    "u0277-008",
+    "u0277-009",
+    "u0277-010",
+    "u0277-011",
+    "u0277-012",
+    "u0277-013",
+    "u0278-001",
+    "u0278-002",
+    "u0278-003",
+    "u0278-004",
+    "u0278-005",
+    "u0278-006",
+    "u0278-007",
+    "u0278-008",
+    "u0278-009",
+    "u0278-010",
+    "u0278-011",
+    "u0278-012",
+    "u0278-013",
+    "u0278-014",
+    "u0279-001",
+    "u0279-002",
+    "u0279-003",
+    "u0279-004",
+    "u0279-005",
+    "u0279-006",
+    "u0279-007",
+    "u0279-008",
+    "u0279-009",
+    "u0279-010",
+    "u0279-011",
+    "u0279-012",
+    "u0280-001",
+    "u0280-002",
+    "u0280-003",
+    "u0280-004",
+    "u0280-005",
+    "u0280-006",
+    "u0280-007",
+    "u0280-008",
+    "u0280-009",
+    "u0280-010",
+    "u0280-011",
+    "u0280-012",
+    "u0280-013",
+    "u0280-014",
+    "u0280-015",
+    "u0280-016",
+    "u0280-017",
+    "u0280-018",
+    "u0280-019",
+    "u0280-020",
+    "u0281-001",
+    "u0281-002",
+    "u0281-003",
+    "u0281-004",
+    "u0281-005",
+    "u0281-006",
+    "u0281-007",
+    "u0281-008",
+    "u0281-009",
+    "u0281-010",
+    "u0281-011",
+    "u0282-001",
+    "u0282-002",
+    "u0282-003",
+    "u0282-004",
+    "u0282-005",
+    "u0282-006",
+    "u0282-007",
+    "u0282-008",
+    "u0282-009",
+    "u0282-010",
+    "u0282-011",
+    "u0282-012",
+    "u0282-013",
+    "u0283-001",
+    "u0283-002",
+    "u0283-003",
+    "u0283-004",
+    "u0283-005",
+    "u0283-006",
+    "u0283-007",
+    "u0283-008",
+    "u0283-009",
+    "u0283-010",
+    "u0283-011",
+    "u0284-001",
+    "u0284-002",
+    "u0284-003",
+    "u0284-004",
+    "u0284-005",
+    "u0284-006",
+    "u0284-007",
+    "u0284-008",
+    "u0284-009",
+    "u0284-010",
+    "u0285-001",
+    "u0285-002",
+    "u0285-003",
+    "u0285-004",
+    "u0285-005",
+    "u0285-006",
+    "u0285-007",
+    "u0285-008",
+    "u0285-009",
+    "u0285-010",
+    "u0285-011",
+    "u0285-012",
+    "u0285-013",
+    "u0285-014",
+    "u0285-015",
+    "u0285-016",
+    "u0286-001",
+    "u0286-002",
+    "u0286-003",
+    "u0286-004",
+    "u0286-005",
+    "u0286-006",
+    "u0286-007",
+    "u0286-008",
+    "u0286-009",
+    "u0286-010",
+    "u0286-011",
+    "u0286-012",
+    "u0286-013",
+    "u0286-014",
+    "u0286-015",
+    "u0286-016",
+    "u0286-017",
+    "u0286-018",
+    "u0286-019",
+    "u0286-020",
+    "u0286-021",
+    "u0286-022",
+    "u0286-023",
+    "u0286-024",
+    "u0286-025",
+    "u0286-026",
+    "u0286-027",
+    "u0286-028",
+    "u0286-029",
+    "u0286-030",
+    "u0286-031",
+    "u0286-032",
+    "u0286-033",
+    "u0286-034",
+    "u0286-035",
+    "u0286-036",
+    "u0286-037",
+    "u0286-038",
+    "u0287-001",
+    "u0287-002",
+    "u0287-003",
+    "u0288-001",
+    "u0288-002",
+    "u0288-003",
+    "u0288-004",
+    "u0288-005",
+    "u0288-006",
+    "u0288-007",
+    "u0288-008",
+    "u0288-009"
+  ],
+  "context_before": [
+    {
+      "id": "u0276-023",
+      "page": 276,
+      "en": "1. Abstracting the case description The decision knowledge in assessment is usually phrased in terms of case characteristics that abstract from individual cases and provide useful categories of cases that need to be distinguished for assessment purposes. An example in the housing domain is the notion of household-type. The concept applicant has an attribute household-size. In assessment we abstract all cases into two groups of cases: households with one person (single) or with more than one. In this way a relatively large set of cases is transformed into two sets. In this application the abstractions are of a simple nature: they concern only the age-category and the household type. In general, abstractions are an integral part of many knowledge-intensive applications. The power of abstraction seems to be an important element of (human) expertise. It is a technique that helps us to cope with the intrinsic complexity of reality.",
+      "context_only": true
+    },
+    {
+      "id": "u0276-024",
+      "page": 276,
+      "en": "2. Matching the (abstracted) case against the decision knowledge Once the case is in the right (abstracted) form, we can see how it matches with the assessment criteria. The result of this match is a decision.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0277-001",
+      "page": 277,
+      "kind": "running_header",
+      "en": "Chapter 10",
+      "en_sha256": "0e20d5547bbae86c2d1fae728234ba750d4c4bba71d87ad2d3e088cb2515a528",
+      "protected": false
+    },
+    {
+      "id": "u0277-002",
+      "page": 277,
+      "kind": "page_number",
+      "en": "260",
+      "en_sha256": "39bb88f40d3aa2b2fe9dea67be27c74765db0ebb3ff3cf8fb779af6319fa2045",
+      "protected": true
+    },
+    {
+      "id": "u0277-003",
+      "page": 277,
+      "kind": "code",
+      "en": "TASK assess-case;\nDOMAIN-NAME: asses-residence-application;\nGOAL: \"\nAssess whether an application for a residence by a certain\napplicant satisfies the criteria.\";\nROLES:\nINPUT:\ncase-description: \"Data about the applicant\nand the residence\";\ncase-specific-requirements: \"Residence-specific criteria\";\nOUTPUT:\ndecision: \"eligible or not-eligible for a residence\";\nEND TASK assess-case;",
+      "en_sha256": "b2de6bef8661df92740065b91fae95ba2ba189902030c1bc4d4d946a14127630",
+      "protected": true
+    },
+    {
+      "id": "u0277-004",
+      "page": 277,
+      "kind": "code",
+      "en": "TASK-METHOD assess-through-abstract-and-match;\nREALIZES:\nassess-case;\nDECOMPOSITION:\nTASKS: abstract-case, match-case;\nROLES:\nINTERMEDIATE:\nabstracted-case: \"Original case plus abstractions\";\nCONTROL-STRUCTURE:\nabstract-case(case-description -> abstracted-case);\nmatch-case(abstracted-case + case-specific-requirements\n-> decision);\nEND TASK-METHOD assess-through-abstract-and-match;",
+      "en_sha256": "b3c8ff38844c55a39d2febcc18030f5df6f18f78eefca595a5eb29f002a613bc",
+      "protected": true
+    },
+    {
+      "id": "u0277-005",
+      "page": 277,
+      "kind": "caption",
+      "en": "Figure 10.9 Specification of the top-level task “assess-case.” For the housing application we structured the task knowledge into one overall task and two subtasks.",
+      "en_sha256": "b862c76ae2ea5836fa716ca7d3b40b2d5d1cff4691fa085d075a80b9d773ea9f",
+      "protected": false
+    },
+    {
+      "id": "u0277-006",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "The task control within the ASSESS-CASE task is a simple sequence of the two sub-",
+      "en_sha256": "4836f759fb920ba16df5355e8630b80131a069d664e04f9916c0d0c2f9a2f58d",
+      "protected": false
+    },
+    {
+      "id": "u0277-007",
+      "page": 277,
+      "kind": "figure_label",
+      "en": "tasks. The task method introduces one additional role, namely abstracted-case",
+      "en_sha256": "760c65b218e8c029a561ea2b9457d84734cb2fcee9410cb4b3dcb2da69b8c6f2",
+      "protected": false
+    },
+    {
+      "id": "u0277-008",
+      "page": 277,
+      "kind": "figure_label",
+      "en": ". This is an",
+      "en_sha256": "c69e32f9a27654c6f554bb731d8d3564605bdb5f65e8fd64fa3fabcd2bc547cd",
+      "protected": false
+    },
+    {
+      "id": "u0277-009",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "example of an intermediate reasoning result, introduced by the decomposition.",
+      "en_sha256": "76175f416cbb92ea355217d72dbb7602aad46ff6c0fb424a50f1856a273c5aaf",
+      "protected": false
+    },
+    {
+      "id": "u0277-010",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "Domain knowledge We can now look at the domain schema provided with the assessment template (see Figure 6.7). We can see the following relationships between this schema and the housing domain:",
+      "en_sha256": "c8e0f7e0ec9f71b876dd72f362cf386e4224ebcd6e1d9a967a75571581d8a8a3",
+      "protected": false
+    },
+    {
+      "id": "u0277-011",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "• A case-datum is in fact an attribute of residence or applicant (cf. Figure 10.6). A case as a whole is in fact one instance of the residence-application relation.",
+      "en_sha256": "f477fe85dd2dd387c585180e153924bf5cc656ebc552d38b80fc93d846b06850",
+      "protected": false
+    },
+    {
+      "id": "u0277-012",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "• A norm corresponds in this domain to one of the four criteria shown in Figure 10.7.",
+      "en_sha256": "5b63fb8c1043b6d7339f5e4aa3ffd05941ecdfed37700881e0428da50fbbee90",
+      "protected": false
+    },
+    {
+      "id": "u0277-013",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "• For the three rule types (i.e., abstraction rules, criteria requirements, and decision rules), we discuss in the following paragraphs whether and in which form these exist in the housing domain.",
+      "en_sha256": "36f5773448abf820581ee87393007010c91f181f75f5c1055d2634a3f4ed885c",
+      "protected": false
+    },
+    {
+      "id": "u0278-001",
+      "page": 278,
+      "kind": "running_header",
+      "en": "Case Study: The Housing Application",
+      "en_sha256": "d059828f94cabb8278b3a90587e0896785c7642151cbd41170472a0749f02a06",
+      "protected": false
+    },
+    {
+      "id": "u0278-002",
+      "page": 278,
+      "kind": "page_number",
+      "en": "261",
+      "en_sha256": "e888a676e1926d0c08b5f11fb9116df58b62604b05846f39f8d6fc4dd0ba31f1",
+      "protected": true
+    },
+    {
+      "id": "u0278-003",
+      "page": 278,
+      "kind": "figure_label",
+      "en": "residence abstraction",
+      "en_sha256": "35ee9809f06e945fe6dba9c38d9bde0542584a1fc1ea8641695d0507dc48dd6b",
+      "protected": false
+    },
+    {
+      "id": "u0278-004",
+      "page": 278,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0278-005",
+      "page": 278,
+      "kind": "figure_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0278-006",
+      "page": 278,
+      "kind": "figure_label",
+      "en": "residence application",
+      "en_sha256": "ebb787d11a6da54c54beecc704f1275a784ef6bad0e5e50b103b873cec1207ae",
+      "protected": false
+    },
+    {
+      "id": "u0278-007",
+      "page": 278,
+      "kind": "figure_label",
+      "en": "residence application",
+      "en_sha256": "ebb787d11a6da54c54beecc704f1275a784ef6bad0e5e50b103b873cec1207ae",
+      "protected": false
+    },
+    {
+      "id": "u0278-008",
+      "page": 278,
+      "kind": "figure_label",
+      "en": "has-abstraction",
+      "en_sha256": "cddeef89581a81a3cf295e81375a59944263397a518d594b5f18fbc34fa0ea56",
+      "protected": false
+    },
+    {
+      "id": "u0278-009",
+      "page": 278,
+      "kind": "figure_label",
+      "en": "RULE-TYPE residence-abstraction; ANTECEDENT: residence-application; CARDINALITY: 1+; CONSEQUENT: residence-application; CARDINALITY: 1; CONNECTION-SYMBOL: has-abstraction; END RULE-TYPE residence-abstraction;",
+      "en_sha256": "6a237d258249aa54c23c636821ab3013a367085aea7a3b34845aa8db65573884",
+      "protected": false
+    },
+    {
+      "id": "u0278-010",
+      "page": 278,
+      "kind": "caption",
+      "en": "Figure 10.10 The rule type for abstractions. The arrows go from antecedent to consequent. Note that the intended meaning is that the antecedent and the consequent consist of expressions about feature values of the concepts indicated (in this case “residence application”).",
+      "en_sha256": "0f777e4af414e0bb51bd86a8f1e16c09dc6dcb490ecec209741bd6f0abea3c0e",
+      "protected": false
+    },
+    {
+      "id": "u0278-011",
+      "page": 278,
+      "kind": "paragraph",
+      "en": "Abstractions The abstractions that are required for this particular assessment model are simple. Basically, we need to abstract the age of applicants into a value indicating one of three possible age-category values, and we also need to abstract the number of family members into a value for household-type (single or not). Both abstracted values are used later on in the evaluation of the norm rent-fits-income (see also the rent-income table in Section 10.2).",
+      "en_sha256": "871cef48e44f32f53033e64c515e318f905e570552b6d8869e06a5bec7c757ca",
+      "protected": false
+    },
+    {
+      "id": "u0278-012",
+      "page": 278,
+      "kind": "paragraph",
+      "en": "The abstraction knowledge can be represented using a “rule type” as shown in Figure 10.10. This rule type is in fact a domain-specific version of the rule type defined in Figure 6.7. As explained earlier, rule types are a sort of relation in which the arguments are not object instances but expressions about features of an object. An example of an abstraction rule (i.e., an instance of the rule type) would look like this:",
+      "en_sha256": "a9d04a8b073c0bf0a846ec9b6fddf259cc0637332b066515e052baaae73af5c7",
+      "protected": false
+    },
+    {
+      "id": "u0278-013",
+      "page": 278,
+      "kind": "code",
+      "en": "residence-application.applicant.household-size > 1\nHAS-ABSTRACTION\nresidence-application.applicant.household-type = multiple-persons;",
+      "en_sha256": "90d45736d0ac6950cb79ff3a46103f6ce9d5e9d2d5f7788d5c70ab6fd054dd56",
+      "protected": true
+    },
+    {
+      "id": "u0278-014",
+      "page": 278,
+      "kind": "paragraph",
+      "en": "The antecedent and the consequent are separated through the connection symbol has-abstraction. The idea is that this connection symbol is chosen in such a way that it provides a meaningful name for the dependency between the antecedent and the consequent. One can see that both antecedent and consequent are expressions about attribute values of applicants. This is typical of rules, and distinguishes them from relation instances. Note that we define the expressions that can be part of a rule somewhat implicitly. The statement",
+      "en_sha256": "fb56113c107a29b8f233c4de17755e1a029cc96f07f21c03a6e28334724c0005",
+      "protected": false
+    },
+    {
+      "id": "u0279-001",
+      "page": 279,
+      "kind": "running_header",
+      "en": "Chapter 10",
+      "en_sha256": "0e20d5547bbae86c2d1fae728234ba750d4c4bba71d87ad2d3e088cb2515a528",
+      "protected": false
+    },
+    {
+      "id": "u0279-002",
+      "page": 279,
+      "kind": "page_number",
+      "en": "262",
+      "en_sha256": "9e6a72557ada15d02001f024f43f06edc4a31437e0e1bb3eeac36ca2d0c4fda7",
+      "protected": true
+    },
+    {
+      "id": "u0279-003",
+      "page": 279,
+      "kind": "code",
+      "en": "ANTECEDENT: residence-application;\nCARDINALITY: 1+;",
+      "en_sha256": "40475e1607911677d10b9c525ab6f1d832e3cbe93861357f404e4856fa78f6a7",
+      "protected": true
+    },
+    {
+      "id": "u0279-004",
+      "page": 279,
+      "kind": "paragraph",
+      "en": "in the abstraction rule type means that the antecedent of a rule instance of this type consists of at least one expression (but possibly more) about a feature of residence-application. We use the term “feature” to refer to both concept attributes and relations in which the concept is involved. For both, the “dot” notation (concept.feature) is used.",
+      "en_sha256": "c11501ad11b7c8965888bfdb2012f1daf0af8144ee6b7013594594b27c31c629",
+      "protected": false
+    },
+    {
+      "id": "u0279-005",
+      "page": 279,
+      "kind": "paragraph",
+      "en": "For the rule expressions we assume that a standard set of expression operators is available, depending on the value type of the operand. For example, if the expression concerns",
+      "en_sha256": "ec46593df9bb4ec703c04202e79c4dd0f4cace9af06a9c1e9ca09210fec92a1f",
+      "protected": false,
+      "continuation_to": "u0279-006"
+    },
+    {
+      "id": "u0279-006",
+      "page": 279,
+      "kind": "text_fragment",
+      "en": "a numeric attribute, the standard operator set is =, ≠, >, ≥, <, ≤.",
+      "en_sha256": "03b1668ff7a949cf833939526e66eb698a72571ed78e584b2dee55269f2ca50b",
+      "protected": false,
+      "continuation_from": "u0279-005"
+    },
+    {
+      "id": "u0279-007",
+      "page": 279,
+      "kind": "paragraph",
+      "en": "Criteria requirements The largest part of the domain knowledge is concerned with logical rules that specify when a certain criterion is true or false. These rules specify the requirements that need to be met for a criterion. The rule type residence-requirement (see Figure 10.11) defines this requirement knowledge in a schematic way. Again, this rule type is a domain-specific version of the rule type defined in Figure 6.7. An instance of this type is a rule in which the antecedent consists of expressions about a residence application (could concern both the residence and the applicant). The consequent is an expression about the truth value of a criterion.",
+      "en_sha256": "47737ff3382f81c0024fdbf4a5d58ab1087886bc7a6efde5f0462c307c3aae56",
+      "protected": false
+    },
+    {
+      "id": "u0279-008",
+      "page": 279,
+      "kind": "paragraph",
+      "en": "All cells in the first three columns of the rent-income table (see Table 10.1) correspond to an instance of this rule type. For example, the first cell in the first column corresponds to:",
+      "en_sha256": "7a5b64c5008bbea2f70d373cc4a91ce317fe541583863f38f0424f90ac2ff050",
+      "protected": false
+    },
+    {
+      "id": "u0279-009",
+      "page": 279,
+      "kind": "code",
+      "en": "residence-application.applicant.household-type = single-person\nresidence-application.applicant.age-category = up-to-22\nresidence-application.applicant.income < 28000\nresidence-application.residence.rent < 545\nINDICATES\nrent-fits-income.truth-value = true;",
+      "en_sha256": "69080ef8ab7a6221af3706e3587fc33ae2e2aba6f239d5454d7c6c8624a6fccf",
+      "protected": true
+    },
+    {
+      "id": "u0279-010",
+      "page": 279,
+      "kind": "paragraph",
+      "en": "Requirements for other criteria can be expressed in similar ways.",
+      "en_sha256": "675da7074f96f0712a5db2114aa93268646ba426a209a1814a02849b60616a00",
+      "protected": false
+    },
+    {
+      "id": "u0279-011",
+      "page": 279,
+      "kind": "paragraph",
+      "en": "Decision knowledge Finally, we need some domain-knowledge types concerning decisions knowledge. The decision itself can be represented through a concept definition with an attribute value indicating whether a certain applicant is eligible for a certain residence. In addition, we need a way to express the logical dependency between criteria and the decision. In our domain these decision rules are very simple: only if all criteria are true for a certain case is the applicant eligible for the residence she applied for. Again, the decision rule type can be derived from the rule type that comes with the task template (cf. Figure 6.7).",
+      "en_sha256": "3f80d51e7b20e16ea319ecb416e4bfa8a6f99dca22639875bf88f4352fc281e0",
+      "protected": false
+    },
+    {
+      "id": "u0279-012",
+      "page": 279,
+      "kind": "paragraph",
+      "en": "Domain schema overview Figure 10.11 shows the domain schema for the housing application. The domain schema resembles in many aspects the default assessment domain",
+      "en_sha256": "97b631f8d0df1dc34f8eade468fe6b2d4f981a1522edad574c5ba96994519ceb",
+      "protected": false
+    },
+    {
+      "id": "u0280-001",
+      "page": 280,
+      "kind": "running_header",
+      "en": "Case Study: The Housing Application",
+      "en_sha256": "d059828f94cabb8278b3a90587e0896785c7642151cbd41170472a0749f02a06",
+      "protected": false
+    },
+    {
+      "id": "u0280-002",
+      "page": 280,
+      "kind": "page_number",
+      "en": "263",
+      "en_sha256": "4be84111a613654b362415e563cb7607df7b203b5d303802a8a546061bbc7847",
+      "protected": true
+    },
+    {
+      "id": "u0280-003",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0280-004",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "residence requirement",
+      "en_sha256": "42d85f923d5b1bd469a174661fb9444edf86f0056d6754fb70ef6faf2fdc3121",
+      "protected": false
+    },
+    {
+      "id": "u0280-005",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "indicates",
+      "en_sha256": "b4a4d44648cd8578bb09d9f60abceb670d174fd478c369695be9a5b17a365e9d",
+      "protected": false
+    },
+    {
+      "id": "u0280-006",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "residence application",
+      "en_sha256": "ebb787d11a6da54c54beecc704f1275a784ef6bad0e5e50b103b873cec1207ae",
+      "protected": false
+    },
+    {
+      "id": "u0280-007",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0280-008",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "has abstraction",
+      "en_sha256": "9be8f98ccfa822801c4ebc84169f11940aed7d3a74dd54db58665c8dff9e4428",
+      "protected": false
+    },
+    {
+      "id": "u0280-009",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "residence criterion",
+      "en_sha256": "1c35e08a2481785ec8ea37bf8a24712254da5fcd2d1a96a5e88a5752f0ef2224",
+      "protected": false
+    },
+    {
+      "id": "u0280-010",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "residence abstraction",
+      "en_sha256": "35ee9809f06e945fe6dba9c38d9bde0542584a1fc1ea8641695d0507dc48dd6b",
+      "protected": false
+    },
+    {
+      "id": "u0280-011",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0280-012",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "residence decision rule",
+      "en_sha256": "3fa350634491970ca1f5f8f03352e8a6be3ce5670cf68473790039f06eb11d54",
+      "protected": false
+    },
+    {
+      "id": "u0280-013",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "residence decision",
+      "en_sha256": "ebf8e0fe3617fcb863805b7560a50d0098cdec15883d484094d68ab0459d8cf7",
+      "protected": false
+    },
+    {
+      "id": "u0280-014",
+      "page": 280,
+      "kind": "figure_label",
+      "en": "implies",
+      "en_sha256": "0762224abb8c8ee326236613ed6576567ec48153801c2310d1c6abbdf1c90418",
+      "protected": false
+    },
+    {
+      "id": "u0280-015",
+      "page": 280,
+      "kind": "caption",
+      "en": "Figure 10.11 Domain schema for the housing application. The attributes and subtypes defined in previous figures have been left out.",
+      "en_sha256": "f7da04e38a35b99f16f855a60ddba9c0a9009b15aee16416bea66a6edf7ece52",
+      "protected": false
+    },
+    {
+      "id": "u0280-016",
+      "page": 280,
+      "kind": "paragraph",
+      "en": "schema shown in Figure 6.7. The main difference is that here the types have domain-specific names.",
+      "en_sha256": "39151faeaed81ceb60196fc587c65802c65840adfbac0482a4c1f461c20bf965",
+      "protected": false
+    },
+    {
+      "id": "u0280-017",
+      "page": 280,
+      "kind": "paragraph",
+      "en": "Knowledge bases In knowledge modelling, unlike data modelling, we are usually interested in the “instances” of some of the object types. This concerns in particular those types of which the instances represent the static knowledge used in the reasoning process (cf. the “static roles” of inferences). The knowledge bases are the vehicles for writing down such knowledge “instances.”",
+      "en_sha256": "e32b430a68a2770ad4f8a3ca1c5f011cd0aad3084eb36a579a8af17e3a2d76b4",
+      "protected": false
+    },
+    {
+      "id": "u0280-018",
+      "page": 280,
+      "kind": "paragraph",
+      "en": "Figure 10.12 shows the specification of the two knowledge bases we identified for this domain. For historical reasons these two knowledge bases have been called respectively the system-description and the measurement-system:",
+      "en_sha256": "aee8708d82ece01ee82113b08709cee329dbceef2cd44552243dac1eb4e4d268",
+      "protected": false
+    },
+    {
+      "id": "u0280-019",
+      "page": 280,
+      "kind": "paragraph",
+      "en": "1. The knowledge base system-description contains the abstraction knowledge about applicants. The USES clause at beginning of the knowledge base tells us what kind of knowledge instances can be placed in the knowledge base. This definition is always of the form DOMAIN-TYPE from SCHEMA-NAME. We have defined only one schema, but as we discuss in Chapter 13, there can be a need to define multiple domain schemas.",
+      "en_sha256": "79c2587d067eb9caf571aad3a99d5d46ba86fbfa73c3d41bb8ffe735ea32ad54",
+      "protected": false
+    },
+    {
+      "id": "u0280-020",
+      "page": 280,
+      "kind": "paragraph",
+      "en": "2. The knowledge base measurement-system can contain instances of two different domain-knowledge types: norm requirements and decision rules.",
+      "en_sha256": "4982c82322a4ad99f62ac77af65ac7cde025cac57652b25fda54b1447814ec81",
+      "protected": false
+    },
+    {
+      "id": "u0281-001",
+      "page": 281,
+      "kind": "running_header",
+      "en": "Chapter 10",
+      "en_sha256": "0e20d5547bbae86c2d1fae728234ba750d4c4bba71d87ad2d3e088cb2515a528",
+      "protected": false
+    },
+    {
+      "id": "u0281-002",
+      "page": 281,
+      "kind": "page_number",
+      "en": "264",
+      "en_sha256": "bba58959c32abe688d9cb5222b97de973002a67c412d6a8c8d2a79ac692f32b7",
+      "protected": true
+    },
+    {
+      "id": "u0281-003",
+      "page": 281,
+      "kind": "code",
+      "en": "KNOWLEDGE-BASE system-description;\nUSES:\napplicant-abstraction FROM assessment-schema,\nEXPRESSIONS:\napplicant.household-size = 1\nHAS-ABSTRACTION\napplicant.household-type = single-person;",
+      "en_sha256": "fcabb2a8d1c2f7b286c38b0048c8061627617efa5e6e45378cebd7c4e7311b11",
+      "protected": true
+    },
+    {
+      "id": "u0281-004",
+      "page": 281,
+      "kind": "code",
+      "en": "applicant.household-size > 1\nHAS-ABSTRACTION\napplicant.household-type = multi-person;\nEND KNOWLEDGE-BASE system-description;",
+      "en_sha256": "c9807fe0cc12ad61e0b1ae8cec8d553e829448888728498bc5de9f86c826293f",
+      "protected": true
+    },
+    {
+      "id": "u0281-005",
+      "page": 281,
+      "kind": "code_comment",
+      "en": "KNOWLEDGE-BASE measurement-system;\nUSES:\nresidence-requirement FROM assessment-schema,\nresidence-decision-rule FROM assessment-schema;\nEXPRESSIONS:\n/* sample requirement for norm ‘‘rent fits income’’ */",
+      "en_sha256": "0601a056ed7ae7077d740c07510a506e58c6b8d7c5fac2d39bb36cfd68df9f39",
+      "protected": false
+    },
+    {
+      "id": "u0281-006",
+      "page": 281,
+      "kind": "code",
+      "en": "applicant.gross-yearly-income >= 70000 AND\nresidence.description.rent > 1007\nINDICATES\nrent-fits-income.truth-value = true;",
+      "en_sha256": "b8ce1aada9777f7f4c09a9d015dae3a725583b81b4b1de641179ebec074c4f5a",
+      "protected": true
+    },
+    {
+      "id": "u0281-007",
+      "page": 281,
+      "kind": "code_comment",
+      "en": "/* sample decision rule */",
+      "en_sha256": "f76f5a777d41a793d467aba5fd96ba11a4313bf49e5c2681aea1d3d5d7e2669b",
+      "protected": false
+    },
+    {
+      "id": "u0281-008",
+      "page": 281,
+      "kind": "code",
+      "en": "rent-fits-income.truth-value = false\nIMPLIES\ndecision.value = not-eligible;\nEND KNOWLEDGE-BASE measurement-system;",
+      "en_sha256": "8b02dee205b03f6ebe04819de0beb4de15d5d7bb0528172a96c0feb168814a4a",
+      "protected": true
+    },
+    {
+      "id": "u0281-009",
+      "page": 281,
+      "kind": "caption",
+      "en": "Figure 10.12 Knowledge bases for the residence-assessment application. The first knowledge base “system-description” contains the abstraction rules. The second knowledge base “measurement-system” contains both the static residence requirements, as well as the final decision rules. Only some sample rules are listed.",
+      "en_sha256": "73691df605544a00581e445da28e93fe303329191ca3fc234abebed545535389",
+      "protected": false
+    },
+    {
+      "id": "u0281-010",
+      "page": 281,
+      "kind": "paragraph",
+      "en": "The EXPRESSIONS slot of the knowledge base contains knowledge instances. These instances should belong to the types listed in the USES slot. In Figure 10.12 only a few sample rule instances are listed. During knowledge-modelspecification we typically do not yet try to list all the instances in the knowledge bases, but are satisfied with a few typical examples. In the knowledge refinement phase, the knowledge bases can be completed (see further).",
+      "en_sha256": "f73a68a02cd04bc32f4eed5f903917105268531603a8a330e82992219a7506b5",
+      "protected": false
+    },
+    {
+      "id": "u0281-011",
+      "page": 281,
+      "kind": "paragraph",
+      "en": "Having defined the tasks and their methods, as well as full domain schemas plus partial knowledge bases, we can now connect these two by completing the specification of the inferences of Figure 10.5.",
+      "en_sha256": "cdc310846bae3a580793567205bba4352adc5beca1065173bd5b15635c54a380",
+      "protected": false
+    },
+    {
+      "id": "u0282-001",
+      "page": 282,
+      "kind": "running_header",
+      "en": "Case Study: The Housing Application",
+      "en_sha256": "d059828f94cabb8278b3a90587e0896785c7642151cbd41170472a0749f02a06",
+      "protected": false
+    },
+    {
+      "id": "u0282-002",
+      "page": 282,
+      "kind": "page_number",
+      "en": "265",
+      "en_sha256": "768b84ef05f655d57fe22d488451f075365f6cd18a13073466aa826cc0ebdbfb",
+      "protected": true
+    },
+    {
+      "id": "u0282-003",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "Inference knowledge We identified five inferences that are needed to realize the assessment tasks:",
+      "en_sha256": "fdabc3ee60dccabd86e5d86131a5cbeb423dafcf7e007fb06a0c997874e3418b",
+      "protected": false
+    },
+    {
+      "id": "u0282-004",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "1. Abstract: This inference is able to take some case data, i.e., data about an applicant and a residence, as input and produce a new abstracted case datum as a result.",
+      "en_sha256": "ba9bb6c21b40a1fe486a9ff39096720350f6d9f125445d065af300ad551fa3ed",
+      "protected": false
+    },
+    {
+      "id": "u0282-005",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "2. Specify: This inference generates a list of norms that could be evaluated for a certain case. In the housing domain, there are four norms: correct residence category, correct household type, rent consistent with income, and (optionally) additional residence-specific requirements.",
+      "en_sha256": "5bb8114d5d53040235749215e14da094216b9653fe6cb98ed608fa2085768047",
+      "protected": false
+    },
+    {
+      "id": "u0282-006",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "3. Select: This inference selects one norm from the list. The selection can be done randomly, or be based on heuristics like “first the most likely one to fail.”",
+      "en_sha256": "25af8b4d8d2d57b103426b513bdfb01ebfdde7708594edf617d2848a2e348dba",
+      "protected": false
+    },
+    {
+      "id": "u0282-007",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "4. Evaluate: This inference evaluates a particular norm for the case at hand, and returns a truth value, indicating whether the norm holds for this case. An example output of this inference would be that for a particular case the norm rent-fits-income is true.",
+      "en_sha256": "dd2ddaf7b8d6a80c2713e8208bfbc3c9e936fb123fc50585d5798b4d7b66618e",
+      "protected": false
+    },
+    {
+      "id": "u0282-008",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "5. Match: The match inference takes as input all results of norms evaluation, and succeeds if a decision can be reached. In the housing domain, the decision not-eligible can be reached as soon as one of the four norms turns out to be false. The decision eligible can only be reached after all norms have been evaluated and are true.",
+      "en_sha256": "ccd76b7fdae184ed9593ff1fcbe6b12cfb6c2af2ccfabaceac943bac2cc0d6eb",
+      "protected": false
+    },
+    {
+      "id": "u0282-009",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "The inferences provide the link between the tasks and their methods on the one hand and the domain schema on the other hand. The main distinction with a task is that an inference does not have a “method” associated with it. The inference is assumed to be completely specified through its input, output, and static knowledge (the dynamic and static role definitions). No internal control is specified for the inference.",
+      "en_sha256": "b045fd8e491cc35ceca37b69c779272c2f69dc69117c98771ac70aeaccdc9875",
+      "protected": false
+    },
+    {
+      "id": "u0282-010",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "For each role used in the inference, a mapping is defined from the role to the domain objects that can play this role. In this way the functional names (the roles) provide an indirect link between the “functions” themselves (tasks and inferences) and the “data” (the domain schema).",
+      "en_sha256": "355d2b7cecc200f9806691be9775a8c301ccb69b321ff8e6e5a433df4a349244",
+      "protected": false
+    },
+    {
+      "id": "u0282-011",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "Figure 10.13 shows the textual specification of two of the inferences, namely abstract and evaluate. In Figure 10.14 the corresponding knowledge roles are specified. The textual specification of knowledge roles is richer than the graphical representation in an inference structure. The main additional piece of information concerns the domain-mapping for each knowledge role.",
+      "en_sha256": "ef706478be435e4d3ca0621c6ff97f5795a98db6dd05535a42ec58649db6a979",
+      "protected": false
+    },
+    {
+      "id": "u0282-012",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "Take, for example, the specification of abstract. In this inference three knowledge roles are used. The knowledge-role specifications show the domain mappings of inference roles to domain-knowledge constructs. The input role case-description is mapped",
+      "en_sha256": "1b6dc45f95943570d6a2156753a01c476039273b438ed23829f7b308911da55c",
+      "protected": false
+    },
+    {
+      "id": "u0282-013",
+      "page": 282,
+      "kind": "paragraph",
+      "en": "onto the domain-knowledge relation residence-application. This means that all objects of residence-application can play the role of case description. Remember that residence-application is in fact a relation between an applicant and a residence. One can see a residence-application object as a conglomerate of attribute values about a certain residence and a certain applicant. This is indeed precisely what constitutes a case description in this domain. The static role abstraction-knowledge is mapped onto the domain-knowledge",
+      "en_sha256": "3b94117933262581e057030411ee744408b667406492e2c11efda267a604efce",
+      "protected": false
+    },
+    {
+      "id": "u0283-001",
+      "page": 283,
+      "kind": "running_header",
+      "en": "Chapter 10",
+      "en_sha256": "0e20d5547bbae86c2d1fae728234ba750d4c4bba71d87ad2d3e088cb2515a528",
+      "protected": false
+    },
+    {
+      "id": "u0283-002",
+      "page": 283,
+      "kind": "page_number",
+      "en": "266",
+      "en_sha256": "ea5b27556fbb134def2c2fbf944d9cdda3dbdb6b10473a1aec59f6f170c4ca3a",
+      "protected": true
+    },
+    {
+      "id": "u0283-003",
+      "page": 283,
+      "kind": "code",
+      "en": "INFERENCE abstract;\nROLES:\nINPUT:\ncase-description;\nOUTPUT:\nabstracted-case;\nSTATIC:\nabstraction-knowledge;\nSPECIFICATION: \"\nInput is a set of case data. Output is the same set of\ndata extended with an abstracted feature that can be\nderived from the data using the corpus of abstraction\nknowledge.\";\nEND INFERENCE abstract;",
+      "en_sha256": "e40a60cf3f74ad2c0678dffa738745a3e1a2a347a9f778e4651c5ee85f6d3d82",
+      "protected": true
+    },
+    {
+      "id": "u0283-004",
+      "page": 283,
+      "kind": "code",
+      "en": "INFERENCE evaluate;\nROLES:\nINPUT:\nnorm,\nabstracted-case,\ncase-specific-requirements;\nOUTPUT:\nnorm-value;\nSTATIC:\nrequirements;\nSPECIFICATION: \"\nEstablish the truth value of the input norm for the given\ncase description. The underlying domain knowledge consists\nof the requirements in the knowledge base and of additional\ncase-specific requirements (which are part of the task\ninput).\";\nEND INFERENCE evaluate;",
+      "en_sha256": "38e5c97c5f73cebcee2eba242276d12557ab504ea82b799ecab352925143de82",
+      "protected": true
+    },
+    {
+      "id": "u0283-005",
+      "page": 283,
+      "kind": "caption",
+      "en": "Figure 10.13 Textual specification of two of the inferences.",
+      "en_sha256": "9cf79c184e43952c3699c1a8c0a303bda3d92b53949317b54c3150b14ca4a090",
+      "protected": false
+    },
+    {
+      "id": "u0283-006",
+      "page": 283,
+      "kind": "paragraph",
+      "en": "type residence-abstraction. For static roles, it is common to indicate also the knowledge base in which the knowledge is stored, in this case the knowledge base measurement-system.",
+      "en_sha256": "94aca680c8fecc50d35b7ee15a26fbf34d52d58a5f72e0682a0a2aaa7ef9ebfc",
+      "protected": false
+    },
+    {
+      "id": "u0283-007",
+      "page": 283,
+      "kind": "paragraph",
+      "en": "The second inference evaluate is defined in a similar manner. Note the use of SET-OF to indicate that the role consists of a set of domain objects. The use of SET-OF is not necessary for static roles, where by default we assume that it concerns a set. Note-",
+      "en_sha256": "33484fa327b93f8d6d40d09f0201c9ab6477f3568ee62c7f59d91f26647b9861",
+      "protected": false
+    },
+    {
+      "id": "u0283-008",
+      "page": 283,
+      "kind": "figure_label",
+      "en": "and norm-value",
+      "en_sha256": "e33bd12542c6573f144bf434a43c0d96aed4cf36d4b48a76b2528695105ce6c5",
+      "protected": false
+    },
+    {
+      "id": "u0283-009",
+      "page": 283,
+      "kind": "figure_label",
+      "en": "both map onto the same domain type",
+      "en_sha256": "1dfc0a53b7d90cf2ad762cd1ac5bf9517eb640096a375356c935cd41db40e88c",
+      "protected": false
+    },
+    {
+      "id": "u0283-010",
+      "page": 283,
+      "kind": "figure_label",
+      "en": "worthy is also that the roles norm",
+      "en_sha256": "f26c40c3beb41463f592263d5ac4bb2404543137f85c8403bc5b9c364a6d50d8",
+      "protected": false
+    },
+    {
+      "id": "u0283-011",
+      "page": 283,
+      "kind": "paragraph",
+      "en": "residence-criterion. The difference between the two roles is that the value for the truth-value attribute is filled in, but this difference is something that we cannot express in our notation. However, the difference in meaning should be clear intuitively.",
+      "en_sha256": "32fbd5406f2b3facb471fa76f2439780383a74689fa713bb1ff5ec7a67bbd161",
+      "protected": false
+    },
+    {
+      "id": "u0284-001",
+      "page": 284,
+      "kind": "running_header",
+      "en": "Case Study: The Housing Application",
+      "en_sha256": "d059828f94cabb8278b3a90587e0896785c7642151cbd41170472a0749f02a06",
+      "protected": false
+    },
+    {
+      "id": "u0284-002",
+      "page": 284,
+      "kind": "page_number",
+      "en": "267",
+      "en_sha256": "8acc23987b8960d83c44541f9f0eb46454cea080ea94d916f56fccf033db866f",
+      "protected": true
+    },
+    {
+      "id": "u0284-003",
+      "page": 284,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE case-description;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING:\nresidence-application;\nEND KNOWLEDGE-ROLE case-description;",
+      "en_sha256": "f4dfc991bb5fef164a3ac0aeb4c03641c448871d3673ee8a29ef09441baf2b94",
+      "protected": true
+    },
+    {
+      "id": "u0284-004",
+      "page": 284,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE case-specific-requirements;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING:\nSET-OF residence-requirement;\nEND KNOWLEDGE-ROLE case-specific-requirements;",
+      "en_sha256": "23e10b309a210542292b57ba97bcdd019ad9f9f2f114e30e944df06893a731c0",
+      "protected": true
+    },
+    {
+      "id": "u0284-005",
+      "page": 284,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE abstracted-case;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING:\nresidence-application;\nEND KNOWLEDGE-ROLE abstracted-case;",
+      "en_sha256": "f7c0f270c53103b3fd484e682ab1443f7f6825201be256ddeee34ee720e3ea7e",
+      "protected": true
+    },
+    {
+      "id": "u0284-006",
+      "page": 284,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE norm;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING:\nresidence-criterion;\nEND KNOWLEDGE-ROLE norm;",
+      "en_sha256": "f378e30bde25bebcdf1a2dff1e3cb58eb47e7e266d1f01e9c2174b3c8143cf53",
+      "protected": true
+    },
+    {
+      "id": "u0284-007",
+      "page": 284,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE norm-value;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING:\nresidence-criterion;\nEND KNOWLEDGE-ROLE norm-value;",
+      "en_sha256": "9f5106cf08d894fd6d48ceda5c58c73c35a718e37447214b83deb409b672302e",
+      "protected": true
+    },
+    {
+      "id": "u0284-008",
+      "page": 284,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE abstraction-knowledge;\nTYPE: STATIC;\nDOMAIN-MAPPING:\nresidence-abstraction FROM system-description;\nEND KNOWLEDGE-ROLE abstraction-knowledge;",
+      "en_sha256": "bc5ea041b68b336e838f8b5d22d4ee15adc918aa9953702646c1730e6bf36cd2",
+      "protected": true
+    },
+    {
+      "id": "u0284-009",
+      "page": 284,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE requirements;\nTYPE: STATIC;\nDOMAIN-MAPPING:\nresidence-requirement FROM measurement-system;\nEND KNOWLEDGE-ROLE requirements;",
+      "en_sha256": "f2698b6090fa8c4af1aeade3eeea429ecd8f4c7970cad47ee45d8b62a8bcdfba",
+      "protected": true
+    },
+    {
+      "id": "u0284-010",
+      "page": 284,
+      "kind": "caption",
+      "en": "Figure 10.14 Textual specification of knowledge roles used in the “abstract” and “evaluate” inferences.",
+      "en_sha256": "ac0d4e2c024cd26ca1c040c1454f3541f949197346c3b3960af17dc8dabc42c3",
+      "protected": false
+    },
+    {
+      "id": "u0285-001",
+      "page": 285,
+      "kind": "running_header",
+      "en": "Chapter 10",
+      "en_sha256": "0e20d5547bbae86c2d1fae728234ba750d4c4bba71d87ad2d3e088cb2515a528",
+      "protected": false
+    },
+    {
+      "id": "u0285-002",
+      "page": 285,
+      "kind": "page_number",
+      "en": "268",
+      "en_sha256": "8b496bf96bbcc9e5ac11c068b6cfb00c32f9d163bb8a3d5af107217499de997a",
+      "protected": true
+    },
+    {
+      "id": "u0285-003",
+      "page": 285,
+      "kind": "figure_label",
+      "en": "assessment finished/ report decision",
+      "en_sha256": "d3f61d8daaf593a3576ffbe151dc1e26e1232802332db681bfaaae705f41b39c",
+      "protected": false
+    },
+    {
+      "id": "u0285-004",
+      "page": 285,
+      "kind": "figure_label",
+      "en": "data needed/ask",
+      "en_sha256": "7a7fa3d9426d24696df39b5a8803365d1ef7970cb116c2ad7c8de4533e2da84f",
+      "protected": false
+    },
+    {
+      "id": "u0285-005",
+      "page": 285,
+      "kind": "figure_label",
+      "en": "application assessment",
+      "en_sha256": "83b463acba8fdcc6479109a89f4b0e92ae5ca2b6643c3e1d88b417afb11df754",
+      "protected": false
+    },
+    {
+      "id": "u0285-006",
+      "page": 285,
+      "kind": "figure_label",
+      "en": "application received/ order assessment",
+      "en_sha256": "5af405885ac08fc3a12d1ceb061f8d9056d4a7c3ba40730a62be9d86274c2602",
+      "protected": false
+    },
+    {
+      "id": "u0285-007",
+      "page": 285,
+      "kind": "figure_label",
+      "en": "waiting for case data",
+      "en_sha256": "be1fae75e636125111a001b6d2b5bc5601569aa686a983e2de85e823e13a0f83",
+      "protected": false
+    },
+    {
+      "id": "u0285-008",
+      "page": 285,
+      "kind": "figure_label",
+      "en": "data received / reply",
+      "en_sha256": "ec2d40df5ff0ba445bcd3c0a5063724eb344797fd4f08e52a8917cc5b4936526",
+      "protected": false
+    },
+    {
+      "id": "u0285-009",
+      "page": 285,
+      "kind": "caption",
+      "en": "Figure 10.15 State diagram representing the communication plan for the assessment task.",
+      "en_sha256": "1dd5649dfc53addeb4bfcc1fab70ce7143f9752703ea7cf81b8150e25b255e41",
+      "protected": false
+    },
+    {
+      "id": "u0285-010",
+      "page": 285,
+      "kind": "heading",
+      "en": "10.7.6 Refinement Activity: Fill Knowledge Bases",
+      "en_sha256": "62f651d9675700f37505d78d2cb1cfb651527366a1a7280c6fb7ef542a90c989",
+      "protected": false
+    },
+    {
+      "id": "u0285-011",
+      "page": 285,
+      "kind": "paragraph",
+      "en": "Filling the knowledge bases for the housing case was not difficult. All information about abstractions, requirements and decision rules was included in the bi-weekly. A full listing of the domain knowledge for the knowledge bases can be found in the appendix. These rules will typically need regular updating. For example, the rent-income table is likely to be changed every year or so.",
+      "en_sha256": "e1f88d5c01586aa9f30a048befb2f1abc040f53d4ce47e39eefdd2ac5a39aa12",
+      "protected": false
+    },
+    {
+      "id": "u0285-012",
+      "page": 285,
+      "kind": "heading",
+      "en": "10.7.7 Refinement Activity: Validate Knowledge Model",
+      "en_sha256": "9e2b8c8647cddcc3ae09c11b64b944994e051f6f4066f8e9b45845b7c16f3b61",
+      "protected": false
+    },
+    {
+      "id": "u0285-013",
+      "page": 285,
+      "kind": "paragraph",
+      "en": "In the housing case study, knowledge-model validation was done by building a prototype system containing only the reasoning stuff. This prototype is shown as an example implementation in Chapter 12 (see the system traces in Figures 12.5–12.8). Based on the traces provided by such a running system one can detect faults, inconsistencies, and further improvements. In this activity the scenarios drawn up earlier are useful as sample material for the prototype.",
+      "en_sha256": "d3c026471ec430d1e428f64b100617bd1ae36ea4db681662c44bb6c3e29e79dc",
+      "protected": false
+    },
+    {
+      "id": "u0285-014",
+      "page": 285,
+      "kind": "heading",
+      "en": "10.8 Communication Model",
+      "en_sha256": "c9cf4343a656f8b98e745010611c1781d93ede45695bc49c93acc97f7b8a7951",
+      "protected": false
+    },
+    {
+      "id": "u0285-015",
+      "page": 285,
+      "kind": "paragraph",
+      "en": "The communication model for this application is rather simple. The overall communication plan can be described in a single diagram. Figure 10.15 shows the main states and transitions involved in this task.",
+      "en_sha256": "fff7c75e903b08e73fad8cdc47d9635ce4969813e53adafcf2c9a32852451ecd",
+      "protected": false
+    },
+    {
+      "id": "u0285-016",
+      "page": 285,
+      "kind": "paragraph",
+      "en": "Once a new application is received, a transaction ORDER APPLICATION ASSESSMENT becomes active. This brings the system in the “assessing” state. For carrying out an assessment, the system will need information about the applicant and the residence she is",
+      "en_sha256": "49af4df251502ffe5d78afabe98f7ee3161065d17d9d142ce4ba37e6779055b4",
+      "protected": false
+    },
+    {
+      "id": "u0286-001",
+      "page": 286,
+      "kind": "running_header",
+      "en": "Case Study: The Housing Application",
+      "en_sha256": "d059828f94cabb8278b3a90587e0896785c7642151cbd41170472a0749f02a06",
+      "protected": false
+    },
+    {
+      "id": "u0286-002",
+      "page": 286,
+      "kind": "page_number",
+      "en": "269",
+      "en_sha256": "f747870ae666c39b589f577856a0f7198b3b81269cb0326de86d8046f2cf72db",
+      "protected": true
+    },
+    {
+      "id": "u0286-003",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Communication Model",
+      "en_sha256": "a3d008cf42a297e1ab7a04d3501a2fa449d4718ff5ddf07049a04b00f225998d",
+      "protected": false
+    },
+    {
+      "id": "u0286-004",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Transaction Description Worksheet CM-1",
+      "en_sha256": "a9ae02e89b0f6bd26c38b71dd3c3063eea4f536b920bfff7dcead8414fcc47da",
+      "protected": false
+    },
+    {
+      "id": "u0286-005",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "TRANSACTION",
+      "en_sha256": "8dadb567dfbbd7cd6b2b77cb6d2328b3a290a3db38099b805ecdc924a2a7427d",
+      "protected": false
+    },
+    {
+      "id": "u0286-006",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "ORDER APPLICATION ASSESSMENT",
+      "en_sha256": "1ed142270a32a5d07fa788183c6ddc955e1fcf92335616be53285d5300d49f7d",
+      "protected": false
+    },
+    {
+      "id": "u0286-007",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "INFORMATION OBJECT",
+      "en_sha256": "12ad750b53a76bd554897c62dcf3a1630da4b3745d52f97f48ec0bf6e0fdb107",
+      "protected": false
+    },
+    {
+      "id": "u0286-008",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "A residence application",
+      "en_sha256": "9d0c9491311f4f50c363a09cae38043750f9c2d09ed09e38c75211b699836388",
+      "protected": false
+    },
+    {
+      "id": "u0286-009",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "AGENTS INVOLVED",
+      "en_sha256": "afd8aa88f3d49174e1c9c7b007c162b4708a6612e73f216860bc3dda808b1c74",
+      "protected": false
+    },
+    {
+      "id": "u0286-010",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Data entry + knowledge system (+ assigner)",
+      "en_sha256": "4667e7f71677199885f0e0df12f7b78b23fe74e93e651539a373e0ae39395eca",
+      "protected": false
+    },
+    {
+      "id": "u0286-011",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "COMMUNICATION PLAN",
+      "en_sha256": "eaf319bce0565875f798a282e539e9d14afea197d3f2ff2476ab52677be238ac",
+      "protected": false
+    },
+    {
+      "id": "u0286-012",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "See Figure 10.15. The transaction can become active as soon as a new application arrives.",
+      "en_sha256": "039c342374dea2911fa2c606dae1eb1fe4c4f762da32573e3c805ec11cdf07d5",
+      "protected": false
+    },
+    {
+      "id": "u0286-013",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "CONSTRAINTS",
+      "en_sha256": "7ceec0f95c2109feedc7ecdcca984a2e1c0b833a2bf015bab79c32c525b3c116",
+      "protected": false
+    },
+    {
+      "id": "u0286-014",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "In the prototyping phase, the system will interact with the assigner, a human agent. In the future, the system will be part of a fully automated system and interact with the data entry system.",
+      "en_sha256": "d86a4d5f368e244814241b7b4cce694f7951f81369949df46fac905fe984f3b2",
+      "protected": false
+    },
+    {
+      "id": "u0286-015",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "INFORMATION EXCHANGE SPECIFICATION",
+      "en_sha256": "77512739a9b1aedbf4e7e6de16325d8f594e6fa164869bd7017a28adbf2d31ee",
+      "protected": false
+    },
+    {
+      "id": "u0286-016",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "This transaction is of the order type. No detailed information exchange specification is required.",
+      "en_sha256": "ebcae4f2a7790c9daf7ff0b2f6be1424e456874d89f06aee7e0a15d7f5b39a60",
+      "protected": false
+    },
+    {
+      "id": "u0286-017",
+      "page": 286,
+      "kind": "caption",
+      "en": "Table 10.11 Worksheet CM-1: Transaction “order application assessment” details.",
+      "en_sha256": "dccefa197e66db3b2a4b60d6d892784ab69f0b420d603517e3562d14294ee6c0",
+      "protected": false
+    },
+    {
+      "id": "u0286-018",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Communication Model",
+      "en_sha256": "a3d008cf42a297e1ab7a04d3501a2fa449d4718ff5ddf07049a04b00f225998d",
+      "protected": false
+    },
+    {
+      "id": "u0286-019",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Transaction Description Worksheet CM-1",
+      "en_sha256": "a9ae02e89b0f6bd26c38b71dd3c3063eea4f536b920bfff7dcead8414fcc47da",
+      "protected": false
+    },
+    {
+      "id": "u0286-020",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "TRANSACTION",
+      "en_sha256": "8dadb567dfbbd7cd6b2b77cb6d2328b3a290a3db38099b805ecdc924a2a7427d",
+      "protected": false
+    },
+    {
+      "id": "u0286-021",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "OBTAIN APPLICATION DATA",
+      "en_sha256": "ab62205522a2b05d6540110b36fbf16ca0682220d9763bc4e28195e8d700def8",
+      "protected": false
+    },
+    {
+      "id": "u0286-022",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "INFORMATION OBJECT",
+      "en_sha256": "12ad750b53a76bd554897c62dcf3a1630da4b3745d52f97f48ec0bf6e0fdb107",
+      "protected": false
+    },
+    {
+      "id": "u0286-023",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Attribute-value pairs of an applicant and residence, e.g., age of a certain applicant",
+      "en_sha256": "f638d538c58da8db4a0591240217f10bdbf8f307715aab84124a4573ddbaa059",
+      "protected": false
+    },
+    {
+      "id": "u0286-024",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "AGENTS INVOLVED",
+      "en_sha256": "afd8aa88f3d49174e1c9c7b007c162b4708a6612e73f216860bc3dda808b1c74",
+      "protected": false
+    },
+    {
+      "id": "u0286-025",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Database + knowledge system",
+      "en_sha256": "83f0e1ffdae59c6aceb83309d65e237043fc65bf890ff08d1bbbb57d77bd9623",
+      "protected": false
+    },
+    {
+      "id": "u0286-026",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "COMMUNICATION PLAN",
+      "en_sha256": "eaf319bce0565875f798a282e539e9d14afea197d3f2ff2476ab52677be238ac",
+      "protected": false
+    },
+    {
+      "id": "u0286-027",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "See the transitions connected to the “waiting-for-data” state in Figure 10.15.",
+      "en_sha256": "e1c0ad41c876285d93ab68e0e3a69e69f9912d00a0cae7e36860c5d2ac0f051e",
+      "protected": false
+    },
+    {
+      "id": "u0286-028",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "CONSTRAINTS",
+      "en_sha256": "7ceec0f95c2109feedc7ecdcca984a2e1c0b833a2bf015bab79c32c525b3c116",
+      "protected": false
+    },
+    {
+      "id": "u0286-029",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "Ensure correct mapping of the data request onto the data format required by the database.",
+      "en_sha256": "f6e92cc776eeb05da4be6b8e8022e36edadd920813cce3d722dc6f422e85cf0b",
+      "protected": false
+    },
+    {
+      "id": "u0286-030",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "INFORMATION EXCHANGE SPECIFICATION",
+      "en_sha256": "77512739a9b1aedbf4e7e6de16325d8f594e6fa164869bd7017a28adbf2d31ee",
+      "protected": false
+    },
+    {
+      "id": "u0286-031",
+      "page": 286,
+      "kind": "figure_label",
+      "en": "This transaction is of the ask-reply type.",
+      "en_sha256": "15b27c2aee8c727a3f208db3ce394648c5400c21d535c3e9e03d4198da536a28",
+      "protected": false
+    },
+    {
+      "id": "u0286-032",
+      "page": 286,
+      "kind": "caption",
+      "en": "Table 10.12 Worksheet CM-1: Transaction “obtain application data” details.",
+      "en_sha256": "18ed3c54cb0a5c5e04093beb68ea3298f0250ddf27a88720e5174b86dec917eb",
+      "protected": false
+    },
+    {
+      "id": "u0286-033",
+      "page": 286,
+      "kind": "paragraph",
+      "en": "applying for. This gives rise to a second transaction which consists of a ask/reply pattern: a request for data is sent to the database, and the system goes into a “waiting for data” state. When the case data are received, the system returns to the “assessing” state. When assessment has finished the system makes a transition to its final state. During this transition the transaction “report decision” is carried out. This transaction ensures that, for example, a valid application is inserted into the database used by the priority calculator.",
+      "en_sha256": "7a61bc27ed4052e4bae0d05fb993bfa97a046e810b892f3c8ddb578dd918ea56",
+      "protected": false
+    },
+    {
+      "id": "u0286-034",
+      "page": 286,
+      "kind": "paragraph",
+      "en": "Thus, the figure contains three transactions:",
+      "en_sha256": "a0af922262dac916ab9f62b30a88e7d804bb568f5e166ac2eb059de821cd1830",
+      "protected": false
+    },
+    {
+      "id": "u0286-035",
+      "page": 286,
+      "kind": "paragraph",
+      "en": "1. Order application assessment",
+      "en_sha256": "23616f4776842e18070334dbdc7ecaf651b2089740cfbb82b9dc94cb6f453ca6",
+      "protected": false
+    },
+    {
+      "id": "u0286-036",
+      "page": 286,
+      "kind": "paragraph",
+      "en": "2. Obtain application data",
+      "en_sha256": "7f57810586145a7386fe99d4ccee7262e2eed39a52b591afd91c1860282869fe",
+      "protected": false
+    },
+    {
+      "id": "u0286-037",
+      "page": 286,
+      "kind": "paragraph",
+      "en": "3. Report decision",
+      "en_sha256": "ea92bff93450c6fde88ca1f1989d54f8e3a941a4ad3b0c72c2db67a4860919f2",
+      "protected": false
+    },
+    {
+      "id": "u0286-038",
+      "page": 286,
+      "kind": "paragraph",
+      "en": "These transactions can be described in more detail with the help of worksheet CM-1. Table 10.11 and Table 10.12 show the worksheets for the first two transactions.",
+      "en_sha256": "41b08661ec14b1ccbac6c9c025bbe28a56044848641f0ffe361f9efc521a75e7",
+      "protected": false
+    },
+    {
+      "id": "u0287-001",
+      "page": 287,
+      "kind": "running_header",
+      "en": "Chapter 10",
+      "en_sha256": "0e20d5547bbae86c2d1fae728234ba750d4c4bba71d87ad2d3e088cb2515a528",
+      "protected": false
+    },
+    {
+      "id": "u0287-002",
+      "page": 287,
+      "kind": "page_number",
+      "en": "270",
+      "en_sha256": "d8d1790737d57ac4fe91a2c0a28087c0a97c81f5dc6b19d5e4aec20c08bb95ae",
+      "protected": true
+    },
+    {
+      "id": "u0287-003",
+      "page": 287,
+      "kind": "paragraph",
+      "en": "In this chapter we have seen how a simple knowledge-intensive application can be analyzed and modelled using the CommonKADS modelling framework. One important point to note is that the knowledge model for assessment described in this chapter was not developed from scratch, but is in fact a small variation on an existing model that we were able to reuse.",
+      "en_sha256": "696e8158a07ec96c7d07c05f250501bc7a39d24dcacbc0b868f5c232c0101d5e",
+      "protected": false
+    },
+    {
+      "id": "u0288-001",
+      "page": 288,
+      "kind": "heading",
+      "en": "11",
+      "en_sha256": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+      "protected": true
+    },
+    {
+      "id": "u0288-002",
+      "page": 288,
+      "kind": "heading",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0288-003",
+      "page": 288,
+      "kind": "figure_label",
+      "en": "Key points of this chapter:",
+      "en_sha256": "90ca6ab8ed946a7275ae91192b50b234c1172195040ed8b806471c8137b2eda7",
+      "protected": false
+    },
+    {
+      "id": "u0288-004",
+      "page": 288,
+      "kind": "figure_label",
+      "en": "• In design we construct a specification of a software system based on the requirements provided by the knowledge model and the communication model.",
+      "en_sha256": "4c3743eaac4cf1a53e9511625e9e14ed0e670f514839fdbe855b42fd7ab314f3",
+      "protected": false
+    },
+    {
+      "id": "u0288-005",
+      "page": 288,
+      "kind": "figure_label",
+      "en": "• The preferred design approach is structure-preserving design, meaning that the information contained in the analysis models is maintained during system design.",
+      "en_sha256": "5905fd26d74c2ea64b67212fbfd3c2fa8040acef784072f5732ff27721d91c9d",
+      "protected": false
+    },
+    {
+      "id": "u0288-006",
+      "page": 288,
+      "kind": "figure_label",
+      "en": "• Applying this principle delivers a reference architecture for CommonKADS systems. This architecture is a powerful support mechanism in the design of CommonKADS-based systems.",
+      "en_sha256": "0029141f7e1ce6e1e483bf2812903edd12d3d5a0b5a36d179c9f9984649a6633",
+      "protected": false
+    },
+    {
+      "id": "u0288-007",
+      "page": 288,
+      "kind": "figure_label",
+      "en": "• The design process can be split into four steps, each of which is recorded in a separate worksheet.",
+      "en_sha256": "c5e6a967ae789515f4f1ab034bf0b40d66396bee5406c55d7a84930bc1401783",
+      "protected": false
+    },
+    {
+      "id": "u0288-008",
+      "page": 288,
+      "kind": "heading",
+      "en": "11.1 Introduction",
+      "en_sha256": "779192a62994c1d02ad1ee07e0157fd8530cd760d15ab1937ca287ef7adfdcf6",
+      "protected": false
+    },
+    {
+      "id": "u0288-009",
+      "page": 288,
+      "kind": "paragraph",
+      "en": "In this chapter we look at the problem of turning requirements specified in the analysis models into a software system. The major input for the design process in CommonKADS is the knowledge model, which can be viewed as a specification of the problem-solving requirements. Other inputs are the external interaction requirements (defined in the communication model), and also a set of “nonfunctional” requirements (defined in the organization, task, and agent models) typically related to budget, software. and hardware constraints. Based on these requirements, the CommonKADS design model describes the structure of the software system that needs to be constructed in terms of the subsystems, software modules, computational mechanisms, and representational constructs required to implement the knowledge and communication models.",
+      "en_sha256": "6803b897db19d3a09da5f4ea830ac214ec5e4c54e3134944ecbcc8e33787c536",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0289-003",
+      "page": 289,
+      "en": "Application domain",
+      "context_only": true
+    },
+    {
+      "id": "u0289-004",
+      "page": 289,
+      "en": "Software system",
+      "context_only": true
+    }
+  ]
+}

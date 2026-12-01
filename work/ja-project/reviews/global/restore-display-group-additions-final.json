@@ -1,0 +1,34 @@
+{
+  "schema": "ck-reviewed-display-group-additions-final-v1",
+  "agent": "/root",
+  "status": "approved",
+  "proposal_file": "workflow/restore-display-group-additions-proposal.json",
+  "proposal_sha256": "19ce165150afe3aa745e5d5e872cb232ce19a5f564199c8ce3dadf4e6c87972c",
+  "source_review_file": "reviews/global/restore-display-group-additions-source.json",
+  "source_review_sha256": "ee70f3cfd152def84be660b85e941de10e7796bd95e8ad3309d31ab5e3dab3e1",
+  "approved_ids": [
+    "flow-u0462-015"
+  ],
+  "approved_unit_ids": [
+    "u0462-015",
+    "u0462-016"
+  ],
+  "source_pdf_sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489",
+  "reviewed_at_utc": "2026-12-01T10:57:03.174280+00:00",
+  "verification": [
+    "原PDF462の拡大cropを実見。Weggeman (1996)項目の最終行がWürzburg, Germany, Ergon Verlag.であり、次のWielemaker項目との段落間隔が明瞭である。",
+    "両単位の全EN/JA、原kind/item/source IDs/bbox、FINAL preserved_reason、SOURCE receipt、prefixとexact_suffixを照合した。",
+    "英語は終止符を残し空白1個で接続。日本語訳題は出版社の後に置く。各単位のcanonical原文・訳文・保護・頁を変えない。"
+  ],
+  "expected_display": {
+    "en": "Weggeman, M. (1996). Knowledge management: The modus operandi for a learning organization. In Schreinemakers, J., editor, Knowledge Management — Organization, Competence and Methodology, pp. 175–187. Würzburg, Germany, Ergon Verlag.",
+    "ja": "Weggeman, M. (1996). Knowledge management: The modus operandi for a learning organization. In Schreinemakers, J., editor, Knowledge Management — Organization, Competence and Methodology, pp. 175–187. Würzburg, Germany, Ergon Verlag. ［訳題：知識管理：学習する組織の実践方法／収録書：知識管理―組織、能力、方法論］"
+  },
+  "evidence_files": [
+    {
+      "file": "tmp/restore-final-proof/display-group-review/wegge-man-source-page462.png",
+      "sha256": "b825c53051d802aebdd7ca7c970b1b518c221bdcb2b52eb9e4de5dc825ac715a"
+    }
+  ],
+  "unresolved": []
+}

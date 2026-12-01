@@ -1,0 +1,1223 @@
+{
+  "packet_id": "pp385-396",
+  "stage": "final_proofreading",
+  "status": "complete",
+  "agent": "/root/proof_027_028",
+  "source_path": "corpus/packets/pages-385-396-compact.json",
+  "source_hash": "3a27a249075621c227395ff3319d84afd76ec218f3acd5d84c61ff809a2a7e3a",
+  "source_full_path": "corpus/packets/pages-385-396.json",
+  "source_full_hash": "35535804807834074f8827cde48cd8790ae81b6323f6f888c13358ccfa504407",
+  "source_corpus_hash": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "revised_hash": "973dc1a6c8927cd08193a898f9ee1edd1a38f1ce86c47f842282cce435a020f0",
+  "final_hash": "f051cd291cb72096080354e311dd0f995e286979449f4a44c80c042b069c97dd",
+  "source_review_path": "reviews/source/pp385-396.json",
+  "source_review_hash": "9fc954d215caf24fff69901772c25cec858c2bcf1d8951fbed3152dcf6c1216b",
+  "independence": {
+    "draft_author": "/root/draft_033_034",
+    "source_reviewer": "/root/review_031_034",
+    "final_reviewer": "/root/proof_027_028",
+    "different_from_both": true
+  },
+  "reviewed_ids": [
+    "u0385-001",
+    "u0385-002",
+    "u0385-003",
+    "u0385-004",
+    "u0385-005",
+    "u0385-006",
+    "u0385-007",
+    "u0385-008",
+    "u0385-009",
+    "u0385-010",
+    "u0385-011",
+    "u0385-012",
+    "u0385-013",
+    "u0385-014",
+    "u0385-015",
+    "u0385-016",
+    "u0385-017",
+    "u0385-018",
+    "u0385-019",
+    "u0386-001",
+    "u0386-002",
+    "u0386-003",
+    "u0386-004",
+    "u0386-005",
+    "u0386-006",
+    "u0386-007",
+    "u0386-008",
+    "u0386-009",
+    "u0386-010",
+    "u0386-011",
+    "u0386-012",
+    "u0386-013",
+    "u0386-014",
+    "u0387-001",
+    "u0387-002",
+    "u0387-003",
+    "u0387-004",
+    "u0387-005",
+    "u0387-006",
+    "u0387-007",
+    "u0387-008",
+    "u0387-009",
+    "u0387-010",
+    "u0387-011",
+    "u0387-012",
+    "u0387-013",
+    "u0387-014",
+    "u0387-015",
+    "u0387-016",
+    "u0387-017",
+    "u0387-018",
+    "u0387-019",
+    "u0388-001",
+    "u0388-002",
+    "u0388-003",
+    "u0388-004",
+    "u0388-005",
+    "u0388-006",
+    "u0388-007",
+    "u0388-008",
+    "u0388-009",
+    "u0388-010",
+    "u0388-011",
+    "u0388-012",
+    "u0388-013",
+    "u0388-014",
+    "u0388-015",
+    "u0389-001",
+    "u0389-002",
+    "u0389-003",
+    "u0389-004",
+    "u0389-005",
+    "u0389-006",
+    "u0389-007",
+    "u0389-008",
+    "u0389-009",
+    "u0389-010",
+    "u0389-011",
+    "u0389-012",
+    "u0389-013",
+    "u0389-014",
+    "u0389-015",
+    "u0389-016",
+    "u0389-017",
+    "u0389-018",
+    "u0389-019",
+    "u0389-020",
+    "u0389-021",
+    "u0390-001",
+    "u0390-002",
+    "u0390-003",
+    "u0390-004",
+    "u0390-005",
+    "u0390-006",
+    "u0390-007",
+    "u0390-008",
+    "u0390-009",
+    "u0390-010",
+    "u0390-011",
+    "u0390-012",
+    "u0391-001",
+    "u0391-002",
+    "u0391-003",
+    "u0391-004",
+    "u0391-005",
+    "u0391-006",
+    "u0391-007",
+    "u0391-008",
+    "u0391-009",
+    "u0391-010",
+    "u0391-011",
+    "u0391-012",
+    "u0391-013",
+    "u0391-014",
+    "u0391-015",
+    "u0391-016",
+    "u0391-017",
+    "u0391-018",
+    "u0391-019",
+    "u0391-020",
+    "u0391-021",
+    "u0391-022",
+    "u0391-023",
+    "u0391-024",
+    "u0391-025",
+    "u0391-026",
+    "u0391-027",
+    "u0392-001",
+    "u0392-002",
+    "u0392-003",
+    "u0392-004",
+    "u0392-005",
+    "u0392-006",
+    "u0392-007",
+    "u0392-008",
+    "u0392-009",
+    "u0392-010",
+    "u0392-011",
+    "u0392-012",
+    "u0392-013",
+    "u0392-014",
+    "u0392-015",
+    "u0392-016",
+    "u0392-017",
+    "u0392-018",
+    "u0392-019",
+    "u0392-020",
+    "u0392-021",
+    "u0392-022",
+    "u0393-001",
+    "u0393-002",
+    "u0393-003",
+    "u0393-004",
+    "u0393-005",
+    "u0393-006",
+    "u0393-007",
+    "u0393-008",
+    "u0394-001",
+    "u0394-002",
+    "u0394-003",
+    "u0394-004",
+    "u0394-005",
+    "u0394-006",
+    "u0394-007",
+    "u0394-008",
+    "u0394-009",
+    "u0394-010",
+    "u0394-011",
+    "u0395-001",
+    "u0395-002",
+    "u0395-003",
+    "u0395-004",
+    "u0395-005",
+    "u0395-006",
+    "u0395-007",
+    "u0395-008",
+    "u0395-009",
+    "u0395-010",
+    "u0395-011",
+    "u0395-012",
+    "u0395-013",
+    "u0395-014",
+    "u0395-015",
+    "u0395-016",
+    "u0396-001",
+    "u0396-002",
+    "u0396-003",
+    "u0396-004",
+    "u0396-005",
+    "u0396-006",
+    "u0396-007",
+    "u0396-008",
+    "u0396-009",
+    "u0396-010",
+    "u0396-011"
+  ],
+  "reviewed_unit_count": 195,
+  "read_evidence": [
+    {
+      "pages": [
+        385,
+        386
+      ],
+      "count": 33,
+      "reviewed_ids": [
+        "u0385-001",
+        "u0385-002",
+        "u0385-003",
+        "u0385-004",
+        "u0385-005",
+        "u0385-006",
+        "u0385-007",
+        "u0385-008",
+        "u0385-009",
+        "u0385-010",
+        "u0385-011",
+        "u0385-012",
+        "u0385-013",
+        "u0385-014",
+        "u0385-015",
+        "u0385-016",
+        "u0385-017",
+        "u0385-018",
+        "u0385-019",
+        "u0386-001",
+        "u0386-002",
+        "u0386-003",
+        "u0386-004",
+        "u0386-005",
+        "u0386-006",
+        "u0386-007",
+        "u0386-008",
+        "u0386-009",
+        "u0386-010",
+        "u0386-011",
+        "u0386-012",
+        "u0386-013",
+        "u0386-014"
+      ],
+      "method": "All original en, revised ja, ja_short, notes, preserved_reason and source notes individually read and compared.",
+      "result": "No additional final correction required on full first reread."
+    },
+    {
+      "pages": [
+        387,
+        388
+      ],
+      "count": 34,
+      "reviewed_ids": [
+        "u0387-001",
+        "u0387-002",
+        "u0387-003",
+        "u0387-004",
+        "u0387-005",
+        "u0387-006",
+        "u0387-007",
+        "u0387-008",
+        "u0387-009",
+        "u0387-010",
+        "u0387-011",
+        "u0387-012",
+        "u0387-013",
+        "u0387-014",
+        "u0387-015",
+        "u0387-016",
+        "u0387-017",
+        "u0387-018",
+        "u0387-019",
+        "u0388-001",
+        "u0388-002",
+        "u0388-003",
+        "u0388-004",
+        "u0388-005",
+        "u0388-006",
+        "u0388-007",
+        "u0388-008",
+        "u0388-009",
+        "u0388-010",
+        "u0388-011",
+        "u0388-012",
+        "u0388-013",
+        "u0388-014",
+        "u0388-015"
+      ],
+      "method": "All original en, revised ja, ja_short, notes, preserved_reason and source notes individually read and compared.",
+      "result": "No additional final correction required on full first reread."
+    },
+    {
+      "pages": [
+        389,
+        390
+      ],
+      "count": 33,
+      "reviewed_ids": [
+        "u0389-001",
+        "u0389-002",
+        "u0389-003",
+        "u0389-004",
+        "u0389-005",
+        "u0389-006",
+        "u0389-007",
+        "u0389-008",
+        "u0389-009",
+        "u0389-010",
+        "u0389-011",
+        "u0389-012",
+        "u0389-013",
+        "u0389-014",
+        "u0389-015",
+        "u0389-016",
+        "u0389-017",
+        "u0389-018",
+        "u0389-019",
+        "u0389-020",
+        "u0389-021",
+        "u0390-001",
+        "u0390-002",
+        "u0390-003",
+        "u0390-004",
+        "u0390-005",
+        "u0390-006",
+        "u0390-007",
+        "u0390-008",
+        "u0390-009",
+        "u0390-010",
+        "u0390-011",
+        "u0390-012"
+      ],
+      "method": "All original en, revised ja, ja_short, notes, preserved_reason and source notes individually read and compared.",
+      "result": "No additional final correction required on full first reread."
+    },
+    {
+      "pages": [
+        391,
+        392
+      ],
+      "count": 49,
+      "reviewed_ids": [
+        "u0391-001",
+        "u0391-002",
+        "u0391-003",
+        "u0391-004",
+        "u0391-005",
+        "u0391-006",
+        "u0391-007",
+        "u0391-008",
+        "u0391-009",
+        "u0391-010",
+        "u0391-011",
+        "u0391-012",
+        "u0391-013",
+        "u0391-014",
+        "u0391-015",
+        "u0391-016",
+        "u0391-017",
+        "u0391-018",
+        "u0391-019",
+        "u0391-020",
+        "u0391-021",
+        "u0391-022",
+        "u0391-023",
+        "u0391-024",
+        "u0391-025",
+        "u0391-026",
+        "u0391-027",
+        "u0392-001",
+        "u0392-002",
+        "u0392-003",
+        "u0392-004",
+        "u0392-005",
+        "u0392-006",
+        "u0392-007",
+        "u0392-008",
+        "u0392-009",
+        "u0392-010",
+        "u0392-011",
+        "u0392-012",
+        "u0392-013",
+        "u0392-014",
+        "u0392-015",
+        "u0392-016",
+        "u0392-017",
+        "u0392-018",
+        "u0392-019",
+        "u0392-020",
+        "u0392-021",
+        "u0392-022"
+      ],
+      "method": "All original en, revised ja, ja_short, notes, preserved_reason and source notes individually read and compared.",
+      "result": "No additional final correction required on full first reread."
+    },
+    {
+      "pages": [
+        393,
+        394
+      ],
+      "count": 19,
+      "reviewed_ids": [
+        "u0393-001",
+        "u0393-002",
+        "u0393-003",
+        "u0393-004",
+        "u0393-005",
+        "u0393-006",
+        "u0393-007",
+        "u0393-008",
+        "u0394-001",
+        "u0394-002",
+        "u0394-003",
+        "u0394-004",
+        "u0394-005",
+        "u0394-006",
+        "u0394-007",
+        "u0394-008",
+        "u0394-009",
+        "u0394-010",
+        "u0394-011"
+      ],
+      "method": "All original en, revised ja, ja_short, notes, preserved_reason and source notes individually read and compared.",
+      "result": "No additional final correction required on full first reread."
+    },
+    {
+      "pages": [
+        395,
+        396
+      ],
+      "count": 27,
+      "reviewed_ids": [
+        "u0395-001",
+        "u0395-002",
+        "u0395-003",
+        "u0395-004",
+        "u0395-005",
+        "u0395-006",
+        "u0395-007",
+        "u0395-008",
+        "u0395-009",
+        "u0395-010",
+        "u0395-011",
+        "u0395-012",
+        "u0395-013",
+        "u0395-014",
+        "u0395-015",
+        "u0395-016",
+        "u0396-001",
+        "u0396-002",
+        "u0396-003",
+        "u0396-004",
+        "u0396-005",
+        "u0396-006",
+        "u0396-007",
+        "u0396-008",
+        "u0396-009",
+        "u0396-010",
+        "u0396-011"
+      ],
+      "method": "All original en, revised ja, ja_short, notes, preserved_reason and source notes individually read and compared.",
+      "result": "No additional final correction required on full first reread."
+    }
+  ],
+  "changes": [],
+  "changes_reread_evidence": {
+    "applicable": false,
+    "finding": "全件を原文・revised・注記・保持理由と独立対照した結果、追加の訳文修正は不要。実読後にrevisedの全翻訳フィールドを承認した。"
+  },
+  "boundary_checks": [
+    {
+      "boundary": "384→385",
+      "ids": [
+        "u0384-024",
+        "u0385-012",
+        "u0385-013"
+      ],
+      "sentence_continues": false,
+      "independent_final_finding": "図14.21のクラスオブジェクトの説明は完結。図14.22と14.5節でユースケースという新しい話題へ移り、文の欠落・文跨ぎはない。"
+    },
+    {
+      "boundary": "385→386",
+      "ids": [
+        "u0385-018",
+        "u0386-008"
+      ],
+      "sentence_continues": true,
+      "independent_final_finding": "「枠が表すのは、ある特定のシステムである」と接続。アクターはシステム外という区別を保持。"
+    },
+    {
+      "boundary": "387→388",
+      "ids": [
+        "u0387-018",
+        "u0388-011"
+      ],
+      "sentence_continues": true,
+      "independent_final_finding": "クラス図の構成要素という括弧内の例示を接続し、注釈には形式的地位がないという説明へ続く。"
+    },
+    {
+      "boundary": "389→390",
+      "ids": [
+        "u0389-021",
+        "u0390-003"
+      ],
+      "sentence_continues": false,
+      "independent_final_finding": "CASのサービス列挙が試験結果へ継続。本人/全件の閲覧権限と事務職員のみの入力権限を保持。"
+    },
+    {
+      "boundary": "390→391",
+      "ids": [
+        "u0390-012",
+        "u0391-024"
+      ],
+      "sentence_continues": true,
+      "independent_final_finding": "両確認の後に決定点がある説明を接続。登録には両方OKが必要という条件を保持。"
+    },
+    {
+      "boundary": "391→393",
+      "ids": [
+        "u0391-027",
+        "u0393-003"
+      ],
+      "sentence_continues": true,
+      "independent_final_finding": "図のみの392頁を挟み、中央DBへの要求と承認応答を受けた場合に限るローカル変更を接続。shouldの範囲も保持。"
+    },
+    {
+      "boundary": "393→394",
+      "ids": [
+        "u0393-008",
+        "u0394-001",
+        "u0394-002"
+      ],
+      "sentence_continues": false,
+      "independent_final_finding": "第14章の参考文献が完結し、第15章プロジェクト管理へ章が変わる。未完文はない。"
+    },
+    {
+      "boundary": "395→396",
+      "ids": [
+        "u0395-016",
+        "u0396-008"
+      ],
+      "sentence_continues": false,
+      "independent_final_finding": "ウォーターフォールを用いる場合の六段階が完結し、その長短の説明へ移る。CommonKADSの必須順序という意味にはしていない。"
+    },
+    {
+      "boundary": "396→397",
+      "ids": [
+        "u0396-011",
+        "u0397-012"
+      ],
+      "sentence_continues": true,
+      "independent_final_finding": "「このアプローチの強みであると同時に弱点でもある」と接続。柔軟性と構造不足の両面を保持。"
+    }
+  ],
+  "prior_changes_rechecked": [
+    {
+      "id": "u0386-001",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0386-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0387-012",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0387-013",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0387-015",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0387-016",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0387-018",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-001",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-004",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-006",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-009",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0388-014",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0389-015",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0389-017",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0390-001",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0390-007",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0390-008",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0390-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0391-023",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0391-024",
+      "field": "ja",
+      "verdict": "valid",
+      "independent_final_finding": "decision pointを前節14.2.3に沿う決定点とする修正は妥当。両チェックOKの場合に限る条件を保持。"
+    },
+    {
+      "id": "u0391-027",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0392-001",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0392-011",
+      "field": "notes",
+      "verdict": "valid",
+      "independent_final_finding": "PDF390本文not exceededと図14.29 limit not yet reachedを原画像で独立確認。境界条件の差の注記は正確で、等号の扱いを補作していない。"
+    },
+    {
+      "id": "u0392-015",
+      "field": "notes",
+      "verdict": "valid",
+      "independent_final_finding": "received(...)イベントの意味を注記する修正は原図と対応し、送信副作用と区別している。"
+    },
+    {
+      "id": "u0392-015",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0392-016",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0392-021",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0393-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0393-006",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0393-008",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    },
+    {
+      "id": "u0395-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "independent_final_finding": "原文と訳文の識別名・固有名・略号・構文表記を個別再読し、原綴りを残す理由を確認。追加された保持理由は該当表記と一致している。"
+    }
+  ],
+  "visual_source_checks": [
+    {
+      "page": 385,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0385.png",
+      "image_sha256": "eebf1d065bee592782e1c5752843f6a8344ff7bbe081f3a96151f483d92f9fe9",
+      "finding": "Figure 14.22 service ellipses inside system box; five library services; software/nonsoftware system scope and footnote preserved."
+    },
+    {
+      "page": 386,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0386.png",
+      "image_sha256": "ef6cea7676d06559fecc03f184e96e467506b6e460cdc39700d08f51982884c6",
+      "finding": "Figure 14.23 original lender/librarian names; actor as class-level role distinct from individual; contextual translation 貸出利用者 consistent with p368."
+    },
+    {
+      "page": 387,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0387.png",
+      "image_sha256": "58877c164cefc618319188e19cc512fecda7f6e2e8f7e0c943159c2a6ef79f9d",
+      "finding": "Figure 14.24 lender linked to loan/reservation/catalog search, librarian to catalog maintenance; stereotypes metatypes loosely supertypes and angle brackets caveat."
+    },
+    {
+      "page": 388,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0388.png",
+      "image_sha256": "be6303bc011e046baf629e028062c834291652b01fe3dd51946c5e674172f3ec",
+      "finding": "Figures 14.25/14.26 stereotype names and annotation; class attributes and operations preserved with Japanese notes; no formal status of annotations; 30 courses,20% and four techniques."
+    },
+    {
+      "page": 389,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0389.png",
+      "image_sha256": "ca5c178feb3e7b880f9a961c51aa841569a8b1e8dc4d078bb5c18c4ade48e669",
+      "finding": "Figure 14.27 three CAS actors; service permissions, browse-exam generalization, individual/course browsing; associated explanation pp389–390."
+    },
+    {
+      "page": 390,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0390.png",
+      "image_sha256": "2537913f3f827da09fcde7edd2b9841c8dc0253120f99602514db030237c2650",
+      "finding": "Original prose confirms not exceeded condition and tutor a defined typo; only staff entering exams and course/tutor cardinalities retained."
+    },
+    {
+      "page": 391,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0391.png",
+      "image_sha256": "8b0ba5fc5230b8c8e09bdba1a10db4bce505485434e0e1f7f749d6b8ee4ea57e",
+      "finding": "Figure 14.28 enrollment association class, dates and result [0..10], staff/course 1+/0+ and course prerequisites; decision point and only both checks OK."
+    },
+    {
+      "page": 392,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0392.png",
+      "image_sha256": "8d7bb773d36425824f0e03f72332cbc6db071b9be434dc7dadf9a4b2995637c0",
+      "finding": "Figures 14.29/14.30: limit not yet reached versus above limit exactly as source and p390 prose mismatch noted; no equality case invented. received/send, timer timeout or not OK, local processing and approval paths."
+    },
+    {
+      "page": 395,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0395.png",
+      "image_sha256": "83898073f1eafccd4f902f92ac64908334ef6b05814af39b603a04d544be7e53",
+      "finding": "Figure 15.1 waterfall stages, phase-signoff/go-no-go, and six CommonKADS phase assignments with chapter references."
+    },
+    {
+      "page": 396,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0396.png",
+      "image_sha256": "b655c8a21b3fa9fd67c1f31836603094a9e72713c3ed83d96ad2dc14cb91ea69",
+      "finding": "Figure 15.2 expert-data/prototype/validate-feedback loop, waterfall disadvantages and strong-point continuation to p397."
+    }
+  ],
+  "context_checks": {
+    "file": "workflow/context/pp385-396.json",
+    "hash": "a83a7ad9afcd493641ba915245e62cb7ea4c51a7eede39cc747ad54e9b143093",
+    "before_and_after_read": true,
+    "packet_embedded_context_also_read": true
+  },
+  "conceptual_checks": [
+    "ユースケースはシステムのサービスで、アクターは外部のクラス水準のロール。個々の人物と同一視せず、複数ロールを担いうる。",
+    "lenderは予約・蔵書検索・貸出サービスの利用側という図14.24の文脈に従い貸出利用者とし、原語と通常語義の注記を保持。",
+    "ステレオタイプによるメタ型拡張と、上位型の一種という大まかな説明を区別し、厳密な継承関係へ強めない。注釈に形式的地位がないことを維持。",
+    "CASの三アクター、本人/全件の閲覧権限、事務職員だけの入力、関連クラス、教員の多重度、履修条件を図と対照。",
+    "図14.29の未到達と本文の未超過の差を注記付きで保持。図14.30の承認応答がローカル更新の必要条件であることを確認。",
+    "ウォーターフォール、プロトタイピング、知識プロジェクトの統制と柔軟性を原文の時点・限定・批判の強さで保持。"
+  ],
+  "term_review": {
+    "file": "standards/proposals/review_033_034_terms.json",
+    "hash": "05ce38eb4c616d486538cf0d063cda935f53559aededeb6491b054a396e0d58d",
+    "term_count": 28,
+    "glossary_path": "standards/glossary.json",
+    "glossary_hash_when_read": "9ee7e3f0f0f9dbb75e015f3381c3028226db11edd6bf590bc5af757257434a46",
+    "style_guide_hash": "3bd5d2d093501863c89158e71e11b677d6f7b7fc68b3d3d3d4917863b14261eb",
+    "finding": "採用訳・定義・関係・採否理由を全件読み、担当範囲の原文・訳文・図表と照合した。"
+  },
+  "final_glossary_recheck": {
+    "path": "standards/glossary.json",
+    "initial_hash": "9ee7e3f0f0f9dbb75e015f3381c3028226db11edd6bf590bc5af757257434a46",
+    "final_hash": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969",
+    "terms_individually_reread": [
+      "strategic reasoning",
+      "activity state",
+      "activity (UML)",
+      "action (UML)",
+      "guard",
+      "decision (UML)",
+      "swim lane",
+      "object flow",
+      "sending signal",
+      "receiving signal",
+      "association class",
+      "cardinality",
+      "argument role",
+      "composition",
+      "mereology",
+      "object class (UML)",
+      "float (document model)",
+      "use case",
+      "use-case diagram",
+      "actor",
+      "stereotype",
+      "annotation",
+      "model state",
+      "state variable (project model state)",
+      "state value (project model state)",
+      "Empty (model state value)",
+      "Identified (model state value)",
+      "Described (model state value)",
+      "Validated (model state value)",
+      "Completed (model state value)",
+      "project management cycle",
+      "project control",
+      "quality plan",
+      "quality metrics",
+      "quality feature",
+      "knowledge capture",
+      "knowledge usability",
+      "functionality",
+      "reliability (software quality)",
+      "usability (software quality)",
+      "efficiency",
+      "maintainability",
+      "portability",
+      "requirements document",
+      "acceptance criteria"
+    ],
+    "count": 45,
+    "finding": "原図・全訳文校正後に統合更新された現行用語集45項目の英語・採用訳・定義を全件再読し、source採否と本範囲の用法に整合することを確認。cardinalityの広い既存定義は本範囲の多重度と矛盾しない。",
+    "reviewed_at": "2026-11-30T11:46:34.132734+00:00"
+  },
+  "source_notes_preserved": [
+    {
+      "id": "u0386-004",
+      "status": "contextual_translation_confirmed",
+      "finding": "lenderの原語と通常語義をnotesに保持し、図書館のサービス利用者という文脈訳を原図で確認。",
+      "independently_rechecked_by": "/root/proof_027_028",
+      "translation_blocker": false
+    },
+    {
+      "id": "u0386-010",
+      "status": "contextual_translation_confirmed",
+      "finding": "本文でlender原名を併記。原語をborrowerへ訂正せず、クラスとしてのアクターを訳している。",
+      "independently_rechecked_by": "/root/proof_027_028",
+      "translation_blocker": false
+    },
+    {
+      "id": "u0387-008",
+      "status": "contextual_translation_confirmed",
+      "finding": "図14.24で貸出・予約・蔵書検索の利用側。PDF368の訳と統一済み。",
+      "independently_rechecked_by": "/root/proof_027_028",
+      "translation_blocker": false
+    },
+    {
+      "id": "u0390-007",
+      "status": "source_grammar_note_preserved",
+      "finding": "原文の余分なaをnotesに記し、関連としてのtutorの意味を保持。",
+      "independently_rechecked_by": "/root/proof_027_028",
+      "translation_blocker": false
+    },
+    {
+      "id": "u0392-011",
+      "status": "source_boundary_difference_preserved",
+      "finding": "本文not exceededと図limit not yet reachedをそれぞれ忠実に訳し、上限ちょうどのケースを補完していない。",
+      "independently_rechecked_by": "/root/proof_027_028",
+      "translation_blocker": false
+    }
+  ],
+  "approved_source_corrections_applied": [],
+  "source_corrections_manifest_hash": "c4bd8cb33803d630479335794bd50fac78eba0b02e2f8977003d715e3ea9ed35",
+  "reading_order_reviews": [],
+  "unresolved": [],
+  "checks": {
+    "all_target_ids_once": true,
+    "every_source_and_revised_unit_read": true,
+    "all_notes_and_preserved_reasons_individually_read": true,
+    "meaning_subjects_negation_conditions_modality_checked": true,
+    "numbers_units_references_checked": true,
+    "numeric_tokens_match_except_individually_reviewed_expression_conversions": true,
+    "numeric_flags_reviewed": [
+      {
+        "id": "u0386-013",
+        "source_numeric_tokens": {
+          "14.24": 1
+        },
+        "final_numeric_tokens": {
+          "14.24": 1,
+          "1": 1
+        },
+        "independent_final_finding": "図14.24を保持。One humanを1人と表記。複数ロール・複数アクターを担えるという可能性も保持。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0387-013",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "2": 1
+        },
+        "independent_final_finding": "two of theseを2つと表記し、ステレオタイプと注釈に対応。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0387-015",
+        "source_numeric_tokens": {
+          "10.2": 1,
+          "14.25": 1,
+          "4": 1
+        },
+        "final_numeric_tokens": {
+          "10.2": 1,
+          "14.25": 1,
+          "4": 1,
+          "2": 1
+        },
+        "independent_final_finding": "図10.2、14.25、注番号4を保持。two angle brackets from each sideを左右それぞれ2つの山括弧と表記。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0387-019",
+        "source_numeric_tokens": {
+          "4": 1
+        },
+        "final_numeric_tokens": {
+          "4": 1,
+          "2": 2
+        },
+        "independent_final_finding": "注番号4を保持。two angle bracketsという二つの出現を、それぞれ2つの山括弧と表記。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0388-014",
+        "source_numeric_tokens": {
+          "20": 1
+        },
+        "final_numeric_tokens": {
+          "30": 1,
+          "20": 1
+        },
+        "independent_final_finding": "20%を保持。about thirty coursesを約30の科目とし、概数であるという限定を保持。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0388-015",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "4": 1
+        },
+        "independent_final_finding": "four diagramming techniquesを4つの作図技法と表記。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0390-004",
+        "source_numeric_tokens": {
+          "14.27": 1
+        },
+        "final_numeric_tokens": {
+          "14.27": 1,
+          "3": 1
+        },
+        "independent_final_finding": "図14.27を保持。all three actorsを3種類のアクターすべてと表記し、学生・教員・事務職員の全員という範囲を保持。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0390-007",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "0": 1,
+          "1": 1
+        },
+        "independent_final_finding": "including zeroを0も含む、at least one tutorを少なくとも1人と表記し、教員/科目の原図の多重度と照合。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0390-012",
+        "source_numeric_tokens": {
+          "1": 1,
+          "2": 1
+        },
+        "final_numeric_tokens": {
+          "2": 2,
+          "1": 1
+        },
+        "independent_final_finding": "列挙番号(1)/(2)を保持。two parallel check activitiesを2つと表記したため2が1回増える。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0391-027",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "1": 1
+        },
+        "independent_final_finding": "one state diagramを状態図1つと表記したもの。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0393-004",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "2": 2
+        },
+        "independent_final_finding": "two send/receive signalsとtwo types of diagramsを2つ/2種類と表記し、二つの異なる対象を保持。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0396-010",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "1": 1
+        },
+        "independent_final_finding": "yet another database or spreadsheet applicationをもう1つのアプリケーションと表記。類似経験に基づく追加案件という意味の単数表現であり、新しい実測値ではない。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      },
+      {
+        "id": "u0396-011",
+        "source_numeric_tokens": {
+          "15.2": 1
+        },
+        "final_numeric_tokens": {
+          "1": 1,
+          "15.2": 1
+        },
+        "independent_final_finding": "図15.2を保持。One such modelをその1つと表記。",
+        "status": "verified_number_word_ordinal_or_singular_expression_to_digit"
+      }
+    ],
+    "protected_units_source_exact": true,
+    "code_units_source_exact": true,
+    "source_exact_units_have_preservation_reasons": true,
+    "all_retained_ascii_terms_have_preservation_reasons": true,
+    "source_review_changes_rechecked_against_actual_draft_and_revised": true,
+    "frozen_corpus_draft_and_revised_unchanged": true,
+    "terminology_and_concept_relationships_checked": true,
+    "source_graphics_text_checked": true,
+    "page_boundaries_checked": true,
+    "final_target_html_render_verified": false,
+    "live_browser_tests_performed": false
+  },
+  "protected_ids_checked": [
+    "u0385-002",
+    "u0386-002",
+    "u0387-002",
+    "u0388-002",
+    "u0389-002",
+    "u0390-002",
+    "u0391-002",
+    "u0391-006",
+    "u0391-008",
+    "u0391-010",
+    "u0391-016",
+    "u0391-017",
+    "u0391-018",
+    "u0391-021",
+    "u0392-002",
+    "u0393-002",
+    "u0393-007",
+    "u0394-001",
+    "u0395-002",
+    "u0396-002"
+  ],
+  "code_ids_checked": [
+    "u0393-007"
+  ],
+  "source_exact_ids_checked": [
+    "u0385-002",
+    "u0386-002",
+    "u0387-002",
+    "u0388-002",
+    "u0388-005",
+    "u0388-007",
+    "u0389-002",
+    "u0390-002",
+    "u0391-002",
+    "u0391-004",
+    "u0391-006",
+    "u0391-008",
+    "u0391-010",
+    "u0391-011",
+    "u0391-014",
+    "u0391-015",
+    "u0391-016",
+    "u0391-017",
+    "u0391-018",
+    "u0391-020",
+    "u0391-021",
+    "u0392-002",
+    "u0392-018",
+    "u0393-002",
+    "u0393-007",
+    "u0394-001",
+    "u0395-002",
+    "u0396-002"
+  ],
+  "summary": {
+    "reviewed_units": 195,
+    "changed_units": 0,
+    "changed_fields": 0,
+    "prior_source_changed_units_rechecked": 33,
+    "prior_source_changes_rechecked": 34,
+    "source_exact_units_checked": 28,
+    "numeric_exceptions_individually_checked": 13,
+    "original_image_pages_checked": 10,
+    "unresolved_translation_issues": 0,
+    "unresolved_source_issues_preserved": 0
+  },
+  "review_scope_note": "draft著者とsource reviewerの双方から独立したfinal校正。全原文・revised・notes・保持理由を一件ずつ実読し、必要な原画像、用語採否、各境界を独立に対照した。ゼロ修正はこの実読による判断であり、コピーと機械検査だけで承認したものではない。最終HTMLの描画やライブブラウザ操作はこの校正では検証していない。",
+  "completed_at": "2026-11-30T11:46:35.203033+00:00",
+  "saved_output_verification": {
+    "performed_at": "2026-11-30T11:47:21.734040+00:00",
+    "all_final_translations_equal_independently_approved_revised": true,
+    "full_id_coverage_and_file_hashes_checked": true,
+    "saved_final_key_units_reread": [
+      "u0385-001",
+      "u0385-002",
+      "u0385-007",
+      "u0385-009",
+      "u0385-012",
+      "u0385-013",
+      "u0385-014",
+      "u0385-017",
+      "u0385-018",
+      "u0385-019",
+      "u0390-012",
+      "u0392-004",
+      "u0392-007",
+      "u0392-009",
+      "u0392-011",
+      "u0392-022",
+      "u0396-011"
+    ],
+    "required_external_boundary_units_reread": [
+      "u0360-013",
+      "u0409-001",
+      "u0409-015"
+    ],
+    "finding": "保存済みfinalから境界、構文注記、図のガード、PM誤参照、列見出しを再読。全翻訳フィールドは全件独立校正済みrevisedと一致し、保存時の脱落・変質はない。"
+  }
+}

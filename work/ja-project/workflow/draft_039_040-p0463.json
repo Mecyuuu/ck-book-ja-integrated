@@ -1,0 +1,28 @@
+{
+  "page": 463,
+  "translations": [
+    {
+      "id": "u0463-001",
+      "ja": "索引",
+      "notes": [
+        "このページは参考文献の続きだが、原文の柱はIndexとなっているため、その表示を訳して保持した。"
+      ]
+    },
+    {
+      "id": "u0463-002",
+      "ja": "446",
+      "preserved_reason": "原本の紙面ページ番号を保持。"
+    },
+    {
+      "id": "u0463-003",
+      "ja": "Zweben, M., Davis, E., Daun, B., and Deale, M. J. (1993). Scheduling and rescheduling with iterative repair. IEEE Transactions on Systems, Man, and Cybernetics, 23(6):1588–1596. ［訳題：反復修復によるスケジューリングと再スケジューリング］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0463-004",
+      "ja": "Zweben, M. and Fox, M. S. (1994). Intelligent Scheduling. San Mateo, CA, Morgan Kaufmann Publishers. ［訳題：知的スケジューリング］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    }
+  ],
+  "self_check": true
+}

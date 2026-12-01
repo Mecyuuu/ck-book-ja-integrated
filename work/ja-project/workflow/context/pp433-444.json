@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp433-444",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0432-006",
+      "page": 432,
+      "kind": "paragraph",
+      "en": "The decomposition of a task method allows the specification of a function if it is not known whether the decomposition is an inference or a tasks. This facilitates the construction of flexible libraries.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0432-007",
+      "page": 432,
+      "kind": "text_fragment",
+      "en": "task-method::= task-method Task-method ; [ realizes : Task ; ] task-decomposition [ roles : intermediate : role-description+ ] control-structure : control-structure [ assumptions : \"Text\" ; ] end task-method [ Task-method ; ] .",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0432-008",
+      "page": 432,
+      "kind": "heading",
+      "en": "A.2.7 Control Structure",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0450-001",
+      "page": 450,
+      "kind": "heading",
+      "en": "Glossary of Graphical Notations",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0450-002",
+      "page": 450,
+      "kind": "heading",
+      "en": "Task Decomposition",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0458-001",
+      "page": 458,
+      "kind": "heading",
+      "en": "References",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

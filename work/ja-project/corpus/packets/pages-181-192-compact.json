@@ -1,0 +1,1621 @@
+{
+  "packet_id": "pp181-192",
+  "page_start": 181,
+  "page_end": 192,
+  "source_words": 4610,
+  "target_ids": [
+    "u0181-001",
+    "u0181-002",
+    "u0181-003",
+    "u0181-004",
+    "u0181-005",
+    "u0181-006",
+    "u0181-007",
+    "u0181-008",
+    "u0181-009",
+    "u0181-010",
+    "u0181-011",
+    "u0181-012",
+    "u0181-013",
+    "u0181-014",
+    "u0181-015",
+    "u0181-016",
+    "u0181-017",
+    "u0181-018",
+    "u0181-019",
+    "u0181-020",
+    "u0182-001",
+    "u0182-002",
+    "u0182-003",
+    "u0182-004",
+    "u0182-005",
+    "u0182-006",
+    "u0182-007",
+    "u0182-008",
+    "u0182-009",
+    "u0182-010",
+    "u0182-011",
+    "u0182-012",
+    "u0182-013",
+    "u0182-014",
+    "u0182-015",
+    "u0182-016",
+    "u0182-017",
+    "u0182-018",
+    "u0182-019",
+    "u0182-020",
+    "u0182-021",
+    "u0183-001",
+    "u0183-002",
+    "u0183-003",
+    "u0183-004",
+    "u0183-005",
+    "u0183-006",
+    "u0183-007",
+    "u0183-008",
+    "u0183-009",
+    "u0183-010",
+    "u0184-001",
+    "u0184-002",
+    "u0184-003",
+    "u0184-004",
+    "u0184-005",
+    "u0184-006",
+    "u0184-007",
+    "u0184-008",
+    "u0184-009",
+    "u0185-001",
+    "u0185-002",
+    "u0185-003",
+    "u0185-004",
+    "u0185-005",
+    "u0185-006",
+    "u0185-007",
+    "u0185-008",
+    "u0185-009",
+    "u0185-010",
+    "u0186-001",
+    "u0186-002",
+    "u0186-003",
+    "u0186-004",
+    "u0186-005",
+    "u0186-006",
+    "u0186-007",
+    "u0186-008",
+    "u0186-009",
+    "u0186-010",
+    "u0186-011",
+    "u0186-012",
+    "u0186-013",
+    "u0187-001",
+    "u0187-002",
+    "u0187-003",
+    "u0187-004",
+    "u0187-005",
+    "u0187-006",
+    "u0187-007",
+    "u0187-008",
+    "u0187-009",
+    "u0187-010",
+    "u0187-011",
+    "u0187-012",
+    "u0187-013",
+    "u0187-014",
+    "u0188-001",
+    "u0188-002",
+    "u0188-003",
+    "u0188-004",
+    "u0188-005",
+    "u0188-006",
+    "u0188-007",
+    "u0188-008",
+    "u0188-009",
+    "u0188-010",
+    "u0188-011",
+    "u0188-012",
+    "u0188-013",
+    "u0188-014",
+    "u0188-015",
+    "u0188-016",
+    "u0188-017",
+    "u0189-001",
+    "u0189-002",
+    "u0189-003",
+    "u0189-004",
+    "u0189-005",
+    "u0189-006",
+    "u0189-007",
+    "u0189-008",
+    "u0189-009",
+    "u0189-010",
+    "u0189-011",
+    "u0190-001",
+    "u0190-002",
+    "u0190-003",
+    "u0190-004",
+    "u0190-005",
+    "u0190-006",
+    "u0190-007",
+    "u0190-008",
+    "u0190-009",
+    "u0190-010",
+    "u0190-011",
+    "u0190-012",
+    "u0190-013",
+    "u0190-014",
+    "u0190-015",
+    "u0190-016",
+    "u0190-017",
+    "u0190-018",
+    "u0190-019",
+    "u0190-020",
+    "u0191-001",
+    "u0191-002",
+    "u0191-003",
+    "u0191-004",
+    "u0191-005",
+    "u0191-006",
+    "u0191-007",
+    "u0191-008",
+    "u0191-009",
+    "u0191-010",
+    "u0191-011",
+    "u0191-012",
+    "u0191-013",
+    "u0191-014",
+    "u0191-015",
+    "u0191-016",
+    "u0192-001",
+    "u0192-002",
+    "u0192-003",
+    "u0192-004",
+    "u0192-005",
+    "u0192-006",
+    "u0192-007",
+    "u0192-008",
+    "u0192-009",
+    "u0192-010",
+    "u0192-011",
+    "u0192-012"
+  ],
+  "context_before": [
+    {
+      "id": "u0180-017",
+      "page": 180,
+      "en": "Method variations Two types of scheduling methods are well known in the literature: constructive methods and repair methods (Zweben et al. 1993). Both methods are often employed complementarily in practical situations. The constructive scheduling methods incrementally extend valid, partial schedules until a complete schedule is created or until backtracking is required. The repair methods begin with a complete, but possibly flawed, set of assignments and then iteratively modify the assignments.",
+      "context_only": true
+    },
+    {
+      "id": "u0180-018",
+      "page": 180,
+      "en": "In the specification of Figure 6.22, the method primarily realizes a constructive",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0181-001",
+      "page": 181,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0181-002",
+      "page": 181,
+      "kind": "page_number",
+      "en": "164",
+      "en_sha256": "3f9807cb9ae9fb6c30942af6139909d27753a5e03fe5a5c6e93b014f5b17366f",
+      "protected": true
+    },
+    {
+      "id": "u0181-003",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "schedule",
+      "en_sha256": "5f72005e81c4ecbd5aa3588e80e3daf0df068ce0cf5638944508a0165fea609a",
+      "protected": false
+    },
+    {
+      "id": "u0181-004",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "job",
+      "en_sha256": "5e8c9902207afaeb7120430c585a445f21e92932081d64bc99f80e4925bcb002",
+      "protected": false
+    },
+    {
+      "id": "u0181-005",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "release-date: time due-date: time",
+      "en_sha256": "21a23fe0394fae5d95ea03e76aa938cb6d05f6c1c852f145713db407e4b76dfb",
+      "protected": false
+    },
+    {
+      "id": "u0181-006",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "includes",
+      "en_sha256": "9472f22c1c3379de9ee6945a8bccb3cc53549ec2c6db15db4804acdd8905522d",
+      "protected": false
+    },
+    {
+      "id": "u0181-007",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "{temporally ordered}",
+      "en_sha256": "bca6f9f3eb94b90557315ff560af1bb64c624d568ec2b844372efd3aa79bedba",
+      "protected": false
+    },
+    {
+      "id": "u0181-008",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "job unit",
+      "en_sha256": "4f8ff7c0e93ea1b65d6d3adec28a97cb3309772f52857cbd269bdd89067fa56d",
+      "protected": false
+    },
+    {
+      "id": "u0181-009",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "preference constraint",
+      "en_sha256": "4e0cb7d58f93ce7e92e6c57a5f33a4666aba0c33bbb098047907bb37d394530e",
+      "protected": false
+    },
+    {
+      "id": "u0181-010",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "{dynamically linked}",
+      "en_sha256": "8963643e38b52196101921cafbf2c072c0079b8de320eb9e64a117f4b7980de3",
+      "protected": false
+    },
+    {
+      "id": "u0181-011",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "resource",
+      "en_sha256": "5de95319f17467ed6dc58e4e0b16c1193a13b35d60dc48bcf06bf6b7beebbe6c",
+      "protected": false
+    },
+    {
+      "id": "u0181-012",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "unit",
+      "en_sha256": "385cfdbc00ec32031699460779c15099b2bba3cad0e440fffb08e10df0acb9e1",
+      "protected": false
+    },
+    {
+      "id": "u0181-013",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "type: string start-time: time end-time: time",
+      "en_sha256": "5c8e8d0b4d7a957d6bd601787a51fd8906c8ebaa58c9da6753a711f686882f56",
+      "protected": false
+    },
+    {
+      "id": "u0181-014",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "start: time end: time resource-type: string",
+      "en_sha256": "db0e1719c7215c7f970012274b7b26e049a4829be742c82d2eea214568ddfce4",
+      "protected": false
+    },
+    {
+      "id": "u0181-015",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "is performed at",
+      "en_sha256": "5cb970a524e8ce73575903837e71ea61bbe3fed2132fc5a480a5bdd03713a1eb",
+      "protected": false
+    },
+    {
+      "id": "u0181-016",
+      "page": 181,
+      "kind": "figure_label",
+      "en": "resource capacity constraint",
+      "en_sha256": "24725b86538e7d7a9bef6ede206ba29a4add6e0d1b6643c88fd6f66baf939b23",
+      "protected": false
+    },
+    {
+      "id": "u0181-017",
+      "page": 181,
+      "kind": "caption",
+      "en": "Figure 6.24 Typical domain schema for scheduling problems.",
+      "en_sha256": "b7ed5abc2d8aa941824e156623f04b91d313b61f9820160d09f78bed66b18f59",
+      "protected": false
+    },
+    {
+      "id": "u0181-018",
+      "page": 181,
+      "kind": "paragraph",
+      "en": "method, and a repair method is interleaved at the end of the main iteration loop. However, it is possible to put the repair method outside the main loop. Scheduling under unreliable environments often requires dynamic repairs in response to variable conditions. In such cases, repair methods play a more important role, and are devoted to local repairs rather than (re)scheduling from scratch.",
+      "en_sha256": "dc67c2a1210006977e07af21239d3f42bf788b8c24795a8ce9808e92fdf2112a",
+      "protected": false
+    },
+    {
+      "id": "u0181-019",
+      "page": 181,
+      "kind": "paragraph",
+      "en": "It must be noted here that the inference structure in Figure 6.23 captures a high-level inference flow regardless of ways of composing the constructive and repair methods. Some other variations in scheduling methods are found in Hori et al. (1995) with examples of components elicited from existing scheduling systems. A broader collection of scheduling problems and methods is included in Zweben and Fox (1994).",
+      "en_sha256": "4705a640e19b674ac7480282c27146299a82ac17cc3c6ec315fc5943357f9c34",
+      "protected": false
+    },
+    {
+      "id": "u0181-020",
+      "page": 181,
+      "kind": "paragraph",
+      "en": "Typical domain schema Figure 6.24 shows a typical domain schema for scheduling problems. An essential feature of scheduling problems lies in one-to-many associations between a resource and units, which is established dynamically by a scheduling method. The resource capacity constraint mentioned earlier is a condition imposed on this relation. A job aggregates several units that are sequenced temporally. This aggregate relation is fixed in advance in a problem specification, and must be maintained as a unit precedence constraint. Resources and jobs are held by a single entity called a schedule. The schedule",
+      "en_sha256": "e1d1f1bdc5454344d605553f7dbb34ec9952e2424f9f2418a8b895bf9b802dc7",
+      "protected": false
+    },
+    {
+      "id": "u0182-001",
+      "page": 182,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0182-002",
+      "page": 182,
+      "kind": "page_number",
+      "en": "165",
+      "en_sha256": "bc52dd634277c4a34a2d6210994a9a5e2ab6d33bb4a3a8963410e00ca6c15a02",
+      "protected": true
+    },
+    {
+      "id": "u0182-003",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Task-type combination",
+      "en_sha256": "f6a5f130004dabb3f8c98d37b1c799fd567815d52a15e8801e2035c446c10569",
+      "protected": false
+    },
+    {
+      "id": "u0182-004",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Description",
+      "en_sha256": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+      "protected": false
+    },
+    {
+      "id": "u0182-005",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "This is a natural task combination, because the output of one can act as input for the other. Many technical systems now have built-in monitoring-diagnosis functionality.",
+      "en_sha256": "6f1a9c80509a28ad6dd2e50c8ccd92a7335ba8fa214af369c37bbf40d1ef2011",
+      "protected": false
+    },
+    {
+      "id": "u0182-006",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Monitoring + diagnosis",
+      "en_sha256": "4d4a87cce554036fdbcdb40d4cb49f484de5fe89c0150705838da60f3d5c3601",
+      "protected": false
+    },
+    {
+      "id": "u0182-007",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "In applications where there is no possibility for “real” diagnosis (due to unavailability of experts, system data, or adequate causal models), monitoring is typically followed by an assessment in which a decision is taken about the course of action (e.g., ask for help from experts).",
+      "en_sha256": "2fe382f05e38e05e842a97cec3121fbe28e051e4d325649162a3225f63a2810f",
+      "protected": false
+    },
+    {
+      "id": "u0182-008",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Monitoring + assessment",
+      "en_sha256": "46d6d1c281d332c21fe37c63469acf60f6cb42c5467e56a009ce0fa52be4cd35",
+      "protected": false
+    },
+    {
+      "id": "u0182-009",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "This is also a logical combination. The result of diagnosis can be used as a goal for planning of corrective actions. In technical domains this task combination is often called “troubleshooting.”",
+      "en_sha256": "c7de333655c4cf52703ed2c7ff597d625a7549601643ce54a3b783dded37829d",
+      "protected": false
+    },
+    {
+      "id": "u0182-010",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Diagnosis + planning",
+      "en_sha256": "7f9f36215159cd92ddb552e3ba103e510f154103b9dc4344e918d4f4deb8b67f",
+      "protected": false
+    },
+    {
+      "id": "u0182-011",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Planning delivers a partially ordered set of actions/activities. This output can be used by scheduling to generate an allocation of activities to time slots and resources.",
+      "en_sha256": "3a51f09d43931440d2fbdadf1b5006aba84a1ca8c3fda19c8ada9e6fb29920a2",
+      "protected": false
+    },
+    {
+      "id": "u0182-012",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Planning + scheduling",
+      "en_sha256": "4eb52db04b8e898f8d7678b8964f32fa200a6d5a0447f6a3f5cf4e4f43a439af",
+      "protected": false
+    },
+    {
+      "id": "u0182-013",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "An example of this combination is “rescue planning,” where there is usually first some kind of assessment (“should something be done, and if so what type of action?”) followed by planning of the rescue action.",
+      "en_sha256": "b2a4c927e0bec15095e85f95cbf9099c443389102aa0c6f26284f644bdab97d6",
+      "protected": false
+    },
+    {
+      "id": "u0182-014",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Assessment + planning",
+      "en_sha256": "63e137ee134c4d48b6d2ce652985ebb0afd771b43d3e0d201d0506d42189e1c3",
+      "protected": false
+    },
+    {
+      "id": "u0182-015",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "This combination is frequently seen in a command & control situation, e.g., in military domains. An incoming signal is interpreted and classified (e.g., enemy or friend), potentially followed by planning (taking countermeasures).",
+      "en_sha256": "ac5ab184134527e63a11b1612872f9a62e610151c3d57b117de220439e678fec",
+      "protected": false
+    },
+    {
+      "id": "u0182-016",
+      "page": 182,
+      "kind": "figure_label",
+      "en": "Classification + planning",
+      "en_sha256": "ec305e5f1b103d4a54c4e018ca4074b46247435b1507b6a1e18319a14241bf8d",
+      "protected": false
+    },
+    {
+      "id": "u0182-017",
+      "page": 182,
+      "kind": "caption",
+      "en": "Table 6.3 Typical combinations of task types in application tasks.",
+      "en_sha256": "435742f74573a6f995e384d8457a4c8f591a7b7bd9d7e28d7d74689ddfa94d2f",
+      "protected": false
+    },
+    {
+      "id": "u0182-018",
+      "page": 182,
+      "kind": "paragraph",
+      "en": "entity is exploited by inference functions such as select and modify in the default scheduling method.",
+      "en_sha256": "6fefcba297f4bf2a1ceeec3f0879a24e8ea9dbe58b4c15062b39db6c2533ea30",
+      "protected": false
+    },
+    {
+      "id": "u0182-019",
+      "page": 182,
+      "kind": "paragraph",
+      "en": "The schema in Figure 6.24 captures an essential core of domain knowledge for scheduling problems. It is possible for the schema to be further elaborated taking account structural regularities in a concrete application domain. A domain schema given in Hori and Yoshida (1998) can be regarded as an elaboration of this schema to be exploited for scheduling problems in plant floors.",
+      "en_sha256": "4501cca090a42bfa9b339f396fbea53e6203153a6ce67dfd2801fa5975cedae9",
+      "protected": false
+    },
+    {
+      "id": "u0182-020",
+      "page": 182,
+      "kind": "heading",
+      "en": "6.12 Task-Type Combinations",
+      "en_sha256": "e8b31ccf0bc922370972b60c278114419eb87b2cdf6eba53918681025c6cfba1",
+      "protected": false
+    },
+    {
+      "id": "u0182-021",
+      "page": 182,
+      "kind": "paragraph",
+      "en": "In many applications, the application task consists of a combination of knowledge-intensive task types. In fact, there are a number of typical task-type combinations that are seen frequently together. For example, monitoring and diagnosis are often seen in combination. The output of monitoring is used as input for the diagnosis task. Table 6.3 lists a number of typical task-type combinations. Of course, other combinations are possible as well. The table lists the basic combinations. Combinations of combinations are also possible, e.g., monitoring, diagnosis, and planning.",
+      "en_sha256": "5e9be3a35d4d9298a754dc721b39aa5a0d28dcf685347b5f0f8b40d2c039421a",
+      "protected": false
+    },
+    {
+      "id": "u0183-001",
+      "page": 183,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0183-002",
+      "page": 183,
+      "kind": "page_number",
+      "en": "166",
+      "en_sha256": "e0f05da93a0f5a86a3be5fc0e301606513c9f7e59dac2357348aa0f2f47db984",
+      "protected": true
+    },
+    {
+      "id": "u0183-003",
+      "page": 183,
+      "kind": "heading",
+      "en": "6.13 Relation to Task and Organization Models",
+      "en_sha256": "9c1bac69360d137f6339263275ce2baf86d2a5e4a0df2d62c8dcbcbd6c688721",
+      "protected": false
+    },
+    {
+      "id": "u0183-004",
+      "page": 183,
+      "kind": "paragraph",
+      "en": "Although the task types discussed in this chapter occur in almost any knowledge-intensive application, there is not a simple one-to-one mapping from application task to task type. The application task is what we call a “real-life” task: a task carried out in a real-world setting. The task types are best seen as generalizations of recurring patterns in knowledge-intensive tasks. In addition to the task-type combinations we saw in the previous section, one should also be aware that not all elements of an application task need to be knowledge-intensive.",
+      "en_sha256": "1b101ed32f7f1c627b03101425b56b5058ba7d9d6aa59b3058775b75f94f2dee",
+      "protected": false
+    },
+    {
+      "id": "u0183-005",
+      "page": 183,
+      "kind": "paragraph",
+      "en": "Thus, the mapping from application task to task types can be quite complex. In knowledge-engineering practice the task types and task combinations act as background knowledge for the task decomposition in the organization and task models. Usually the aim in the latter models is to decompose tasks down to the level of the task types discussed in this chapter. The knowledge model is thus in fact a continuation of the task decomposition in the context models.",
+      "en_sha256": "e9569101efd492d61b08295ffc2f286e9b54ad0142ffb07db194d977f95f2fe2",
+      "protected": false
+    },
+    {
+      "id": "u0183-006",
+      "page": 183,
+      "kind": "heading",
+      "en": "6.14 Bibliographical Notes and Further Reading",
+      "en_sha256": "ae5e3630f229bb4c91baf6b650fb8ab7c1bba6ae7477397784bdc3b1b1a338f0",
+      "protected": false
+    },
+    {
+      "id": "u0183-007",
+      "page": 183,
+      "kind": "paragraph",
+      "en": "Some more advanced topics concerning task templates are discussed in Chapter 13, such as the notion of problem-solving methods and the possibility of having multiple methods for a single task.",
+      "en_sha256": "82bd3d8cd55bf35e98d9f6b06508f8056b07a7acb2aa9e1c3bea1b0736e86f03",
+      "protected": false
+    },
+    {
+      "id": "u0183-008",
+      "page": 183,
+      "kind": "paragraph",
+      "en": "In recent O-O work on reusable objects some notions have come up that resemble the task templates described in this chapter. In particular, the “strategy pattern” described by Gamma et al. (1995) is based on a similar idea. The main difference is that the task scope for CommonKADS is much smaller, and therefore the templates can be much more specific.",
+      "en_sha256": "a9e5a6aee04dab6d9e3f3ec7a38e50395a4323d9b22131055bffd990319a115b",
+      "protected": false
+    },
+    {
+      "id": "u0183-009",
+      "page": 183,
+      "kind": "paragraph",
+      "en": "Task typologies for use in knowledge engineering were first proposed by Hayes-Roth et al. (1983) and later, in adapted form, by Clancey (1985). Breuker and Van de Velde (1994) use another variation of the task hierarchy and describe a large set of detailed task templates. Puppe (1990) uses a different task-type hierarchy than most others, but the terms he uses can easily be mapped back. His template models are somewhat computationally oriented, but can still prove to be a useful source of ideas. Stefik (1993) limits the typology to classification, configuration design, and diagnosis, but his description is extensive and covers both conceptual (analysis) as well as computational (design) aspects. The book by Benjamins (1993) contains a large and detailed collection of diagnosis models, and proves to be of particular use when constructing more complex diagnosis models. The diagnosis template in this chapter is based on one of the simpler models in his catalog.",
+      "en_sha256": "18314d5257309c03e3dda2a0d7164208065b77b475088c482677d2f3a6b163f3",
+      "protected": false
+    },
+    {
+      "id": "u0183-010",
+      "page": 183,
+      "kind": "paragraph",
+      "en": "Task templates are sometimes called interpretation models, because they can guide the interpretation of verbal data obtained from the expert (see the protocol-analysis technique in Chapter 8). The term is used in the first KADS catalog which may be found in a technical report of the first KADS project (Breuker et al. 1987).",
+      "en_sha256": "836dce7bf5b3ffc35252cfee248b4b21717dfa3e4366f10f78d5e8e1b188d0d8",
+      "protected": false
+    },
+    {
+      "id": "u0184-001",
+      "page": 184,
+      "kind": "heading",
+      "en": "7",
+      "en_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+      "protected": true
+    },
+    {
+      "id": "u0184-002",
+      "page": 184,
+      "kind": "heading",
+      "en": "Knowledge Model Construction",
+      "en_sha256": "80a116255bf6ef9b3086490600efac6f11e4eccd7f2a10333ab050cb5aed1b16",
+      "protected": false
+    },
+    {
+      "id": "u0184-003",
+      "page": 184,
+      "kind": "figure_label",
+      "en": "Key points of this chapter:",
+      "en_sha256": "90ca6ab8ed946a7275ae91192b50b234c1172195040ed8b806471c8137b2eda7",
+      "protected": false
+    },
+    {
+      "id": "u0184-004",
+      "page": 184,
+      "kind": "figure_label",
+      "en": "• The process of knowledge-model construction can be decomposed into a number of stages in which certain activities need to be carried out. For each activity a number of techniques exist. Guidelines help the knowledge engineer in deciding how to carry out the activities.",
+      "en_sha256": "d45cc1d27f8e4ff3e6ce880711b76e072588255e8ed0b4254270cd94e94c70ca",
+      "protected": false
+    },
+    {
+      "id": "u0184-005",
+      "page": 184,
+      "kind": "figure_label",
+      "en": "• The three main stages are knowledge identification, knowledge specification, and knowledge refinement.",
+      "en_sha256": "3317efabc6d99a7b12d369fcd10ebdb3e804c2a21f1187a98c54c93f0e64f1f3",
+      "protected": false
+    },
+    {
+      "id": "u0184-006",
+      "page": 184,
+      "kind": "figure_label",
+      "en": "• This chapter prescribes a particular approach with some variations, but the knowledge engineer should be aware of the fact that modelling is a constructive activity, and that there exists no single correct solution nor one optimal path to it.",
+      "en_sha256": "fefcc92040488cb9c36a25a03bf6f396cc319304c61d8860deb6f521e5edd609",
+      "protected": false
+    },
+    {
+      "id": "u0184-007",
+      "page": 184,
+      "kind": "heading",
+      "en": "7.1 Introduction",
+      "en_sha256": "d43e48716b234435863357eaf09021367098d36beb56b7c0d293c264d704fe9b",
+      "protected": false
+    },
+    {
+      "id": "u0184-008",
+      "page": 184,
+      "kind": "paragraph",
+      "en": "So far, we have mainly concentrated on the contents of the knowledge model. As in any modelling enterprise, inexperienced knowledge modelers also want to know how to undertake the process of model construction. This is a difficult area, because the modelling process itself is a constructive problem-solving activity for which no single “good” solution exists. The best any modelling methodology can do is provide a number of guidelines that have proved to have worked well in practice.",
+      "en_sha256": "5dd7f181dcaa00c25dff338dad9958dc406d70883a54701aac79865a6781b669",
+      "protected": false
+    },
+    {
+      "id": "u0184-009",
+      "page": 184,
+      "kind": "paragraph",
+      "en": "This chapter presents such a set of guidelines for knowledge-model construction. The guidelines are organized in a process model that distinguishes a number of stages and prescribes a set of ordered activities that need to be carried out. Each activity is carried out with the help of one or more techniques and can be supported through a number of guidelines. In describing the process model we have tried to be as prescriptive as possible.",
+      "en_sha256": "1cf3a046e48ef9fb430e6feae86393d7c5223fd18fc0b7b6b2ce4382d3103225",
+      "protected": false
+    },
+    {
+      "id": "u0185-001",
+      "page": 185,
+      "kind": "running_header",
+      "en": "Chapter 7",
+      "en_sha256": "fbb63c1265c0066cd59f517a642bacd87f052b050a191c9eecfb37761e86e4a4",
+      "protected": false
+    },
+    {
+      "id": "u0185-002",
+      "page": 185,
+      "kind": "page_number",
+      "en": "168",
+      "en_sha256": "80c3cd40fa35f9088b8741bd8be6153de05f661cfeeb4625ffbf5f4a6c3c02c4",
+      "protected": true
+    },
+    {
+      "id": "u0185-003",
+      "page": 185,
+      "kind": "paragraph",
+      "en": "Where appropriate, we indicate sensible alternatives. However, the reader should bear in mind that the modelling process for a particular application may well require deviations from the recipe provided. Our goal is a “90%-90%” approach: it should work in 90% of the applications for 90% of the knowledge-modelling work.",
+      "en_sha256": "a902a00411d23df8858ba257f453a26b46884922baa781d466233b45ebc7c160",
+      "protected": false
+    },
+    {
+      "id": "u0185-004",
+      "page": 185,
+      "kind": "paragraph",
+      "en": "As pointed out in previous chapters, we consider knowledge modelling to be a specialized form of requirements specification. Partly, knowledge modelling requires specialized tools and guidelines, but one should not forget that more general software-engineering principles apply here as well. At obvious points we refer to those, but these references will not be extensive.",
+      "en_sha256": "37174faa3baa92a75e40818ecbbc6322c4e5bc8f762450f8ac52ea315a9edbde",
+      "protected": false
+    },
+    {
+      "id": "u0185-005",
+      "page": 185,
+      "kind": "paragraph",
+      "en": "This chapter does not cover the elicitation techniques often used in the knowledge analysis and modelling process. An overview of useful elicitation techniques can be found in Chapter 8.",
+      "en_sha256": "2d7a14dd5f71c64d906bbeda27f06ec295a0efc8c3466ff13c143accaa2e5852",
+      "protected": false
+    },
+    {
+      "id": "u0185-006",
+      "page": 185,
+      "kind": "heading",
+      "en": "7.2 Stages in Knowledge-Model Construction",
+      "en_sha256": "dd9e8d6741b17e08c79d738ef55e7adb60ec78eebcbc4dec905968d4247c8770",
+      "protected": false
+    },
+    {
+      "id": "u0185-007",
+      "page": 185,
+      "kind": "paragraph",
+      "en": "We distinguish three stages in the process of knowledge-model construction:",
+      "en_sha256": "6dfcd092ea25ec7fa0d7927429b7ee0107be38ef448d9825999e3a10745b49c5",
+      "protected": false
+    },
+    {
+      "id": "u0185-008",
+      "page": 185,
+      "kind": "paragraph",
+      "en": "1. Knowledge identification Information sources that are useful for knowledge modelling are identified. This is really a preparation phase for the actual knowledge model specification. A lexicon or glossary of domain terms is constructed. Existing model components such as task templates and domain schemas are surveyed, and components that could be reused are made available to the project. Typically, the description of knowledge items in the organization model and the characterization of the application task in the task model form the starting point for knowledge identification. In fact, if the organization-model and task-model descriptions are complete and accurate, the identification stage can be done in a short period.",
+      "en_sha256": "cc014fedf9b07be1596015f8be891fbefd177cda0c08a8c9d16c55e921fd5412",
+      "protected": false
+    },
+    {
+      "id": "u0185-009",
+      "page": 185,
+      "kind": "paragraph",
+      "en": "2. Knowledge specification In the second stage the knowledge engineer constructs a specification of the knowledge model. First, a task template is chosen and an initial domain schema is constructed, using the list of reusable model components identified in the previous stage Then, the knowledge engineer will have to “fill in the holes” in the knowledge model. As we will see, there are two approaches to complete the knowledge-model specification, namely starting with the inference knowledge and then moving to related domain and task knowledge, or starting with domain and task knowledge and linking these through inferences. The choice of approach depends on the quality and detailedness of the chosen task template (if any). In terms of the domain knowledge, the emphasis in this stage is on the domain schema, and not so much on the knowledge base(s). In particular, one should not write down the full set of knowledge instances that belong to a certain knowledge base. This can be left for the next stage.",
+      "en_sha256": "96d1bddbe417db6d1ef12405f2792dd9321bfc7882dde5785cba4d622c182bdd",
+      "protected": false
+    },
+    {
+      "id": "u0185-010",
+      "page": 185,
+      "kind": "paragraph",
+      "en": "3. Knowledge refinement In the final stage, attempts are made to validate the knowledge model as much as possible and to complete the knowledge bases by inserting a more",
+      "en_sha256": "e4ef8909a1d2ff5bd22fa9ae9f8e092b57596903decfc42d9476a98db44040e4",
+      "protected": false
+    },
+    {
+      "id": "u0186-001",
+      "page": 186,
+      "kind": "running_header",
+      "en": "Knowledge Model Construction",
+      "en_sha256": "80a116255bf6ef9b3086490600efac6f11e4eccd7f2a10333ab050cb5aed1b16",
+      "protected": false
+    },
+    {
+      "id": "u0186-002",
+      "page": 186,
+      "kind": "page_number",
+      "en": "169",
+      "en_sha256": "f57e5cb1f4532c008183057ecc94283801fcb5afe2d1c190e3dfd38c4da08042",
+      "protected": true
+    },
+    {
+      "id": "u0186-003",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "TYPICAL ACTIVITIES",
+      "en_sha256": "ea639b60eb72b305c34a0926f59337e6de2be7c7f9965ba55533bd4eaaf1c76e",
+      "protected": false
+    },
+    {
+      "id": "u0186-004",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "STAGES",
+      "en_sha256": "a5182a94e573f4321a59a844a49bf93186efb555a33c44c7827393a1c186946c",
+      "protected": false
+    },
+    {
+      "id": "u0186-005",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "- domain familiarization (information sources, glossary, scenarios) - list potential model components for reuse (task- and domain-related components)",
+      "en_sha256": "72a938f7922ea598d6326f42087b142663b1014b2c4c185be0c20dbf8e161bd1",
+      "protected": false
+    },
+    {
+      "id": "u0186-006",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "knowledge identification",
+      "en_sha256": "40a5b50e7c718de25de35f258529049f01574f546b03b265c590f56e7ac5ebf1",
+      "protected": false
+    },
+    {
+      "id": "u0186-007",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "- choose task template (provides initial task decomposition) - construct initial domain conceptualization (main domain information types) - complete knowledge-model specification (knowledge model with partial knowledge bases)",
+      "en_sha256": "6eada747d941f04f1eb2139eac81096bc1ed371f11acb06356d0884907f9f790",
+      "protected": false
+    },
+    {
+      "id": "u0186-008",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "knowledge specification",
+      "en_sha256": "dfa768c5b1af783d0ba0ee620fa4d3af32328257e435ba80b563381aeb4ed7e5",
+      "protected": false
+    },
+    {
+      "id": "u0186-009",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "- validate knowledge model (paper simulation, prototype of reasoning system) - knowledge-base refinement (complete the knowledge bases)",
+      "en_sha256": "3e175cffe73259a490d84ca3ab77578683b8e46d9f7b563ea49e14d0aec57e89",
+      "protected": false
+    },
+    {
+      "id": "u0186-010",
+      "page": 186,
+      "kind": "figure_label",
+      "en": "knowledge refinement",
+      "en_sha256": "e4d49302f85026f91aa4002b5a88f444a4e2e775fd4368f55cf70100a6d9fa66",
+      "protected": false
+    },
+    {
+      "id": "u0186-011",
+      "page": 186,
+      "kind": "caption",
+      "en": "Figure 7.1 Overview of the three main stages in knowledge-model construction. The arrows indicate typical but not absolute time dependencies. For each stage some activities are listed on the right.",
+      "en_sha256": "d2742b4dbd5f1c007989d4dabc0214e3d7724ee8fc47c74710d7360a6088df62",
+      "protected": false
+    },
+    {
+      "id": "u0186-012",
+      "page": 186,
+      "kind": "paragraph",
+      "en": "or less complete set of knowledge instances (e.g., instances of rule types). An important technique for validating the initial specification that comes out of the previous stage is to construct a simulation of the scenarios gathered during knowledge identification. Such a simulation can either be paper-based or involve the construction of a small, dedicated prototype. The results of the simulation should give an indication whether the knowledge model can generate the problem-solving behavior required. Only if validation delivers positive results is it useful to spend time on completing the knowledge bases.",
+      "en_sha256": "9985cb59f0debcd49df1225b3a61954d977d18c34ab641ec23e95ae6256129d8",
+      "protected": false
+    },
+    {
+      "id": "u0186-013",
+      "page": 186,
+      "kind": "paragraph",
+      "en": "These three stages can be intertwined. Sometimes, feedback loops are required. For example, validation may lead to changes in the knowledge-model specification. Also, completion of the knowledge bases may require looking for additional information sources. The general rule is: feedback loops occur less frequently if the application problem is well understood and similar problems have been tackled successfully in prior projects. We",
+      "en_sha256": "049a3fcc24226ff00100845969be3dc7102c342f78f72fb7cf96905e9c12da1e",
+      "protected": false,
+      "continuation_to": "u0187-003"
+    },
+    {
+      "id": "u0187-001",
+      "page": 187,
+      "kind": "running_header",
+      "en": "Chapter 7",
+      "en_sha256": "fbb63c1265c0066cd59f517a642bacd87f052b050a191c9eecfb37761e86e4a4",
+      "protected": false
+    },
+    {
+      "id": "u0187-002",
+      "page": 187,
+      "kind": "page_number",
+      "en": "170",
+      "en_sha256": "734d0759cdb4e0d0a35e4fd73749aee287e4fdcc8648b71a8d6ed591b7d4cb3f",
+      "protected": true
+    },
+    {
+      "id": "u0187-003",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "now look at the three stages in more detail. For each stage we indicate typical activities, techniques, and guidelines.",
+      "en_sha256": "4428560b4601725be511929f692581b7b9c6eef2626bcd2534144ee4ba861565",
+      "protected": false,
+      "continuation_from": "u0186-013"
+    },
+    {
+      "id": "u0187-004",
+      "page": 187,
+      "kind": "heading",
+      "en": "7.3 Knowledge Identification",
+      "en_sha256": "7851651693513864fd8a48a4d8881d04e936064ce927c9c25dc370fdcd7aee50",
+      "protected": false
+    },
+    {
+      "id": "u0187-005",
+      "page": 187,
+      "kind": "heading",
+      "en": "7.3.1 Activity Overview",
+      "en_sha256": "69919b96c5176bd18e23aed9ef6d377ce7f2c5aa1673476f66d12b995446c553",
+      "protected": false
+    },
+    {
+      "id": "u0187-006",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "When we start constructing a knowledge model we assume that a knowledge-intensive task has been selected, and that the main knowledge items involved in this task have been identified. Usually, the application task has also been classified as being of a certain type, e.g., assessment, configuration design (see the task types in Chapter 6).",
+      "en_sha256": "70e6670ca4c0a7b2b78fd6e56e68ad5551d3e551fba814209296de559f0b405f",
+      "protected": false
+    },
+    {
+      "id": "u0187-007",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "The goal of knowledge identification is to survey the knowledge items and prepare them in such a way that they can be used for a knowledge-modelspecification in the second stage. This includes carrying out the following two activities:",
+      "en_sha256": "77ed98635027561ec8a6680f1de4c7d9ac7f1693c15416914d951f5374696182",
+      "protected": false
+    },
+    {
+      "id": "u0187-008",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "• Explore and structure the information sources for the task, as identified in the knowledge item listings. During this process, create a lexicon or glossary of terms for the domain.",
+      "en_sha256": "0318c41fa1431f8f53ac8b381f1aeaad06446b70aee8e607252abad4dd784bc3",
+      "protected": false
+    },
+    {
+      "id": "u0187-009",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "• Study the nature of the task in more detail, and check or revise the task type. List all potential reusable knowledge-model components for this application,",
+      "en_sha256": "c9a19a26197390f3450d2c0794fbcdc9eeda4b2b86a75688e99c7918e47ac988",
+      "protected": false
+    },
+    {
+      "id": "u0187-010",
+      "page": 187,
+      "kind": "heading",
+      "en": "7.3.2 Activity 1.1: Domain Familiarization",
+      "en_sha256": "5312739c399eec32d6677ce3d5f1cfef45b1a2589d44f8fe2b2d21d8d2210459",
+      "protected": false
+    },
+    {
+      "id": "u0187-011",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "The starting point for this activity is the list of knowledge items described in worksheet TM-2. One should study this material in some detail. Two factors are of prime importance when surveying the material:",
+      "en_sha256": "a6751e3f64004339f0263a146f42a2875bbbd040d023c3adaee2f527d5cffb37",
+      "protected": false
+    },
+    {
+      "id": "u0187-012",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "1. Nature of the sources The nature of the information sources determines the type of approach that needs to be taken in knowledge modelling. Domains with well-developed domain theories are usually easier than ill-specified domains with many informal and/or diffuse sources.",
+      "en_sha256": "1bd27c5f9207cccd59b45bd7d7889e49d0c7fcb12863a2e68d9b796793a99d28",
+      "protected": false
+    },
+    {
+      "id": "u0187-013",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "2. Diversity of the sources If the information sources are very diverse in nature, with no single information source (e.g., a textbook or manual) playing a central role, knowledge modelling requires more time. Sources are often conflicting, even if they are of the same type. For example, having multiple experts is a considerable risk factor. In the context of this book we cannot go into details about the multiexpert situation, but the references at the end of this chapter include a number of useful texts.",
+      "en_sha256": "cb33093b48234491af3188d0d808c408247003dba5ad147bee7bcc781d155140",
+      "protected": false
+    },
+    {
+      "id": "u0187-014",
+      "page": 187,
+      "kind": "paragraph",
+      "en": "Techniques used in this activity are often of a simple nature: text marking in key information sources such as a manual or a textbook, one or two unstructured interviews to get insight into the application domain. The goal of this activity is to get a good insight, but still at a global level. More detailed explorations may be carried out in less understood",
+      "en_sha256": "d81581bc3ccdc014ebff1841eb33e380c5435a1f838dfb6033ed2aca55d0fe81",
+      "protected": false,
+      "continuation_to": "u0188-003"
+    },
+    {
+      "id": "u0188-001",
+      "page": 188,
+      "kind": "running_header",
+      "en": "Knowledge Model Construction",
+      "en_sha256": "80a116255bf6ef9b3086490600efac6f11e4eccd7f2a10333ab050cb5aed1b16",
+      "protected": false
+    },
+    {
+      "id": "u0188-002",
+      "page": 188,
+      "kind": "page_number",
+      "en": "171",
+      "en_sha256": "284de502c9847342318c17d474733ef468fbdbe252cddf6e4b4be0676706d9d0",
+      "protected": true
+    },
+    {
+      "id": "u0188-003",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "areas, because of their potential risks. The main problem the knowledge engineer is confronted with is to find a balance between learning about the domain without becoming a full domain expert. For example, a technical domain in the processing industry concerning the diagnosis of a specific piece of equipment may require a large amount of background knowledge to understand, and therefore the danger exists that the exploration activity will take long. This is in fact the traditional problem with all knowledge-engineering projects. One cannot avoid (nor should one want to) becoming a “layman expert” in the field. The following guidelines may be helpful in deciding upon the amount of detail required for exploring the domain material:",
+      "en_sha256": "f5292e86e0d2974e808b3a90768571e2425d8855eda020c567303482f2030098",
+      "protected": false,
+      "continuation_from": "u0187-014"
+    },
+    {
+      "id": "u0188-004",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "Guideline 7-1: TALK TO PEOPLE IN THE ORGANIZATION WHO HAVE TO TALK TO",
+      "en_sha256": "fb47cb1e8abcc417bd5fd8d4a1de8e4c9bec09606e29e273c90f3895a1b6c292",
+      "protected": false,
+      "continuation_to": "u0188-005"
+    },
+    {
+      "id": "u0188-005",
+      "page": 188,
+      "kind": "text_fragment",
+      "en": "EXPERTS BUT ARE NOT EXPERTS THEMSELVES",
+      "en_sha256": "cd9738a0b8972df16f076906a85bb0258665ebf141201a3cf7732a25edbac574",
+      "protected": false,
+      "continuation_from": "u0188-004",
+      "continuation_to": "u0188-006"
+    },
+    {
+      "id": "u0188-006",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "Rationale: These “outsiders” have often undergone the same process you are now undertaking: trying to understand the problem without being able to become a full expert. They can often tell you what the key features of the problem-solving process are on which you have to focus.",
+      "en_sha256": "54d1f455ae6e76f04a337c517b85ccc275039ea163444d252f11024edab311f3",
+      "protected": false,
+      "continuation_from": "u0188-005"
+    },
+    {
+      "id": "u0188-007",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "Guideline 7-2: AVOID DIVING INTO DETAILED, COMPLICATED THEORIES UNLESS",
+      "en_sha256": "f2e464a5ecd20636ff2e639276afaeece7c8c22a19c5eae8a8bea416af17fed0",
+      "protected": false
+    },
+    {
+      "id": "u0188-008",
+      "page": 188,
+      "kind": "text_fragment",
+      "en": "THEIR USEFULNESS IS PROVEN",
+      "en_sha256": "59f26627e63d11fe73c1eb5338e60acaefc54fbf2449cbab27bfa8fc2f48b27a",
+      "protected": false,
+      "continuation_to": "u0188-009"
+    },
+    {
+      "id": "u0188-009",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "Rationale: Usually, detailed theories can safely be omitted in the early phases of knowledge modelling. For example, in an elevator configuration domain the expert can tell you about detailed mathematical theories concerning cable traction forces, but the knowledge engineer typically only needs to know that these formulas exist, and that they act as a constraint on the choice of the cable type.",
+      "en_sha256": "26a3c7bbaef1efad867400b12b9f4731cac6481818bded0cf06bfeb812c0c008",
+      "protected": false,
+      "continuation_from": "u0188-008"
+    },
+    {
+      "id": "u0188-010",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "Guideline 7-3: CONSTRUCT A FEW TYPICAL SCENARIOS WHICH YOU UNDERSTAND",
+      "en_sha256": "486161e5606da31db6abb586ba4589b1ffe662553f919bb3917980a1644a5037",
+      "protected": false,
+      "continuation_to": "u0188-011"
+    },
+    {
+      "id": "u0188-011",
+      "page": 188,
+      "kind": "text_fragment",
+      "en": "AT A GLOBAL LEVEL",
+      "en_sha256": "33cfcf0fab0d9186cfaf78e66fe2fce3c154083d2205166f68aac2c90e0b5566",
+      "protected": false,
+      "continuation_from": "u0188-010",
+      "continuation_to": "u0188-012"
+    },
+    {
+      "id": "u0188-012",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "Rationale: Spend some time with a domain expert to collect or construct scenarios, and ask nonexperts involved whether they agree with the selection. Try to understand the domain knowledge such that you can explain the reasoning of the scenario in superficial terms. Scenarios are useful to construct and/or collect for other reasons as well. For example, validation activities often make use of predefined scenarios.",
+      "en_sha256": "5800504bd1620f71480fdd6e6300b5d28c3811e3088a97fc6920b8386dac94f6",
+      "protected": false,
+      "continuation_from": "u0188-011"
+    },
+    {
+      "id": "u0188-013",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "Never spend too much time on this activity. Two person-weeks should be the maximum, except for some very rare difficult cases. If you are doing more than that, you are probably overdoing it. The results achieved at the end of the activity can only partly be measured. The tangible results should be:",
+      "en_sha256": "be253643a312be88467830e220340340c715d48392505c6e534915f301d1ee87",
+      "protected": false
+    },
+    {
+      "id": "u0188-014",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "• listing of domain knowledge sources, including a short characterization;",
+      "en_sha256": "7b5de39ea43d0db4c538beac8ef72f381c4b3c225e5a30091f5fbf7f832ac188",
+      "protected": false
+    },
+    {
+      "id": "u0188-015",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "• summaries of selected key texts;",
+      "en_sha256": "f5c0bb6f8f52eeb2a96387db55ae1c02b735d22b5692aad8e0a93f745133e146",
+      "protected": false
+    },
+    {
+      "id": "u0188-016",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "• description of scenarios developed.",
+      "en_sha256": "2a5bca2c71e5616b83475f3bbef92232a8d440fe63a33816fa48e71651395375",
+      "protected": false
+    },
+    {
+      "id": "u0188-017",
+      "page": 188,
+      "kind": "paragraph",
+      "en": "However, the main intangible result, namely your own understanding of the domain, stays the most important one.",
+      "en_sha256": "eecb4780c0fcacf7a4c2bee8be2ea1c582addc57624e5e3f478f3cb1da630dac",
+      "protected": false
+    },
+    {
+      "id": "u0189-001",
+      "page": 189,
+      "kind": "running_header",
+      "en": "Chapter 7",
+      "en_sha256": "fbb63c1265c0066cd59f517a642bacd87f052b050a191c9eecfb37761e86e4a4",
+      "protected": false
+    },
+    {
+      "id": "u0189-002",
+      "page": 189,
+      "kind": "page_number",
+      "en": "172",
+      "en_sha256": "68519a9eca55c68c72658a2a1716aac3788c289859d46d6f5c3f14760fa37c9e",
+      "protected": true
+    },
+    {
+      "id": "u0189-003",
+      "page": 189,
+      "kind": "heading",
+      "en": "7.3.3 Activity 1.2: List Potential Model Components",
+      "en_sha256": "e3d58e3a123519968bf967cb0fb80fa1b5c1054724b27d04793a91fa812940db",
+      "protected": false
+    },
+    {
+      "id": "u0189-004",
+      "page": 189,
+      "kind": "paragraph",
+      "en": "The goal of this activity is to pave the way for reusing model components that have already been developed and used elsewhere. Reuse is an important vehicle for quality assurance. This activity studies potential reuse from two angles:",
+      "en_sha256": "b4bebe957550bd43c7bdb8fad4ffbfb5ba6768d8ffabb10cc695c34f71e5ffdb",
+      "protected": false
+    },
+    {
+      "id": "u0189-005",
+      "page": 189,
+      "kind": "paragraph",
+      "en": "1. Task dimension A characterization is established of the task type. Typically, such a type has already been tentatively assigned in the task model. The aim here is to check whether this is still valid using the domain information found in the previous step. Based on the selected task type, one starts to build a list of task templates that are appropriate for the task.",
+      "en_sha256": "33425bcaaa511fc5b325df148899191f7459f80d4e7228fa2ce572e3fe8c4e33",
+      "protected": false
+    },
+    {
+      "id": "u0189-006",
+      "page": 189,
+      "kind": "paragraph",
+      "en": "2. Domain dimension Establish the type of the domain: is it a technical domain?, Is the knowledge mainly heuristic?, and so on. Then, look for standardized descriptions of this domain or of similar domains. These descriptions can take many forms: field-specific thesauri such as the Art and Architecture Thesaurus (AAT) for art objects or the Medical Subject Headings (MeSH) for medical terminology, “ontology” libraries, reference models (e.g., for hospitals), product model libraries (such as the ones using the ISO STEP standard). Over the last few years there have been an increasing number of research efforts constructing such standardized domain-knowledge descriptions.",
+      "en_sha256": "174176e0276bce0ccbfa50d7d816e9f1cc8a69f6097c9b2601eab4927674084b",
+      "protected": false
+    },
+    {
+      "id": "u0189-007",
+      "page": 189,
+      "kind": "paragraph",
+      "en": "Guidelines for task-type selection Selecting the right task type is important. The guidelines below may help you in making the right choice.",
+      "en_sha256": "8a516ad3112e5cc73d9a72b9c0ae09c45558c8ba8f7f33094ba81748c4a672d8",
+      "protected": false
+    },
+    {
+      "id": "u0189-008",
+      "page": 189,
+      "kind": "paragraph",
+      "en": "Guideline 7-4: APPLICATION TASKS ARE OFTEN COMBINATIONS OF TASK TYPES Rationale: Be aware of the point made in Chapter 6, that there is hardly ever a one-to-one match between application task and a task type. Ideally, these distinctions will already have been disclosed in the task model, but it may happen that you only find out during knowledge modelling.",
+      "en_sha256": "ac2499972861aa8ff732d3068bafe8d4bded50ad7ca3daf5cbec07c762269dd9",
+      "protected": false
+    },
+    {
+      "id": "u0189-009",
+      "page": 189,
+      "kind": "paragraph",
+      "en": "Guideline 7-5: NAMES GIVEN TO APPLICATION TASKS DO NOT NECESSARILY MAP",
+      "en_sha256": "52fcd68ba315ff1d09dd27c0166cda4b5c5bf2ffaba555629732e9981f104653",
+      "protected": false
+    },
+    {
+      "id": "u0189-010",
+      "page": 189,
+      "kind": "text_fragment",
+      "en": "TO GENERIC TASK-TYPE NAMES",
+      "en_sha256": "df835e7fd22b210d341095b0973219ad32b3f5ed18f4a64cb2b60bbbe6df646a",
+      "protected": false,
+      "continuation_to": "u0189-011"
+    },
+    {
+      "id": "u0189-011",
+      "page": 189,
+      "kind": "paragraph",
+      "en": "Rationale: This guideline refers to the frequently occurring situation in which the application task has already a name that also occurs in the task-type list, e.g., “travel planning.” These application task labels do not necessarily match with the definition of the task type used in this book. The meaning of a term like “planning” varies and our task-type definitions are in a sense arbitrary decisions about where to put borderlines between tasks. Consult carefully the “features” slot in the general characterization of each task-template description to learn about typical confusions with other task types. For example, “diagnosis” performed by nonexperts (or by experts who have little data available) is often actually a task of the “assessment” type.",
+      "en_sha256": "da9e355487ebd981430f15c24e04e7bd782d9f84e68afe601dd0fda9c5b7ee7c",
+      "protected": false,
+      "continuation_from": "u0189-010"
+    },
+    {
+      "id": "u0190-001",
+      "page": 190,
+      "kind": "running_header",
+      "en": "Knowledge Model Construction",
+      "en_sha256": "80a116255bf6ef9b3086490600efac6f11e4eccd7f2a10333ab050cb5aed1b16",
+      "protected": false
+    },
+    {
+      "id": "u0190-002",
+      "page": 190,
+      "kind": "page_number",
+      "en": "173",
+      "en_sha256": "4a8596a7790b5ca9e067da401c018b3206befbcf95c38121854d1a0158e7678a",
+      "protected": true
+    },
+    {
+      "id": "u0190-003",
+      "page": 190,
+      "kind": "heading",
+      "en": "7.4 Knowledge Specification",
+      "en_sha256": "e80bc082a5ce01bd14af0421f2fe71954c682b94c69656f00ceaf93b2b635a61",
+      "protected": false
+    },
+    {
+      "id": "u0190-004",
+      "page": 190,
+      "kind": "heading",
+      "en": "7.4.1 Activity Overview",
+      "en_sha256": "0968ef2fa0117f4c0e0bb0776a7e02fef5996015cd70450fb1ce82e8d8d77e38",
+      "protected": false
+    },
+    {
+      "id": "u0190-005",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "The goal of this stage is to get a complete specification of the knowledge model, except the contents of the knowledge bases: these typically only contain some example knowledge instances. The following activities need to be carried out to build such a specification:",
+      "en_sha256": "e546ffe8f03ee7b3c7bfd7000c2065b054f419e378b5e4f426315747d9a9ee57",
+      "protected": false
+    },
+    {
+      "id": "u0190-006",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "• choose a task template;",
+      "en_sha256": "d08e92ec6c927aa8b1723662d2e253e34c1372fd121e8751ad4c41451b0de2f5",
+      "protected": false
+    },
+    {
+      "id": "u0190-007",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "• construct an initial domain schema;",
+      "en_sha256": "8cbd30d391c5e19ee543db2840f8813a46ca7fe3d69fb6e2787ed9879adb16e3",
+      "protected": false
+    },
+    {
+      "id": "u0190-008",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "• specify the three knowledge categories.",
+      "en_sha256": "0912b0c38c182c7903bc0e3ba6d6c42bee1c56da41d2667f6ac97a622f830fe6",
+      "protected": false
+    },
+    {
+      "id": "u0190-009",
+      "page": 190,
+      "kind": "heading",
+      "en": "7.4.2 Activity 2.1: Choose Task Template",
+      "en_sha256": "a9801ca5cd054bf75cfb8a6f8302ed99a2261b5b4bf63a1ff6ccafe5736e5ea1",
+      "protected": false
+    },
+    {
+      "id": "u0190-010",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "Chapter 6 contains a small set of task templates for a number of task types such as diagnosis and assessment. The chapter also gives pointers to other repositories where one can find potentially useful task templates. We strongly prefer an approach in which the knowledge model is based on an existing template. This is both efficient and gives some assurance about the model quality, depending of course on the quality of the task template used and the match with the application task at hand.",
+      "en_sha256": "7f42efa089909de503d1fe9d794aa9b8fa5dac8ffbed50b93abb4f7a99da51a3",
+      "protected": false
+    },
+    {
+      "id": "u0190-011",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "Several features of the application task can be important in choosing an appropriate task template:",
+      "en_sha256": "73b2edd0701fb2e2ba90d00b1cad119888ae6758f5fcb8305e994ae785e27636",
+      "protected": false
+    },
+    {
+      "id": "u0190-012",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "• the nature of the output (the “solution”): e.g., a fault category, a decision category, a plan;",
+      "en_sha256": "82d67506969f0aea72d45aba79310c8838f6ce2b12565bf49ad46ce8931f0724",
+      "protected": false
+    },
+    {
+      "id": "u0190-013",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "• the nature of the inputs: what kind of data are available for solving the problem?",
+      "en_sha256": "e809478fe42b4f9b25721f5b667c1b2ebe626876f332506699a27d0ca27d2fec",
+      "protected": false
+    },
+    {
+      "id": "u0190-014",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "• the nature of the system the task is analyzing, modifying, or constructing: e.g., a human-engineered artifact such as a photocopier, a biological system such as a human being, or a physical process such as a nuclear power plant;",
+      "en_sha256": "6ef8206411fc4367f25d5e5c42e3289784528fc75ab92e9c6b2e6229d997ea57",
+      "protected": false
+    },
+    {
+      "id": "u0190-015",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "• constraints posed by the task environment: e.g., the required certainty of the solution, the costs of observations.",
+      "en_sha256": "a30387905203d8de3a33752a853980831dea4aebd8c8ec44cb11995f21ac58ce",
+      "protected": false
+    },
+    {
+      "id": "u0190-016",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "The following guidelines can help the selection of a particular template:",
+      "en_sha256": "fd5b414466c57dc0058b53fecadeff737882904ad281786cc011495ec42c0d70",
+      "protected": false
+    },
+    {
+      "id": "u0190-017",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "Guideline 7-6: PREFER TEMPLATES THAT HAVE BEEN USED MORE THAN ONCE Rationale: Empirical evidence is still the best measurement of quality of a task template: a model that has proved its use in practice is a good model.",
+      "en_sha256": "f2c75c5704a17360b6ca29bbea3a6235e0da0de3cd7174e8d34ead6764a6e84f",
+      "protected": false
+    },
+    {
+      "id": "u0190-018",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "Guideline 7-7: IF YOU THINK YOU HAVE FOUND A SUITABLE TEMPLATE, CON-",
+      "en_sha256": "c293f63c6b1e50f1cbe61c7b3fc7f3436721a5e2485ad10488ae12e259e3063e",
+      "protected": false,
+      "continuation_to": "u0190-019"
+    },
+    {
+      "id": "u0190-019",
+      "page": 190,
+      "kind": "text_fragment",
+      "en": "STRUCT AN “ANNOTATED” INFERENCE STRUCTURE",
+      "en_sha256": "c731191c4a5e25bf82d107585742a01ac711b83a15da9a4da6912276f6c05fe4",
+      "protected": false,
+      "continuation_from": "u0190-018",
+      "continuation_to": "u0190-020"
+    },
+    {
+      "id": "u0190-020",
+      "page": 190,
+      "kind": "paragraph",
+      "en": "Rationale: In an annotated inference structure one adds domain examples to the generic figure. This is a good to way to get an impression about what the “fit” is between the template and the application domain. An example of an annotated inference structure was shown in Figure 5.20.",
+      "en_sha256": "ffe15bc2405f1bc9f1232de5ec90e53d2854dce0d5127461242e48a701ca2937",
+      "protected": false,
+      "continuation_from": "u0190-019"
+    },
+    {
+      "id": "u0191-001",
+      "page": 191,
+      "kind": "running_header",
+      "en": "Chapter 7",
+      "en_sha256": "fbb63c1265c0066cd59f517a642bacd87f052b050a191c9eecfb37761e86e4a4",
+      "protected": false
+    },
+    {
+      "id": "u0191-002",
+      "page": 191,
+      "kind": "page_number",
+      "en": "174",
+      "en_sha256": "41e521adf8ae7a0f419ee06e1d9fb794162369237b46f64bf5b2b9969b0bcd2e",
+      "protected": true
+    },
+    {
+      "id": "u0191-003",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "Guideline 7-8: IF NO TEMPLATE SEEMS TO FIT WITH THE APPLICATION TASK,",
+      "en_sha256": "2621d366ad7e4e7a22bfef1d6e4ca249b8e1c729dec1b22390036f7da190edac",
+      "protected": false
+    },
+    {
+      "id": "u0191-004",
+      "page": 191,
+      "kind": "text_fragment",
+      "en": "QUESTION THE KNOWLEDGE-INTENSIVE CHARACTER OF THE TASK",
+      "en_sha256": "6d94daf5aa2f3a8b2d7594a78869af555f4c59e10c321595d171b13c5c2821b5",
+      "protected": false,
+      "continuation_to": "u0191-005"
+    },
+    {
+      "id": "u0191-005",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "Rationale: If no suitable template can be found, it might be the case that the task is not really a “reasoning” task, but a task of another type. An example is the actual assignment task in the housing case study in Chapter 10, which is in essence only the application of a formula. This situation is not necessarily bad; it simply means that CommonKADS does not give you any particular advantages when modelling this task.",
+      "en_sha256": "c293089c5f1a00a741cb5bbf525e4b4f9e6c24ded42d2e1b2af783ac2565a493",
+      "protected": false,
+      "continuation_from": "u0191-004"
+    },
+    {
+      "id": "u0191-006",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "Guideline 7-9: A BAD TEMPLATE IS BETTER THAN NO TEMPLATE Rationale: Although it is strongly recommended that a good template model be used in the knowledge-modelling process, this may not always be possible. A task may be new or may have exotic characteristics. Experience has shown that it still is useful to select a template even if it does not completely fit the task requirements. Such a “bad” template can serve as a starting point for the construction of a better one.",
+      "en_sha256": "959d1e4c509a6298f4812f2659f8b5c0f97693a1dc00e188b92ee7ebe8ae6861",
+      "protected": false
+    },
+    {
+      "id": "u0191-007",
+      "page": 191,
+      "kind": "heading",
+      "en": "7.4.3 Activity 2.2: Construct Initial Domain Schema",
+      "en_sha256": "b1b4b9195c5ac629fd63ae2d9e4c56f60ab38094c1b5396c8d28472e268face1",
+      "protected": false
+    },
+    {
+      "id": "u0191-008",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "The goal of this activity is to construct an initial data model of the domain independent of the application problem being solved or the task methods chosen. Typically, the domain schema of a knowledge-intensive application contains at least two parts:",
+      "en_sha256": "6a74cc97a0a6bcd72f876f1ab92a1cc8207884aed3dd9fe0247bae1e22fa435d",
+      "protected": false
+    },
+    {
+      "id": "u0191-009",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "1. Domain-specific conceptualizations These are the domain structures that we recognize directly in a domain, and that are likely to be present in any application independent of the way in which it is being used. Examples of this type of construct in the car-diagnosis domain are battery and fuel-tank.",
+      "en_sha256": "e6764df911b50e2df2bf8ad3e76e4307029110deacdd04c8508ffa00b5ba3040",
+      "protected": false
+    },
+    {
+      "id": "u0191-010",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "2. Method-specific conceptualizations A second set of domain constructs is introduced because these are needed to solve a certain problem in a certain way. Examples in the car-diagnosis domain domain are the rule types for the causal network.",
+      "en_sha256": "561b7b122685f3ef9aba17d631ada6306734279e0d3a7f43bcbe67b8b87d732e",
+      "protected": false
+    },
+    {
+      "id": "u0191-011",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "This activity is aimed at describing a first version of the domain-specific conceptualizations. These are a good starting point, because these definitions tend to be reasonably stable over a development period. If there are existing systems in this domain, in particular database systems, use these as points of departure.",
+      "en_sha256": "2b451a47c4f5ffec64aa754cc726bba586100de0ff729ee4cbc66660fdd70a55",
+      "protected": false
+    },
+    {
+      "id": "u0191-012",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "Guideline 7-10: BASE DOMAIN-SPECIFIC CONCEPTUALIZATIONS ON EXISTING",
+      "en_sha256": "543d91ac820ee5b22b28bdf020db64ded64bc084a51df3643b1af32ca18b5e75",
+      "protected": false
+    },
+    {
+      "id": "u0191-013",
+      "page": 191,
+      "kind": "text_fragment",
+      "en": "DATA MODELS AS MUCH AS POSSIBLE",
+      "en_sha256": "5bdfacffd4afcb6245d2989fe5085c32b87ca3d59bc24f361784edc0600963a9",
+      "protected": false,
+      "continuation_to": "u0191-014"
+    },
+    {
+      "id": "u0191-014",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "Rationale: Even if the information needs for your application are much higher (as they often are in knowledge-intensive applications), it is still useful to use at least the same terminology and/or a shared set of basic constructs. This will make future cooperation, both in terms of exchange between software systems and information exchange between developers and/or users, easier.",
+      "en_sha256": "3ecb1253c408e328094564cc68bb34f4dff1c949f0174ab470cfef45efdf1cd9",
+      "protected": false,
+      "continuation_from": "u0191-013"
+    },
+    {
+      "id": "u0191-015",
+      "page": 191,
+      "kind": "paragraph",
+      "en": "Guideline 7-11: LIMIT USE OF THE COMMONKADS KNOWLEDGE-MODELLING",
+      "en_sha256": "f760bf750b8cbcfb9e3d80ab7c477b6603630a1f21a2ad820c4fd4afb6b5556b",
+      "protected": false
+    },
+    {
+      "id": "u0191-016",
+      "page": 191,
+      "kind": "text_fragment",
+      "en": "LANGUAGE TO CONCEPTS, SUBTYPES AND RELATIONS",
+      "en_sha256": "5ca1a19ca0553e2663d81010d47ac7ca63c781371c32e3b1b1097f22bf73bd71",
+      "protected": false
+    },
+    {
+      "id": "u0192-001",
+      "page": 192,
+      "kind": "running_header",
+      "en": "Knowledge Model Construction",
+      "en_sha256": "80a116255bf6ef9b3086490600efac6f11e4eccd7f2a10333ab050cb5aed1b16",
+      "protected": false
+    },
+    {
+      "id": "u0192-002",
+      "page": 192,
+      "kind": "page_number",
+      "en": "175",
+      "en_sha256": "dac53c17c250fd4d4d81eaf6d88435676dac1f3f3896441e277af839bf50ed8a",
+      "protected": true
+    },
+    {
+      "id": "u0192-003",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "Rationale: The domain-specific part of the domain schema can usually be handled by the “standard” part of the CommonKADS language. The notions of concepts, subtypes and relations have their counterparts in almost every modern software-engineering approach, small variations permitting. The description often has a more “data-oriented” than “knowledge-oriented”flavor. This activity bears a strong resemblance to building an initial object model (without methods!) in object-oriented analysis.",
+      "en_sha256": "0b74c25e4b2e7ce7cb48b767c40e90d7632c36c6d5d5db439a5ad847a2b5d6bd",
+      "protected": false
+    },
+    {
+      "id": "u0192-004",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "Constructing the initial domain schema can typically be done in parallel with the choice of the task template. In fact, if there needs to be a sequence between the two activities, it is still best to proceed as if they are carried out in parallel. This is to ensure that the domain-specific part of the domain schema is specified without a particular task method in mind.",
+      "en_sha256": "2607a9ed0aee959634435e7a3af628c729dc0d14084bc26a9d84c5c079ebfc2c",
+      "protected": false
+    },
+    {
+      "id": "u0192-005",
+      "page": 192,
+      "kind": "heading",
+      "en": "7.4.4 Activity 2.3: Complete Specification of the Knowledge Model",
+      "en_sha256": "f4ad8aec925e07439e1d0b85c772bbf02804eeefd202f43243dcc711516cbf5c",
+      "protected": false
+    },
+    {
+      "id": "u0192-006",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "There are basically two routes for completing the knowledge model once a task template has been chosen and an initial domain schema has been constructed:",
+      "en_sha256": "7fa61f4091f38085e3af8b2d0afb4a95444c4c7ae086279034b2322210fba935",
+      "protected": false
+    },
+    {
+      "id": "u0192-007",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "Route 1: Middle-out Start with the inference knowledge, and complete the task knowledge and the domain knowledge, including the inference-domain role mappings. This approach is the preferred one, but requires that the task template chosen provide a task decomposition that is detailed enough to act as a good approximation of the inference structure.",
+      "en_sha256": "a9c4574e5f0ad0c0c189bd30ecceed839bd831cd9b6a983f3c7f075eb8943368",
+      "protected": false
+    },
+    {
+      "id": "u0192-008",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "Route 2: Middle-in Start in parallel with decomposing the task through consecutive applications of methods, while at the same time refining the domain knowledge to cope with the domain-knowledge assumptions posed by the methods. The two ends (i.e., task and domain knowledge) meet through the inference-domain mappings. This means we have found the inferences (i.e., the lowest level of the functional decomposition). This approach takes more time, but is needed if the task template is still too coarse-grained to act as an inference structure.",
+      "en_sha256": "6b84ac3bd475e5489baef7e575b9b8ce5cd831157e0ff08fd9ac8c2d9ec71483",
+      "protected": false
+    },
+    {
+      "id": "u0192-009",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "Figure 7.2 summarizes the two approaches. The middle-out approach can only be used if the inference structure of the task template is already at the required level of detail. If decomposition is necessary, the process essentially becomes “middle-in.” Deciding on the suitability of the inference structure is therefore an important decision criterion. The following guidelines can help in making this decision:",
+      "en_sha256": "7f433095c2b0b2c18c0966f07a951297ffe8f1db503068aeb918d482b72cf45e",
+      "protected": false
+    },
+    {
+      "id": "u0192-010",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "Guideline 7-12: THE INFERENCE STRUCTURE IS DETAILED ENOUGH IF AND ONLY",
+      "en_sha256": "3634cbe6624ea76ad0359e29ede207a1e455d69b8bb5776291437b04b55c2c50",
+      "protected": false
+    },
+    {
+      "id": "u0192-011",
+      "page": 192,
+      "kind": "text_fragment",
+      "en": "IF THE EXPLANATION IT PROVIDES US OF THE REASONING PROCESS IS SUFFICIENTLY DETAILED",
+      "en_sha256": "f5d309d546e2d19cd2b5535990bcbdbe9b36fc181f2317350eed8db15317052f",
+      "protected": false,
+      "continuation_to": "u0192-012"
+    },
+    {
+      "id": "u0192-012",
+      "page": 192,
+      "kind": "paragraph",
+      "en": "Rationale: A key point underlying the inference structure is that it provides us with an abstraction mechanism over the details of the reasoning process. An inference is a black",
+      "en_sha256": "018c2ea59ebe4bd133c22f389915b7caa7b9352824955a407677ea3b4575a6e9",
+      "protected": false,
+      "continuation_from": "u0192-011"
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0193-003",
+      "page": 193,
+      "en": "tasks and methods",
+      "context_only": true
+    },
+    {
+      "id": "u0193-004",
+      "page": 193,
+      "en": "defines control over",
+      "context_only": true
+    }
+  ]
+}

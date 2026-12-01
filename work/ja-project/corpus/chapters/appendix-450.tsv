@@ -1,0 +1,173 @@
+id	pdf_page	kind	protected	source_text	ja
+u0450-001	450	heading	False	Glossary of Graphical Notations	
+u0450-002	450	heading	False	Task Decomposition	
+u0450-003	450	figure_label	False	task	
+u0450-004	450	figure_label	False	method	
+u0450-005	450	figure_label	False	inference	
+u0450-006	450	figure_label	False	task	
+u0450-007	450	figure_label	False	method	
+u0450-008	450	figure_label	False	inference	
+u0450-009	450	figure_label	False	alternative methods for a task (OR-decomposition)	
+u0450-010	450	figure_label	False	subtasks introduced by a method (AND-decomposition)	
+u0450-011	450	figure_label	False	task	
+u0450-012	450	figure_label	False	method	
+u0450-013	450	figure_label	False	alternative method 2	
+u0450-014	450	figure_label	False	alternative method 1	
+u0450-015	450	figure_label	False	sub-task 2	
+u0450-016	450	figure_label	False	sub-task  1	
+u0450-017	450	figure_label	False	leaf method decomposed into inferences	
+u0450-018	450	figure_label	False	method	
+u0450-019	450	figure_label	False	inference	
+u0450-020	450	figure_label	False	inference	
+u0451-001	451	running_header	False	Glossary of Graphical Notations	
+u0451-002	451	page_number	True	434	
+u0451-003	451	figure_label	False	Inference Structure	
+u0451-004	451	figure_label	False	dynamic role	
+u0451-005	451	figure_label	False	inference	
+u0451-006	451	figure_label	False	transfer function	
+u0451-007	451	figure_label	False	dynamic role	
+u0451-008	451	figure_label	False	inference	
+u0451-009	451	figure_label	False	transfer function	
+u0451-010	451	figure_label	False	static role	
+u0451-011	451	figure_label	False	splitting/joining roles	
+u0451-012	451	figure_label	False	dynamic role	
+u0451-013	451	figure_label	False	dynamic role	
+u0451-014	451	figure_label	False	static role	
+u0451-015	451	figure_label	False	dynamic role	
+u0451-016	451	figure_label	False	input/output dependency	
+u0451-017	451	figure_label	False	output role	
+u0451-018	451	figure_label	False	input role	
+u0451-019	451	figure_label	False	inference	
+u0451-020	451	figure_label	False	static role	
+u0451-021	451	figure_label	False	notation for flow of sets of role elements	
+u0451-022	451	figure_label	False	input role	
+u0451-023	451	figure_label	False	inference	
+u0452-001	452	running_header	False	Glossary of Graphical Notations	
+u0452-002	452	page_number	True	435	
+u0452-003	452	figure_label	False	Domain Schema (1)	
+u0452-004	452	figure_label	False	concept definition	
+u0452-005	452	figure_label	False	sub-type relation	
+u0452-006	452	figure_label	False	viewpoint-bound sub-type relation	
+u0452-007	452	figure_label	False	concept name	
+u0452-008	452	figure_label	False	superconcept	
+u0452-009	452	figure_label	False	superconcept	
+u0452-010	452	figure_label	False	attribute: value set attribute: value set .....	
+u0452-011	452	figure_label	False	viewpoint dimension	
+u0452-012	452	figure_label	False	concept reference	
+u0452-013	452	figure_label	False	concept name	
+u0452-014	452	figure_label	False	subconcept	
+u0452-015	452	figure_label	False	subconcept	
+u0452-016	452	figure_label	False	binary relation (use arrowed line if directed)	
+u0452-017	452	figure_label	False	0..x	
+u0452-018	452	figure_label	False	0..x	
+u0452-019	452	figure_label	False	relation name	
+u0452-020	452	figure_label	False	argument type	
+u0452-021	452	figure_label	False	argument type	
+u0452-022	452	figure_label	False	role	
+u0452-023	452	figure_label	False	role	
+u0452-024	452	figure_label	False	instance definition	
+u0452-025	452	figure_label	False	n-ary relation	
+u0452-026	452	figure_label	False	instance name:	
+u0452-027	452	figure_label	False	argument	
+u0452-028	452	figure_label	False	argument	
+u0452-029	452	figure_label	False	concept name	
+u0452-030	452	figure_label	False	relation name	
+u0452-031	452	figure_label	False	attribute = value attribute = value	
+u0452-032	452	figure_label	False	instance reference	
+u0452-033	452	figure_label	False	argument	
+u0452-034	452	figure_label	False	instance name:	
+u0452-035	452	figure_label	False	concept name	
+u0453-001	453	running_header	False	Glossary of Graphical Notations	
+u0453-002	453	page_number	True	436	
+u0453-003	453	figure_label	False	Domain Schema (2)	
+u0453-004	453	figure_label	False	relation as concept	
+u0453-005	453	figure_label	False	argument type	
+u0453-006	453	figure_label	False	argument type	
+u0453-007	453	figure_label	False	relation name	
+u0453-008	453	figure_label	False	attribute: value-type attribute: value-type	
+u0453-009	453	figure_label	False	rule type	
+u0453-010	453	figure_label	False	0..x	
+u0453-011	453	figure_label	False	0..x	
+u0453-012	453	figure_label	False	antecedent	
+u0453-013	453	figure_label	False	consequent	
+u0453-014	453	figure_label	False	connection symbol	
+u0453-015	453	figure_label	False	rule type name	
+u0453-016	453	figure_label	False	multiple inheritance	
+u0453-017	453	figure_label	False	aggregation	
+u0453-018	453	figure_label	False	composition	
+u0453-019	453	figure_label	False	superconcept	
+u0453-020	453	figure_label	False	aggregate	
+u0453-021	453	figure_label	False	aggregate	
+u0453-022	453	figure_label	False	viewpoint 1	
+u0453-023	453	figure_label	False	viewpoint 2	
+u0453-024	453	figure_label	False	subconcept viewpoint 1	
+u0453-025	453	figure_label	False	subconcept viewpoint 2	
+u0453-026	453	figure_label	False	0..x	
+u0453-027	453	figure_label	False	0..x	
+u0453-028	453	figure_label	False	part	
+u0453-029	453	figure_label	False	part	
+u0453-030	453	figure_label	False	combined subconcept	
+u0454-001	454	running_header	False	Glossary of Graphical Notations	
+u0454-002	454	page_number	True	437	
+u0454-003	454	figure_label	False	UML Class Diagram	
+u0454-004	454	figure_label	False	class	
+u0454-005	454	figure_label	False	class name	
+u0454-006	454	figure_label	False	attribute: datatype ...........	
+u0454-007	454	figure_label	False	For the rest: see the domin-schema notations class = concept (without operations) association = relation	
+u0454-008	454	figure_label	False	operation(args) -> returndatatype ............	
+u0454-009	454	figure_label	False	UML Use-Case Diagram	
+u0454-010	454	figure_label	False	actor	
+u0454-011	454	figure_label	False	use case	
+u0454-012	454	figure_label	False	system	
+u0454-013	454	figure_label	False	system	
+u0454-014	454	figure_label	False	use case	
+u0454-015	454	figure_label	False	actor	
+u0454-016	454	figure_label	False	use case	
+u0454-017	454	figure_label	False	use case	
+u0454-018	454	figure_label	False	interaction relation between actor and use case	
+u0454-019	454	figure_label	False	extend/refine	
+u0454-020	454	figure_label	False	use case	
+u0454-021	454	figure_label	False	actor	
+u0454-022	454	figure_label	False	use case	
+u0454-023	454	figure_label	False	use case	
+u0455-001	455	running_header	False	Glossary of Graphical Notations	
+u0455-002	455	page_number	True	438	
+u0455-003	455	figure_label	False	UML Activity Diagram	
+u0455-004	455	figure_label	False	activity state transition in swim lane	
+u0455-005	455	figure_label	False	start/end of control thread	
+u0455-006	455	figure_label	False	swim lane	
+u0455-007	455	figure_label	True		
+u0455-008	455	figure_label	True		
+u0455-009	455	figure_label	False	activity state	
+u0455-010	455	figure_label	False	object flow	
+u0455-011	455	figure_label	False	object	
+u0455-012	455	figure_label	False	activity state	
+u0455-013	455	figure_label	False	activity state	
+u0455-014	455	figure_label	False	decision	
+u0455-015	455	figure_label	False	sending & receiving signals	
+u0455-016	455	figure_label	False	sending signal	
+u0455-017	455	figure_label	False	receiving signal	
+u0455-018	455	figure_label	False	decision	
+u0455-019	455	figure_label	False	control join and fork	
+u0455-020	455	figure_label	False	[condition]	
+u0455-021	455	figure_label	False	[condition]	
+u0456-001	456	running_header	False	Glossary of Graphical Notations	
+u0456-002	456	page_number	True	439	
+u0456-003	456	figure_label	False	UML State Diagram	
+u0456-004	456	figure_label	False	state	
+u0456-005	456	figure_label	False	state transition	
+u0456-006	456	figure_label	False	state	
+u0456-007	456	figure_label	False	event  [guard]  / action  ^message(class)	
+u0456-008	456	figure_label	False	state	
+u0456-009	456	figure_label	False	variables	
+u0456-010	456	figure_label	False	entry/action event/action do/activity exit/action	
+u0456-011	456	figure_label	False	state	
+u0456-012	456	figure_label	False	start/end of control thread	
+u0456-013	456	figure_label	False	concurrent substates	
+u0456-014	456	figure_label	False	superstate	
+u0456-015	456	figure_label	False	exclusive substates	
+u0456-016	456	figure_label	False	substate	
+u0456-017	456	figure_label	False	superstate	
+u0456-018	456	figure_label	False	substate	
+u0456-019	456	figure_label	False	substate	
+u0456-020	456	figure_label	False	substate	

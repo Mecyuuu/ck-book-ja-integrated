@@ -1,0 +1,1723 @@
+{
+  "packet_id": "pp169-180",
+  "page_start": 169,
+  "page_end": 180,
+  "source_words": 3468,
+  "target_ids": [
+    "u0169-001",
+    "u0169-002",
+    "u0169-003",
+    "u0169-004",
+    "u0169-005",
+    "u0169-006",
+    "u0169-007",
+    "u0169-008",
+    "u0169-009",
+    "u0169-010",
+    "u0169-011",
+    "u0169-012",
+    "u0170-001",
+    "u0170-002",
+    "u0170-003",
+    "u0170-004",
+    "u0170-005",
+    "u0170-006",
+    "u0170-007",
+    "u0170-008",
+    "u0170-009",
+    "u0170-010",
+    "u0170-011",
+    "u0170-012",
+    "u0170-013",
+    "u0170-014",
+    "u0170-015",
+    "u0170-016",
+    "u0170-017",
+    "u0170-018",
+    "u0170-019",
+    "u0170-020",
+    "u0170-021",
+    "u0170-022",
+    "u0170-023",
+    "u0170-024",
+    "u0171-001",
+    "u0171-002",
+    "u0171-003",
+    "u0171-004",
+    "u0171-005",
+    "u0171-006",
+    "u0171-007",
+    "u0171-008",
+    "u0171-009",
+    "u0171-010",
+    "u0171-011",
+    "u0171-012",
+    "u0171-013",
+    "u0171-014",
+    "u0171-015",
+    "u0171-016",
+    "u0171-017",
+    "u0171-018",
+    "u0171-019",
+    "u0171-020",
+    "u0171-021",
+    "u0171-022",
+    "u0171-023",
+    "u0171-024",
+    "u0171-025",
+    "u0171-026",
+    "u0171-027",
+    "u0171-028",
+    "u0171-029",
+    "u0171-030",
+    "u0171-031",
+    "u0172-001",
+    "u0172-002",
+    "u0172-003",
+    "u0172-004",
+    "u0172-005",
+    "u0172-006",
+    "u0172-007",
+    "u0172-008",
+    "u0172-009",
+    "u0172-010",
+    "u0172-011",
+    "u0172-012",
+    "u0172-013",
+    "u0173-001",
+    "u0173-002",
+    "u0173-003",
+    "u0173-004",
+    "u0173-005",
+    "u0173-006",
+    "u0173-007",
+    "u0173-008",
+    "u0173-009",
+    "u0173-010",
+    "u0173-011",
+    "u0173-012",
+    "u0174-001",
+    "u0174-002",
+    "u0174-003",
+    "u0174-004",
+    "u0174-005",
+    "u0174-006",
+    "u0174-007",
+    "u0175-001",
+    "u0175-002",
+    "u0175-003",
+    "u0175-004",
+    "u0175-005",
+    "u0175-006",
+    "u0175-007",
+    "u0175-008",
+    "u0175-009",
+    "u0175-010",
+    "u0175-011",
+    "u0175-012",
+    "u0175-013",
+    "u0176-001",
+    "u0176-002",
+    "u0176-003",
+    "u0176-004",
+    "u0176-005",
+    "u0176-006",
+    "u0176-007",
+    "u0176-008",
+    "u0176-009",
+    "u0176-010",
+    "u0176-011",
+    "u0176-012",
+    "u0176-013",
+    "u0176-014",
+    "u0177-001",
+    "u0177-002",
+    "u0177-003",
+    "u0177-004",
+    "u0177-005",
+    "u0177-006",
+    "u0177-007",
+    "u0177-008",
+    "u0177-009",
+    "u0177-010",
+    "u0177-011",
+    "u0177-012",
+    "u0177-013",
+    "u0177-014",
+    "u0177-015",
+    "u0177-016",
+    "u0177-017",
+    "u0177-018",
+    "u0177-019",
+    "u0177-020",
+    "u0177-021",
+    "u0177-022",
+    "u0177-023",
+    "u0178-001",
+    "u0178-002",
+    "u0178-003",
+    "u0178-004",
+    "u0178-005",
+    "u0178-006",
+    "u0178-007",
+    "u0178-008",
+    "u0178-009",
+    "u0178-010",
+    "u0178-011",
+    "u0178-012",
+    "u0179-001",
+    "u0179-002",
+    "u0179-003",
+    "u0179-004",
+    "u0179-005",
+    "u0179-006",
+    "u0179-007",
+    "u0179-008",
+    "u0180-001",
+    "u0180-002",
+    "u0180-003",
+    "u0180-004",
+    "u0180-005",
+    "u0180-006",
+    "u0180-007",
+    "u0180-008",
+    "u0180-009",
+    "u0180-010",
+    "u0180-011",
+    "u0180-012",
+    "u0180-013",
+    "u0180-014",
+    "u0180-015",
+    "u0180-016",
+    "u0180-017",
+    "u0180-018"
+  ],
+  "context_before": [
+    {
+      "id": "u0168-004",
+      "page": 168,
+      "en": "TASK-METHOD propose-and-revise;\nREALIZES: configuration-design;\nDECOMPOSITION:\nINFERENCES: operationalize, specify, propose, verify, critique,\nselect, modify;\nROLES:\nINTERMEDIATE:\nsoft-requirements: \"requirements to be used as preferences\";\nhard-requirements: \"requirements that are hard constraints\";\nskeletal-design: \"set of design elements\";\nextension: \"a single new value for a design element\";\nviolation: \"constraint violated by the current design\";\ntruth-value: \"boolean indicating result of the verification\";\naction-list: \"ordered list of possible repair (fix) actions\";\naction: \"a single repair action\";\nCONTROL-STRUCTURE:\noperationalize(requirements -> hard-requirements\n+ soft-requirements);\nspecify(requirements -> skeletal-design);\nWHILE NEW-SOLUTION propose(skeletal-design + design\n+ soft-requirements -> extension) DO\ndesign := extension ADD design;\nverify(design + hard-requirements\n-> truth-value + violation);\nIF truth-value == false\nTHEN\ncritique(violation + design -> action-list);\nREPEAT\nselect(action-list -> action);\nmodify(design + action -> design);\nverify(design + hard-requirements\n-> truth-value + violation);\nUNTIL truth-value == true;\nEND REPEAT\nEND IF\nEND WHILE\nEND TASK-METHOD propose-and-revise;",
+      "context_only": true
+    },
+    {
+      "id": "u0168-005",
+      "page": 168,
+      "en": "Figure 6.16 Propose-and-revise method for configuration design.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0169-001",
+      "page": 169,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0169-002",
+      "page": 169,
+      "kind": "page_number",
+      "en": "152",
+      "en_sha256": "043066daf2109523a7490d4bfad4766da5719950a2b5f96d192fc0537e84f32a",
+      "protected": true
+    },
+    {
+      "id": "u0169-003",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "parameter “speed” of the component “processor.” This operationalization is by no means always trivial, and extensive knowledge elicitation may be required.",
+      "en_sha256": "51549dc22a506f4ac4af35104392fe9bf8037b50b156858fe46e296774e02b3a",
+      "protected": false
+    },
+    {
+      "id": "u0169-004",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Specify skeletal design A skeletal design is a predefined format for the design: which typical collection of components should the solution contain? In many simple configuration-design problems there is just one fixed basic artifact structure with some optional components. Configuration of a personal computer system is an example of this. In this case, this function is simply a look-up of the default skeletal design. In more complex applications, several skeletal designs exist, one of which needs to be selected.",
+      "en_sha256": "ac3614e7a13444edc60c25797496e9eb9cb7a55f7c3b1703c77cca904d3d79fe",
+      "protected": false
+    },
+    {
+      "id": "u0169-005",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Propose design extension This function is typically a task by itself with at least two alternative inferences for proposing a design extension:",
+      "en_sha256": "fa9b3f8420f4af1f6eea056e0c786f11f6d46a9c5f4bc5d2e1dbc444fde3d3a9",
+      "protected": false
+    },
+    {
+      "id": "u0169-006",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "1. Compute a design extension, given the component choices in the current design. Parameter values are usually logically dependent on the selected component type. For example, a certain processor has a certain price and speed. For computed values, it is useful to keep a record of the values this computation depends on. This can be used in the modification function later on.",
+      "en_sha256": "a3ca9ba3466a7717f5bedf4f94557631f9c89a25069c77cfa8d791fa6acf258f",
+      "protected": false
+    },
+    {
+      "id": "u0169-007",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "2. Prefer a design extension by using preferences in the knowledge base and user preferences to select a component or parameter value in the skeletal design that is not yet instantiated. If an ordinal scale of preferences exists use this in the selection. Again, it is useful to keep a record of the preferences used to select a value for a component.",
+      "en_sha256": "e9ba629977d7c66badce793305a6247380d62efec5d9ee75ccc2bd30d83873f0",
+      "protected": false
+    },
+    {
+      "id": "u0169-008",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "The straightforward approach is to try to find a computed extension first, before the preference inference is invoked.",
+      "en_sha256": "3e8ba826bb0747c93931a3ceae987a8803e4d6f019a680dc74ea938a3dfd4e06",
+      "protected": false
+    },
+    {
+      "id": "u0169-009",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Verify current configuration Check with the help of the internal constraints and those supplied by the user whether the current configuration is internally consistent. If the verification fails, produce the violated constraint as an additional output.",
+      "en_sha256": "ec19a3d3e5c8f4f2445b4b302eed46dec720f3d4b913256bab8c53c677bff979",
+      "protected": false
+    },
+    {
+      "id": "u0169-010",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Critique the current design A simple but effective form of critiquing is to include domain knowledge that associates a constraint with “fixes”: actions that can be undertaken to modify the design such that the violation disappears. For example, a violation of the constraint “minimum storage capacity” can be fixed with the action “upgrade hard disk.” Such fixes typically suggest an ordered list of possible actions. In more complex cases, the fix can involve updates of more than one design value. As a general rule, only design elements for which a value has been “preferred” can be subject to fixing.",
+      "en_sha256": "026f2e99b3be6e27b7075b603da593f46279bf0e646e76fd35d62b8ad463e7c9",
+      "protected": false
+    },
+    {
+      "id": "u0169-011",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Select an action This is usually a simple selection of the first untried element of the action list generated by the critique function.",
+      "en_sha256": "aa4f60c40328afd06b0a3571467b81ab06d66707ffca51952917da067bab4a28",
+      "protected": false
+    },
+    {
+      "id": "u0169-012",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Modify the configuration This function actually applies the fix action to the design. The function also removes all components for which the value depended on the changed element, and invokes the inference compute to recompute new values.",
+      "en_sha256": "48bc9b4f66ccf93673049a9cb5a60347a01f0130bce425e100c1596b80f2813b",
+      "protected": false
+    },
+    {
+      "id": "u0170-001",
+      "page": 170,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0170-002",
+      "page": 170,
+      "kind": "page_number",
+      "en": "153",
+      "en_sha256": "620c9c332101a5bae955c66ae72268fbcd3972766179522c8deede6a249addb7",
+      "protected": true
+    },
+    {
+      "id": "u0170-003",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "skeletal design",
+      "en_sha256": "d7bb42f9c4127db452e5d446526bf92542d8603f7e1002fc6cc9af7d969323a3",
+      "protected": false
+    },
+    {
+      "id": "u0170-004",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "requirements",
+      "en_sha256": "10762e1094dbeeaba59c58cec8a91b71b99f2063f7f1f20e5c0e3e635f42b2df",
+      "protected": false
+    },
+    {
+      "id": "u0170-005",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "specify",
+      "en_sha256": "a0aa99c86e2c4dd6e56c1b23929cb84bf97cc7f18bc4f2cf5b15890f0f4a0e82",
+      "protected": false
+    },
+    {
+      "id": "u0170-006",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "soft requirements",
+      "en_sha256": "6984f06485a49c1b1a91ce761387d8eb9bdda5331209dc4398d6293c1aa6cc32",
+      "protected": false
+    },
+    {
+      "id": "u0170-007",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "extension",
+      "en_sha256": "26f1de33979d065ba8d86789de634228e3540fee2f6e5a66eebf93f78d83077d",
+      "protected": false
+    },
+    {
+      "id": "u0170-008",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "operationalize",
+      "en_sha256": "49caecc28a7f3a95ac8f5c655814752c5dab6165eaef925668edf580cf9eda6b",
+      "protected": false
+    },
+    {
+      "id": "u0170-009",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "propose",
+      "en_sha256": "12df7f0ee89f9d7f17fb8e881e8b568794603af2a9d53c1d0379d2c588792a50",
+      "protected": false
+    },
+    {
+      "id": "u0170-010",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "hard requirements",
+      "en_sha256": "3b475c7efa690f90a28fc082a3df172f0498f64960e8e2471aa0232466cf54de",
+      "protected": false
+    },
+    {
+      "id": "u0170-011",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "design",
+      "en_sha256": "a77de8a6daa1129516b14c8ca1e233a51a8414b202eac7c8acfbb9b485046ad4",
+      "protected": false
+    },
+    {
+      "id": "u0170-012",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "verify",
+      "en_sha256": "a12dd3a7fd3203a452eb34d91a9be20569d5e337a3384347068895c07f3e0c5a",
+      "protected": false
+    },
+    {
+      "id": "u0170-013",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "modify",
+      "en_sha256": "9106d6212bb4dfc928444c4fbe24b17c7172f131ecf10a266b1bcc7e9388e75d",
+      "protected": false
+    },
+    {
+      "id": "u0170-014",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "violation",
+      "en_sha256": "f904a6b30a01bfb8964b365ce9a9525edbec310ffec567270cb7f28a5c96a07b",
+      "protected": false
+    },
+    {
+      "id": "u0170-015",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "truth value",
+      "en_sha256": "97944fd6a54fd393946553f7b711af3790ad071d83f26fc4cc4dcc939ab89649",
+      "protected": false
+    },
+    {
+      "id": "u0170-016",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "action",
+      "en_sha256": "bd938c688f49b77c7fc537c6b9222e2c97ebddd63076b87f2feaec66fb9c05d0",
+      "protected": false
+    },
+    {
+      "id": "u0170-017",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "critique",
+      "en_sha256": "1dba1d0b2fb2c7a8ae4c601e019595b09e5fc8e9714afe9cb163ba1c90de6d20",
+      "protected": false
+    },
+    {
+      "id": "u0170-018",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "action list",
+      "en_sha256": "471d8d4336b9a7c886546d1e28dad1e40317fd91e576cdbd5fb648be7cc25074",
+      "protected": false
+    },
+    {
+      "id": "u0170-019",
+      "page": 170,
+      "kind": "figure_label",
+      "en": "select",
+      "en_sha256": "b1a36d25d9633ed2ac04939fcb614ccb2b513243c148f18694592ae037f9d35f",
+      "protected": false
+    },
+    {
+      "id": "u0170-020",
+      "page": 170,
+      "kind": "caption",
+      "en": "Figure 6.17 Inference structure for the propose-and-revise method.",
+      "en_sha256": "029de8870026b4edc856838bc4fb00090005769dfde5009ebbe131fc86a2b518",
+      "protected": false
+    },
+    {
+      "id": "u0170-021",
+      "page": 170,
+      "kind": "paragraph",
+      "en": "Figure 6.17 shows the inference structure for the default configuration-design method. Some functions are likely to turn out as complex tasks in an actual application.",
+      "en_sha256": "0067e2b2c932357c538adf7379cbf8875d2ec90c1eeb8e3b1fcb8665af83e36e",
+      "protected": false
+    },
+    {
+      "id": "u0170-022",
+      "page": 170,
+      "kind": "paragraph",
+      "en": "Method variations Two major variations have to be considered:",
+      "en_sha256": "34097a0faeba6ead6f5a9a1f380b81aec091e12bbb7bea4e8be816dea735633a",
+      "protected": false
+    },
+    {
+      "id": "u0170-023",
+      "page": 170,
+      "kind": "paragraph",
+      "en": "1. Perform verification plus revision only when a value has been proposed for all design elements. This change requires in fact only a simple adjustment of the control structure of the method, but can have a large impact on the competence of the method. Consult Motta et al. (1996) for a detailed discussion of this issue.",
+      "en_sha256": "cc5e21d95b7890e0d86040ed0a53904112deff31c73635816d08464997497521",
+      "protected": false
+    },
+    {
+      "id": "u0170-024",
+      "page": 170,
+      "kind": "paragraph",
+      "en": "2. Avoid the use of fix knowledge. Fixes can be viewed as search heuristics to guide the potentially extensive space of alternative designs once a constraint is violated. However, it could turn out that fixes are not or only fragmentary available in the application. In that case, the knowledge engineer will have to fall back on a technique such as chronological backtracking to realize the revision process. This solution is usually computationally much more demanding.",
+      "en_sha256": "00a50e63800d7151c1aefc394b2f692582ecc70db81029b6b4b53e630d33a4ac",
+      "protected": false
+    },
+    {
+      "id": "u0171-001",
+      "page": 171,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0171-002",
+      "page": 171,
+      "kind": "page_number",
+      "en": "154",
+      "en_sha256": "1d0ebea552eb43d0b1e1561f6de8ae92e3de7f1abec52399244d1caed7dbdfa6",
+      "protected": true
+    },
+    {
+      "id": "u0171-003",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "action type",
+      "en_sha256": "b876fad383e9725d9f618aa72aa772c0db3b89b0cb93be1276367c9f859a3f71",
+      "protected": false
+    },
+    {
+      "id": "u0171-004",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0171-005",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "fix",
+      "en_sha256": "1c6e6c4c02e55178e85890fc9bbed4ce046415ec8122bf38f711b779184ae2a0",
+      "protected": false
+    },
+    {
+      "id": "u0171-006",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "preference",
+      "en_sha256": "bc5ece60fff82ba42305bc10aebbf9722f71da00a50d6650fe0d2e41a5b19d0e",
+      "protected": false
+    },
+    {
+      "id": "u0171-007",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "fix action",
+      "en_sha256": "bff474a5e54c198b5fba5f73d92fc68d93b47c3e10bcba627368c1c7e9c17d9b",
+      "protected": false
+    },
+    {
+      "id": "u0171-008",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "constraint",
+      "en_sha256": "bd00a996380547acaa70a1f1da3d10cd4d5a4586e29eccbd6b556709920a0eec",
+      "protected": false
+    },
+    {
+      "id": "u0171-009",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "rating: universal",
+      "en_sha256": "0f3f46748c32166de3aa79e38fa05b1528750be60da4ea800d55dfdcbe4eadf7",
+      "protected": false
+    },
+    {
+      "id": "u0171-010",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "constraint expression",
+      "en_sha256": "d4c1cf543ab748e8a4b315f58f25c95514f0b0393a8e024092b0c5f8a956bee0",
+      "protected": false
+    },
+    {
+      "id": "u0171-011",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "implies",
+      "en_sha256": "0762224abb8c8ee326236613ed6576567ec48153801c2310d1c6abbdf1c90418",
+      "protected": false
+    },
+    {
+      "id": "u0171-012",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0171-013",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0171-014",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "defines preference",
+      "en_sha256": "4655349400850fb407d72ad0032f37fb94e0ea0dec79de897a9e816aeb1b188a",
+      "protected": false
+    },
+    {
+      "id": "u0171-015",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "design element",
+      "en_sha256": "38d0f3f2efa6eeae4758e3e3b239668d1051d60ce05a29ceedb287fe6aff3854",
+      "protected": false
+    },
+    {
+      "id": "u0171-016",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "design element",
+      "en_sha256": "38d0f3f2efa6eeae4758e3e3b239668d1051d60ce05a29ceedb287fe6aff3854",
+      "protected": false
+    },
+    {
+      "id": "u0171-017",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "computes",
+      "en_sha256": "8a1b12670e9ea570ec2489f07006cd0f82a9497d60f71b90b4db3e08741a4467",
+      "protected": false
+    },
+    {
+      "id": "u0171-018",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0171-019",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "calculation expression",
+      "en_sha256": "47aa03d1cbdf4d23e247be1b2bea1e9607886336e52aad149dab609a1af16ed4",
+      "protected": false
+    },
+    {
+      "id": "u0171-020",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "preference expression",
+      "en_sha256": "2f824c22bc67897807c387940bfe802cb8e705c1768dd50b4d3a86bc0393cf40",
+      "protected": false
+    },
+    {
+      "id": "u0171-021",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "0+",
+      "en_sha256": "281ef7e12257350ba3033553ad035e7c84b016b48d6cc36d452b74947b591064",
+      "protected": true
+    },
+    {
+      "id": "u0171-022",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "component",
+      "en_sha256": "6985ca1f4daa5a584a28eae043a239cb96689af1337ea13afb63e00c2bf512fa",
+      "protected": false
+    },
+    {
+      "id": "u0171-023",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "parameter",
+      "en_sha256": "6390361dfdff141a9223d632accf61242133a92d83f2a71be7233bb1cdbacca2",
+      "protected": false
+    },
+    {
+      "id": "u0171-024",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "component",
+      "en_sha256": "6985ca1f4daa5a584a28eae043a239cb96689af1337ea13afb63e00c2bf512fa",
+      "protected": false
+    },
+    {
+      "id": "u0171-025",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "model list: list",
+      "en_sha256": "b5d655f9f741569438aaa762737b65f493ec844a876e04df6147909cf5e88846",
+      "protected": false
+    },
+    {
+      "id": "u0171-026",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "value: universal",
+      "en_sha256": "ff6dc41780cd3b82569bee18513116151fca238d2abd72f01067b468c14d0b6c",
+      "protected": false
+    },
+    {
+      "id": "u0171-027",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0171-028",
+      "page": 171,
+      "kind": "figure_label",
+      "en": "has-parameter",
+      "en_sha256": "7fff6adadcb59d24ea7ec2c70ad64f3f2a779b3700d50b919b989e8d021f858b",
+      "protected": false
+    },
+    {
+      "id": "u0171-029",
+      "page": 171,
+      "kind": "caption",
+      "en": "Figure 6.18 Typical domain knowledge types in configuration design through propose-and-revise.",
+      "en_sha256": "c4c8e930dd27fbc6517bf242bf3bb7df6f4fd1b34e65da5dcf9681ca7f35b3ff",
+      "protected": false
+    },
+    {
+      "id": "u0171-030",
+      "page": 171,
+      "kind": "paragraph",
+      "en": "Typical domain schema Figure 6.18 shows the main domain knowledge types involved in configuration design using the default method. The central concept is design element. This is a supertype of component and parameter. Parameters are linked to a certain component. Components themselves also act as a kind as a kind of parameter: their “value” is the “model” selected for the component. For example, for a hard-disk component we can select several models, each with its own parameter values (for capacity, access type, price, etc.). The propose-and-revise method in fact treats components in a similar manner to parameters. Components can be organized in an aggregate component structure through an aggregation relation (see the lower left of Figure 6.18).",
+      "en_sha256": "963afd306d6a2af68b7f537cbecb104db29dac60061f0f6096d4fa081af8d490",
+      "protected": false
+    },
+    {
+      "id": "u0171-031",
+      "page": 171,
+      "kind": "paragraph",
+      "en": "The domain schema contains three rule types. The rule type calculation-expression describes knowledge pieces that represent computational dependencies between design elements. An example is the weight parameter of an aggregate component which can be derived from the combined weights of it subcomponents. The rule type constraint-expression describes constraints on design elements. The antecedent consists of one or",
+      "en_sha256": "f6ff4ec5b42b851832d762f56fe9a3e3d5f89bb90f03dee08106cd2e63d4801f",
+      "protected": false,
+      "continuation_to": "u0172-003"
+    },
+    {
+      "id": "u0172-001",
+      "page": 172,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0172-002",
+      "page": 172,
+      "kind": "page_number",
+      "en": "155",
+      "en_sha256": "210e3b160c355818509425b9d9e9fd3ea2e287f2c43a13e5be8817140db0b9e6",
+      "protected": true
+    },
+    {
+      "id": "u0172-003",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "more logical expressions about design elements. If the antecedent evaluates to true, the construct is assumed to be true. The conclusion of the rule is an expression about some constraint label, e.g., that the constraint “minimum-storage-capacity” has been exceeded. Finally, the rule type preference-expression defines a dependency between a design element and a preference. An example would be the preference “Intel inside” which requires as an antecedent that the parameter maker of the component processor holds the value “Intel.” Preferences are associated with a preference rating, indicating the relative importance of the preferences. The exact representation of the preference rating is application-specific.",
+      "en_sha256": "fae123d5e8b6e60c6d8f39da9b51ffaaafdd82ff3e8c56e2a48f6417baf76e86",
+      "protected": false,
+      "continuation_from": "u0171-031"
+    },
+    {
+      "id": "u0172-004",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "A fix is modelled in the schema as a complex relation. It links a constraint to a set of fix-actions that can be applied to the design in case the constraint is violated. A fix-action is a relation class (see Chapter 5) and thus itself also a relation, namely between an action (e.g., upgrade, downgrade, increase) and a design element. An instance of a fix in a computer-configuration domain could look like this:",
+      "en_sha256": "bc8ab8db8acfb54f259ae57154f89f6a7c56185fa7427fd7294a20f5c5389f4b",
+      "protected": false
+    },
+    {
+      "id": "u0172-005",
+      "page": 172,
+      "kind": "code",
+      "en": "fix( constraint( minimum-required-storage-capacity ) ,\nfix-action( action( upgrade ), design-element( hard-disk )))",
+      "en_sha256": "befbd41802101d5141836a63958b89d42dbbb748b1aa56c932805ec6e6e877c8",
+      "protected": true
+    },
+    {
+      "id": "u0172-006",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "In words: if the constraint minimum-required-storage-capacity is violated, a possible fix is to carry out the fix action upgrade hard-disk, where upgrade is the action and hard-disk the design element to which the action should be applied.",
+      "en_sha256": "c788937cea95a18c9bf12a28d79fadec38ef586ae38c0701c7adec0e71f4cdb7",
+      "protected": false
+    },
+    {
+      "id": "u0172-007",
+      "page": 172,
+      "kind": "heading",
+      "en": "6.9 Assignment",
+      "en_sha256": "2de4456afe66dee6a716e7de4d8eb4d9c269a9a0391d31874f20ac06ec4404e4",
+      "protected": false
+    },
+    {
+      "id": "u0172-008",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "General characterization",
+      "en_sha256": "4397d499d3c204eecf5d5ae2130c531ad7465fd33f4d47bf015f9e2901ad9457",
+      "protected": false
+    },
+    {
+      "id": "u0172-009",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "Goal Create a relation between two groups of objects, subjects and re-",
+      "en_sha256": "30cb66c55acd5e07e424bdafd4b3cbde612c7ec685c9ad750cba62052e51def5",
+      "protected": false
+    },
+    {
+      "id": "u0172-010",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "sources, that meets the requirements and obeys the constraints. Typical example Assignment of offices to employees. Assignment of airplanes to",
+      "en_sha256": "02f4510bf0f3c823fb7c4815420cba595ac87f916cddf6386d203b721cfad2a3",
+      "protected": false
+    },
+    {
+      "id": "u0172-011",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "gates. Terminology Subject: An object (employee, airplane) that needs to get a cer-",
+      "en_sha256": "6e347b2c69b75cdbe267e5ebe887c5943e57c88e817a0478a470cc78e3fcaa95",
+      "protected": false
+    },
+    {
+      "id": "u0172-012",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "tain resource. Resource: An object (office, gate) that can used for a certain purpose by a subject. Subject-group: A group of subject objects, usually constructed for the purpose of joint subject assignment to a resource. Allocation: A relation between a subject and a resource. Input Two object sets, one set consisting of subjects and the other set",
+      "en_sha256": "835aea02ebc6cea5317a983396920c4a59c3c420f793d0bf5f20dc2c7030a0b9",
+      "protected": false
+    },
+    {
+      "id": "u0172-013",
+      "page": 172,
+      "kind": "paragraph",
+      "en": "consisting of resources available for assignment. Possible additional inputs: existing assignments, component-specific requirements. Output A set of allocations of subject-resource allocations.",
+      "en_sha256": "77977499c41f993c73ef2263490014e70e330522a114e4371d20ae4c22d0c6e6",
+      "protected": false
+    },
+    {
+      "id": "u0173-001",
+      "page": 173,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0173-002",
+      "page": 173,
+      "kind": "page_number",
+      "en": "156",
+      "en_sha256": "0fecf9247f3ddc84db8a804fa3065c013baf6b7c2458c2ba2bf56c2e1d42ddd4",
+      "protected": true
+    },
+    {
+      "id": "u0173-003",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "Features Assignment is a relatively simple synthetic task. One can see it as",
+      "en_sha256": "29e13c906c36cfa9687be83486a2b138e9fda2734a9d6a3235dfa6c70121afec",
+      "protected": false
+    },
+    {
+      "id": "u0173-004",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "a variation of configuration design, the main difference being the underlying system structure which in assignment is not a physical artifact.",
+      "en_sha256": "20733e45bb4dd3561e4b53bdb45044d2f9d985bd84c7bf560b9398fafaddfcdc",
+      "protected": false
+    },
+    {
+      "id": "u0173-005",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "Default method The template defined in this section covers only a simple method for assignment which has proved useful. If this method is not appropriate, e.g., because extensive backtracking is required, it is best to use a configuration design method instead. The method specification is shown in Figure 6.19. The method contains three inferences:",
+      "en_sha256": "32d4d712073e525fcea41aba326adc9eaa31f4ee65c6229c5b103677730beb84",
+      "protected": false
+    },
+    {
+      "id": "u0173-006",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "1. Select subset of subjects This inference selects a subset of the subjects to be assigned based on domain-specific priority criteria. For example, in an office-assignment domain the management staff could be assigned first. At Schiphol airport, KLM airplanes may have priority. The knowledge that is used here can range from formal regulations to heuristics used to constrain the search.",
+      "en_sha256": "f99dfe0121583cb09a4cf16a2728e873f83c3ee3587b392bc2b523ca2864edd8",
+      "protected": false
+    },
+    {
+      "id": "u0173-007",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "2. Group subjects This inference generates a group of subjects that can be assigned jointly to a single resource. In many assignment domains the resources are not all for single-subject use. For example, offices may host more than one employee. Grouping typically brings a special kind of domain knowledge into play related to constraints and preferences regarding subject-subject interaction. For example, placing a smoker with a nonsmoking person is nowadays not considered acceptable. If no grouping is needed, this step is best viewed as a no-op, in which a single subject is (randomly) selected and becomes the “subject-group,” which in this case would consist of just a single element. This inference may actually require complex reasoning. It may be useful to view grouping as a task and decompose it further to describe the internal process in more detail. An effective method is the following:",
+      "en_sha256": "a284bd6b29a37c993108b9f6297cbacedca27e790f5257b62f6172fb73f50879",
+      "protected": false
+    },
+    {
+      "id": "u0173-008",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "a. First, generate all the possible groupings. b. Then apply successive “select-subset” steps in which constraints and preferences",
+      "en_sha256": "50e03f6d5ba3cd5c1d2abb89013368c391902d6fcf942fcc8e4bddf319608f7f",
+      "protected": false
+    },
+    {
+      "id": "u0173-009",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "are used in a specific order to filter out unwanted or less-preferred groupings.",
+      "en_sha256": "ce09adcb42c16fa0b44d7252cf602ef7e65f43ff1c3bf52b73fc96a4245afb3b",
+      "protected": false
+    },
+    {
+      "id": "u0173-010",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "This is not a method you will see an expert apply, but a computer can handle it without any problem! The advantage is that you are sure of getting the optimal solution, whereas this remains unsure when you use heuristic expert knowledge for generating groupings. This grouping method is in fact an instantiation of the idealized method for synthetic tasks in general (presented earlier in this chapter).",
+      "en_sha256": "044480f21473578837a248eb6387f931de48acffe2cd2c004c2b67629513912a",
+      "protected": false
+    },
+    {
+      "id": "u0173-011",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "3. Assign In the assign step a resource is selected that fits best with the constraints and preferences connected to the subjects involved. The current allocations are often an important input, because some assignments may actually depend on where some subject is placed (e.g., a secretary needs to be placed close to the person she works for).",
+      "en_sha256": "bce5bb82ad4a611d3460a7ed76ea68c16f679e0497535c0a157ea82ddcbbdc94",
+      "protected": false
+    },
+    {
+      "id": "u0173-012",
+      "page": 173,
+      "kind": "paragraph",
+      "en": "Figure 6.20 shows the corresponding inference structure.",
+      "en_sha256": "d087eeda4ea0b4d4be7846a331d703013fc4182633a4bf1f0ca3b2cec4d5ee25",
+      "protected": false
+    },
+    {
+      "id": "u0174-001",
+      "page": 174,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0174-002",
+      "page": 174,
+      "kind": "page_number",
+      "en": "157",
+      "en_sha256": "c75de23d89df36ba921287616ee8edb4c986e328a78e033e57c1e5e2b59c838e",
+      "protected": true
+    },
+    {
+      "id": "u0174-003",
+      "page": 174,
+      "kind": "code",
+      "en": "TASK assignment;\nROLES:\nINPUT:\nsubjects: \"The subjects that need to get a resource\";\nresources: \"The resources that can be assigned\";\nOUTPUT:\nallocations: \"Set of subject-resource assignments\";\nEND TASK assignment;",
+      "en_sha256": "01b80eb97d63482c5fa798cae72369f1e86993d556d3cfa37c8b5522014366d1",
+      "protected": true
+    },
+    {
+      "id": "u0174-004",
+      "page": 174,
+      "kind": "code",
+      "en": "TASK-METHOD assignment-method;\nREALIZES: assignment;\nDECOMPOSITION:\nINFERENCES: select-sub-set, group, assign;\nROLES:\nINTERMEDIATE:\nsubject-set: \"Subset of subjects with the same\nassignment priority\";\nsubject-group: \"Set of subjects that can jointly be assigned\nto the same resource. It may consist of a single subject.\";\nresource: \"A resource that gets assigned\";\ncurrent-allocations: \"Current subject-resource assignments\";\nCONTROL-STRUCTURE:\nWHILE NOT EMPTY subjects DO\nselect-subset(subjects -> subject-set);\nWHILE NOT EMPTY subject-set DO\ngroup(subject-set -> subject-group);\nassign(subject-group + resources\n+ current-allocations -> resource);\ncurrent-allocations :=\n< subject-group, resource > ADD current-allocations;\nsubject-set := subject-set DELETE subject-group;\nresources := resources DELETE resource;\nEND WHILE\nsubjects := subjects DELETE subject-set;\nEND WHILE\nEND TASK-METHOD assignment-method;",
+      "en_sha256": "2bb4950462f2d543696f81d485a87ded87a224e1ced98b4b935b548d4eefa099",
+      "protected": true
+    },
+    {
+      "id": "u0174-005",
+      "page": 174,
+      "kind": "caption",
+      "en": "Figure 6.19 Default method for assignment without backtracking.",
+      "en_sha256": "a51e6a9509a73a8d427ba8a82ac83d4e723b89337827c8aa870491815eead9b6",
+      "protected": false
+    },
+    {
+      "id": "u0174-006",
+      "page": 174,
+      "kind": "paragraph",
+      "en": "Method variations As we noted earlier, the method sketched above cannot handle backtracking over allocations already made. If this is required for the application task, you should probably use the configuration-design method described in this chapter. The following variations of the assignment method occur relatively frequent:",
+      "en_sha256": "4fe237e3326d299d15ff1818ea1f4ad9cd9100b2fbe09f8285619a59857d3433",
+      "protected": false
+    },
+    {
+      "id": "u0174-007",
+      "page": 174,
+      "kind": "paragraph",
+      "en": "• Existing allocations In some applications, there may be existing allocations at the point where the task starts (e.g., assignment of airplanes to gates). In that case you may need this as an additional input for all three subfunctions.",
+      "en_sha256": "7c3b91d81c89c9c871ad50916c1cfb62bd9f02eea4fe3288ff65a77d7bdde47f",
+      "protected": false
+    },
+    {
+      "id": "u0175-001",
+      "page": 175,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0175-002",
+      "page": 175,
+      "kind": "page_number",
+      "en": "158",
+      "en_sha256": "7ed8f0f3b707956d9fb1e889e11153e0aa0a854983081d262fbe5eede32da7ca",
+      "protected": true
+    },
+    {
+      "id": "u0175-003",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "subjects",
+      "en_sha256": "e223d8ec1e6450dae88d4eb042479e5fa6104e6fd30b15add076db936b290367",
+      "protected": false
+    },
+    {
+      "id": "u0175-004",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "subject set",
+      "en_sha256": "aa95ca1755f663795e58e25118c16cb549fae40e79910bb53bdc3528570b4e77",
+      "protected": false
+    },
+    {
+      "id": "u0175-005",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "select subset",
+      "en_sha256": "1ebafd44030392618c9e0a1e8b7ad6e8b7e166b5f6235b0cafdb6c49167b4eb7",
+      "protected": false
+    },
+    {
+      "id": "u0175-006",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "subject group",
+      "en_sha256": "fdb499529df7e3334b7cc97d564859679999f3ec7cf5f93eba4d4b834749bca0",
+      "protected": false
+    },
+    {
+      "id": "u0175-007",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "group",
+      "en_sha256": "ad936fcbed631fa67e05c3ea03953905221c9d46af0616b70badf105a966fb11",
+      "protected": false
+    },
+    {
+      "id": "u0175-008",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "resource",
+      "en_sha256": "5de95319f17467ed6dc58e4e0b16c1193a13b35d60dc48bcf06bf6b7beebbe6c",
+      "protected": false
+    },
+    {
+      "id": "u0175-009",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "resources",
+      "en_sha256": "41d311a605520fc7b8b9a980a79437a26e26cebcbfdd569dd78d30f7cb3e7237",
+      "protected": false
+    },
+    {
+      "id": "u0175-010",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "assign",
+      "en_sha256": "9300b4d2567aad13f65ce033708622fa66e8626e36c75d6b0c477367d1c3af36",
+      "protected": false
+    },
+    {
+      "id": "u0175-011",
+      "page": 175,
+      "kind": "figure_label",
+      "en": "current allocations",
+      "en_sha256": "c2b247dbf429c768b9c03cd41463d56f6ea332c9d2604b982ab50534e30b478f",
+      "protected": false
+    },
+    {
+      "id": "u0175-012",
+      "page": 175,
+      "kind": "caption",
+      "en": "Figure 6.20 Inference structure for the assignment method.",
+      "en_sha256": "42d2ac0581ae6a6e2bf18ad38ad05a66df0dae5024afddc406ac1f27c1d7bb55",
+      "protected": false
+    },
+    {
+      "id": "u0175-013",
+      "page": 175,
+      "kind": "paragraph",
+      "en": "• Subject-specific constraints and preferences The default method specification assumes that the constraints and preferences are all of a static nature and can be specified in advance in the domain knowledge. A constraint in the knowledge base could be that smokers and nonsmokers should not be grouped together. With data about the subjects the system can apply this constraint. However, sometimes a subject has a specific preference at a specific point in time. For example, an airplane wants to have a gate close to another gate because it is late and passengers need to catch a connecting flight. In that case, we need an additional inference that takes in the case-specific requirements and operationalizes these into constraints and preferences (see the configuration-design method for a similar construction).",
+      "en_sha256": "c6964babf267188c0992f8e21b7af40545a640715cda4f348d6e655e65b99400",
+      "protected": false
+    },
+    {
+      "id": "u0176-001",
+      "page": 176,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0176-002",
+      "page": 176,
+      "kind": "page_number",
+      "en": "159",
+      "en_sha256": "ff2ccb6ba423d356bd549ed4bfb76e96976a0dcde05a09996a1cdb9f83422ec4",
+      "protected": true
+    },
+    {
+      "id": "u0176-003",
+      "page": 176,
+      "kind": "heading",
+      "en": "6.10 Planning",
+      "en_sha256": "5db43e9da215937f66e1cdd9c2d3aef0368efe2600c6b90372b9f7719ee7cd79",
+      "protected": false
+    },
+    {
+      "id": "u0176-004",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "General characterization",
+      "en_sha256": "4397d499d3c204eecf5d5ae2130c531ad7465fd33f4d47bf015f9e2901ad9457",
+      "protected": false
+    },
+    {
+      "id": "u0176-005",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "Goal Given some goal description, generate a plan consisting of a (par-",
+      "en_sha256": "f5ea225186501d4322e28004239fd27bae43cd37408fc4665f808f84bab72b71",
+      "protected": false
+    },
+    {
+      "id": "u0176-006",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "tially) ordered set of actions or activities that meet the goal. Typical example Planning of therapeutic actions for treating a disease.",
+      "en_sha256": "462bf35df63ef24db575a937c31e4e46c978ffb87436dbdb3aa08dca2d3b396e",
+      "protected": false
+    },
+    {
+      "id": "u0176-007",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "Terminology Goal: the goal that one intends to achieve through carrying out",
+      "en_sha256": "48298cdc7fc33a2e2f82992c264e40c641d24165ac03b96e4c0dde56ce7eeaf3",
+      "protected": false
+    },
+    {
+      "id": "u0176-008",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "the plan, e.g., cure an acute bacterial infection. Action: a basic plan element, e.g., “give antibiotic type A three times per day for a period of one week in a dosage of 500 mg.” Plan: a partially ordered collection of actions, e.g., the administration of two antibiotics in parallel. Input The goal to be achieved by the plan plus additional requirements. Output The action plan aimed at achieving the goal. Features Be aware that in many domains the term “planning” is used in a",
+      "en_sha256": "fb04948c7737104929c1810e5a38c79301e5f6ebf437e26dfb34ab96d6b3670b",
+      "protected": false
+    },
+    {
+      "id": "u0176-009",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "different sense. The term “planning” may map to “scheduling” in the terminology of this chapter: allocation of activities to time slots. In other domains the term “planning” has a wider meaning and covers both the task types “planning” and “scheduling.” These two types are seen frequently in combination, as scheduling takes the output of planning as input.",
+      "en_sha256": "29a74acdf56ef4d7894b8db2c63adb77a890618f6d637c23b507eec801cae46c",
+      "protected": false
+    },
+    {
+      "id": "u0176-010",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "Default method We have not included a separate template for planning. Instead, you can use two previous templates to model a planning task, namely the synthesis template or the configuration-design template. We advise the following modelling strategy:",
+      "en_sha256": "0a0f019875b043be2f3137f530eb93dca383b430bfdc8784e41e9a5ad13b9e7a",
+      "protected": false
+    },
+    {
+      "id": "u0176-011",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "• If the space of possible plans is not too large, use the synthesis template. The design space is determined by the set of basic plan actions plus the ways in which these elements can be combined. In some therapy-planning domains both the action set and the combinations are limited, so that the synthesis template can be used. The advantage of the synthesis template is that it will always find the “best” plan. For applying the template to planning you have to add a few simple refinements to the template. First, you have to separate the goal role from the other requirements, and use it as input",
+      "en_sha256": "4e9a6ac77f48ec0238d63e5e7bb3abed1f9441d2b63d63c464dc52ef0a866a0f",
+      "protected": false
+    },
+    {
+      "id": "u0176-012",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "for the generate step. Also, the role terminology can be made specific for planning. Figure 6.21 shows the inference structure instantiated for the planning task.",
+      "en_sha256": "f4627e7e016914013f15f5a003cbe88aed51e9db213b6efd22d777819c2de39a",
+      "protected": false
+    },
+    {
+      "id": "u0176-013",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "• If the space of possible plans is large, we advise you to use the method described for configuration design. This propose-and-revise method requires using several types of additional knowledge to prune the search space. The method is easy to adapt to planning.",
+      "en_sha256": "f4b3fee50ce502e9d17575060f534123b159f41a811f7ac57793d0bb72738edd",
+      "protected": false
+    },
+    {
+      "id": "u0176-014",
+      "page": 176,
+      "kind": "paragraph",
+      "en": "Both methods assume, as with configuration design, that the set of basic plan components (the actions) is fixed. If this assumption is not true, automation of the task is likely",
+      "en_sha256": "b0064eb24ab67960d80de4bc2cf22b5123c37bb25a3f9734e88169968c56f5dc",
+      "protected": false
+    },
+    {
+      "id": "u0177-001",
+      "page": 177,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0177-002",
+      "page": 177,
+      "kind": "page_number",
+      "en": "160",
+      "en_sha256": "a512db2741cd20693e4b16f19891e72b9ff12cead72761fc5e92d2aaf34740c1",
+      "protected": true
+    },
+    {
+      "id": "u0177-003",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "requirements",
+      "en_sha256": "10762e1094dbeeaba59c58cec8a91b71b99f2063f7f1f20e5c0e3e635f42b2df",
+      "protected": false
+    },
+    {
+      "id": "u0177-004",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "plan goal",
+      "en_sha256": "4299012a42e38f8cc6737d9c501e779f8b77c5ad0627b323ae5e12ff6156f77b",
+      "protected": false
+    },
+    {
+      "id": "u0177-005",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "plan composition knowledge",
+      "en_sha256": "9b7dd37672646d4eadc3e302008ca90f72cfd1079a1ff99269cd19d82a9c252c",
+      "protected": false
+    },
+    {
+      "id": "u0177-006",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "generate",
+      "en_sha256": "24cacf5004bf68ae9daad19a5bba391d85ad1cb0b31366e89aec86fad0ab16cb",
+      "protected": false
+    },
+    {
+      "id": "u0177-007",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "operationalize",
+      "en_sha256": "49caecc28a7f3a95ac8f5c655814752c5dab6165eaef925668edf580cf9eda6b",
+      "protected": false
+    },
+    {
+      "id": "u0177-008",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "possible plans",
+      "en_sha256": "84f63d4bfb7c38d7857486b1954f50899829c2bb92c06943e46a187f178ff368",
+      "protected": false
+    },
+    {
+      "id": "u0177-009",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "hard requirements",
+      "en_sha256": "3b475c7efa690f90a28fc082a3df172f0498f64960e8e2471aa0232466cf54de",
+      "protected": false
+    },
+    {
+      "id": "u0177-010",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "select subset",
+      "en_sha256": "1ebafd44030392618c9e0a1e8b7ad6e8b7e166b5f6235b0cafdb6c49167b4eb7",
+      "protected": false
+    },
+    {
+      "id": "u0177-011",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "constraints",
+      "en_sha256": "e225063b944e4b1d9f7de7e824d9a757bb24aafb2b76187af8cebd0ca2e94929",
+      "protected": false
+    },
+    {
+      "id": "u0177-012",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "valid plans",
+      "en_sha256": "b52e3dc0598b532ae6b1636c16ec98549dbd2e9ee5aa44156ee9d8902d5dc840",
+      "protected": false
+    },
+    {
+      "id": "u0177-013",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "preferences",
+      "en_sha256": "bca6842420dbe5146db60f6e644dd6c0559345246d3bd4d28a3894700fcc9c44",
+      "protected": false
+    },
+    {
+      "id": "u0177-014",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "soft requirements",
+      "en_sha256": "6984f06485a49c1b1a91ce761387d8eb9bdda5331209dc4398d6293c1aa6cc32",
+      "protected": false
+    },
+    {
+      "id": "u0177-015",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "sort",
+      "en_sha256": "646964943fd2271187dbe29287f57e0238491c029cc6d8ce76f25ae240474294",
+      "protected": false
+    },
+    {
+      "id": "u0177-016",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "preference ordering knowledge",
+      "en_sha256": "ca2ee455797338efad4a14e4512f416f0dcb25ce50f52fc751bc2f6e98e242f3",
+      "protected": false
+    },
+    {
+      "id": "u0177-017",
+      "page": 177,
+      "kind": "figure_label",
+      "en": "list of preferred plans",
+      "en_sha256": "554484bfecac7212e23cc5ac1f391980530d0e8d2e6407f4e260345e294fecf7",
+      "protected": false
+    },
+    {
+      "id": "u0177-018",
+      "page": 177,
+      "kind": "caption",
+      "en": "Figure 6.21 Inference structure for planning based on the synthesis template.",
+      "en_sha256": "7873fbbb519fba44fec8bea52f3b0854e40a86d58b981bf757221556de21e923",
+      "protected": false
+    },
+    {
+      "id": "u0177-019",
+      "page": 177,
+      "kind": "paragraph",
+      "en": "to be infeasible with current techniques. Also, if the grain size of the plan action is small, the methods described may work poorly.",
+      "en_sha256": "8f8e0ba197c9fae54fb463460c45404778d4a746db7a9467a7c2906c3fa72064",
+      "protected": false
+    },
+    {
+      "id": "u0177-020",
+      "page": 177,
+      "kind": "heading",
+      "en": "6.11 Scheduling",
+      "en_sha256": "76fca3b65e6fc55d3e114970e82dbd2c796bbf45a6f50e3ff53df3274b4a5072",
+      "protected": false
+    },
+    {
+      "id": "u0177-021",
+      "page": 177,
+      "kind": "paragraph",
+      "en": "General characterization",
+      "en_sha256": "4397d499d3c204eecf5d5ae2130c531ad7465fd33f4d47bf015f9e2901ad9457",
+      "protected": false
+    },
+    {
+      "id": "u0177-022",
+      "page": 177,
+      "kind": "paragraph",
+      "en": "Goal Given a set of predefined jobs, each of which consists of tem-",
+      "en_sha256": "696051c26bfb188dc4fbe03818a179da99e88f99000b0e9cf96cf0d2fa13482b",
+      "protected": false
+    },
+    {
+      "id": "u0177-023",
+      "page": 177,
+      "kind": "paragraph",
+      "en": "porally sequenced activities called units, assign all the units to resources, while satisfying constraints.",
+      "en_sha256": "2c039ae5cd1efe88155ce416d91c463a0f0c5d2b321202d37267e7336ccecb9c",
+      "protected": false
+    },
+    {
+      "id": "u0178-001",
+      "page": 178,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0178-002",
+      "page": 178,
+      "kind": "page_number",
+      "en": "161",
+      "en_sha256": "bb668ca95563216088b98a62557fa1e26802563f3919ac78ae30533bb9ed422c",
+      "protected": true
+    },
+    {
+      "id": "u0178-003",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "Typical example Production scheduling in plant floors.",
+      "en_sha256": "d1c87e5f636146fe331b15a437c5d5e5446bf7b16a1634f486974549bf7565f9",
+      "protected": false
+    },
+    {
+      "id": "u0178-004",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "Terminology Job: a temporal sequence of units.",
+      "en_sha256": "e9ec055bcb975970418b753524e470b1cfa1fafdf878868b74a6a58fb779f468",
+      "protected": false
+    },
+    {
+      "id": "u0178-005",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "Unit: an activity to be performed at a resource. Resource: an agent that may satisfy a demand of a unit. Constraint: a restrictive condition on the mapping of units on resources. Input A set of jobs consisting of units. Output Mapping of units on resources, in which all start and end times of",
+      "en_sha256": "a76b06655bdaddf95e935a0e8219635f0c49b205b3404398be369d41da570dad",
+      "protected": false
+    },
+    {
+      "id": "u0178-006",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "units are determined. Features Scheduling problems take activities whose temporal sequences",
+      "en_sha256": "3cce6d3667fc8704256fdc1f3caca8bc61ab58f0e113d3588438ab5306158088",
+      "protected": false
+    },
+    {
+      "id": "u0178-007",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "are predefined as input, while the creation of such temporal sequences of activities is a goal of planning problems. Furthermore, a resource in scheduling problems provides a time range, in which units can be occupied to satisfy their demands. It is a typical feature of scheduling problems that units are allocated on a time axis of a resource. In assignment problems, two parties of entities are considered to establish mappings between members of each party. However, the assignments are not necessarily established on a time axis as in scheduling problems, but may be done on a spatial region as in a room assignment problem. Reference This description of the scheduling template is, with permission,",
+      "en_sha256": "3f932b43e471afdd3fcc48301b839ba04949632d4ad9663a797d32b1e7811090",
+      "protected": false
+    },
+    {
+      "id": "u0178-008",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "taken from Hori (1998) .",
+      "en_sha256": "1dfaf53317a88331876b9a1bfc9c8a9e3f63137b83e44dc6113260fb80345dc2",
+      "protected": false
+    },
+    {
+      "id": "u0178-009",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "Default method The scheduling method assigns every unit to a resource, fixing the start and end times of each unit. The method specification is given in Figure 6.22. After the creation of an initial schedule, several inferences are called iteratively, in order to select a candidate unit, select a target resource, assign the unit to the resource, evaluate a current schedule, and modify the schedule. The following inferences are included in the method:",
+      "en_sha256": "4aba4857b2d5efe3e369484fc9e7b77dfe3dfc347e71e2cf1294efcd71aaebfa",
+      "protected": false
+    },
+    {
+      "id": "u0178-010",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "• Specify an initial schedule A schedule is a place holder of input entities, and also a skeletal structure of the output. An initial schedule usually does not contain yet any assignments between units and resources.",
+      "en_sha256": "24679c236776e156b533d2dfe4bab5766a18ffba93fd61033c7d6c537a041eea",
+      "protected": false
+    },
+    {
+      "id": "u0178-011",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "• Select a candidate unit to be assigned This inference picks up a single unit as a candidate for assignment. A unit can be selected with reference to its temporal relation to other units. For example, it is possible to select a unit with the latest end time in order to complete jobs as closely as possible to due dates, or to select a unit with the earliest start time to release available jobs as early as possible.",
+      "en_sha256": "38f422e0b9ea4657017583c478ee790fb83e4628551bd7bf086aa0f6d1f29685",
+      "protected": false
+    },
+    {
+      "id": "u0178-012",
+      "page": 178,
+      "kind": "paragraph",
+      "en": "• Select a target resource for the candidate unit This inference picks up a target resource for a selected unit. A typical condition to be considered here is a resource type",
+      "en_sha256": "fcaf674b40d89154c0d14d26cae1a0b9029b716019d361d0ec2d7c59eb2bf7b6",
+      "protected": false
+    },
+    {
+      "id": "u0179-001",
+      "page": 179,
+      "kind": "running_header",
+      "en": "Chapter 6",
+      "en_sha256": "3ee2948142fe79dca50c89a316250540a95466ee4aedb4d7ef6af8ec4db23a5c",
+      "protected": false
+    },
+    {
+      "id": "u0179-002",
+      "page": 179,
+      "kind": "page_number",
+      "en": "162",
+      "en_sha256": "79d6eaa2676189eb927f2e16a70091474078e2117c3fc607d35cdc6b591ef355",
+      "protected": true
+    },
+    {
+      "id": "u0179-003",
+      "page": 179,
+      "kind": "code",
+      "en": "TASK scheduling;\nROLES:\nINPUT: jobs: \"activities that need to be scheduled\";\nOUTPUT: schedule: \"activities assigned to time slots\";\nEND TASK scheduling;",
+      "en_sha256": "91d4317e8acb5660fdd982e75699a8dcb0ca33d7a8607785fe7553ae72eab6fd",
+      "protected": true
+    },
+    {
+      "id": "u0179-004",
+      "page": 179,
+      "kind": "code",
+      "en": "TASK-METHOD temporal-dispatching;\nREALIZES: scheduling;\nDECOMPOSITION:\nINFERENCES: specify, select, select, assign, modify, verify;\nROLES:\nINTERMEDIATE:\ncandidate-unit: \"activity selected for next assignment\";\ntarget-resource: \"resource selected for next assignment\";\ntruth-value: \"boolean indicating result of verification\";\nCONTROL-STRUCTURE:\nspecify(jobs -> schedule);\nWHILE HAS-SOLUTION select(schedule -> candidate-unit) DO\nselect(candidate-unit + schedule -> target-resource);\nassign(candidate-unit + target-resource -> schedule);\nverify(schedule -> truth-value);\nIF truth-value == false\nTHEN modify(schedule -> schedule);\nEND IF\nEND WHILE\nEND TASK-METHOD temporal-dispatching;",
+      "en_sha256": "2cf7d49dd50e6a6ce00941064f8309196f70452afc46528ebcc9fc907dd5b52a",
+      "protected": true
+    },
+    {
+      "id": "u0179-005",
+      "page": 179,
+      "kind": "caption",
+      "en": "Figure 6.22 Default method for scheduling.",
+      "en_sha256": "91c941ca484adf9565101d5799ce50bd3009bb992beddd53f616984ad34d0ba5",
+      "protected": false
+    },
+    {
+      "id": "u0179-006",
+      "page": 179,
+      "kind": "paragraph",
+      "en": "constraint, which excludes a resource whose type is not equivalent to a resource type designated by the unit. Since a load of each resource can be calculated by accumulating that of all the units assigned to the resource, it is possible to take account of load balance of alternative resources by selecting a resource with minimum load.",
+      "en_sha256": "8d4117d189baf93712fefedf69e97c1ec759678c7c4db6e7b67d8b3d7f521b65",
+      "protected": false
+    },
+    {
+      "id": "u0179-007",
+      "page": 179,
+      "kind": "paragraph",
+      "en": "• Assign the unit to the target resource This function establishes an assignment of a candidate unit to a target resource. Two types of constraints are considered here: a resource capacity constraint and a unit precedence constraint. The capacity constraint is to prevent a resource from being allocated to more units than it can process at one time. The precedence constraint restricts the process routing to follow a predefined temporal sequence.",
+      "en_sha256": "2ea0e3736691aa317d70c2e236a6647f065495062ba64d264efd4cda9f0a3239",
+      "protected": false
+    },
+    {
+      "id": "u0179-008",
+      "page": 179,
+      "kind": "paragraph",
+      "en": "• Verify the current schedule This function checks whether the current schedule satisfies the given constraints or evaluation criteria. Typical criteria in scheduling problems are the number of jobs processed within a certain time interval (i.e., throughput), and the fraction of time in which a resource is active (i.e., resource utilization).",
+      "en_sha256": "8643bacfd78bf566e5bc0d8d787513b1412af6f32f969dad7d00f6244a5d9098",
+      "protected": false
+    },
+    {
+      "id": "u0180-001",
+      "page": 180,
+      "kind": "running_header",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0180-002",
+      "page": 180,
+      "kind": "page_number",
+      "en": "163",
+      "en_sha256": "3d3286f7cd19074f04e514b0c6c237e757513fb32820698b790e1dec801d947a",
+      "protected": true
+    },
+    {
+      "id": "u0180-003",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "job",
+      "en_sha256": "5e8c9902207afaeb7120430c585a445f21e92932081d64bc99f80e4925bcb002",
+      "protected": false
+    },
+    {
+      "id": "u0180-004",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "truth value",
+      "en_sha256": "97944fd6a54fd393946553f7b711af3790ad071d83f26fc4cc4dcc939ab89649",
+      "protected": false
+    },
+    {
+      "id": "u0180-005",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "specify",
+      "en_sha256": "a0aa99c86e2c4dd6e56c1b23929cb84bf97cc7f18bc4f2cf5b15890f0f4a0e82",
+      "protected": false
+    },
+    {
+      "id": "u0180-006",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "verify",
+      "en_sha256": "a12dd3a7fd3203a452eb34d91a9be20569d5e337a3384347068895c07f3e0c5a",
+      "protected": false
+    },
+    {
+      "id": "u0180-007",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "select",
+      "en_sha256": "b1a36d25d9633ed2ac04939fcb614ccb2b513243c148f18694592ae037f9d35f",
+      "protected": false
+    },
+    {
+      "id": "u0180-008",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "schedule",
+      "en_sha256": "5f72005e81c4ecbd5aa3588e80e3daf0df068ce0cf5638944508a0165fea609a",
+      "protected": false
+    },
+    {
+      "id": "u0180-009",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "candidate unit",
+      "en_sha256": "96c03d37ad3d776371c6fad49aa622e735279c85cfeb5a14d98e0b799131f976",
+      "protected": false
+    },
+    {
+      "id": "u0180-010",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "assign",
+      "en_sha256": "9300b4d2567aad13f65ce033708622fa66e8626e36c75d6b0c477367d1c3af36",
+      "protected": false
+    },
+    {
+      "id": "u0180-011",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "modify",
+      "en_sha256": "9106d6212bb4dfc928444c4fbe24b17c7172f131ecf10a266b1bcc7e9388e75d",
+      "protected": false
+    },
+    {
+      "id": "u0180-012",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "target resource",
+      "en_sha256": "910685f0d8ae42bcbaedd01874b72ecdb484dcd6b72d99877b5e3f44e7ca7f71",
+      "protected": false
+    },
+    {
+      "id": "u0180-013",
+      "page": 180,
+      "kind": "figure_label",
+      "en": "select",
+      "en_sha256": "b1a36d25d9633ed2ac04939fcb614ccb2b513243c148f18694592ae037f9d35f",
+      "protected": false
+    },
+    {
+      "id": "u0180-014",
+      "page": 180,
+      "kind": "caption",
+      "en": "Figure 6.23 Inference structure for the default scheduling method.",
+      "en_sha256": "b181c66521f21137c0fe1fd26fea7776032c76fdd6df3113f32768cd008f97a5",
+      "protected": false
+    },
+    {
+      "id": "u0180-015",
+      "page": 180,
+      "kind": "paragraph",
+      "en": "• Modify the current schedule This function adjusts the position of a unit. This modification may require further adjustment for either units assigned to the same resource, or units that are temporally sequenced under a job.",
+      "en_sha256": "dcf0ffeaee0144b5cabf67e3b50f2ce58eecef59b34c8f4bd042eddd2fcb43ef",
+      "protected": false
+    },
+    {
+      "id": "u0180-016",
+      "page": 180,
+      "kind": "paragraph",
+      "en": "Figure 6.23 shows the corresponding inference structure.",
+      "en_sha256": "31cf81e14e77369f1ea230dd82a526f213edcb17a9d643218236fcf42255b1b6",
+      "protected": false
+    },
+    {
+      "id": "u0180-017",
+      "page": 180,
+      "kind": "paragraph",
+      "en": "Method variations Two types of scheduling methods are well known in the literature: constructive methods and repair methods (Zweben et al. 1993). Both methods are often employed complementarily in practical situations. The constructive scheduling methods incrementally extend valid, partial schedules until a complete schedule is created or until backtracking is required. The repair methods begin with a complete, but possibly flawed, set of assignments and then iteratively modify the assignments.",
+      "en_sha256": "c2a5392ae1e610990b13a7f9feddc0091d829be843393c43b57ff148aa138721",
+      "protected": false
+    },
+    {
+      "id": "u0180-018",
+      "page": 180,
+      "kind": "paragraph",
+      "en": "In the specification of Figure 6.22, the method primarily realizes a constructive",
+      "en_sha256": "76de05934193dd09607b1d127541665c2ed98b64a6c3881191f750448d754901",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0181-003",
+      "page": 181,
+      "en": "schedule",
+      "context_only": true
+    },
+    {
+      "id": "u0181-004",
+      "page": 181,
+      "en": "job",
+      "context_only": true
+    }
+  ]
+}

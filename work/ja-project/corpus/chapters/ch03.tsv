@@ -1,0 +1,907 @@
+id	pdf_page	kind	protected	source_text	ja
+u0042-001	42	heading	True	3	
+u0042-002	42	heading	False	The Task and Its Organizational Context	
+u0042-003	42	figure_label	False	Key points of this chapter:	
+u0042-004	42	figure_label	False	• Understanding and properly dealing with the wider organizational context is the critical success factor for knowledge systems and other knowledge-management measures.	
+u0042-005	42	figure_label	False	• How to identify knowledge bottlenecks and opportunities within the organization.	
+u0042-006	42	figure_label	False	• How to assess the economic, technical, and project feasibility of considered solutions such as knowledge systems.	
+u0042-007	42	figure_label	False	• How to understand and decide about organizational impacts and needed changes when new knowledge-system solutions are introduced.	
+u0042-008	42	figure_label	False	• How to integrate knowledge-oriented organization, workplace, and task analysis into information analysis.	
+u0042-009	42	heading	False	3.1 Why Organizational Aspects Are So Important	
+u0042-010	42	paragraph	False	A knowledge system is useful because and when it performs a demanding task for us, or helps us in carrying out such tasks ourselves, as a kind of intelligent assistant. However, tasks do not take place in an organizational vacuum. Any knowledge or information system can function satisfactorily only if it is properly integrated in the organization-at-large in which it is operational. A knowledge system acts as one agent cooperating with many others, human and nonhuman, and it carries out just a fraction of the many tasks that are performed in the organization. knowledge systems, like information systems in general, must thus be viewed as supporting components within the business processes of the organization — no less and no more.	
+u0042-011	42	paragraph	False	Generally, knowledge systems fit well into business process improvement approaches. Process improvement is a much more appropriate perspective than the traditional idea of	
+u0043-001	43	running_header	False	Chapter 3	
+u0043-002	43	page_number	True	26	
+u0043-003	43	paragraph	False	automating expert tasks. “Automation” is misleading for two reasons. First, knowledge-intensive tasks are often so complex that full automation is simply an ill-directed ambition, bound to lead to wrong expectations and ultimately to disappointment. At the same time, knowledge systems can provide active rather than passive help, in contrast to most current automated systems, precisely because they store knowledge and are able to reason about it. On this basis, they can much more actively act and interact with the user. Therefore, the appropriate positioning of knowledge systems is not that of automating expert tasks. Automation is a misleading concept. Zuboff (1987) therefore speaks of “informating” rather than “automating” work. Indeed, knowledge systems are better seen as agents that actively help their user as a kind of intelligent support tool or personal assistant. In this way, they have their partial but valuable role in improving the overall business process in collaboration with their users.	
+u0043-004	43	paragraph	False	Therefore it is essential to keep track of the organizational environment in which a knowledge system has to operate. Already at an early stage the knowledge engineer has to take measures to ensure that a knowledge system will be properly embedded in the organization. Traditionally, much of the effort of information and knowledge engineers was directed at getting the technical aspects under control. Now that knowledge and information technology have achieved a good degree of maturity and diffusion, this is no longer the main focus. Many factors other than technology determine success or failure of a knowledge system in an organization. They must perform their task well according to set standards, but they must also be acceptable and friendly to the end user, interoperate with other information systems, and fit seamlessly into the structures, processes, and quality systems of the organization as a whole.	
+u0043-005	43	paragraph	False	It is fair to say that practical experience has shown that often the critical success factor for knowledge systems is how well the relevant organizational issues have been dealt with. Many failures in automation have resulted, not from problems with the technology but from the lack of concern for social and organizational factors. Yet, many system-development methodologies focus on the technical aspects and do not support the analysis of the organizational elements that determine success or failure. CommonKADS offers the tools to cater to this need. These tools for organization and task analysis achieve several important goals:	
+u0043-006	43	paragraph	False	1. Identify problems and opportunities: Find promising areas where knowledge systems or other knowledge management solutions can provide added value to the organization.	
+u0043-007	43	paragraph	False	2. Decide about solutions and their feasibility: Find out whether a further project is worthwhile in terms of expected costs and benefits, technological feasibility, and needed resources and commitments within the organization.	
+u0043-008	43	paragraph	False	3. Improve tasks and task-related knowledge: Analyze the nature of the tasks involved in a selected business process, with an eye on what knowledge is used by the responsible agents in order to carry them out successfully, and what improvements may be achieved in this respect.	
+u0044-001	44	running_header	False	The Task and Its Organizational Context	
+u0044-002	44	page_number	True	27	
+u0044-003	44	paragraph	False	4. Plan for needed organizational changes: Investigate what impacts a proposed knowledge system has on the various aspects of the organization, and prepare an action plan for associated organizational measures.	
+u0044-004	44	paragraph	False	The CommonKADS task and organization analysis have a very tight fit to these four goals. Although their aim is a very critical one — uncovering the key success factors of knowledge systems and preparing the needed organizational measures — the methods themselves are easy to understand and simple to use, as we show below.	
+u0044-005	44	heading	False	3.2 The Main Steps in Task and Organization Analysis	
+u0044-006	44	paragraph	False	The steps in task and organization analysis that the knowledge analyst has to undertake are the following.	
+u0044-007	44	paragraph	False	1. Carry out a scoping and feasibility study, consisting of two parts:	
+u0044-008	44	paragraph	False	a. Identifying problem/opportunity areas and potential solutions, and putting them	
+u0044-009	44	paragraph	False	into a wider organizational perspective. b. Deciding about economic, technical, and project feasibility, in order to select the	
+u0044-010	44	paragraph	False	most promising focus area and target solution.	
+u0044-011	44	paragraph	False	2. Carry out an impact and improvements study for the selected target solution, again consisting of two parts:	
+u0044-012	44	paragraph	False	a. Gathering insights into the interrelationships between the task, agents involved,	
+u0044-013	44	paragraph	False	and use of knowledge for successful performance, and what improvements may be achieved here. b. Deciding about organizational measures and task changes, in order to ensure orga-	
+u0044-014	44	paragraph	False	nizational acceptance and integration of a knowledge-system solution.	
+u0044-015	44	paragraph	False	Along the above lines, a comprehensive picture of the organizational situation in which a knowledge system must operate is built up. For the first study, on scope and feasibility, CommonKADS offers the organization model for the description and analysis of the broader organizational environment.	
+u0044-016	44	paragraph	False	For the second study, on impacts and improvements, CommonKADS offers the task and agent models. This study is more focused and detailed. It zooms in on the relevant part of the organization. The task model focuses on those tasks and task-related knowledge assets that are directly related to the problem that needs to be solved through the knowledge system. These tasks are allocated to agents characterized through the agent model.	
+u0044-017	44	paragraph	False	For both studies, their first part (1a and 2a) is oriented toward modelling and analysis, whereas the concluding parts (1b and 2b) integrate the model results for the express purpose of managerial decision-making.	
+u0045-001	45	running_header	False	Chapter 3	
+u0045-002	45	page_number	True	28	
+u0045-003	45	paragraph	False	Below we discuss how to carry out these studies through the CommonKADS organization, task and agent models. All steps in developing these models can be taken by employing a set of practical and easy-to-use worksheets and checklists.	
+u0045-004	45	heading	False	3.3 The Feasibility Study: Organization Modelling	
+u0045-005	45	paragraph	False	There exists an overwhelming amount of literature on organization analysis, management theory, business process improvement, and reengineering that yields valuable and relevant insights. The word “overwhelming” is even an euphemism. Generally speaking, it is quite impossible to construct a complete description of an organization. Fortunately, for our purpose of value-adding knowledge-system applications and other knowledge-management solutions, this is not really necessary. The reason is that we look at the organization from a specific viewpoint, namely, that of knowledge orientation.	
+u0045-006	45	paragraph	False	So, the idea underlying the CommonKADS organization model is to take the relevant elements and experiences from various sources — including organization theory, business process analysis, information management — and to integrate them into a coherent and comprehensive package targeted at knowledge orientation in the organization.	
+u0045-007	45	paragraph	False	The organization model describes the organization in a structured, systems-like fashion. Different aspects, such as organization structure, processes, staff, and resources, come into play and interact when one wants to introduce new knowledge solutions. Therefore, these different aspects of the organization are represented as components in the model. The idea is that in the model these components have to be filled in both for the current and the future situation. By comparing these descriptions, one gets a very good feel for the value, feasibility, and acceptance of new knowledge-orientedsolutions. In addition, one can come up with a well-founded action plan for organizational measures and improvements beyond mere systems development.	
+u0045-008	45	paragraph	False	A corresponding overview of the organization model, and how it relates to the task and agent models, is depicted in Figure 3.1. The construction of these models is done by means of worksheets, as we will now discuss.	
+u0045-009	45	heading	False	3.3.1 Organizational Context, Problems, and Solutions Portfolio	
+u0045-010	45	paragraph	False	The first part of the organization model focuses on problems and opportunities, as seen in the wider organizational context. The latter contains broad categories such as the organization’s mission, goals, strategy, value chain, and external influencing factors. This context is assumed to be relatively invariant (for the present purpose, that is). Nevertheless, opportunities, problems, and knowledge-oriented solutions must always be ultimately judged within such a broader business perspective, so it is important to get a real and explicit understanding of this context. To this end, Table 3.1 gives a worksheet (numbered OM-1) which explains the various aspects to consider, and helps in specifying this part of	
+u0046-001	46	running_header	False	The Task and Its Organizational Context	
+u0046-002	46	page_number	True	29	
+u0046-003	46	figure_label	False	Organization Model	
+u0046-004	46	figure_label	False	OM-1	
+u0046-005	46	figure_label	False	OM-2	
+u0046-006	46	figure_label	False	Problems & Opportunities	
+u0046-007	46	figure_label	False	Organization Focus Area Description:	
+u0046-008	46	figure_label	False	OM-3	
+u0046-009	46	figure_label	False	OM-4	
+u0046-010	46	figure_label	False	General Context (Mission, Strategy, Environment, CSFs,...)	
+u0046-011	46	figure_label	False	Structure	
+u0046-012	46	figure_label	False	Process	
+u0046-013	46	figure_label	False	Process Breakdown	
+u0046-014	46	figure_label	False	People	
+u0046-015	46	figure_label	False	Culture & Power	
+u0046-016	46	figure_label	False	Resources	
+u0046-017	46	figure_label	False	Potential Solutions	
+u0046-018	46	figure_label	False	Knowledge	
+u0046-019	46	figure_label	False	Knowledge Assets	
+u0046-020	46	caption	False	Figure 3.1 Overview of the components of the CommonKADS organization model.	
+u0046-021	46	figure_label	False	Organization Model	
+u0046-022	46	figure_label	False	Problems and Opportunities Worksheet OM-1	
+u0046-023	46	figure_label	False	PROBLEMS AND OPPORTUNITIES	
+u0046-024	46	figure_label	False	Make a shortlist of perceived problems and opportunities, based on interviews, brainstorm and visioning meetings, discussions with managers, etc.	
+u0046-025	46	figure_label	False	ORGANIZATIONAL CONTEXT	
+u0046-026	46	figure_label	False	Indicate in a concise manner key features of the wider organizational context, so as to put the listed opportunities and problems into proper perspective. Important features to consider are:	
+u0046-027	46	figure_label	False	1. Mission, vision, goals of the organization	
+u0046-028	46	figure_label	False	2. Important external factors the organization has to deal with	
+u0046-029	46	figure_label	False	3. Strategy of the organization	
+u0046-030	46	figure_label	False	4. Its value chain and the major value drivers	
+u0046-031	46	figure_label	False	SOLUTIONS	
+u0046-032	46	figure_label	False	List possible solutions for the perceived problems and opportunities, as suggested by the interviews and discussions held, and the above features of the organizational context.	
+u0046-033	46	caption	False	Table 3.1 Worksheet OM-1: Identifying knowledge-oriented problems and opportunities in the organization.	
+u0047-001	47	running_header	False	Chapter 3	
+u0047-002	47	page_number	True	30	
+u0047-003	47	paragraph	False	the organization model. One may see this activity as covering the visioning part of the organization study. The problem-opportunity portfolio and potential knowledge solutions can be created by interviews with key staff members (but perhaps also customers!), brainstorming and visioning meetings, discussions with managers, and so on. For a successful knowledge project, it is important to identify at the start the various stakeholders that have an interest	
+u0047-004	47	paragraph	False	• Knowledge providers: The specialists or experts in whom the knowledge of a certain area resides.	
+u0047-005	47	paragraph	False	• Knowledge users: The people that need to use this knowledge to carry out their work successfully.	
+u0047-006	47	paragraph	False	• Knowledge decision-makers: The managers that have the position to make decisions that affect the work of either the knowledge providers or the knowledge users.	
+u0047-007	47	paragraph	False	Identifying these people and their roles at an early stage helps to quickly focus on the appropriate business processes, problems, and opportunities. Usually, knowledge providers, users, and decision-makers are very different persons with very different interests. Interviewing them helps you to understand what is at stake for them in relation to your knowledge project. Divergent views and conflicts of interests are common in organizations, but it takes effort to understand them. Without such an understanding, however, a good knowledge solution is not even possible.	
+u0047-008	47	heading	False	3.3.2 Description of Focus Area in the Organization	
+u0047-009	47	paragraph	False	The second part of the organization model concentrates upon the more specific, so-called variant, aspects of the organization. Here, we cover aspects such as how the business process is structured, what staff is involved, what resources are used, and so on. These components of the organization model may change (hence “variant”) as a result of the introduction of knowledge systems. As an aid to the analysis, Table 3.2 gives a worksheet (numbered OM-2). It explains what important components of the organization to consider. We note that this analysis relates to a single problem-opportunity area, selected out of the list produced previously (in worksheet OM-1). It might be the case that this step has to be repeated for other areas as well.	
+u0047-010	47	paragraph	False	The process component in OM-2 plays a central role within the CommonKADS organization-analysis process, as we will also see in the next worksheet. A good guideline is construct an UML activity diagram of the business process, and use this diagram as a filler of the slot in worksheet OM-2. Figure 3.2 shows a simplified business process of a company designing and selling elevators, described with the use of an activity diagram, A nice feature of activity diagrams is that we can locate the process in parts of the organization, and can include both process flow as well as information objects involved. Readers not familiar with the notation can read Section 14.2, which provides a short description of the main ingredients of this notation.	
+u0048-001	48	running_header	False	The Task and Its Organizational Context	
+u0048-002	48	page_number	True	31	
+u0048-003	48	figure_label	False	Organization Model	
+u0048-004	48	figure_label	False	Variant Aspects Worksheet OM-2	
+u0048-005	48	figure_label	False	STRUCTURE	
+u0048-006	48	figure_label	False	Give an organization chart of the considered (part of the) organization in terms of its departments, groups, units, sections, ...	
+u0048-007	48	figure_label	False	PROCESS	
+u0048-008	48	figure_label	False	Sketch the layout (e.g., with the help of a UML activity diagram) of the business process at hand. A process is the relevant part of the value chain that is focused upon. A process is decomposed into tasks, which are detailed in worksheet OM-3.	
+u0048-009	48	figure_label	False	PEOPLE	
+u0048-010	48	figure_label	False	Indicate which staff members are involved, as actors or stakeholders, including decision makers, providers, users or beneficiaries (“customers”) of knowledge. These people do not need to be actual people, but can be functional roles played by people in the organization (e.g., director, consultant)	
+u0048-011	48	figure_label	False	RESOURCES	
+u0048-012	48	figure_label	False	Describe the resources that are utilized for the business process. These may cover different types, such as:	
+u0048-013	48	figure_label	False	1. Information systems and other computing resources	
+u0048-014	48	figure_label	False	2. Equipment and materials	
+u0048-015	48	figure_label	False	3. Technology, patents, rights	
+u0048-016	48	figure_label	False	KNOWLEDGE	
+u0048-017	48	figure_label	False	Knowledge represents a special resource exploited in a business process. Because of its key importance in the present context, it is set apart here. The description of this component of the organization model is given separately, in worksheet OM-4 on knowledge assets.	
+u0048-018	48	figure_label	False	CULTURE & POWER	
+u0048-019	48	figure_label	False	Pay attention to the unwritten rules of the game, including styles of working and communicating (“the way we do things around here”), related social and interpersonal (nonknowledge) skills, and formal as well as informal relationships and networks.	
+u0048-020	48	caption	False	Table 3.2 Worksheet OM-2: Description of organizational aspects that have an impact on and/or are affected by chosen knowledge solutions.	
+u0048-021	48	heading	False	3.3.3 Breakdown of the Business Process	
+u0048-022	48	paragraph	False	The process is also specified in more detail with the help of a separate worksheet. The business process is broken down into smaller tasks, because an envisaged knowledge system always carries out a specific task — and this has to fit properly into the process as a whole. Often, some process adaptations are needed by changing tasks, or combining or connecting them differently. To investigate this aspect better, Table 3.3 presents a worksheet (numbered OM-3) to specify details of the task breakdown of the business process. A rough indication is given how knowledge-intensive these tasks are and what knowledge is used. You might find it difficult to establish the knowledge-intensiveness of a task at this point, but after reading more about knowledge-intensive task types in Chapter 6 you will have background knowledge to help you in this respect.	
+u0048-023	48	paragraph	False	Also, an indication is given of the significance of each task, e.g., on an ordinal scale of 1-5. There are no hard rules for assessing task significance and it can be tricky, but it is typically a combination of effort required, resources required, task criticality, and task complexity.	
+u0049-001	49	running_header	False	Chapter 3	
+u0049-002	49	page_number	True	32	
+u0049-003	49	figure_label	False	SALES DEPARTMENT	
+u0049-004	49	figure_label	False	DESIGN DEPARTMENT	
+u0049-005	49	figure_label	False	CUSTOMER	
+u0049-006	49	figure_label	False	:customer information	
+u0049-007	49	figure_label	False	process customer information	
+u0049-008	49	figure_label	False	decide  about design type	
+u0049-009	49	figure_label	False	cost calculation	
+u0049-010	49	figure_label	False	:elevator	
+u0049-011	49	figure_label	False	design	
+u0049-012	49	figure_label	False	write tender	
+u0049-013	49	figure_label	False	:tender	
+u0049-014	49	caption	False	Figure 3.2 Business process of a company designing and selling elevators, specified through a UML activity diagram.	
+u0049-015	49	paragraph	False	The business process is modelled down to the level of detail that enables us to make decisions about a task, e.g., construct a knowledge model to automate or explicate that task.	
+u0049-016	49	heading	False	3.3.4 Knowledge Assets	
+u0049-017	49	paragraph	False	Let’s turn now to the “knowledge” element in worksheet OM-2. Evidently, knowledge is the single most important aspect of the organization to analyze here in detail. Accordingly, Table 3.4 provides a worksheet (numbered OM-4) to describe knowledge assets. This worksheet provides the specification of the knowledge component of the CommonKADS organization model. Later on, this specification will be further refined, first in the task	
+u0050-001	50	running_header	False	The Task and Its Organizational Context	
+u0050-002	50	page_number	True	33	
+u0050-003	50	figure_label	False	Organization Model	
+u0050-004	50	figure_label	False	Process Breakdown Worksheet OM-3	
+u0050-005	50	figure_label	False	NO.	
+u0050-006	50	figure_label	False	TASK	
+u0050-007	50	figure_label	False	PERFORMED BY	
+u0050-008	50	figure_label	False	WHERE?	
+u0050-009	50	figure_label	False	KNOWLEDGE ASSET	
+u0050-010	50	figure_label	False	INTENSIVE?	
+u0050-011	50	figure_label	False	SIGNIFICANCE	
+u0050-012	50	figure_label	False	task identifier	
+u0050-013	50	figure_label	False	task name (some part of the process in OM-2)	
+u0050-014	50	figure_label	False	a certain agent, either a human (see ‘People” in OM-2) or a software system (see “Resource” in OM-2))	
+u0050-015	50	figure_label	False	some location in the organization structure (see OM-2)	
+u0050-016	50	figure_label	False	list of knowledge resources used by this task	
+u0050-017	50	figure_label	False	boolean indicating whether the task is considered knowledge-intensive?	
+u0050-018	50	figure_label	False	indication of how significant the task is considered to be (e.g., on a five-point scale in terms of frequency, costs, resources or mission criticality)	
+u0050-019	50	caption	False	Table 3.3 Worksheet OM-3: Description of the process in terms of the tasks of which it is composed.	
+u0050-020	50	figure_label	False	Organization Model	
+u0050-021	50	figure_label	False	Knowledge Assets Worksheet OM-4	
+u0050-022	50	figure_label	False	KNOWLEDGE ASSET	
+u0050-023	50	figure_label	False	POSSESSED BY	
+u0050-024	50	figure_label	False	USED IN	
+u0050-025	50	figure_label	False	RIGHT FORM?	
+u0050-026	50	figure_label	False	RIGHT PLACE?	
+u0050-027	50	figure_label	False	RIGHT TIME?	
+u0050-028	50	figure_label	False	RIGHT QUALITY?	
+u0050-029	50	figure_label	False	Name (cf. worksheet OM-3)	
+u0050-030	50	figure_label	False	Agent (cf. worksheet OM-3)	
+u0050-031	50	figure_label	False	Task (cf. worksheet OM-3)	
+u0050-032	50	figure_label	False	(Yes or no; comments)	
+u0050-033	50	figure_label	False	(Yes or no; comments)	
+u0050-034	50	figure_label	False	(Yes or no; comments)	
+u0050-035	50	figure_label	False	(Yes or no; comments)	
+u0050-036	50	caption	False	Table 3.4 Worksheet OM-4: Description of the knowledge component of the organization model.	
+u0051-001	51	running_header	False	Chapter 3	
+u0051-002	51	page_number	True	34	
+u0051-003	51	figure_label	False	Organization Model	
+u0051-004	51	figure_label	False	Checklist for Feasibility Decision Document: Worksheet OM-5	
+u0051-005	51	figure_label	False	BUSINESS FEASIBILITY	
+u0051-006	51	figure_label	False	For a given problem/opportunity area and a suggested solution, the following questions have to be answered:	
+u0051-007	51	figure_label	False	1. What are the expected benefits for the organization from the considered solution? Both tangible economic and intangible business benefits should be identified here.	
+u0051-008	51	figure_label	False	2. How large is this expected added value?	
+u0051-009	51	figure_label	False	3. What are the expected costs for the considered solution?	
+u0051-010	51	figure_label	False	4. How does this compare to possible alternative solutions?	
+u0051-011	51	figure_label	False	5. Are organizational changes required?	
+u0051-012	51	figure_label	False	6. To what extent are economic and business risks and uncertainties involved regarding the considered solution direction?	
+u0051-013	51	figure_label	False	TECHNICAL FEASIBILITY	
+u0051-014	51	figure_label	False	For a given problem/opportunity area and a suggested solution, the following questions have to be answered:	
+u0051-015	51	figure_label	False	1. How complex, in terms of knowledge stored and reasoning processes to be carried out, is the task to be performed by the considered knowledge-system solution? Are state-of-the-art methods and techniques available and adequate?	
+u0051-016	51	figure_label	False	2. Are there critical aspects involved, relating to time, quality, needed resources, or otherwise? If so, how to go about them?	
+u0051-017	51	figure_label	False	3. Is it clear what the success measures are and how to test for validity, quality, and satisfactory performance?	
+u0051-018	51	figure_label	False	4. How complex is the required interaction with end users (user interfaces)? Are state-of-the-art methods and techniques available and adequate?	
+u0051-019	51	figure_label	False	5. How complex is the interaction with other information systems and possible other resources (interoperablity, systems integration)? Are state-of-the-art methods and techniques available and adequate?	
+u0051-020	51	figure_label	False	6. Are there further technological risks and uncertainties?	
+u0051-021	51	caption	False	Table 3.5 Worksheet OM-5: Checklist for the feasibility decision document (Part I).	
+u0051-022	51	paragraph	False	model and very extensively (of course) in the knowledge model. This piecemeal approach gives more opportunities for flexibility in knowledge project management.	
+u0051-023	51	paragraph	False	Thus, the knowledge asset worksheet (OM-4) is meant as a first-cut analysis. The perspective we take here is that those pieces of knowledge are significant as an asset, that are in active use by workers within the organization for the purpose of a specific task or process. An important issue in this part of the study is to single out dimensions in which knowledge assets may be improved, in form, accessibility in time or space, or in quality. This analysis is not only important in knowledge-systems engineering, but perhaps even more so in knowledge management actions in general.	
+u0051-024	51	heading	False	3.3.5 Feasibility Decision-Making	
+u0051-025	51	paragraph	False	Now, after carrying out the steps represented in the worksheets of Tables 3.1–3.4, we have all the information ready related to the CommonKADS organization model of Figure 3.1.	
+u0052-001	52	running_header	False	The Task and Its Organizational Context	
+u0052-002	52	page_number	True	35	
+u0052-003	52	figure_label	False	Organization Model	
+u0052-004	52	figure_label	False	Checklist for Feasibility Decision Document: Worksheet OM-5 (continued)	
+u0052-005	52	figure_label	False	Project feasibility	
+u0052-006	52	figure_label	False	For a given problem/opportunity area and a suggested solution, the following questions have to be answered:	
+u0052-007	52	figure_label	False	1. Is there adequate commitment from the actors and stakeholders (managers, experts, users, customers, project team members) for further project steps?	
+u0052-008	52	figure_label	False	2. Can the needed resources in terms of time, budget, equipment, staffing be made available?	
+u0052-009	52	figure_label	False	3. Are the required knowledge and other competences available?	
+u0052-010	52	figure_label	False	4. Are the expectations regarding the project and its results realistic?	
+u0052-011	52	figure_label	False	5. Are the project organization and its internal as well as external communication adequate?	
+u0052-012	52	figure_label	False	6. Are there further project risks and uncertainties?	
+u0052-013	52	figure_label	False	Proposed actions	
+u0052-014	52	figure_label	False	This is the part of the feasibility decision document that is directly subject to managerial commitment and decision making. It weights and integrates the previous analysis results into recommended concrete steps for action:	
+u0052-015	52	figure_label	False	1. Focus: What is the recommended focus in the identified problem-opportunity areas?	
+u0052-016	52	figure_label	False	2. Target solution: What is the recommended solution direction for this focus area?	
+u0052-017	52	figure_label	False	3. What are the expected results, costs, and benefits?	
+u0052-018	52	figure_label	False	4. What project actions are required to get there?	
+u0052-019	52	figure_label	False	5. Risks: If circumstances inside or outside the organization change, under what conditions is it wise to reconsider the proposed decisions?	
+u0052-020	52	caption	False	Table 3.6 Worksheet OM-5: Checklist for the feasibility decision document (Part II).	
+u0052-021	52	paragraph	False	The final step is to wrap up the key implications of this information in a document, on the basis of which commitments and decisions by management are made. At this stage of a knowledge system project, decision-making will focus on:	
+u0052-022	52	paragraph	False	• What is the most promising opportunity area for applications, and what is the best solution direction?	
+u0052-023	52	paragraph	False	• What are the benefits versus the costs (business feasibility)?	
+u0052-024	52	paragraph	False	• Are the needed technologies for this solution available and within reach (technical feasibility)?	
+u0052-025	52	paragraph	False	• What further project actions can successfully be undertaken (project feasibility)?	
+u0052-026	52	paragraph	False	Tables 3.5 and 3.6 present an extensive and self-contained checklist for producing the feasibility decision document (worksheet OM-5). This completes the CommonKADS organizational analysis. The further stages focus more on the features of specific tasks, pieces of knowledge, and individuals involved. But before going into these topics, we will first further illuminate the above organization analysis by an illustrative case example.	
+u0053-001	53	running_header	False	Chapter 3	
+u0053-002	53	page_number	True	36	
+u0053-003	53	heading	False	3.4 Case: Social Security Services	
+u0053-004	53	paragraph	False	In this section we illustrate the above organizational model study by a real-life case study.	
+u0053-005	53	heading	False	3.4.1 Problem-Opportunity Context	
+u0053-006	53	paragraph	False	In the Netherlands, the administration of a range of social security benefits is carried out by municipalities. The most important ones are general assistance benefits. The latter category is an end-of-the-line type of benefit, in the sense that if no other regulations apply, a person may ultimately apply for this type of benefit. At the time of the project, in the municipality of Amsterdam, approximately 60,000 people were supported by these general assistance benefits. In order to qualify for this financial assistance, each applicant is screened in great detail. The rules for this are codified in in or can be derived from several volumes of laws and regulations.	
+u0053-007	53	paragraph	False	In Amsterdam, a considerable backlog in dealing with (the growing numbers of) clients had accumulated over the years. This led to long queues in the offices, as well as long elapse times between initial client intake and final decision. At the level of the directorate of the responsible municipal service, this backlog created concerns over the efficiency of the work being done. Moreover, the clients themselves started to complain about the delays, and these complaints found their way into the local media. In this context, the secretary of the directorate suggested the use of knowledge systems to help reduce the backlog. It is highly important to stress the initial hypothesis because it shows how crucial modelling organizational features is. Briefly, the initial problem/opportunity formulation was:	
+u0053-008	53	paragraph	False	Because the applicable laws and regulations are so complex, it takes a long time for the staff involved to reach a decision. If we can assist these people with a knowledge system that stores the needed legal decision-making knowledge, the decision process can be speeded up, so that more clients can be served in the same time and the application backlog will be significantly reduced.	
+u0053-009	53	paragraph	False	Thus, at the beginning a very clear idea existed about the problem area, the direction of the solution, and the benefits for the organization at large. Although we give this part of the case study in a narrative form, it is obvious how the above information constitutes fillers for the invariant components of the organization model, according to the problems and opportunities worksheet (Table 3.1, worksheet OM-1).	
+u0053-010	53	heading	False	3.4.2 Organization Model: Variant Components	
+u0053-011	53	paragraph	False	The next step in the study is to consider the various aspects of the organization model, as indicated in Figure 3.1 and particularly in the variant component worksheet (Table 3.2,	
+u0054-001	54	running_header	False	The Task and Its Organizational Context	
+u0054-002	54	page_number	True	37	
+u0054-003	54	paragraph	False	worksheet OM-2). For the social security service case, we briefly discuss the main elements and results below.	
+u0054-004	54	paragraph	False	Structure The formal organizational structure of the social security service is given in the form of an organization chart, as presented in Figure 3.3. The service consists of a central office and a branch office in each of the sixteen boroughs of the municipality of Amsterdam. The structure of each of these branch offices is the same. The central office has a mixture of line and staff departments. In addition, the chart includes the computer center of the municipality of Amsterdam, although it is strictly speaking not a part of the service organization (hence the dotted lines). However, it is important to include the connection, since the computer center performed a sizable amount of work for the social security service, and (at that time) every municipal institution was formally required to use this center for all its computer work.	
+u0054-005	54	paragraph	False	People In a complex organization,there are many different people playing many different organizational roles, requiring very different levels of expertise. Given the brief for the project (see the problem-opportunity component of the organization model), only a very limited area has been taken into account, mostly staff members that are directly involved in some way in the decision-making process.	
+u0054-006	54	paragraph	False	The major roles played by people in the organization in our case can be found in Figure 3.3.	
+u0054-007	54	paragraph	False	Culture and power Power relations among the main people in the organization are shown in Figure 3.4. This figure shows not only formal relationships of authority between people but also informal influencing relationships.	
+u0054-008	54	paragraph	False	To get a grip on these aspects is often not easy, because informal relationships between disparate actors may be difficult to detect. Three types of power relationships are shown in Figure 3.4. Strong official lines of formal authority are indicated by solid lines. These relations are formally laid down in the organization and its hierarchy. For example, the branch director is the boss of a branch office, and as such has formal authority over chiefs and testers in this office. Rather strong informal power relations are shown in the figure by means of dashed lines. These relations have often slowly grown over time, and have come to be viewed as more or less regular. For example, the regulations expert from the central office can convene meetings at which all testers of the branch offices are present. Moreover, he can use these meetings to launch certain quality-control campaigns. This can be done almost without interference from the branch director, in spite of his formal authority over the tester in the branch office. Finally, weak informal relations of influence are the hardest to uncover, because they reflect occasional but sometimes very important links between persons in the organization (see dotted lines in Figure 3.4). This influence is mainly exercised through informal meetings and telephone calls.	
+u0055-001	55	running_header	False	Chapter 3	
+u0055-002	55	page_number	True	38	
+u0055-003	55	figure_label	True	1	
+u0055-004	55	figure_label	False	Central Office	
+u0055-005	55	figure_label	False	archive dept.	
+u0055-006	55	figure_label	False	support	
+u0055-007	55	figure_label	False	registration control	
+u0055-008	55	figure_label	False	coding dept.	
+u0055-009	55	figure_label	False	computer center	
+u0055-010	55	figure_label	True	*	
+u0055-011	55	figure_label	False	finance dept.	
+u0055-012	55	figure_label	False	Branch Office	
+u0055-013	55	figure_label	False	team	
+u0055-014	55	figure_label	False	support	
+u0055-015	55	figure_label	False	external visiting	
+u0055-016	55	figure_label	False	training	
+u0055-017	55	figure_label	False	archive section	
+u0055-018	55	figure_label	False	test section	
+u0055-019	55	caption	False	Figure 3.3 The structure component in the social security service case.	
+u0055-020	55	paragraph	False	Resources For the present project, the following resources were deemed to be most relevant:	
+u0055-021	55	paragraph	False	• Computers: In the service as a whole, at the time of the project, only a limited number of computers were available. All computing was done by the central computer Center (see Figure 3.3). In each of the branch offices there were a few terminals connected to the central computer. In some branch offices, local experiments with personal computers had started to take over routine work, such as producing letters of notification.	
+u0055-022	55	paragraph	False	• Office space: Some branch offices were inadequately housed, leading to insufficient facilities for doing the client intake work.	
+u0056-001	56	running_header	False	The Task and Its Organizational Context	
+u0056-002	56	page_number	True	39	
+u0056-003	56	figure_label	False	Directorate	
+u0056-004	56	figure_label	False	Branch Director	
+u0056-005	56	figure_label	False	Secretary	
+u0056-006	56	figure_label	False	Team Chief	
+u0056-007	56	figure_label	False	Tester	
+u0056-008	56	figure_label	False	Chief External	
+u0056-009	56	figure_label	False	Chief Payments	
+u0056-010	56	figure_label	False	Regulations Expert	
+u0056-011	56	figure_label	False	Team Members	
+u0056-012	56	figure_label	False	Formal power relations	
+u0056-013	56	figure_label	False	Strong informal relations	
+u0056-014	56	figure_label	False	Weak informal relations	
+u0056-015	56	caption	False	Figure 3.4 Various power relationships in the social security service case.	
+u0056-016	56	paragraph	False	Process, knowledge As follows from the brief for the project, the main focus was the knowledge for the decision-making process about benefits by the social security service. These aspects are treated separately in the next subsection.	
+u0056-017	56	paragraph	False	Generally, we note that a flexible use of the organization model and its representation techniques gives the best results. It is neither always helpful nor necessary to fill in all slots of all organization model components and worksheets. This should only be done if the information bears relevance to conclusions and has implications for action. However, this selectivity must be a conscious decision on the part of the knowledge engineer, whereby the given worksheets provide guidance as comprehensive checklists. In addition, the form of representing the collected information will generally vary. Short pieces of text, e.g., filling in slots of worksheets, are useful, but as we have seen sometimes simple diagrams, charts, or pictures are much more clear and effective. Thus, the knowledge engineer should feel free to pick the most appropriate form. The criterion here is what means will be the most effective in communicating with the persons for whom the study is carried out.	
+u0057-001	57	running_header	False	Chapter 3	
+u0057-002	57	page_number	True	40	
+u0057-003	57	heading	False	3.4.3 Process Breakdown and Knowledge Assets	
+u0057-004	57	paragraph	False	The process and knowledge components of the organization model are modelled with the help of separate worksheets (Table 3.3, worksheet OM-3, and Table 3.4, worksheet OM-4, respectively). Now, we will give the most important results, in various forms, for the process breakdown in tasks and the associated knowledge assets in the social security service case.	
+u0057-005	57	paragraph	False	Process breakdown in tasks On the basis of interviews with key personnel, among others the secretary of the directorate, the following main parts (tasks) of the overall process were identified.	
+u0057-006	57	paragraph	False	• Intake: This task refers to obtaining all relevant information about a client, for example, age, address, additional sources of income, various aspects of the personal situation of the client. Direct person-to-person contact is commonly involved in the intake work.	
+u0057-007	57	paragraph	False	• Archiving: Keeping and maintaining files and documents for all clients throughout the life cycle of their being clients of the social security service.	
+u0057-008	57	paragraph	False	• Decision-making: Taking the decision, based on the data concerning the personal situation of the client (as obtained from the intake work) and the applicable laws and rules, whether the client qualifies for a benefit, as well as deciding about the amount of money he or she is entitled to.	
+u0057-009	57	paragraph	False	• Notifying: Informing the client about the decisions made. Without a written notification a decision has no legal status.	
+u0057-010	57	paragraph	False	• Reporting: Writing an internal report about the client. This report serves, for example, as input for paying.	
+u0057-011	57	paragraph	False	• Paying: Making the actual payment to the client.	
+u0057-012	57	paragraph	False	• Quality control: Controlling whether the decisions made are correct in view of the applicable laws and regulations. This control task is carried out “after the fact.” It is based on sampled cases from the decision-making task, as laid down in the reporting task.	
+u0057-013	57	paragraph	False	An overall view of what the process looks like, in terms of the tasks it is composed of and their mutual dependencies, is shown in Figure 3.5. Some tasks, such as archiving, occur at several points within the process. There is a distinction between the primary process and the supporting tasks (see the two “compartments” in Figure 3.5).	
+u0057-014	57	paragraph	False	The start focus of the project was on the decision-making task, but now it has become clear that it is directly linked to the intake and notifying tasks, and that in addition there is likely to be some interaction with the archiving task.	
+u0057-015	57	paragraph	False	Knowledge assets and task significance From the study it became clear that only some of the tasks were knowledge intensive, namely intake, decision-making, and quality control. In intake, other competences are also important, particularly interpersonal and communication skills. As the project’s focus was on speeding up decision-making, it was a	
+u0058-001	58	running_header	False	The Task and Its Organizational Context	
+u0058-002	58	page_number	True	41	
+u0058-003	58	figure_label	False	primary process	
+u0058-004	58	figure_label	False	secondary process	
+u0058-005	58	figure_label	False	intake	
+u0058-006	58	figure_label	False	decision making	
+u0058-007	58	figure_label	False	notifying	
+u0058-008	58	figure_label	False	archiving	
+u0058-009	58	figure_label	False	reporting	
+u0058-010	58	figure_label	False	:archive	
+u0058-011	58	figure_label	False	quality control	
+u0058-012	58	figure_label	False	paying	
+u0058-013	58	caption	False	Figure 3.5 Activity diagram of the tasks in the business process of the social security service.	
+u0059-001	59	running_header	False	Chapter 3	
+u0059-002	59	page_number	True	42	
+u0059-003	59	figure_label	False	Time (%)	
+u0059-004	59	figure_label	False	Task	
+u0059-005	59	figure_label	False	NO	
+u0059-006	59	figure_label	False	IN	
+u0059-007	59	figure_label	False	DM	
+u0059-008	59	figure_label	False	PAY	
+u0059-009	59	figure_label	False	AR	
+u0059-010	59	figure_label	False	REP QC	
+u0059-011	59	figure_label	False	Figure 3.6 Task significance: Workload in the social security service case, expressed in percentage of total time spent.	
+u0059-012	59	paragraph	False	straightforward step to investigate in more detail the knowledge underlying the decision-making task. Given the above process results, it was also natural to look at the intake and notifying tasks, since there are direct input-output dependencies with decision-making.	
+u0059-013	59	paragraph	False	After some initial knowledge acquisition it became clear that there are at least two aspects of decision-making that were insufficiently understood, and therefore might compromise the construction or functioning of the envisaged knowledge system. First, clients sometimes cheat about their data in order to qualify for a benefit. Detecting this is a highly sensitive process that relies strongly upon all kinds of nonverbal cues. Personnel doing the intake were very good at interpreting these cues. A knowledge system, however, will of course have a very hard time in distinguishing between such true and (slightly) false client data.	
+u0059-014	59	paragraph	False	Second, civil servants do have the (understandable) tendency to sometimes adjust the client data somewhat when they feel a client is justified in getting the benefit but the official rules do not cover the special case. Again, a knowledge system would entirely miss this point of fudging client data. It would produce advice that is, strictly speaking, correct, but that does not take into account special circumstances. This would make at least some of the proposed decisions hard to accept for the responsible decision-makers. Both the cheat and fudge factors represents a delicate gray area in decision-making. It lies outside the competence of a knowledge system, consequently restricting its scope and usability.	
+u0059-015	59	paragraph	False	Finally, as a check on the initial project hypothesis that the problem source was related to the decision-making task, a field study was undertaken to estimate the actual workload for the various tasks within the process. During two weeks the work of the people in a number of sampled branch offices was followed closely. During this investigation it was	
+u0060-001	60	running_header	False	The Task and Its Organizational Context	
+u0060-002	60	page_number	True	43	
+u0060-003	60	paragraph	False	captured how often decision-making problems occurred as a result of the complexities of the regulations, and how this was reflected in the average workload. The results are shown in Figure 3.6.	
+u0060-004	60	paragraph	False	A striking result of this analysis is that the major workload is not due to the complexity of decision-making. Over 60% of the time is spent in archiving and reporting. This was the result of the paper-based archives in use at that time in the social security service. Much time had to be spent in finding lost client files, and overcoming or bypassing all kinds of bureaucratic hurdles and procedures.	
+u0060-005	60	paragraph	False	In order to assess the relative task significance (cf. Table 3.3, worksheet OM-3) these observations are of prime importance. It yields one clear quantitative measure of the relative significance of tasks in the process. If we take time spent as an indicator of process cost (which is probably quite adequate in this case), it is evident that the cost and inefficiency drivers are in archiving and reporting, rather than in decision-making. Even if decision-making could be fully automated (which is judged to be highly unrealistic given the nature of the knowledge assets), the maximum gain would be about 10% (as seen from Figure 3.6) relative to the total process. Much more modest improvements (more realistic and easy to achieve, say on the order of 10% only) within archiving and reporting would already result in similar gains relative to the overall process. Thus, focusing on these tasks is much more likely to result in speeding up the total process and reducing backlogs.	
+u0060-006	60	heading	False	3.4.4 Scope and Feasibility Decision-making	
+u0060-007	60	paragraph	False	Given the above results of the organization model study, ample material is now available for well-founded decision-making on feasibility and scope. Very briefly, following the format given for this in worksheet OM-5 the main proposed conclusions and decisions are as follows.	
+u0060-008	60	paragraph	False	Business feasibility From the study it is clear that building a knowledge system for decision-making will not, in itself, solve the problem. Higher benefits in speeding up the overall process can be expected by focusing on improvements in archiving and reporting instead. Quantitative indicators have been given above. The knowledge-system solution would be limited with respect to needed changes in the organization. It would require a more decentralized PC-based computer infrastructure, and associated changes with respect to the individual offices. Also, the position of the testers would clearly change, while people at the intake might lose some of their discretionary power in making “gray area” decisions. If archiving and reporting is chosen as the target area, the impact on the organization is likely to be much more important. As can be seen by comparing the structure and process/task components of the organization model, several different departments play a role, and moreover these tasks reoccur at different places in the overall process. Even the external computer center, largely outside the control of the organization, would have to be involved.	
+u0061-001	61	running_header	False	Chapter 3	
+u0061-002	61	page_number	True	44	
+u0061-003	61	paragraph	False	Technical feasibility The main technical risk associated with the knowledge system according to the above analysis is how to deal with (or perhaps better, how to leave it to humans) the gray aspects (improper cheat or fudge data) of decision-making. These provide very good examples of tacit knowledge in the organization, hard to explicate and formalize in a computational fashion. The alternative solution, focusing on improving archiving and reporting, did not appear to pose technical risks, at least at the first stage (we mention in passing that it did later on).	
+u0061-004	61	paragraph	False	Project feasibility For the knowledge-system solution, the technical risk combined with the limited benefits expected in terms of time saved gives rise to wonder whether it is wise to continue now in the initially suggested direction. On the other hand, a project targeted at archiving and reporting would need, as a first step, to ensure participation and commitment from the various actors, or need to downscale desired procedural changes to a more restricted and local level to start with.	
+u0061-005	61	paragraph	False	Proposed actions Based on the organization model results, the best proposal obviously is to redirect the project from a knowledge system for decision-making, to simplifying the workflow and procedures related to archiving and reporting. Therefore, it was proposed to refrain from building a knowledge system for decision support, and to start working on the bottlenecks in archiving, which were now perceived — due to the organization model study — as the most crucial ones in dealing with the application backlog.	
+u0061-006	61	paragraph	False	This case study shows how important it is to pay attention to organizational factors at an early stage, and it shows the capability of the CommonKADS methodology to clarify these factors in a step-by-step manner. This is even more pressing when the results are different from what one expects at the beginning, as was the case here. However, the experience described in the case study is not at all uncommon in practice. It points to an important lesson ensuing from knowledge management. As knowledge in an organization is often tacit, one should not be surprised when it turns out to be quite different from what you initially expect.	
+u0061-007	61	heading	False	3.5 Impact and Improvement Analysis: Task and Agent Modelling	
+u0061-008	61	paragraph	False	We now imagine that a feasibility study has been concluded positively, and that the knowledge project has got the green light to continue. So, it’s time to take the next step, and to zoom in on the features of the relevant tasks, the agents that carry them out, and on the knowledge items used by the agents in performing tasks. All these aspects refine the results from the organization model. For their description CommonKADS offers the task and agent models. The outcome of this study is detailed insight into the impact of a knowledge system, and especially what improvement actions are possible or necessary in the organization in conjunction with the introduction of a knowledge system.	
+u0062-001	62	running_header	False	The Task and Its Organizational Context	
+u0062-002	62	page_number	True	45	
+u0062-003	62	figure_label	False	(Sub)Function and Flow	
+u0062-004	62	figure_label	False	Objects Structure (Data)	
+u0062-005	62	figure_label	False	Information	
+u0062-006	62	figure_label	False	Time and Control	
+u0062-007	62	figure_label	False	Systems (3D) View	
+u0062-008	62	figure_label	False	Managerial	
+u0062-009	62	figure_label	False	View	
+u0062-010	62	figure_label	False	Knowledge and Competences	
+u0062-011	62	figure_label	False	TASK MODEL	
+u0062-012	62	figure_label	False	Agents	
+u0062-013	62	figure_label	False	Performance and Quality	
+u0062-014	62	figure_label	False	Resources	
+u0062-015	62	figure_label	False	Goal and Value	
+u0062-016	62	figure_label	False	Figure 3.7 Overview of the CommonKADS task model.	
+u0062-017	62	figure_label	False	The notion of task, although important, has different connotations. As a commonsense concept, it is a human activity to achieve some purpose. In the above organizational study it has been viewed in the (not incompatible) sense of a well-defined subpart of a business process. The notion of task has also emerged as a crucial one in the theory and methodol-	
+u0062-018	62	paragraph	False	ogy of knowledge systems and of knowledge sharing and reuse. Later we will see that it is a core technical concept in the modelling of expertise.	
+u0062-019	62	paragraph	False	Thus, we need a link between the notion of task in the human and organizational sense of the word, and the more information systems-oriented concept we will employ later on. The CommonKADS task model serves as this linking pin between the organizational aspect and the knowledge-system aspect of a task.	
+u0062-020	62	paragraph	False	In this perspective, the following definition is suitable. A task is a subpart of a business process that:	
+u0062-021	62	paragraph	False	• represents a goal-oriented activity adding value to the organization;	
+u0062-022	62	paragraph	False	• handles inputs and delivers desired outputs in a structured and controlled way;	
+u0062-023	62	paragraph	False	• consumes resources;	
+u0063-001	63	running_header	False	Chapter 3	
+u0063-002	63	page_number	True	46	
+u0063-003	63	paragraph	False	• requires (and provides) knowledge and other competences;	
+u0063-004	63	paragraph	False	• is carried out according to given quality and performance criteria;	
+u0063-005	63	paragraph	False	• is performed by responsible and accountable agents.	
+u0063-006	63	paragraph	False	A corresponding impression of the CommonKADS task model is depicted in Figure 3.7.	
+u0063-007	63	heading	False	3.5.1 Task Analysis	
+u0063-008	63	paragraph	False	Following this definition (and Figure 3.7) of what a task is, the information covered in the task model is specified with the help of worksheet TM-1, given in Table 3.7. It can be viewed as a refinement of the data from worksheet OM-3 (Table 3.3).	
+u0063-009	63	paragraph	False	A few points are worth noting here. Some of the items in the task model, such as value, quality, and performance, refer directly to organizational considerations. They predominantly have a management and business administration flavor. Here, CommonKADS provides the opportunity to integrate information from, e.g., quality assurance systems existing in the organization.	
+u0063-010	63	paragraph	False	Other items in the task model, notably dependency/flow, objects handled, and time/control, have a natural link with state-of-the-art approaches to information-systems modelling, such as structured analysis and design, information engineering, and object-oriented methodology. In all these approaches, we find what we may call a three-dimensional view on information modelling. Such a 3D information model consists of the following dimensions:	
+u0063-011	63	paragraph	False	Functional view A decomposition into subtasks, their inputs and outputs, and the I/O flow connecting these subtasks into an overall information flow network. Traditional data-flow diagrams are a widely used technique here. If you want to use a UML notation the best candidate is (again) an activity diagram (see the object-flow notations in Section 14.2).	
+u0063-012	63	paragraph	False	Static information structure A description of the information content and structure of objects that are handled in the task, such as its input and output objects, in terms of entities and their relationships (or objects and associations). The UML class diagram is the notation of choice for modelling the information structure. This simplifies the link with subsequent detailed knowledge modelling. The main ingredients of the UML class-diagram notations can be found in Section 14.4.	
+u0063-013	63	paragraph	False	Control or dynamic view A description of the temporal order of and control over the subtasks, providing a picture of the triggering events, decision-making points, and other knowledge about time aspects. Depending on the type of control, this aspect is commonly represented by means of either state diagrams (in case control is dominated by external events or is strongly asynchronous) or by means of activity diagrams (in case of (mostly) synchronous internal control). A quick introduction to state diagrams can be found in Section 14.3.	
+u0064-001	64	running_header	False	The Task and Its Organizational Context	
+u0064-002	64	page_number	True	47	
+u0064-003	64	figure_label	False	Task Model	
+u0064-004	64	figure_label	False	Task Analysis Worksheet TM-1	
+u0064-005	64	figure_label	False	TASK	
+u0064-006	64	figure_label	False	Task identifier and task name	
+u0064-007	64	figure_label	False	ORGANIZATION	
+u0064-008	64	figure_label	False	Indicate the business process this task is a part of, and where in the organization (structure, people) it is carried out	
+u0064-009	64	figure_label	False	GOAL AND VALUE	
+u0064-010	64	figure_label	False	Describe the goal of the task and the value that its execution adds to the process this task is a part of	
+u0064-011	64	figure_label	False	DEPENDENCY AND FLOW	
+u0064-012	64	figure_label	False	Input tasks: tasks delivering inputs to this task Output tasks: tasks that use (some of) the outputs of this task You can use a data-flow diagram or an activity diagram here to describe this.	
+u0064-013	64	figure_label	False	OBJECTS HANDLED	
+u0064-014	64	figure_label	False	Input objects: The objects, including information and knowledge items, that are input to the task Output objects: The objects, including information and knowledge items, that are delivered by the task as outputs Internal objects Important objects (if any), including information and knowledge items, that are used internally within the task but are not input or output to other tasks You may want to include a class diagram here to describe the information objects handled by the task.	
+u0064-015	64	figure_label	False	TIMING AND CONTROL	
+u0064-016	64	figure_label	False	Describe frequency and duration of the task. Describe the control relation with other tasks. For this you may want to use a state diagram or a activity diagram. Describe control constraints: (i) preconditions that must hold before the task can be executed; (ii) postconditions that must hold as result of execution of the task.	
+u0064-017	64	figure_label	False	AGENTS	
+u0064-018	64	figure_label	False	The staff members and/or the information systems (cf. OM-2 and OM-3) that are responsible for carrying out the task	
+u0064-019	64	figure_label	False	KNOWLEDGE AND COMPETENCE	
+u0064-020	64	figure_label	False	Competences needed for successful task performance. For the knowledge items involved, there is a separate worksheet TM-2. List other relevant skills and competences here. Indicate which elements of the task are knowledge intensive. Note that tasks can also deliver competences to the organization, and it may be worthwhile to indicate that here.	
+u0064-021	64	figure_label	False	RESOURCES	
+u0064-022	64	figure_label	False	Describe and preferably quantify the various resources consumed by the task (staff time, systems and equipment, materials, financial budgets. The description is typically a refinement of the resource descriptions in OM-2	
+u0064-023	64	figure_label	False	QUALITY AND PERFORMANCE	
+u0064-024	64	figure_label	False	List the quality and performance measures that are used by the organization to determine successful task execution	
+u0064-025	64	caption	False	Table 3.7 Worksheet TM-1: Refined description of the tasks within the target process.	
+u0064-026	64	paragraph	False	Note that most of the time these descriptions already exist, at least partially. We also want to point out that the knowledge model exploits a similar multidimensional view of knowledge modelling. These three dimensions are clearly reflected in the items in the task model indicated as dependency/flow, objects handled, and time/control. Hence, the task model provides an integrative link with accepted standard methodology for information modelling and analysis.	
+u0065-001	65	running_header	False	Chapter 3	
+u0065-002	65	page_number	True	48	
+u0065-003	65	heading	False	3.5.2 Knowledge Bottleneck Analysis	
+u0065-004	65	paragraph	False	Next, the item of knowledge and competence is a key item in our task model, and for this reason it is again modelled by means of a separate worksheet TM-2, presented in Table 3.8. It constitutes a refinement of the data from worksheet OM-4 (Table 3.4) on knowledge assets. As with the other worksheets, it is rather self-explanatory. It has a highly important function, since it concentrates in detail on bottlenecks and improvements relating to specific areas of knowledge. Hence, this analysis is not only worthwhile for knowledge systems but is a useful step in knowledge management in general, to achieve superior use of knowledge by the organization.	
+u0065-005	65	paragraph	False	Much of this information can be obtained by simple and direct questions to the people involved. Examples are: How often do you carry out this task? How much time does it take? Who depends on your results? Whom do you talk to in carrying out this task? What do you need in order to start with it? What happens to the organization if it goes wrong? What may go wrong, and what do you do then? How do you know that the task is successfully concluded? Such questions are best asked with the help of concrete task examples. With the answers you can write down a task scenario. Scenario techniques are very helpful in getting a practical understanding, and later on they are useful in validating the information and setting up a system test plan.	
+u0065-006	65	heading	False	3.5.3 Agent Descriptions	
+u0065-007	65	paragraph	False	The above steps in the impact and improvement study were dominated by the viewpoint of tasks to be carried out. It is also useful to consider the information from the rather different perspective of individual agents (staff workers; sometimes also information systems can be viewed as agents). This is done in the CommonKADS agent model, displayed in Table 3.9 by means of a rather straightforward worksheet AM-1. The purpose of the agent model is to understand the roles and competences that the various actors in the organization bring with them to perform a shared task. The information contained in the agent specification is for a large part a rearrangement of information already existing in previous worksheets. However, the present arrangement may be useful to better judge impacts and organizational changes from the viewpoint of the various agents. It also yields input information for other CommonKADS models, especially the communication model.	
+u0065-008	65	paragraph	False	To show graphically how agents participate in (new) tasks carried out by a (new) system, it is useful to construct a UML use-case diagram. This diagram shows what services are provided by a “system” to agents involved. Use-case diagrams are helpful when presenting potential solutions to stakeholders. A brief introduction into use-case diagrams can be found in Section 14.5.	
+u0066-001	66	running_header	False	The Task and Its Organizational Context	
+u0066-002	66	page_number	True	49	
+u0066-003	66	figure_label	False	Task Model	
+u0066-004	66	figure_label	False	Knowledge Item Worksheet TM-2	
+u0066-005	66	figure_label	False	NAME	
+u0066-006	66	figure_label	False	Knowledge item	
+u0066-007	66	figure_label	False	POSSESSED BY	
+u0066-008	66	figure_label	False	Agent	
+u0066-009	66	figure_label	False	USED IN	
+u0066-010	66	figure_label	False	Task identifier and name.	
+u0066-011	66	figure_label	False	DOMAIN	
+u0066-012	66	figure_label	False	Wider domain the knowledge is embedded in (specialist field,	
+u0066-013	66	figure_label	False	discipline, branch of science or engineering, professional community)	
+u0066-014	66	figure_label	False	Nature of the knowledge	
+u0066-015	66	figure_label	False	Bottleneck / to be improved?	
+u0066-016	66	figure_label	False	Formal, rigorous	
+u0066-017	66	figure_label	False	Empirical, quantitative	
+u0066-018	66	figure_label	False	Heuristic, rules of thumb	
+u0066-019	66	figure_label	False	Highly specialized, domain-specific	
+u0066-020	66	figure_label	False	Experience-based	
+u0066-021	66	figure_label	False	Action-based	
+u0066-022	66	figure_label	False	Incomplete	
+u0066-023	66	figure_label	False	Uncertain, may be incorrect	
+u0066-024	66	figure_label	False	Quickly changing	
+u0066-025	66	figure_label	False	Hard to verify	
+u0066-026	66	figure_label	False	Tacit, hard to transfer	
+u0066-027	66	figure_label	False	Form of the knowledge	
+u0066-028	66	figure_label	False	Mind	
+u0066-029	66	figure_label	False	Paper	
+u0066-030	66	figure_label	False	Electronic	
+u0066-031	66	figure_label	False	Action skill	
+u0066-032	66	figure_label	False	Other	
+u0066-033	66	figure_label	False	Availability of knowledge	
+u0066-034	66	figure_label	False	Limitations in time	
+u0066-035	66	figure_label	False	Limitations in space	
+u0066-036	66	figure_label	False	Limitations in access	
+u0066-037	66	figure_label	False	Limitations in quality	
+u0066-038	66	figure_label	False	Limitations in form	
+u0066-039	66	caption	False	Table 3.8 Worksheet TM-2: Specification of the knowledge employed for a task, and possible bottlenecks and areas for improvement.	
+u0066-040	66	heading	False	3.5.4 Recommendations and Actions	
+u0066-041	66	paragraph	False	Finally, with the worksheets TM-1, TM-2, and AM-1 we have collected all information related to the task and agent models (see also Figure 3.7). The remaining step is to integrate this information into a document for managerial decision-making about changes and improvements in the organization. For this purpose, Table 3.10 presents a complete checklist (constituting worksheet OTA-1).	
+u0066-042	66	paragraph	False	Proposed actions for improvement are accompanying measures, but are not part of the knowledge-systems work itself. However, they are highly important for ensuring com-	
+u0067-001	67	running_header	False	Chapter 3	
+u0067-002	67	page_number	True	50	
+u0067-003	67	figure_label	False	Agent Model	
+u0067-004	67	figure_label	False	Agent Worksheet AM-1	
+u0067-005	67	figure_label	False	NAME	
+u0067-006	67	figure_label	False	Name of the agent	
+u0067-007	67	figure_label	False	ORGANIZATION	
+u0067-008	67	figure_label	False	Indicate how the agent is positioned in the organization, as inherited from the organization-model worksheet descriptions, including the type (human, information system), position in the organization structure, ...	
+u0067-009	67	figure_label	False	INVOLVED IN	
+u0067-010	67	figure_label	False	List of tasks (cf. TM-1)	
+u0067-011	67	figure_label	False	COMMUNICATES WITH	
+u0067-012	67	figure_label	False	List of agent names	
+u0067-013	67	figure_label	False	KNOWLEDGE	
+u0067-014	67	figure_label	False	List of knowledge items possessed by the agent (cf. TM-2)	
+u0067-015	67	figure_label	False	OTHER COMPETENCES	
+u0067-016	67	figure_label	False	List of other required or present competences of the agent	
+u0067-017	67	figure_label	False	RESPONSIBILITIES AND CONSTRAINTS	
+u0067-018	67	figure_label	False	List of responsibilities the agent has in task execution, and of restrictions in this respect. Constraints may refer to limitations in authority, but also to inside or outside legal or professional norms, or the like.	
+u0067-019	67	caption	False	Table 3.9 Worksheet AM-1: Agent specification according to the CommonKADS agent model.	
+u0067-020	67	paragraph	False	mitment and support from the relevant players in the organization. The major issues for decision-making here are:	
+u0067-021	67	paragraph	False	• Are organizational changes recommended and if so, which ones?	
+u0067-022	67	paragraph	False	• What measures have to be implemented regarding specific tasks and workers involved? In particular, what improvements are possible regarding use and availability of knowledge?	
+u0067-023	67	paragraph	False	• Have these changes sufficient support from the people involved? Are further facilitating actions called for?	
+u0067-024	67	paragraph	False	• What will be the further direction of the knowledge system project?	
+u0067-025	67	paragraph	False	This completes the organization-task-agent analysis. Even without building knowledge systems, it is likely that this analysis brings to the surface many measures and improvements that lead to better use of knowledge by the organization.	
+u0067-026	67	heading	False	3.6 Case: Ice-Cream Product Development	
+u0067-027	67	paragraph	False	Did it ever occur to you that ice cream is a very knowledge-intensive product? Ice cream, as simple as it may seem, actually involves deep knowledge about an amalgam of delicate product structures and properties, about sophisticated production processes, and last but not least, about consumer preferences that are often local and change over time. In a successful ice-cream business, these very different knowledge areas have to be strongly intertwined. Catering to ever-changing consumer interests in addition requires a steady stream of new ice-cream products that appear on the market in a timely fashion.	
+u0067-028	67	paragraph	False	Ice cream thus represents a tough knowledge management challenge. At the Unilever company this challenge has been taken up. As a case study, we discuss the PARIS project	
+u0068-001	68	running_header	False	The Task and Its Organizational Context	
+u0068-002	68	page_number	True	51	
+u0068-003	68	figure_label	False	Organization, Task, Agent Models	
+u0068-004	68	figure_label	False	Worksheet OTA-1: Checklist for Impact and Improvement Decision Document	
+u0068-005	68	figure_label	False	IMPACTS AND CHANGES IN ORGANIZATION	
+u0068-006	68	figure_label	False	Describe which impacts and changes the considered knowledge system solution brings with respect to the organization, by comparing the differences between the organization model (worksheet OM-2) in the current situation, and how it will look in the future. This has to be done for all (variant) components in a global fashion (specific aspects for individual tasks or staff members are dealt with below).	
+u0068-007	68	figure_label	False	1. Structure	
+u0068-008	68	figure_label	False	2. Process	
+u0068-009	68	figure_label	False	3. Resources	
+u0068-010	68	figure_label	False	4. People	
+u0068-011	68	figure_label	False	5. Knowledge	
+u0068-012	68	figure_label	False	6. Culture & power	
+u0068-013	68	figure_label	False	TASK/AGENT-SPECIFIC IMPACTS AND CHANGES	
+u0068-014	68	figure_label	False	Describe which impacts and changes the considered knowledge system solution brings with respect to individual tasks and agents, by comparing the differences between the task and agent models (worksheets TA-1/2 and AM-1) in the current situation, and what they will look like in the future. It is important to look not only at the staff members directly involved in a task but also other actors and stakeholders (decision-makers, users, clients).	
+u0068-015	68	figure_label	False	1. Changes in task layout	
+u0068-016	68	figure_label	False	(flow, dependencies, objects handled, timing, control)	
+u0068-017	68	figure_label	False	2. Changes in needed resources	
+u0068-018	68	figure_label	False	3. Performance and quality criteria	
+u0068-019	68	figure_label	False	4. Changes in staffing, involved agents	
+u0068-020	68	figure_label	False	5. Changes in individual positions, responsibilities, authority, constraints in task execution	
+u0068-021	68	figure_label	False	6. Changes required in knowledge and competences	
+u0068-022	68	figure_label	False	7. Changes in communication	
+u0068-023	68	figure_label	False	ATTITUDES AND COMMITMENTS	
+u0068-024	68	figure_label	False	Consider how the individual actors and stakeholders involved will react to the suggested changes, and whether there will be a sufficient basis to successfully carry through these changes	
+u0068-025	68	figure_label	False	PROPOSED ACTIONS	
+u0068-026	68	figure_label	False	This is the part of the impacts and improvements decision document that is directly subject to managerial commitment and decision-making. It weights and integrates the previous analysis results into recommended concrete steps for action:	
+u0068-027	68	figure_label	False	1. Improvements: What are the recommended changes, with respect to the organization, as well as individual tasks, staff members, and systems?	
+u0068-028	68	figure_label	False	2. Accompanying measures: What supporting measures are to be taken to facilitate these changes (e.g., training, facilities)	
+u0068-029	68	figure_label	False	3. What further project action is recommended with respect to the undertaken knowledge system solution?	
+u0068-030	68	figure_label	False	4. Expected results, costs, benefits: reconsider items from the earlier feasibility decision document	
+u0068-031	68	figure_label	False	5. If circumstances inside or outside the organization change, under what conditions is it wise to reconsider the proposed decisions?	
+u0068-032	68	caption	False	Table 3.10 Worksheet OTA-1: Checklist for the impacts and improvements decision document.	
+u0069-001	69	running_header	False	Chapter 3	
+u0069-002	69	page_number	True	52	
+u0069-003	69	figure_label	False	Organization Model	
+u0069-004	69	figure_label	False	Problems and Opportunities Worksheet OM-1	
+u0069-005	69	figure_label	False	PROBLEMS AND OPPORTUNITIES	
+u0069-006	69	figure_label	False	* Speed-up time to market of new ice-cream products * Leverage-associated knowledge across functions and sites	
+u0069-007	69	figure_label	False	ORGANIZATIONAL CONTEXT	
+u0069-008	69	figure_label	False	Vision and strategy: * Achieve a situation as depicted in Figure 3.8 External factors: * Local and changing consumer preferences * Variety in relevant national legislation * Branding issues * Strong international competition Major value drivers: * Fast-moving alignment with local consumer markets by new product introductions	
+u0069-009	69	figure_label	False	SOLUTIONS	
+u0069-010	69	figure_label	False	Solution 1: Upgrade current IT systems for product development Solution 2: Develop new functionalities through knowledge systems (e.g., assessment, processing support) Solution 3: Let specific solution direction be the result of a stakeholder-driven process, as depicted in Figure 3.9	
+u0069-011	69	caption	False	Table 3.11 Worksheet OM-1: Problems, organizational context and possible solutions for the PARIS ice-cream project.	
+u0069-012	69	paragraph	False	which comprised a feasibility study on ways to improve knowledge management and knowledge-systems support for the ice-cream business at Unilever. In this and similar projects, the CommonKADS approach is being used as the standard methodology by the responsible unit for knowledge management and engineering. The PARIS study clearly exemplifies, first, how important organizational analyses are in IT systems strategy and development, and second, how standard knowledge methodology supports knowledge management and engineering applications that go way beyond building knowledge systems.	
+u0069-013	69	heading	False	3.6.1 Ice-Cream Organization Model	
+u0069-014	69	paragraph	False	In the preparatory phase of the PARIS study, a variety of potential application ideas were listed by the project team, including different types of knowledge systems (design, assessment, manufacturing), ways to prevent loss of skills due to retirement, and new functionalities of existing conventional IT support systems. As a fundamental principle, any knowledge project must have active and direct support from the (in this case, ice-cream) business itself. Therefore, initial and open interviews were held with various business executives in order to establish the main directions of the PARIS project and the business support for them.	
+u0069-015	69	paragraph	False	OM-1: Organizational context, problems, solutions portfolio Outcomes of this initial analysis are shown in Table 3.11 presenting the first worksheet OM-1. Important problem/opportunity areas were identified: (1) reducing the time to market of new ice-cream products, and (2) leveraging associated knowledge across different functions and sites (in	
+u0070-001	70	running_header	False	The Task and Its Organizational Context	
+u0070-002	70	page_number	True	53	
+u0070-003	70	figure_label	False	Product formulation	
+u0070-004	70	figure_label	False	Manufacturing	
+u0070-005	70	figure_label	False	Product properties (physical, sensory)	
+u0070-006	70	figure_label	False	Marketing	
+u0070-007	70	figure_label	False	Production processes	
+u0070-008	70	figure_label	False	Consumer preferences	
+u0070-009	70	figure_label	False	Feedback learning loop	
+u0070-010	70	caption	False	Figure 3.8 A vision for ice-cream knowledge management, seen as an organizational learning feedback loop.	
+u0070-011	70	paragraph	False	view of the fact that Unilever has a range of ice-cream factories in many different countries spanning several continents). Interestingly, from the early business interviews a vision picture emerged that is presented in Figure 3.8. It shows how the different knowledge areas — product and development knowledge, manufacturing processes expertise, market knowledge — should ideally be integrated into what was described as an organizational learning cycle. Information systems support is important if it functions within this cycle, but it also became clear that such support is only one component within a broader cross-function and cross-site ice-cream knowledge management.	
+u0070-012	70	paragraph	False	As seen from worksheet OM-1, different solution directions are possible. At this stage, the PARIS project team chose not to preselect a specific system solution, but to drive this through a strongly stakeholder-oriented knowledge-pull project approach (thus, the process-oriented solution No. 3 was chosen). From the stakeholder interviews it appeared that the strongest knowledge pull from the ice-cream business was to be expected in the area of product formulation and development, for which there already was a conventional but limited IT support tool. The approach selected, where stakeholders in the business act as the project sponsors, is shown in Figure 3.9.	
+u0070-013	70	paragraph	False	OM-2: Description of focus area in the organization After the initial phase of stakeholder interviewing, studies were done by surveying several ice-cream factories in different countries of Europe, as well as in the United States. The selected focus area, new product development, appears to be a key business process for continued market success. The second worksheet OM-2 in Table 3.12 describes some results of this part of the study. A general picture of the organizational structure of an ice-cream factory is given in Figure 3.10. Product development is the focal business process, and it has a number of major sequential stages running from product idea generation to product postlaunch review. However, it	
+u0071-001	71	running_header	False	Chapter 3	
+u0071-002	71	page_number	True	54	
+u0071-003	71	figure_label	False	Identify stakeholders and project sponsors	
+u0071-004	71	figure_label	False	Develop factory assessment approach	
+u0071-005	71	figure_label	False	Interview the stakeholders	
+u0071-006	71	figure_label	False	Feasibility study results	
+u0071-007	71	figure_label	False	Assess factories	
+u0071-008	71	figure_label	False	Follow-up project plan & agreement	
+u0071-009	71	figure_label	False	System storyboards	
+u0071-010	71	figure_label	False	Figure 3.9 The PARIS stakeholder-driven project approach.	
+u0071-011	71	figure_label	False	is clear from the people slot that many different functional areas are involved in product development, even including legal staff. These strong cross-functional aspects are very relevant to devising knowledge management actions.	
+u0071-012	71	image_label	False	CommonKADS	
+u0071-013	71	paragraph	False	OM-3: Breakdown of the product development business process This worksheet OM-3, Table 3.13, describes the main tasks giving a breakdown of the “process” slot in the previous worksheet OM-2. Each task listed is concluded by a go/no-go decision before the next product development task may commence. For any new product introduction on the market (many dozens every year), all tasks must have been concluded successfully, in the indicated sequential order. All tasks are in their own way knowledge intensive, especially the feasibility phase and to a lesser extent the planning phase. This is because the subtasks in these phases necessitate a more experimental approach and therefore tend to be iterative; the more knowledge is applied in the first cycle, the less iterations are needed. We note that here only the top-level task breakdown of the product development process has been presented. Every task mentioned in worksheet OM-3 is in its turn decomposed into a dozen or so subtasks. In the PARIS project they were specified in similar worksheets, but in this case study we can only consider a small fragment of them.	
+u0071-014	71	paragraph	False	OM-4: Example knowledge assets in the ice-cream domain The fourth worksheet, OM-4, gives a description of the main knowledge assets in the part of the organization we	
+u0072-001	72	running_header	False	The Task and Its Organizational Context	
+u0072-002	72	page_number	True	55	
+u0072-003	72	figure_label	False	Organization Model	
+u0072-004	72	figure_label	False	Variant Aspects Worksheet OM-2	
+u0072-005	72	figure_label	False	STRUCTURE	
+u0072-006	72	figure_label	False	See Figure 3.10	
+u0072-007	72	figure_label	False	PROCESS	
+u0072-008	72	figure_label	False	Product development process: involves five major phases. See high-level breakdown in worksheet OM-3 (Table 3.13)	
+u0072-009	72	figure_label	False	PEOPLE	
+u0072-010	72	figure_label	False	Wide range of functional areas is involved in product development: e.g., marketing, sales, logistics, quality management, operations planning, manufacturing, and the legal department	
+u0072-011	72	figure_label	False	RESOURCES	
+u0072-012	72	figure_label	False	* Information systems: existing system for storage of ice-cream formulations, capable of making certain predictive calculations of product properties, used as a tool for product development managers * ...	
+u0072-013	72	figure_label	False	KNOWLEDGE	
+u0072-014	72	figure_label	False	Linked to the different functional areas listed above, evidently wider than product development sec	
+u0072-015	72	figure_label	False	CULTURE & POWER	
+u0072-016	72	figure_label	False	* Focus on features of own market * Local cross-functional interplay between marketing, process technology and operations people	
+u0072-017	72	caption	False	Table 3.12 Worksheet OM-2: Description of variant organization aspects of an ice-cream factory.	
+u0072-018	72	figure_label	False	General director	
+u0072-019	72	figure_label	False	Personnel director	
+u0072-020	72	figure_label	False	Marketing & sales director	
+u0072-021	72	figure_label	False	Finance director	
+u0072-022	72	figure_label	False	Technical director	
+u0072-023	72	figure_label	False	Logistics management	
+u0072-024	72	figure_label	False	Manufacturing management	
+u0072-025	72	figure_label	False	Technical dept. management	
+u0072-026	72	figure_label	False	Development dept. management	
+u0072-027	72	figure_label	False	Coldstore & warehouse management	
+u0072-028	72	figure_label	False	Information & IT management	
+u0072-029	72	figure_label	False	Ice-cream development	
+u0072-030	72	figure_label	False	Quality assurance	
+u0072-031	72	figure_label	False	Packaging design	
+u0072-032	72	caption	False	Figure 3.10 A typical organization structure of an ice-cream company.	
+u0073-001	73	running_header	False	Chapter 3	
+u0073-002	73	page_number	True	56	
+u0073-003	73	figure_label	False	Organization Model	
+u0073-004	73	figure_label	False	Process Breakdown Worksheet OM-3	
+u0073-005	73	figure_label	False	NO.	
+u0073-006	73	figure_label	False	TASK	
+u0073-007	73	figure_label	False	PERFORMED BY	
+u0073-008	73	figure_label	False	WHERE?	
+u0073-009	73	figure_label	False	KNOWLEDGE ASSET	
+u0073-010	73	figure_label	False	KNOWLEDGE INTENSIVE?	
+u0073-011	73	figure_label	False	SIGNIFICANCE	
+u0073-012	73	figure_label	True	1	
+u0073-013	73	figure_label	False	Product idea generation	
+u0073-014	73	figure_label	False	Marketing, development (mainly)	
+u0073-015	73	figure_label	True	–	
+u0073-016	73	figure_label	False	New product-market combinations	
+u0073-017	73	figure_label	False	Yes	
+u0073-018	73	figure_label	False	Any new product must subsequently pass all listed tasks successfully	
+u0073-019	73	figure_label	True	2	
+u0073-020	73	figure_label	False	Feasibility phase	
+u0073-021	73	figure_label	False	Development core team formed from several departments	
+u0073-022	73	figure_label	True	–	
+u0073-023	73	figure_label	False	Concept development, experimentation, and testing	
+u0073-024	73	figure_label	False	Very high	
+u0073-025	73	figure_label	False	See above	
+u0073-026	73	figure_label	True	3	
+u0073-027	73	figure_label	False	Production and sales planning	
+u0073-028	73	figure_label	False	Packaging, manufacturing (and others)	
+u0073-029	73	figure_label	True	–	
+u0073-030	73	figure_label	False	Capabilities evaluation, experimentation, and planning	
+u0073-031	73	figure_label	False	High	
+u0073-032	73	figure_label	False	See above	
+u0073-033	73	figure_label	True	4	
+u0073-034	73	figure_label	False	Implementation and rollout	
+u0073-035	73	figure_label	False	Manufacturing, packaging, quality, training, marketing	
+u0073-036	73	figure_label	True	–	
+u0073-037	73	figure_label	False	Operations expertise for the various functional areas	
+u0073-038	73	figure_label	False	Yes	
+u0073-039	73	figure_label	False	See above	
+u0073-040	73	figure_label	True	5	
+u0073-041	73	figure_label	False	Postlaunch review	
+u0073-042	73	figure_label	False	Various	
+u0073-043	73	figure_label	True	–	
+u0073-044	73	figure_label	False	Evaluation, standards conformance	
+u0073-045	73	figure_label	False	Medium	
+u0073-046	73	figure_label	False	See above	
+u0073-047	73	caption	False	Table 3.13 Worksheet OM-3: Top-level task breakdown for the ice-cream product development process.	
+u0073-048	73	paragraph	False	are focusing on. In Table 3.14 a small fragment is shown of the knowledge asset analysis related to the feasibility task within the product development process. The task typically requires knowledge from a number of different areas, and moreover it is performed by staff from different departments. Thus, communication and sharing of knowledge is highly important, the more so because ice-cream products are becoming increasingly complex. This is why ice-cream processing knowledge (mixing, freezing, extrusion, etc.) is sometimes at the wrong place — available at one department, but needed at another one. Furthermore, ice-cream processing knowledge is often heuristic, experiential, and incomplete, so that its quality is an issue. In contrast, finished product specifications can be clearly nailed down, but a more appropriate and faster form (more electronic, less paper-based) would facilitate knowledge sharing.	
+u0074-001	74	running_header	False	The Task and Its Organizational Context	
+u0074-002	74	page_number	True	57	
+u0074-003	74	figure_label	False	Organization Model	
+u0074-004	74	figure_label	False	Knowledge Assets Worksheet OM-4	
+u0074-005	74	figure_label	False	KNOWLEDGE ASSET	
+u0074-006	74	figure_label	False	POSSESSED BY	
+u0074-007	74	figure_label	False	USED IN	
+u0074-008	74	figure_label	False	RIGHT FORM?	
+u0074-009	74	figure_label	False	RIGHT PLACE?	
+u0074-010	74	figure_label	False	RIGHT TIME?	
+u0074-011	74	figure_label	False	RIGHT QUALITY?	
+u0074-012	74	figure_label	False	Concept development and testing: ice-cream processing	
+u0074-013	74	figure_label	False	Manufacturing	
+u0074-014	74	figure_label	False	2. Feasibility phase	
+u0074-015	74	figure_label	False	Yes	
+u0074-016	74	figure_label	False	No (needed at Development)	
+u0074-017	74	figure_label	False	Yes	
+u0074-018	74	figure_label	False	No (incomplete, heuristic)	
+u0074-019	74	figure_label	True	...	
+u0074-020	74	figure_label	True	...	
+u0074-021	74	figure_label	True	...	
+u0074-022	74	figure_label	True	...	
+u0074-023	74	figure_label	True	...	
+u0074-024	74	figure_label	True	...	
+u0074-025	74	figure_label	True	...	
+u0074-026	74	figure_label	False	Concept development and testing: finished product specification	
+u0074-027	74	figure_label	False	Development core team	
+u0074-028	74	figure_label	False	2. Feasibility phase	
+u0074-029	74	figure_label	False	No: paper form too limited	
+u0074-030	74	figure_label	False	Yes	
+u0074-031	74	figure_label	False	Yes	
+u0074-032	74	figure_label	False	Yes	
+u0074-033	74	caption	False	Table 3.14 Worksheet OM-4: An excerpt from the knowledge assets analysis.	
+u0074-034	74	paragraph	False	OM-5: First decision document: Knowledge-improvement scenarios The final worksheet of the organization model, OM-5, intends to indicate the feasibility of potential solutions to perceived organizational problems. In the present case, the stakeholder-oriented process approach combined with the ice-cream organization model led, first, to a clear identification of the main knowledge bottlenecks and, second, to a number of different opportunities for knowledge improvement. It was concluded that especially the feasibility phase of ice-cream product development was highly knowledge-intensive, with knowledge bottlenecks related to properties (e.g., sensory, physical) of raw materials and of products, and related to ice-cream processing and associated equipment. The most important goals for knowledge management and IT/knowledge system development were defined to be the speedup of the time to market of new products, and (consequently) the quick dissemination of knowledge across different functional departments involved in product development.	
+u0074-035	74	paragraph	False	To this end, the PARIS project group came up with different knowledge-improvement opportunities, called scenarios. These scenarios refer to different aspects of ice-cream product development, and carry corresponding names. Among them there was a processing scenario (make explicit the effects of processing on product properties), an optimization scenario (provide procedures to optimize one or more parameters in the whole product formulation), a supply chain scenario (design a system to follow one ice-cream brand through the whole process chain from raw materials sourcing to final product storage and distribution), knowledge transfer scenario (create methods for quicker dissemination of research knowledge to the business units), and so on.	
+u0075-001	75	running_header	False	Chapter 3	
+u0075-002	75	page_number	True	58	
+u0075-003	75	figure_label	False	Organization Model	
+u0075-004	75	figure_label	False	Checklist for Feasibility Decision Document: Worksheet OM-5	
+u0075-005	75	figure_label	False	BUSINESS FEASIBILITY	
+u0075-006	75	figure_label	False	Based on the organization-model analysis, the most important knowledge bottlenecks in product development have been clarified. In addition, a number of different scenarios for knowledge improvement opportunities have been identified for product development, e.g., a processing scenario, optimization scenario, supply chain scenario, internal knowledge transfer scenario. Each scenario represents a promising, feasible (to varying degrees), but different solution direction.	
+u0075-007	75	figure_label	False	TECHNICAL FEASIBILITY	
+u0075-008	75	figure_label	False	An important requirement is that any new system, including knowledge-based modules, has to fit into the overall IT strategy and must be interoperable with currently used tools. This is a reason to consider an upgrade of the existing product formulation and development tool. As any new IT system will make key business knowledge more explicit and available in a rather centralized way, very sound security measures are crucial.	
+u0075-009	75	figure_label	False	PROJECT FEASIBILITY	
+u0075-010	75	figure_label	False	Due to the stakeholder-driven approach, there is good basis for further work. To maintain support, it is advisable to develop and demonstrate a first knowledge module that demonstrates limited but visible results at an early stage.	
+u0075-011	75	figure_label	False	PROPOSED ACTIONS	
+u0075-012	75	figure_label	False	* Further rank and prioritize the knowledge improvement scenarios, by detailed task/agent/knowledge item analysis, leading to both short-term and mid-term recommendations and actions. * Consider how the current IT architecture can be gradually extended to a broader and more knowledge-intensive support environment. * Select a first system module with a high potential impact that can be developed relatively quickly.	
+u0075-013	75	caption	False	Table 3.15 Worksheet OM-5: First decision document, comprising various feasible knowledge-improvement scenarios for product development.	
+u0075-014	75	paragraph	False	As an outcome of this part of the study, a decision was taken to further refine, assess, and prioritize the suggested knowledge-improvement scenarios, and to select a first knowledge module for rapid development and demonstration. This further detailing and decision-making was done on the basis of task/agent modelling.	
+u0075-015	75	heading	False	3.6.2 Ice-Cream Task/Agent Modelling	
+u0075-016	75	paragraph	False	From the ice-cream organization model study it became clear that all tasks in product development are knowledge-rich, but this conclusion turned out to be particularly strong for the feasibility phase task within the product development process. Therefore, we consider the task model for this feasibility task in greater detail. The task model has two associated worksheets. The first, TM-1, gives a refined task decomposition and analysis. The second worksheet, TM-2, takes a closer look at the knowledge items involved in the task. Both worksheets are similar to, but more detailed than, the corresponding worksheets OM-3 and OM-4 of the organization model.	
+u0076-001	76	running_header	False	The Task and Its Organizational Context	
+u0076-002	76	page_number	True	59	
+u0076-003	76	figure_label	False	Task Model	
+u0076-004	76	figure_label	False	Task Analysis Worksheet TM-1	
+u0076-005	76	figure_label	False	TASK	
+u0076-006	76	figure_label	False	2. Feasibility phase task	
+u0076-007	76	figure_label	False	ORGANIZATION	
+u0076-008	76	figure_label	False	Part of the ice-cream product development process; different departments involved (see Table 3.12, Table 3.13, and Figure 3.10)	
+u0076-009	76	figure_label	False	GOAL AND VALUE	
+u0076-010	76	figure_label	False	This task aims to establish the feasibility (in terms of both product properties, processing requirements, packaging, and marketing needs) of a new product idea, by turning this into an finished and agreed-upon product specification. This task is a necessary (but not sufficient) precondition for new product introduction to the market.	
+u0076-011	76	figure_label	False	DEPENDENCY AND FLOW	
+u0076-012	76	figure_label	False	Input tasks: Product idea generation Output tasks: Production and sales planning For task decomposition and flow: see Figure 3.11	
+u0076-013	76	figure_label	False	OBJECTS HANDLED	
+u0076-014	76	figure_label	False	Input objects: Marketing brief Output objects: Finished product specifications Internal objects: See Figure 3.11	
+u0076-015	76	figure_label	False	TIMING AND CONTROL	
+u0076-016	76	figure_label	False	Frequency: In the order of dozens of times per year, but variable Duration: Several months, but variable Control: See Figure 3.11; for each new product this task must be carried out. Constraints: National legal requirements must be satisfied, including environmental and safety regulations	
+u0076-017	76	figure_label	False	AGENTS	
+u0076-018	76	figure_label	False	From various functional areas; cf. OM-2 and OM-3 for examples	
+u0076-019	76	figure_label	False	KNOWLEDGE AND COMPETENCE	
+u0076-020	76	figure_label	False	Variety of domains; cf. OM-4 and TM-2 for examples	
+u0076-021	76	figure_label	False	RESOURCES	
+u0076-022	76	figure_label	False	Time is a resource of prime importance here, particularly because trials for product and production testing are by their nature highly iterative and time-consuming	
+u0076-023	76	figure_label	False	QUALITY AND PERFORMANCE	
+u0076-024	76	figure_label	False	ISO 9000 standards (e.g., development, production); environmental life-cycle analysis (LCA) indicators (e.g., packaging)	
+u0076-025	76	caption	False	Table 3.16 Worksheet TM-1: Analysis of the “feasibility phase” task within the ice-cream product development business process.	
+u0076-026	76	paragraph	False	TM-1: Business task decomposition and analysis Worksheet TM-1 in Table 3.16 zooms in on the feasibility task, numbered 2 in the product development process breakdown of worksheet OM-3 (Table 3.13). The task structure of the feasibility phase is depicted in Figure 3.11, which again brings out the cross-functional nature of ice-cream product development.	
+u0076-027	76	paragraph	False	TM-2: Detailed knowledge bottleneck analysis In the task model we also take a closer look at the knowledge assets involved in the task. Worksheet TM-2 is used for this purpose (it speaks of knowledge items, which are just further detailed knowledge assets of smaller grain size; there is no principal difference). In this worksheet we characterize the nature of a knowledge item in terms of attributes related to nature, form, and availability of the knowledge. In the feasibility phase task, many different knowledge items are involved. We already saw a few examples in worksheet OM-4 (Table 3.14). For every knowledge item	
+u0077-001	77	running_header	False	Chapter 3	
+u0077-002	77	page_number	True	60	
+u0077-003	77	figure_label	False	Develop product concept	
+u0077-004	77	figure_label	False	Produce product prototypes	
+u0077-005	77	figure_label	False	Product description	
+u0077-006	77	figure_label	False	Marketing brief	
+u0077-007	77	figure_label	False	Product prototypes	
+u0077-008	77	figure_label	False	(Iteratively) Revise product description and/or prototypes	
+u0077-009	77	figure_label	False	Discuss results with marketing	
+u0077-010	77	figure_label	False	Final product specification	
+u0077-011	77	figure_label	False	Carry out prototype tests	
+u0077-012	77	caption	False	Figure 3.11 Flow diagram for the subtasks of the feasibility phase task within ice-cream product development.	
+u0077-013	77	paragraph	False	in a task, a separate worksheet TM-2 is needed. In Table 3.17 we show one instance of this worksheet for the knowledge item “consumer desires.”	
+u0077-014	77	paragraph	False	As remarked previously in this chapter, the agent model rearranges organization and task information from the perspective of the implications for a specific agent or actor. For space reasons, we do not discuss the ice-cream agent model here. Instead, based on the TM-1 and TM-2 task model results it was possible to rank and prioritize the different knowledge-improvement scenarios listed in worksheet OM-5 (Table 3.15). The results of the scenario comparison are given in Table 3.18.	
+u0077-015	77	paragraph	False	OTA-1: Decision summary of recommendations and actions We complete the CommonKADS context analysis for ice-cream product development with worksheet OTA-1. It summarizes the proposed organizational recommendations, improvements, and actions. The worksheet for the ice-cream case is shown in Table 3.19. From the comparison of knowledge-improvement scenarios in Table 3.18, it appears that the processing and optimization scenarios are the most promising ones. Hence, the short-term recommendations (A and B in Table 3.19) were directed toward this. Also, a number of longer-term recommendations emerged from the study (e.g., C and D in Table 3.19; a number of other recommendations made are not shown here). With the decision-making baseline contained in worksheet OTA-1, underpinned by the organization, task, and agent models, and related support documentation (interviews, data, reports), the CommonKADS context analysis is concluded, and ready for decision-making. In the ice-cream case study, the context analysis documents were complemented by a follow-up draft project charter and contract (see the	
+u0078-001	78	running_header	False	The Task and Its Organizational Context	
+u0078-002	78	page_number	True	61	
+u0078-003	78	figure_label	False	Task Model	
+u0078-004	78	figure_label	False	Knowledge Item Worksheet TM-2	
+u0078-005	78	figure_label	False	NAME	
+u0078-006	78	figure_label	False	Consumer desires	
+u0078-007	78	figure_label	False	POSSESSED BY	
+u0078-008	78	figure_label	False	Marketing, research	
+u0078-009	78	figure_label	False	USED IN	
+u0078-010	78	figure_label	False	2. Feasibility phase	
+u0078-011	78	figure_label	False	DOMAIN	
+u0078-012	78	figure_label	False	Ice-cream consumer marketing	
+u0078-013	78	figure_label	False	Nature of the knowledge	
+u0078-014	78	figure_label	False	Bottleneck / to be improved?	
+u0078-015	78	figure_label	False	Formal, rigorous	
+u0078-016	78	figure_label	False	Empirical, quantitative	
+u0078-017	78	figure_label	False	X	
+u0078-018	78	figure_label	False	Heuristic, rules of thumb	
+u0078-019	78	figure_label	False	X	
+u0078-020	78	figure_label	False	Highly specialized, domain-specific	
+u0078-021	78	figure_label	False	X	
+u0078-022	78	figure_label	False	Experience-based	
+u0078-023	78	figure_label	False	X	
+u0078-024	78	figure_label	False	Action-based	
+u0078-025	78	figure_label	False	Incomplete	
+u0078-026	78	figure_label	False	X	
+u0078-027	78	figure_label	False	X	
+u0078-028	78	figure_label	False	Uncertain, may be incorrect	
+u0078-029	78	figure_label	False	X	
+u0078-030	78	figure_label	False	Quickly changing	
+u0078-031	78	figure_label	False	X	
+u0078-032	78	figure_label	False	Hard to verify	
+u0078-033	78	figure_label	False	X	
+u0078-034	78	figure_label	False	X	
+u0078-035	78	figure_label	False	Tacit, hard to transfer	
+u0078-036	78	figure_label	False	X	
+u0078-037	78	figure_label	False	X	
+u0078-038	78	figure_label	False	Form of the knowledge	
+u0078-039	78	figure_label	False	Mind	
+u0078-040	78	figure_label	False	X	
+u0078-041	78	figure_label	False	X	
+u0078-042	78	figure_label	False	Paper	
+u0078-043	78	figure_label	False	Electronic	
+u0078-044	78	figure_label	False	Action skill	
+u0078-045	78	figure_label	False	Other	
+u0078-046	78	figure_label	False	Availability of knowledge	
+u0078-047	78	figure_label	False	Limitations in time	
+u0078-048	78	figure_label	False	Limitations in space	
+u0078-049	78	figure_label	False	X	
+u0078-050	78	figure_label	False	X	
+u0078-051	78	figure_label	False	Limitations in access	
+u0078-052	78	figure_label	False	Limitations in quality	
+u0078-053	78	figure_label	False	X	
+u0078-054	78	figure_label	False	X	
+u0078-055	78	figure_label	False	Limitations in form	
+u0078-056	78	figure_label	False	Remarks: Consumer desires constitute a difficult area for several reasons: (i) how to find out what the consumer actually wants; (ii) how to identify and interpret consumer desires; (iii) how they relate to properties of the ice-cream product.	
+u0078-057	78	caption	False	Table 3.17 Worksheet TM-2: Characterization of the “consumer desires” knowledge item.	
+u0078-058	78	paragraph	False	final part of Figure 3.9). These summarized the impacts of the proposed knowledge system module on the organization from a business perspective, in a form suitable for presentation to and assessment by the project stakeholders.	
+u0078-059	78	paragraph	False	Some PARIS afterthoughts After this feasibility and improvement study, the decision was taken to build a knowledge system module as proposed. The focus of this PARIS system was on ice-cream processing knowledge for product developers, and several trials were run with end users. A case study confirmed that the system could lead to a reduction	
+u0079-001	79	running_header	False	Chapter 3	
+u0079-002	79	page_number	True	62	
+u0079-003	79	figure_label	False	First module opportunity	
+u0079-004	79	figure_label	False	Available knowledge	
+u0079-005	79	figure_label	False	Technical feasibility	
+u0079-006	79	figure_label	False	Potential benefits	
+u0079-007	79	figure_label	False	Costs	
+u0079-008	79	figure_label	False	Risks	
+u0079-009	79	figure_label	False	Processing scenario	
+u0079-010	79	figure_label	False	Good	
+u0079-011	79	figure_label	False	Good	
+u0079-012	79	figure_label	False	Good	
+u0079-013	79	figure_label	False	Medium	
+u0079-014	79	figure_label	False	Low	
+u0079-015	79	figure_label	True	...	
+u0079-016	79	figure_label	True	...	
+u0079-017	79	figure_label	True	...	
+u0079-018	79	figure_label	True	...	
+u0079-019	79	figure_label	True	...	
+u0079-020	79	figure_label	True	...	
+u0079-021	79	figure_label	False	Optimization scenario	
+u0079-022	79	figure_label	False	Medium	
+u0079-023	79	figure_label	False	Medium / poor	
+u0079-024	79	figure_label	False	Good	
+u0079-025	79	figure_label	False	High	
+u0079-026	79	figure_label	False	Medium	
+u0079-027	79	figure_label	True	...	
+u0079-028	79	figure_label	True	...	
+u0079-029	79	figure_label	True	...	
+u0079-030	79	figure_label	True	...	
+u0079-031	79	figure_label	True	...	
+u0079-032	79	figure_label	True	...	
+u0079-033	79	figure_label	False	Supply chain scenario	
+u0079-034	79	figure_label	False	Medium / poor	
+u0079-035	79	figure_label	False	Medium	
+u0079-036	79	figure_label	False	Poor	
+u0079-037	79	figure_label	False	Medium	
+u0079-038	79	figure_label	False	High	
+u0079-039	79	figure_label	False	Knowledge transfer scenario	
+u0079-040	79	figure_label	False	Good	
+u0079-041	79	figure_label	False	Good	
+u0079-042	79	figure_label	False	Unknown	
+u0079-043	79	figure_label	False	High	
+u0079-044	79	figure_label	False	Medium	
+u0079-045	79	caption	False	Table 3.18 Comparison of knowledge-improvement scenarios in the ice-cream case, based on task and knowledge asset analysis.	
+u0079-046	79	figure_label	False	Organization-Task-Agent Models	
+u0079-047	79	figure_label	False	Checklist for Impact and Improvement Decision Document: Worksheet OTA-1	
+u0079-048	79	figure_label	False	IMPACTS AND CHANGES IN ORGANIZATION	
+u0079-049	79	figure_label	False	For proposals A and B below, meant as short-term recommendations, these are relatively limited. Proposals C and D, intended for the midterm, require the setup of a proper archive maintenance process (C), and the design of new cross-site team meetings and reporting (D).	
+u0079-050	79	figure_label	False	TASK/AGENT-SPECIFIC IMPACTS AND CHANGES	
+u0079-051	79	figure_label	False	Product developers may have to take on new knowledge-archiving and maintenance tasks. Members of cross-site teams will have new knowledge-sharing and reporting tasks, which takes time off their earlier, normal duties.	
+u0079-052	79	figure_label	False	ATTITUDES AND COMMITMENTS	
+u0079-053	79	figure_label	False	The short-term proposals have been positively received. The midterm recommendations need further investigation in this regard, because they bring with them new duties for various parties.	
+u0079-054	79	figure_label	False	PROPOSED ACTIONS	
+u0079-055	79	figure_label	False	A. Develop a first knowledge module for ice-cream processing, so that product developers can consider manufacturing knowledge upfront in concept development. B. Start preparations for the addition of an optimization function to the existing (conventional) product development tool. C. Archive past formulations and the experiences with them in electronic form. D. Develop structured knowledge management approaches to facilitate knowledge sharing in multidisciplinary, cross-site teams.	
+u0079-056	79	caption	False	Table 3.19 Worksheet OTA-1: Summary of organizational recommendations and actions in the ice-cream case.	
+u0080-001	80	running_header	False	The Task and Its Organizational Context	
+u0080-002	80	page_number	True	63	
+u0080-003	80	paragraph	False	of needed tests in product development, thus saving time in line with the original goal. A less anticipated result of PARIS was that less experienced developers were quite pleased with the system, as a result of having so much “knowledge at your fingertips.” In hindsight, one of the knowledge engineers involved in the PARIS project concluded that the fundamental stakeholder-driven approach was a crucial choice. No system project can do without organization analysis and support if it intends to be successful. One of the conclusions drawn from the PARIS project is that this stakeholder-oriented approach must be proactively continued also during systems design and even after installment and handover. Namely, organizations are dynamic entities, people regularly move to different jobs, and so the organizational support for IT systems activities must be actively maintained all along the way.	
+u0080-004	80	heading	False	3.7 Guidelines for the Context Modelling Process	
+u0080-005	80	paragraph	False	To summarize, organizational aspects often constitute the critical success factor for the introduction of knowledge systems. Envisaged systems must be well-integrated within the overall business process, and accepted in their task as knowledge provider by the user. In this chapter, we have shown how task and organization analysis is applied for this purpose. This has been illustrated by some real-life case studies. Also Chapter 10 contains a full-fledged case study.	
+u0080-006	80	paragraph	False	For this analysis, the CommonKADS methodology offers three models: the organization, task, and agent models. These models provide a solid basis for decision-making, first, concerning opportunities offered by and the feasibility of envisaged knowledge-system solutions, and second, concerning specific impacts on and measures to be taken by the organization to improve the use of knowledge.	
+u0080-007	80	paragraph	False	The process of building these models proceeds in a number of small steps. First, a scoping and feasibility study is carried out:	
+u0080-008	80	paragraph	False	a. identifying problem/opportunity areas and potential solutions, and putting them into a	
+u0080-009	80	paragraph	False	wider organizational perspective; b. deciding about economic, technical, and project feasibility, in order to select the most	
+u0080-010	80	paragraph	False	promising focus area and target solution.	
+u0080-011	80	paragraph	False	The CommonKADS organization model provides the tool for this scoping and feasibility analysis. Subsequently, an impact and improvement study, for the selected target area and solution is undertaken:	
+u0080-012	80	paragraph	False	a. gathering insights into the interrelationships between the task, agents involved, and use	
+u0080-013	80	paragraph	False	of knowledge for successful performance, and what improvements may be achieved here; b. deciding about organizational measures and task changes, to ensure organizational ac-	
+u0080-014	80	paragraph	False	ceptance and integration of a knowledge-system solution.	
+u0081-001	81	running_header	False	Chapter 3	
+u0081-002	81	page_number	True	64	
+u0081-003	81	figure_label	False	OM-1 worksheet:	
+u0081-004	81	figure_label	False	Start	
+u0081-005	81	figure_label	False	problems, solutions, context	
+u0081-006	81	figure_label	False	OM-3 worksheet:	
+u0081-007	81	figure_label	False	OM-5 worksheet:	
+u0081-008	81	figure_label	False	process breakdown	
+u0081-009	81	figure_label	False	[If infeasible]	
+u0081-010	81	figure_label	False	Stop	
+u0081-011	81	figure_label	False	Integrate	
+u0081-012	81	figure_label	False	OM-2 worksheet:	
+u0081-013	81	figure_label	False	Judge Feasibility (Decision Document)	
+u0081-014	81	figure_label	False	Refine	
+u0081-015	81	figure_label	False	description of organization focus area	
+u0081-016	81	figure_label	False	Integrate	
+u0081-017	81	figure_label	False	OM-4 worksheet:	
+u0081-018	81	figure_label	False	Refine	
+u0081-019	81	figure_label	False	knowledge assets	
+u0081-020	81	figure_label	False	[If feasible]	
+u0081-021	81	figure_label	False	TM-1 worksheet:	
+u0081-022	81	figure_label	False	TM-2 worksheet:	
+u0081-023	81	figure_label	False	AM-1 worksheet:	
+u0081-024	81	figure_label	False	task analysis	
+u0081-025	81	figure_label	False	knowledge item analysis	
+u0081-026	81	figure_label	False	agent model	
+u0081-027	81	figure_label	False	OTA-1 worksheet:	
+u0081-028	81	figure_label	False	Assess  Impacts & Changes (Decision Document)	
+u0081-029	81	figure_label	False	Integrate, comparing both the old and new situations	
+u0081-030	81	figure_label	False	Context Analysis Ready	
+u0081-031	81	caption	False	Figure 3.12 A road map for carrying out knowledge-oriented organization and task analysis.	
+u0081-032	81	paragraph	False	As tools for this part of the analysis, CommonKADS offers the task and agent models. Building all of these models is done by following a series of small steps supported by practical and easy-to-use worksheets and checklists. In this way, a comprehensive picture of how an organization uses its knowledge is built up. Constructing in this way a knowledge atlas of the organization starts with an understanding of the broader organizational context. Then, we progressively zoom in on the promising knowledge-intensive organizational processes, guided by previous modelling results all along the line. This enables, as well as requires flexible knowledge project management.	
+u0081-033	81	paragraph	False	A pictorial overview of the process of organizational context modelling is given in Figure 3.12. Accordingly, organization and task analysis constitutes in our opinion a key	
+u0082-001	82	running_header	False	The Task and Its Organizational Context	
+u0082-002	82	page_number	True	65	
+u0082-003	82	paragraph	False	professional competence of knowledge engineers. From practical experience there are some good guidelines for the process of carrying out an organization and task study:	
+u0082-004	82	paragraph	False	• Identify the stakeholders (knowledge providers, users, decision-makers) of your project at an early stage. Interview them, also separately. Learn to understand their perspectives and interests, to the extent that you can explain them to others.	
+u0082-005	82	paragraph	False	• Consider the support that exists in the organization for proposed knowledge solutions. Clearly differentiate the interests from different stakeholder groups. You may do this by making an evaluation matrix, with the list of stakeholder groups as one dimension, and the list of possible knowledge solutions as the other. Explicate for yourself the different criteria that each stakeholder group will use to judge, support, or resist proposed changes and solutions. Be sensitive to the fact that some of this may be tacit: the unwritten rules of the game in the organization.	
+u0082-006	82	paragraph	False	• Ask concrete, factual questions in interviews to clarify how tasks are carried out and what they require. Ask for and use concrete examples. You really understand a business process or task if you are able to write a script or scenario for it.	
+u0082-007	82	paragraph	False	• Business process analysis is an important activity in knowledge projects, because here often lies the key to improvements. Process models can be understandably expressed by means of various types of flow diagrams or charts, such as IDEF diagrams or UML activity diagrams. Distinguish between the primary process leading to the main product or service of an organization, and secondary processes that have a support role.	
+u0082-008	82	paragraph	False	• It is very helpful to indicate in process models what subprocess is carried out by what part of the organization. This can be achieved by making a matrix where the subprocesses are put along the horizontal axis, and the organization subparts along the vertical axis. Subsequently adding the flow connections between subprocesses then shows very clearly the working relationships between the subparts of the organization in the overall process.	
+u0082-009	82	paragraph	False	• A similar matrix technique is helpful in evaluating how big or small the support within the organization is for alternative knowledge solutions. Put the organization subparts or stakeholders on the horizontal axis, and the evaluation criteria (as proposed by different stakeholders) on the vertical axis. Then put in the matrix cells the associated score, e.g., on a five-point scale (1 = very much against, 3 = neutral, 5 = strongly in favor). Such an evaluation matrix explicates very well the different views on alternative solutions and simplifies their ranking. An example of this technique is presented in a case study (Post et al. 1997). Include the existing situation as it is the main yardstick for comparison for most people.	
+u0082-010	82	paragraph	False	• Focus on the added value of what you are doing. Always ask yourself the question: What difference would it make if we did this and this? Prioritize the things that give the most value with the least effort. Be on the lookout for small but visible results.	
+u0082-011	82	paragraph	False	• Keep it simple. Organization and task analysis is a vast area. The CommonKADS steps and methods give a good framework, but you should not do everything. Pick out the	
+u0083-001	83	running_header	False	Chapter 3	
+u0083-002	83	page_number	True	66	
+u0083-003	83	paragraph	False	steps and pieces that are most useful to you in your project. Use the rest of the CommonKADS methodology as a checklist so that you don’t miss important things. This selective approach is a cornerstone of CommonKADS project management discussed later on in Chapter 15.	
+u0083-004	83	paragraph	False	The results of the analysis as described in this chapter provide important inputs to other CommonKADS models, namely, the communication model (especially the agent information) and the knowledge model (in particular the task structure). In addition, the techniques and results of the present analysis can be imported to activities outside the knowledge-systems area. We have indicated the integrative links with quality assurance, process improvement, and conventional information-systems analysis. In the last case, for example, the task model provides a top-level information model (covering information object structure, function, and control), as we find it in information engineering and object-oriented methodologies.	
+u0083-005	83	paragraph	False	Finally, the analysis in this chapter is extremely worthwhile in itself. Far beyond knowledge systems, it offers many practical insights into knowledge management in general, to achieve higher value and leverage from the knowledge in the organization.	
+u0083-006	83	heading	False	3.8 Bibliographical Notes and Further Reading	
+u0083-007	83	paragraph	False	The CommonKADS model for knowledge-oriented organizational analysis was first developed by de Hoog et al. (1996). A full-blown and instructive case study not discussed in this book is provided by Post et al. (1997). The practical and useful worksheet techniques we present in this book are based directly on the further developments by the knowledge management unit of Unilever.	
+u0083-008	83	paragraph	False	The CommonKADS approach intentionally combines and integrates ideas coming from various areas in organizational analysis and business administration. It has, for example, been influenced by soft systems methodology (Checkland and Scholes 1990), especially in its thinking on how to come to a clear and agreed picture of what the real problems and opportunities in an organization are. In this regard, it is also useful to consult literature on organizational learning, such as Argyris (1993). A good reader on many aspects of organizational strategy is Mintzberg & Quinn (1992). A standard text on organizational culture is Schein (1992). Interesting reading for knowledge engineers and managers is Scott-Morgan (1994), showing that not only is knowledge often tacit, but also that there are many social rules for decision-making and management within organizations.	
+u0083-009	83	paragraph	False	CommonKADS aims to integrate organization process analysis and information analysis. In many knowledge projects they are very hard to separate anyway. Practical approaches to business process modelling and reengineering are proposed, e.g., in Johansson et al. (1993) and Watson (1994). The latter makes a clear link between thinking on business process reengineering and improvement, and total quality management which is reviewed concisely in Peratec (1994). Currently, most information systems methodologies are very	
+u0084-001	84	running_header	False	The Task and Its Organizational Context	
+u0084-002	84	page_number	True	67	
+u0084-003	84	paragraph	False	limited in their consideration of wider organizational feasibility and benefits aspects. This still even holds for the very recent object-oriented approaches (Eriksson and Penker 1998). One of the very few exceptions is James Martin’s Information Engineering approach (Martin 1990).	
+u0084-004	84	paragraph	False	In job, task, and workplace analysis, there is, of course, also much existing work relevant to knowledge engineering and management, from the areas of organizational behavior (Harrison 1994), human resource management (Fletcher 1997), and ergonomics (Kirwan and Ainsworth 1992). Ideas and techniques from these areas you will find reflected in the CommonKADS task and agent modelling. All in all, CommonKADS contains a state-of-the-art organization and workplace analysis method, with a special emphasis on the knowledge aspects and on its integration with modern information modelling.	

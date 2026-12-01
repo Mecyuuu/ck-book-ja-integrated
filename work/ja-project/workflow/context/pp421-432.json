@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp421-432",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0420-007",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "Comments Comments are not formally part of the syntax of CML. Comments follow the C style: initiate a comment with /* and terminate with */. Comments can appear anywhere between the symbols of the CML syntax.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0420-008",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "Names The most frequently occurring low-level construct is a name. CML defines a name to start with a letter followed by letters, digits, hyphens, and underbars in an arbitrary order. If additional characters are required in a name, the entire name must be embedded in single quotes. For example, the concept Monster of Loch Ness is defined as follows:",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0420-010",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "What a name refers to is suggested by the convention Construct-name, where Construct is the type of thing the name denotes. The CML parser will take this rather literally, if the parser encounters a Concept-name, it will create a concept of the given name if it did not already exist.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0433-030",
+      "page": 433,
+      "kind": "heading",
+      "en": "A.2.8 Problem-Solving Methods",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0433-031",
+      "page": 433,
+      "kind": "paragraph",
+      "en": "Problem-solving methods (PSMs) are generalized task methods (see Chapter 13). PSM descriptions are usually not part of a specific knowledge model of an application, but are placed in a separate library to be used by application developers. The corresponding language definitions are included here for completeness.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0433-032",
+      "page": 433,
+      "kind": "text_fragment",
+      "en": "psm-knowledge::= psm-knowledge Psm-knowledge [ terminology ] psm-description* end psm-knowledge [ Psm-knowledge ; ] . psm::= psm Psm ; [ terminology ] [ can-realize : problem-type , ... ; ] decomposition : functions : Function , ... ; roles : input : role-description+ output : role-description+ intermediate : role-description+ control-structure : control-structure [ competence : \"Text\" ; ] [ assumptions : \"Text\" ; ] [ pragmatic-concerns : \"Text\" ; ] [ cost : \"Text\" ; ] [ utility : \"Text\" ; ] [ communication-protocol : \"Text\" ; ] end psm [ Psm ; ] .",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp241-252",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0239-010",
+      "page": 239,
+      "kind": "paragraph",
+      "en": "An innovative approach is to achieve dynamic and automatic load balancing by means of software agent technology. Devices can now be equipped with communication and information-processing capabilities, by supplying them with networked, communicating",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0240-014",
+      "page": 240,
+      "kind": "paragraph",
+      "en": "communicating devices to “talk to,” “negotiate,” “make decisions,” and “cooperate” with each other over the low-voltage grid and other media. This enables radically new approaches to utility applications. We use this concept to achieve distributed load management in a novel fashion: by a cooperating “society of intelligent devices.” Knowledge plus communication are the ingredients of intelligence in systems.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0240-015",
+      "page": 240,
+      "kind": "paragraph",
+      "en": "Every device or load, such as heaters, radiators, and boilers in a household, is represented by a software agent responsible for efficient and optimal use of energy, while taking the customer preferences into account. We call these agents Homebots. A key idea is that the communication and cooperation between devices for the purpose of load management takes the form of a computational market where they can buy and sell power demand. Individual equipment agents communicate and negotiate, in a free-market bidding-like manner, to achieve energy and cost savings for both the utility and the customer. The market models adapted from business, such as auctions, offer promising concepts to automatically manage large distributed technical systems. This is a decentralized way to reduce unwanted peak loads.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0253-005",
+      "page": 253,
+      "kind": "caption",
+      "en": "Figure 9.10 Control specification of the submit-the-bid transaction.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0253-006",
+      "page": 253,
+      "kind": "heading",
+      "en": "9.7 Validating and Balancing the Communication Model",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0253-007",
+      "page": 253,
+      "kind": "paragraph",
+      "en": "Various techniques are available to verify and validate a communication model. We discuss some simple but useful ones below.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

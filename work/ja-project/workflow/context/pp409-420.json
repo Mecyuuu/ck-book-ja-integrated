@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp409-420",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0407-007",
+      "page": 407,
+      "kind": "paragraph",
+      "en": "As a final note, a major concern for project managers is always to keep control over the budget and human effort spent on the road toward achieving the project goal. In planning and managing a knowledge project, it is therefore necessary to have an advance estimate of the effort needed to carry out different activities, such as knowledge modelling, organizational analysis, design and implementation. Actual data on these aspects are currently limited, however. As in software-engineering economy in general, every organization should gather its own specific data to get a grip on the costs incurred by knowledge projects. Data that are available suggest that the economy of knowledge projects is similar to that of other advanced complex information systems. Typical, but rough, indicators are given in Table 15.8. The more knowledge intensive an application is, the more effort has to be relatively spent to knowledge acquisition, modelling, and validation. This is analogous to information systems in general, where a global rule is that information analysis and design take a greater portion of the total effort with increasing complexity of the application.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0408-053",
+      "page": 408,
+      "kind": "caption",
+      "en": "Table 15.7 A conventional requirements document and how it maps onto the CommonKADS model suite.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0408-069",
+      "page": 408,
+      "kind": "caption",
+      "en": "Table 15.8 Rough distribution of efforts spent in the various activities in a typical knowledge system project.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0421-027",
+      "page": 421,
+      "kind": "caption",
+      "en": "Table A.1 Conventions for syntax specification.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0421-028",
+      "page": 421,
+      "kind": "paragraph",
+      "en": "Hyphens, underbars, and spaces The ASCII character set has given us two symbols that are used interchangeably: the hyphen and the underbar. Some languages allow a hyphen in a name (e.g., Lisp), whereas others disallow it (e.g., C). CML allows both characters as it is language in which one may want to denote concepts which already have an established notation (e.g., hole-in-1). Users of CML are advised to use the notation of a concept as it appears in (public) sources. In general, the consequence is to use hyphens and spaces rather than underbars. To avoid practical problems when CML is translated into other languages, the CML parser has several options through which hyphens and spaces can be converted to underbars automatically.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0421-029",
+      "page": 421,
+      "kind": "heading",
+      "en": "A.1.3 Operators in Expressions",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "schema": "ck-edition-status-v2",
+  "current": {
+    "status": "complete",
+    "preview": false,
+    "html_file": "output/ck-book-ja/ck-book.html",
+    "html_sha256": "a6605b27a830804ca6563396e431c77a16947b72e7514bc717fc2fd321116253",
+    "dataset_sha256": "8c5b8a623a7f79a5a816914aab558bf2d1d160ffbb5821948493095e15eaec32",
+    "source_pdf_sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489",
+    "translation_packets": {
+      "draft": 40,
+      "revised": 40,
+      "final": 40
+    },
+    "counts": {
+      "pages": 472,
+      "units": 9499,
+      "source_records": 25210,
+      "translation_packets_per_stage": 40,
+      "editorial_corrections": 159,
+      "glossary_terms": 547,
+      "concept_relations": 514,
+      "toc_references": 139,
+      "printed_page_targets": 464,
+      "physical_boundaries_reviewed": 471,
+      "source_uncertain_units": 3,
+      "preserved_source_issues": 12,
+      "new_display_groups": 102,
+      "visual_layout_cases_reviewed": 20,
+      "local_layout_cases": 20
+    },
+    "qa_status": "PASS",
+    "qa_files_sha256": {
+      "tmp/bullet-visual-review/render-manifest.json": "6148b37a1804367921276b55db20e3df3fc8b80a8b20e45c950fec656a4e31b3",
+      "work/ja-project/reports/all-flow-ja-390.json": "18308f52bf5c9a6b50ced6f39d72901cb6c3e69662e0c37503c8f363c2e9f74d",
+      "work/ja-project/reports/all-flow-ja-960.json": "92508e55b41e7de461e9830a2afd96b3a500719781268092d90540fb8092e0dd",
+      "work/ja-project/reports/all-flow-parallel-1280.json": "0d9058f40ec399c8d152101f4a18128977212b5476778e38601df619a2732a13",
+      "work/ja-project/reports/display-group-code-tests.json": "0e6c38a9ff3504885574c0081fe42f4ecdfb0e133c0316cdec4d7bebe7cfbf07",
+      "work/ja-project/reports/full-document-dom.json": "7c805917da8ba0b1a0052a73f07b9163e3a09eb4cefe32035430dd3d3f596fe6",
+      "work/ja-project/reports/glossary-final.json": "a0de1a03756ab63c2b7aa40e2bfe396dbb32aaa759909d05459962c4f76ab5a4",
+      "work/ja-project/reports/integrated-verification.json": "c6feea61a8bb242d2c49ec7b4b55dd4eec6fef8bd82299543ea7fbe9fbb8c6ec",
+      "work/ja-project/reports/label-rule-overlap.json": "218ca377c28370af113ef43fa76b0ffcac4b56db29c62f17423ef0b2b2c0d02a",
+      "work/ja-project/reports/layout-checks.json": "6820350c9f9ccb772e25b38c583af649f32c06dba4f293f34648d944c192af83",
+      "work/ja-project/reports/translated-label-bounds.json": "ac20c2b30b0afda1c5660a8d92f1471556d5f7634eb26cfbff369e4b68890f6d",
+      "work/ja-project/reviews/global/label-rule-overlap-review.json": "6e7c0743a355ce1cd4d1a2d6750652792e3a4b40c2d057fe27a27137e9464148",
+      "work/ja-project/reviews/global/restore-bullet-renderer-review.json": "442ae848c001cbc01588f93c5ada1383f39b0f1f73c710cbac18feb09dd7713d",
+      "work/ja-project/reviews/global/restore-display-group-code-review.json": "5232d7802ff6a4d066ce8ddf387953af85a3956ce55ed8a34dbc47d1a92d6d98",
+      "work/ja-project/reviews/global/restore-final-visual-review.json": "b57ae5f593286e46a76d09a7f8526fb1ec75da2680ba4b732c1643db4bb37d53",
+      "work/ja-project/ui/test-results.json": "280924ee6c7e156dbb6c91ef032ebe8a937c1c2d5ddb7261167cbbeb1dea942d"
+    },
+    "limitations": [
+      "ライブブラウザ・実機のネイティブPDFビューアは実行していません。",
+      "原画像の判読不確実性は3単位に残り、PDF329画像下端にも判読不能な領域があります。",
+      "原書内の表記・参照の疑義8件も原文と注記を保持しており、著者の意図を推定して訂正していません。",
+      "WeasyPrintの反復するマスク付きSVG描画で箇条書きに残像が出る制約を、同一SVGのInkscape描画と4点の目視で切り分けています。",
+      "意味の正確さは記録された原文照合・再校正に基づき、ハッシュだけで保証するものではありません。"
+    ]
+  },
+  "history": {
+    "project": "CommonKADS complete Japanese integrated edition",
+    "source_pdf": "upload/ck-book.pdf",
+    "source_sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489",
+    "pages": 472,
+    "target_language": "ja",
+    "stages": [
+      "terminology_and_hierarchy",
+      "source_preparation",
+      "draft_translation",
+      "independent_source_review",
+      "revision",
+      "final_proofreading",
+      "cross_page_consistency",
+      "layout_and_coverage_validation"
+    ],
+    "policy": {
+      "all_pages": true,
+      "all_source_records": 25210,
+      "original_english_and_pdf_available": true,
+      "no_unverified_guarantee": true
+    },
+    "tasks": [
+      {
+        "agent": "/root/translation_terminology",
+        "stage": "standards",
+        "status": "done"
+      },
+      {
+        "agent": "/root/translation_corpus",
+        "stage": "corpus",
+        "status": "done"
+      },
+      {
+        "agent": "/root/translation_ui",
+        "stage": "ui",
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_001",
+        "stage": "draft",
+        "batch": "pp001-012",
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_002",
+        "stage": "draft",
+        "batch": "pp013-024",
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_001_002",
+        "stage": "source_review",
+        "batches": [
+          "pp001-012",
+          "pp013-024"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_003_004",
+        "stage": "draft",
+        "batches": [
+          "pp025-036",
+          "pp037-048"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_001_002",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp001-012",
+          "pp013-024"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_005_006",
+        "stage": "draft",
+        "batches": [
+          "pp049-060",
+          "pp061-072"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_003_004",
+        "stage": "source_review",
+        "batches": [
+          "pp025-036",
+          "pp037-048"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_007_008",
+        "stage": "draft",
+        "batches": [
+          "pp073-084",
+          "pp085-096"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_003_004",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp025-036",
+          "pp037-048"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_005_006",
+        "stage": "source_review",
+        "batches": [
+          "pp049-060",
+          "pp061-072"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_009_010",
+        "stage": "draft",
+        "batches": [
+          "pp097-108",
+          "pp109-120"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_005_006",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp049-060",
+          "pp061-072"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_011_012",
+        "stage": "draft",
+        "batches": [
+          "pp121-132",
+          "pp133-144"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_007_008",
+        "stage": "source_review",
+        "batches": [
+          "pp073-084",
+          "pp085-096"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_007_008",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp073-084",
+          "pp085-096"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_009_010",
+        "stage": "source_review",
+        "batches": [
+          "pp097-108",
+          "pp109-120"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_013_014",
+        "stage": "draft",
+        "batches": [
+          "pp145-156",
+          "pp157-168"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_011_012",
+        "stage": "source_review",
+        "batches": [
+          "pp121-132",
+          "pp133-144"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_009_010",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp097-108",
+          "pp109-120"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_015_016",
+        "stage": "draft",
+        "batches": [
+          "pp169-180",
+          "pp181-192"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_017_018",
+        "stage": "draft",
+        "batches": [
+          "pp193-204",
+          "pp205-216"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_011_012",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp121-132",
+          "pp133-144"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_013_014",
+        "stage": "source_review",
+        "batches": [
+          "pp145-156",
+          "pp157-168"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_015_016",
+        "stage": "source_review",
+        "batches": [
+          "pp169-180",
+          "pp181-192"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_017_018",
+        "stage": "source_review",
+        "batches": [
+          "pp193-204",
+          "pp205-216"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_015_016",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp169-180",
+          "pp181-192"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_019_020",
+        "stage": "source_review",
+        "batches": [
+          "pp217-228",
+          "pp229-240"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_021_022",
+        "stage": "draft",
+        "batches": [
+          "pp241-252",
+          "pp253-264"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root",
+        "stage": "draft",
+        "batches": [
+          "pp265-276",
+          "pp277-288"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_025_026",
+        "stage": "draft",
+        "batches": [
+          "pp289-300",
+          "pp301-312"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_019_020",
+        "stage": "draft",
+        "batches": [
+          "pp217-228",
+          "pp229-240"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/draft_027_028",
+        "stage": "draft",
+        "batches": [
+          "pp313-324",
+          "pp325-336"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_023_024",
+        "stage": "source_review",
+        "batches": [
+          "pp265-276",
+          "pp277-288"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/review_021_022",
+        "stage": "source_review",
+        "batches": [
+          "pp241-252",
+          "pp253-264"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_019_020",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp217-228",
+          "pp229-240"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_017_018",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp193-204",
+          "pp205-216"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_013_014",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp145-156",
+          "pp157-168"
+        ],
+        "status": "done"
+      },
+      {
+        "agent": "/root/proof_021_022",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp241-252",
+          "pp253-264"
+        ],
+        "status": "running"
+      },
+      {
+        "agent": "/root/proof_023_024",
+        "stage": "final_proofreading",
+        "batches": [
+          "pp265-276",
+          "pp277-288"
+        ],
+        "status": "running"
+      },
+      {
+        "agent": "/root",
+        "stage": "draft",
+        "batches": [
+          "pp337-348",
+          "pp349-360"
+        ],
+        "status": "done"
+      }
+    ],
+    "corpus": {
+      "units": 9499,
+      "words": 145682,
+      "packets": 40,
+      "sha256": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2"
+    }
+  }
+}

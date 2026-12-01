@@ -1,0 +1,172 @@
+{
+  "title": "Independent uncertainty notes for the translation transcript",
+  "uncertain_transcriptions": [
+    {
+      "page": 12,
+      "id": "img-p0012-033",
+      "source_text": "CommonKADS logo design: Jarke J. van Wijk",
+      "bbox": [
+        277.25,
+        305.75,
+        359.25,
+        311.25
+      ],
+      "reason": "The small rasterized personal name is visually ambiguous; the transcription is not guaranteed.",
+      "provenance": "ocr_a"
+    },
+    {
+      "page": 12,
+      "id": "img-p0012-036",
+      "source_text": "Page maintenance by ISLA",
+      "bbox": [
+        294.25,
+        322.5,
+        342.5,
+        327.75
+      ],
+      "reason": "Small underlined organization acronym in the source image.",
+      "provenance": "ocr_a"
+    },
+    {
+      "page": 329,
+      "id": "ocr-p0329-i0-0353",
+      "source_text": "pointer to _system",
+      "bbox": [
+        415.3333,
+        208.0,
+        455.3333,
+        215.0
+      ],
+      "reason": "Right edge is clipped by the source screenshot.",
+      "provenance": "ocr_b"
+    }
+  ],
+  "unresolved_regions": [
+    {
+      "page": 329,
+      "image_index": 0,
+      "pixel_bbox": [
+        482,
+        643,
+        828,
+        650
+      ],
+      "description": "The next UI property row is clipped to its uppermost few pixels at the bottom of the pane. Its full wording cannot be verified from the supplied image. No conjectural text has been substituted.",
+      "bbox": [
+        338.6667,
+        332.0,
+        454.0,
+        334.3333
+      ]
+    }
+  ],
+  "limitations": [
+    "These text boxes describe raster image contents; native PDF text outside the images is not included.",
+    "Source clipping and overlap are retained. Visible fragments are transcribed without inventing hidden continuations.",
+    "Two very small footer labels on page 12 remain uncertain and are flagged.",
+    "Bounding boxes were manually reviewed approximately at text-line level; they are not exact glyph masks.",
+    "Repeated software UI labels are transcribed on each occurrence; decorative icons and graphical window controls are not treated as words.",
+    "Bounding boxes are manually estimated row regions; they do not prove pixel-exact glyph extents.",
+    "Confidence values are qualitative visual-review judgements, not calibrated probabilities.",
+    "Source screenshots include deliberately truncated tree cells, clipped text and scroll-pane content outside the visible region. Hidden content is not reconstructed.",
+    "The one minimally visible row at the bottom of p329 cannot be read completely; it is retained only in the original image."
+  ],
+  "native_text_notes": [
+    "Reading order follows the PDF raw-line extraction order; original page/column/diagram layout is represented by SVG, not by this plain-text supplement.",
+    "Original line-end hyphenation, code, spelling and punctuation are retained unless a specific normalization is logged.",
+    "The standalone modifier circumflex in the UML notation on physical page 372 is retained; it is not treated as an accent over a word.",
+    "All raw source lines can be reconstructed exactly by reversing the logged normalizations. This verifies extraction-data coverage, not the semantic accuracy of every original glyph or screenshot transcription."
+  ],
+  "source_visibility_and_bbox_notes": [
+    {
+      "page": 224,
+      "id": "img-p0224-020",
+      "source_text": "Autonomous Sy",
+      "note": "Clipped at the right edge in the source; only the visible text is transcribed."
+    },
+    {
+      "page": 225,
+      "id": "img-p0225-025",
+      "source_text": "PC PACK Sisyphus I Demonstration - Version 3 (Mon Jul 29 04:48:32 1996); PC PACK Laddering",
+      "note": "The status text ends at the right edge; the covered continuation is not transcribed."
+    },
+    {
+      "page": 226,
+      "id": "img-p0226-021",
+      "source_text": "Ulrike U.",
+      "note": "Partially overlapped by Eva I. card."
+    },
+    {
+      "page": 227,
+      "id": "img-p0227-011",
+      "source_text": "Ulrike",
+      "note": "The rest of this label is clipped."
+    },
+    {
+      "page": 227,
+      "id": "img-p0227-114",
+      "source_text": "required room locati",
+      "note": "The remainder is clipped by the pane boundary in the source image."
+    },
+    {
+      "page": 229,
+      "id": "img-p0229-026",
+      "source_text": "Val",
+      "note": "Only the visible prefix is transcribed; the rest is occluded by the Processes tab."
+    },
+    {
+      "page": 229,
+      "id": "img-p0229-027",
+      "source_text": "tions",
+      "note": "Only the visible suffix is transcribed; the preceding letters are occluded by the Processes tab."
+    },
+    {
+      "page": 229,
+      "id": "img-p0229-049",
+      "source_text": "[para 62] defined first, as the location of the office of the head of group restricts the possibilities of the subs",
+      "note": "Right edge clips the rest of this line. No unseen continuation has been added."
+    },
+    {
+      "page": 229,
+      "id": "img-p0229-051",
+      "source_text": "[para 66] This assignment is executed as soon as possible, as its possible choices are extremely constraine",
+      "note": "Right edge clips the rest of this line. No unseen continuation has been added."
+    },
+    {
+      "page": 230,
+      "id": "img-p0230-026",
+      "source_text": "Val",
+      "note": "Only the visible prefix is transcribed; the rest is occluded by the Processes tab."
+    },
+    {
+      "page": 230,
+      "id": "img-p0230-027",
+      "source_text": "tions",
+      "note": "Only the visible suffix is transcribed; the preceding letters are occluded by the Processes tab."
+    },
+    {
+      "page": 230,
+      "id": "img-p0230-048",
+      "source_text": "10a They are both implementing systems. Harry develops object systems.",
+      "note": "The following line is obscured by the lower pane."
+    },
+    {
+      "page": 230,
+      "id": "img-p0230-050",
+      "source_text": "[para 62] defined first, as the location of the office of the head of group restricts the possibilities of the subs",
+      "note": "Right edge clips the rest of this line. No unseen continuation has been added."
+    },
+    {
+      "page": 230,
+      "id": "img-p0230-052",
+      "source_text": "[para 66] This assignment is executed as soon as possible, as its possible choices are extremely constraine",
+      "note": "Right edge clips the rest of this line. No unseen continuation has been added."
+    },
+    {
+      "page": 328,
+      "id": "ocr-p0328-i0-0277",
+      "source_text": "Invalids",
+      "note": "Approximate toolbar bounds; source pixels are preserved."
+    }
+  ]
+}

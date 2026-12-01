@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "source_corpus_sha256": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "viewer_sha256": "91df6f069461a956dcdb300bb710d47540b6367579f3d9e1a07e7be85878e9d9",
+  "flow_overlay_sha256": "de4349e1f5b9ad9f9a0d39ab12b199843927862a4737ddb61c649131c5df03b8",
+  "index_units": 867,
+  "english_and_japanese_cases": 1734,
+  "parsed_reference_endpoints": 2792,
+  "all_javascript_python_reference_lists_equal": true,
+  "all_reference_labels_have_exact_targets": true,
+  "regression_samples": [
+    {
+      "id": "u0464-029",
+      "lang": "ja",
+      "value": "AM-1, 49, 50, 253",
+      "continuation": false,
+      "python_labels": [
+        "49",
+        "50",
+        "253"
+      ]
+    },
+    {
+      "id": "u0468-019",
+      "lang": "ja",
+      "value": "知識モデル, 19, 66, 85–121, 218, 238, 358,",
+      "continuation": false,
+      "python_labels": [
+        "19",
+        "66",
+        "85",
+        "121",
+        "218",
+        "238",
+        "358"
+      ]
+    },
+    {
+      "id": "u0468-020",
+      "lang": "ja",
+      "value": "405",
+      "continuation": true,
+      "python_labels": [
+        "405"
+      ]
+    },
+    {
+      "id": "u0469-013",
+      "lang": "ja",
+      "value": "343",
+      "continuation": true,
+      "python_labels": [
+        "343"
+      ]
+    },
+    {
+      "id": "u0470-057",
+      "lang": "ja",
+      "value": "293, 294, 329, 331, 337, 345",
+      "continuation": true,
+      "python_labels": [
+        "293",
+        "294",
+        "329",
+        "331",
+        "337",
+        "345"
+      ]
+    }
+  ]
+}

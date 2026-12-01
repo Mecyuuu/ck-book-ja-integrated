@@ -1,0 +1,207 @@
+[
+  {
+    "en": "reference architecture",
+    "ja": "参照アーキテクチャ",
+    "definition_ja": "ある種類のシステム向けに具体化できる、アーキテクチャの骨格。複数のアーキテクチャ上の設計判断を事前に定めることで設計過程を支援する。CommonKADSの参照アーキテクチャは構造保存型設計の原則を用いる。",
+    "source_unit_ids": ["u0290-003", "u0294-006", "u0295-021"],
+    "source_pdf_pages": [290, 294, 295],
+    "conceptual_category": "architecture_pattern",
+    "relations": [
+      {"type": "related_to", "target_en": "architecture"},
+      {"type": "supports", "target_en": "structure-preserving design"}
+    ]
+  },
+  {
+    "en": "control regimen",
+    "ja": "制御方式",
+    "definition_ja": "ソフトウェアのサブシステムが相互作用する際の全体的な制御の方式。イベント駆動型、集中制御、呼出し・復帰モデルなどが例として挙げられる。個々のタスク手法の制御構造だけを指す語ではない。",
+    "source_unit_ids": ["u0290-003", "u0294-004", "u0294-011", "u0298-010"],
+    "source_pdf_pages": [290, 294, 298],
+    "conceptual_category": "architecture_design_property",
+    "relations": [
+      {"type": "related_to", "target_en": "architecture"},
+      {"type": "related_to", "target_en": "control structure"}
+    ]
+  },
+  {
+    "en": "inference method",
+    "ja": "推論手法",
+    "definition_ja": "分析時にはブラックボックスとして規定した推論を実際に実現する計算技法またはアルゴリズム。推論との対応は多対多になりうるため、参照アーキテクチャでは再利用可能な独立の構成要素として扱う。再利用を可能にするため、動的ロールと静的ロールへ直接アクセスせず、推論から呼び出された際に入力引数として受け取る。タスクの分解と制御を記述するタスク手法とは異なる。",
+    "source_unit_ids": ["u0296-010", "u0297-011", "u0302-009", "u0302-010", "u0303-003", "u0307-016", "u0308-012"],
+    "source_pdf_pages": [296, 297, 302, 303, 307, 308],
+    "conceptual_category": "design_architecture_component",
+    "proposal_kind": "existing_entry_definition_extension",
+    "relations": [
+      {"type": "implements", "target_en": "inference"},
+      {"type": "distinct_from", "target_en": "task method"}
+    ]
+  },
+  {
+    "en": "working memory",
+    "ja": "作業記憶",
+    "definition_ja": "推論システムが動的なデータを保持し、アクセス・変更操作を行うための記憶。本章の参照アーキテクチャでは、データ型とアクセス・変更操作を備えた動的ロールがこの役割を果たす。推論が発見済みの解を保持する内部記憶とは区別する。",
+    "source_unit_ids": ["u0296-010", "u0301-011", "u0302-006"],
+    "source_pdf_pages": [296, 301, 302],
+    "conceptual_category": "reasoning_state_storage",
+    "relations": [
+      {"type": "related_to", "target_en": "dynamic role"},
+      {"type": "distinct_from", "target_en": "internal memory"}
+    ]
+  },
+  {
+    "en": "internal memory",
+    "ja": "内部記憶",
+    "definition_ja": "設計時に、推論が見つけた解を保存するものとして通常仮定する記憶。その推論が関わるタスクの終了時にリセットされる。新しい解を見つけられない場合、推論の実行は失敗する。動的ロールが担う作業記憶と同一視しない。",
+    "source_unit_ids": ["u0302-004", "u0302-005", "u0302-006"],
+    "source_pdf_pages": [302],
+    "conceptual_category": "inference_state_storage",
+    "relations": [
+      {"type": "related_to", "target_en": "inference"},
+      {"type": "distinct_from", "target_en": "working memory"}
+    ]
+  },
+  {
+    "en": "truth maintenance",
+    "ja": "真理維持",
+    "definition_ja": "本章では、動的ロールに対する操作に関わり、仮定を変えた質問や、作業記憶を実際に変更せずに推論を試す検査操作を支援するために用意できる機構として扱う。その必要性は実装基盤の選択に影響しうる。具体的なアルゴリズムはこの箇所では規定されない。",
+    "source_unit_ids": ["u0302-006", "u0303-008"],
+    "source_pdf_pages": [302, 303],
+    "conceptual_category": "optional_architectural_facility",
+    "relations": [
+      {"type": "related_to", "target_en": "dynamic role"},
+      {"type": "related_to", "target_en": "working memory"}
+    ]
+  },
+  {
+    "en": "binding",
+    "ja": "束縛",
+    "definition_ja": "実行中のロールに、その時点でどの領域インスタンスが対応しているかという結び付き。トレーサの動的ロール欄には、ロール名と、そのロールを現在担うインスタンスの一覧として示す。領域スキーマの型の継承や、ロールの型定義そのものとは異なる。",
+    "source_unit_ids": ["u0297-023", "u0305-009", "u0306-020", "u0306-021", "u0306-037"],
+    "source_pdf_pages": [297, 305, 306],
+    "conceptual_category": "runtime_role_relation",
+    "relations": [
+      {"type": "related_to", "target_en": "knowledge role"},
+      {"type": "related_to", "target_en": "instance"}
+    ]
+  },
+  {
+    "en": "tracer interface",
+    "ja": "トレーサ・インターフェース",
+    "definition_ja": "知識モデルの用語でシステムの推論過程を追跡するためのインターフェース。典型例は、実行中のタスク手法の制御構造、推論構造、動的ロールの束縛、実行中または直近の推論の静的ロールを示す四領域からなり、専門家による知識の誤りや欠落の同定を支援する。",
+    "source_unit_ids": ["u0305-004", "u0305-006", "u0305-007", "u0305-008", "u0305-009", "u0305-010", "u0305-011", "u0306-037"],
+    "source_pdf_pages": [305, 306],
+    "conceptual_category": "interface_facility",
+    "relations": [
+      {"type": "related_to", "target_en": "expert interface"},
+      {"type": "supports", "target_en": "knowledge refinement"}
+    ]
+  },
+  {
+    "en": "expert interface",
+    "ja": "専門家インターフェース",
+    "definition_ja": "領域専門家がエンドユーザーではない場合に、専門家とシステムとの相互作用のために通常追加するインターフェース。知識モデルの用語による推論過程の追跡と、知識ベースの編集・精緻化・拡張という二つの機能群を備える。",
+    "source_unit_ids": ["u0304-013", "u0305-003", "u0305-004", "u0305-005"],
+    "source_pdf_pages": [304, 305],
+    "conceptual_category": "interface_type",
+    "relations": [
+      {"type": "related_to", "target_en": "interface"},
+      {"type": "contrasts_with", "target_en": "end-user interface"}
+    ]
+  },
+  {
+    "en": "end-user interface",
+    "ja": "エンドユーザー・インターフェース",
+    "definition_ja": "システムのエンドユーザーとのインターフェース。本章では、エンドユーザーは通常システム開発を支援した領域専門家とは別人であり、専門知識を非専門家にも利用可能にすることが目標とされる。ビュー型の選択では、その応用領域ですでに使われている表現を重視する。",
+    "source_unit_ids": ["u0304-013", "u0304-014", "u0304-015", "u0308-014", "u0308-015"],
+    "source_pdf_pages": [304, 308],
+    "conceptual_category": "interface_type",
+    "relations": [
+      {"type": "related_to", "target_en": "interface"},
+      {"type": "contrasts_with", "target_en": "expert interface"}
+    ]
+  },
+  {
+    "en": "domain construct",
+    "ja": "領域の構成要素",
+    "definition_ja": "概念、関係、ルール型など、領域を記述する構成要素の総称。本章のアーキテクチャでは通常、文書化の目的で含めるものであり、追加のアーキテクチャ機能を必要としない。これらの構成要素を、領域スキーマの下位型とみなすものではない。",
+    "source_unit_ids": ["u0297-025", "u0304-006", "u0304-007", "u0307-031"],
+    "source_pdf_pages": [297, 304, 307],
+    "conceptual_category": "domain_representation_construct_group",
+    "relations": [
+      {"type": "related_to", "target_en": "domain schema"}
+    ]
+  },
+  {
+    "en": "set",
+    "ja": "集合",
+    "definition_ja": "動的ロールのデータ型として挙げられる、要素に順序がなく、重複を認めないもの。ロールのデータにこの型を使い、要素を無作為に選択すると、推論の振る舞いがより多様になると説明される。動的ロールそのものの下位型を定義する記述ではない。",
+    "source_unit_ids": ["u0303-006", "u0303-007", "u0308-013", "u0309-016"],
+    "source_pdf_pages": [303, 308, 309],
+    "conceptual_category": "dynamic_role_datatype",
+    "relations": [
+      {"type": "contrasts_with", "target_en": "bag"},
+      {"type": "contrasts_with", "target_en": "list"}
+    ]
+  },
+  {
+    "en": "bag",
+    "ja": "バッグ",
+    "definition_ja": "動的ロールのデータ型として挙げられる、要素に順序がなく、重複を認めるもの。重複を認めない集合、順序をもつリストと区別する。",
+    "source_unit_ids": ["u0303-006"],
+    "source_pdf_pages": [303],
+    "conceptual_category": "dynamic_role_datatype",
+    "relations": [
+      {"type": "contrasts_with", "target_en": "set"},
+      {"type": "contrasts_with", "target_en": "list"}
+    ]
+  },
+  {
+    "en": "list",
+    "ja": "リスト",
+    "definition_ja": "動的ロールのデータ型として挙げられる、要素に順序があり、重複を認めるもの。順序のない集合やバッグとは区別する。",
+    "source_unit_ids": ["u0303-006", "u0308-013"],
+    "source_pdf_pages": [303, 308],
+    "conceptual_category": "dynamic_role_datatype",
+    "relations": [
+      {"type": "contrasts_with", "target_en": "set"},
+      {"type": "contrasts_with", "target_en": "bag"}
+    ]
+  },
+  {
+    "en": "reasoning service",
+    "ja": "推論サービス",
+    "definition_ja": "実質的なユーザーインターフェースやイベントハンドラを付けずに、推論エンジンそのものをサービスとして利用可能にする方式。知識モデルの要素だけを実装する住宅事例が挙げられる。本書は、この方式が分散といえるのは限定的な意味であるとしている。",
+    "source_unit_ids": ["u0310-013", "u0311-003"],
+    "source_pdf_pages": [310, 311],
+    "conceptual_category": "distributed_usage_option",
+    "relations": [
+      {"type": "contrasts_with", "target_en": "method service"},
+      {"type": "contrasts_with", "target_en": "knowledge-base/ontology server"}
+    ]
+  },
+  {
+    "en": "knowledge-base/ontology server",
+    "ja": "知識ベース／オントロジーサーバー",
+    "definition_ja": "要求に応じて、標準化した用語記述などの領域知識の要素を提供するサービスの方式。領域記述はCommonKADSの領域知識の構成要素でモデル化できる。美術品の用語を提供するGRASPプロジェクトのサーバーが例であり、タスク手法の実行サービスとは別の用途である。",
+    "source_unit_ids": ["u0311-004"],
+    "source_pdf_pages": [311],
+    "conceptual_category": "distributed_usage_option",
+    "relations": [
+      {"type": "related_to", "target_en": "domain knowledge"},
+      {"type": "contrasts_with", "target_en": "method service"}
+    ]
+  },
+  {
+    "en": "method service",
+    "ja": "手法サービス",
+    "definition_ja": "タスクテンプレートの実装を分散システムのサービスとして用い、領域知識をクライアント側から提供する方式の構想。クライアントが別の知識サーバーから領域知識を取得する場合も考えられる。原書の時点では、実用化は依然として研究課題とされている。推論手法だけの提供に限定した語ではない。",
+    "source_unit_ids": ["u0311-005"],
+    "source_pdf_pages": [311],
+    "conceptual_category": "distributed_usage_option",
+    "relations": [
+      {"type": "related_to", "target_en": "task template"},
+      {"type": "contrasts_with", "target_en": "reasoning service"},
+      {"type": "contrasts_with", "target_en": "knowledge-base/ontology server"}
+    ]
+  }
+]

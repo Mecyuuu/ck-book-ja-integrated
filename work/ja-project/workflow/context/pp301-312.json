@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp301-312",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0300-031",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "Rationale: Specification of control in either case is both difficult and error-prone. Make yourself familiar with the specialized literature on this subject.",
+      "continuation_from": "u0300-030",
+      "continuation_to": null
+    },
+    {
+      "id": "u0300-032",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "The need for complex architectural facilities for the controller depends heavily on the complexity of the communication model. A system with a highly interactive style such as the Homebots system used as an example in Chapter 9 will require elaborate facilities. On the other hand, a system performing the assessment of residence applications discussed in Chapter 10 (which is mainly a batch-processing system) have only very few demands. The following facilities are typically needed:",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0300-033",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "• Event handlers for activating application-model functions asked for by an external agent (an external event).",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0313-013",
+      "page": 313,
+      "kind": "caption",
+      "en": "Figure 12.1 Software architecture of the Prolog implementation. The software on top of Prolog can be conceived of as consisting of three layers. The first layer implements object-oriented concepts on top of Prolog and implements the underlying view-update facilities required for the MVC architecture. The second layer implements in a generic way the mapping of CommonKADS objects on the MVC architecture. The third layer is the implementation of the actual application. The inference-method library is an additional architectural facility that provides implementations of algorithms frequently used for realizing inferences, e.g., rule-based reasoning. This library is implemented directly on top of Prolog.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0313-014",
+      "page": 313,
+      "kind": "paragraph",
+      "en": "CommonKADS website (see the preface). For the Prolog implementation a link is added to the download site of the Prolog system used.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0313-015",
+      "page": 313,
+      "kind": "heading",
+      "en": "12.1 Implementation in Prolog",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

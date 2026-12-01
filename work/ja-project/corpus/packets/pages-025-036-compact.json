@@ -1,0 +1,1576 @@
+{
+  "packet_id": "pp025-036",
+  "page_start": 25,
+  "page_end": 36,
+  "source_words": 3537,
+  "target_ids": [
+    "u0025-001",
+    "u0025-002",
+    "u0025-003",
+    "u0025-004",
+    "u0025-005",
+    "u0025-006",
+    "u0025-007",
+    "u0025-008",
+    "u0026-001",
+    "u0026-002",
+    "u0026-003",
+    "u0026-004",
+    "u0026-005",
+    "u0026-006",
+    "u0026-007",
+    "u0026-008",
+    "u0026-009",
+    "u0026-010",
+    "u0026-011",
+    "u0027-001",
+    "u0027-002",
+    "u0027-003",
+    "u0027-004",
+    "u0027-005",
+    "u0027-006",
+    "u0027-007",
+    "u0027-008",
+    "u0027-009",
+    "u0027-010",
+    "u0027-011",
+    "u0027-012",
+    "u0027-013",
+    "u0027-014",
+    "u0027-015",
+    "u0027-016",
+    "u0027-017",
+    "u0027-018",
+    "u0027-019",
+    "u0027-020",
+    "u0027-021",
+    "u0027-022",
+    "u0027-023",
+    "u0027-024",
+    "u0027-025",
+    "u0027-026",
+    "u0027-027",
+    "u0027-028",
+    "u0027-029",
+    "u0027-030",
+    "u0027-031",
+    "u0027-032",
+    "u0027-033",
+    "u0027-034",
+    "u0027-035",
+    "u0027-036",
+    "u0027-037",
+    "u0027-038",
+    "u0027-039",
+    "u0027-040",
+    "u0027-041",
+    "u0027-042",
+    "u0027-043",
+    "u0027-044",
+    "u0027-045",
+    "u0027-046",
+    "u0027-047",
+    "u0027-048",
+    "u0027-049",
+    "u0027-050",
+    "u0027-051",
+    "u0027-052",
+    "u0028-001",
+    "u0028-002",
+    "u0028-003",
+    "u0028-004",
+    "u0030-001",
+    "u0030-002",
+    "u0030-003",
+    "u0030-004",
+    "u0030-005",
+    "u0030-006",
+    "u0030-007",
+    "u0030-008",
+    "u0030-009",
+    "u0030-010",
+    "u0030-011",
+    "u0031-001",
+    "u0031-002",
+    "u0031-003",
+    "u0031-004",
+    "u0031-005",
+    "u0031-006",
+    "u0031-007",
+    "u0031-008",
+    "u0031-009",
+    "u0031-010",
+    "u0031-011",
+    "u0031-012",
+    "u0031-013",
+    "u0031-014",
+    "u0031-015",
+    "u0031-016",
+    "u0031-017",
+    "u0031-018",
+    "u0032-001",
+    "u0032-002",
+    "u0032-003",
+    "u0032-004",
+    "u0032-005",
+    "u0032-006",
+    "u0032-007",
+    "u0032-008",
+    "u0032-009",
+    "u0032-010",
+    "u0032-011",
+    "u0032-012",
+    "u0032-013",
+    "u0032-014",
+    "u0032-015",
+    "u0032-016",
+    "u0032-017",
+    "u0032-018",
+    "u0033-001",
+    "u0033-002",
+    "u0033-003",
+    "u0033-004",
+    "u0033-005",
+    "u0033-006",
+    "u0033-007",
+    "u0034-001",
+    "u0034-002",
+    "u0034-003",
+    "u0034-004",
+    "u0034-005",
+    "u0034-006",
+    "u0034-007",
+    "u0034-008",
+    "u0034-009",
+    "u0034-010",
+    "u0035-001",
+    "u0035-002",
+    "u0035-003",
+    "u0035-004",
+    "u0035-005",
+    "u0035-006",
+    "u0035-007",
+    "u0035-008",
+    "u0035-009",
+    "u0035-010",
+    "u0035-011",
+    "u0035-012",
+    "u0035-013",
+    "u0035-014",
+    "u0035-015",
+    "u0035-016",
+    "u0035-017",
+    "u0035-018",
+    "u0035-019",
+    "u0035-020",
+    "u0036-001",
+    "u0036-002",
+    "u0036-003",
+    "u0036-004",
+    "u0036-005",
+    "u0036-006",
+    "u0036-007",
+    "u0036-008",
+    "u0036-009",
+    "u0036-010",
+    "u0036-011"
+  ],
+  "context_before": [
+    {
+      "id": "u0024-042",
+      "page": 24,
+      "en": "1.4 Book Overview",
+      "context_only": true
+    },
+    {
+      "id": "u0024-043",
+      "page": 24,
+      "en": "This book explains in detail how to carry out structured knowledge management, knowledge analysis, and associated knowledge-intensive system development. It is comprehensive. The book covers all relevant aspects ranging from the study of organizational benefits",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0025-001",
+      "page": 25,
+      "kind": "running_header",
+      "en": "Chapter 1",
+      "en_sha256": "3178a647e0f2bcd284eaa96aab1750e61d3211c14aa60f2b45b6bdd27da6a159",
+      "protected": false
+    },
+    {
+      "id": "u0025-002",
+      "page": 25,
+      "kind": "page_number",
+      "en": "8",
+      "en_sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+      "protected": true
+    },
+    {
+      "id": "u0025-003",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "to software coding. Along the road, the methods are illustrated by practical examples and case studies. The sum constitutes the CommonKADS standard for knowledge analysis and knowledge-system development. Below we briefly discuss the contents of each chapter. In the next section you will find a road map for reading this book, depending on the type of reader (knowledge manager, knowledge analyst, knowledge implementor, project manager).",
+      "en_sha256": "1c3488b68c51a21f9d13b11b9c73cc4e3addb59965e9ee9378494a8f8d096f27",
+      "protected": false,
+      "continuation_from": "u0024-043"
+    },
+    {
+      "id": "u0025-004",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "Chapter 2 describes the baseline and rationale of CommonKADS, in particular its model-driven approach. This chapter contains some basic terminology used in this field. In Chapter 3 we pay attention to the first part of the analysis process: the modelling of the context or “environment” of a knowledge-intensive task we are interested in. We have learned that one cannot emphasize the need for context modelling enough, because the success of your application depends on it. The knowledge analysis at this level is still coarse-grained and is typically at the level of knowledge management. For this reason the next chapter deals with the issues related to knowledge management. This chapter contains an activity model for knowledge management. Together, Chapters 2, 3, and 4 provide a good introduction for readers interested primarily in knowledge management and coarse-grained knowledge analysis.",
+      "en_sha256": "f2c2b26e1ea4f621803052b36660dd308eaf1fc87ef5530c7af7be36ab39d173",
+      "protected": false
+    },
+    {
+      "id": "u0025-005",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "In Chapter 5 you will find an introduction to the major topic of this book: the methods for fine-grained knowledge modelling. Through a simple intuitive example you will learn the main ingredients needed. In Chapter 6 you will learn that a nice thing about knowledge analysis is that you do not have to build everything from scratch. For most knowledge-intensive tasks there are a number of reusable knowledge structures that give you a head start. There is a parallel here with design patterns in object-oriented analysis, but you will find the knowledge patterns to be more powerful and precise, in particular because they are grounded on a decade of research and practical experience.",
+      "en_sha256": "c29253f46d70e8a2fae98c8140264f5db756ceba5789228e2df61073454748d9",
+      "protected": false
+    },
+    {
+      "id": "u0025-006",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "The next two chapters are concerned with the knowledge-modelling process. Chapter 7 provides you with practical how-to-do-it guidelines and activities for knowledge modelling. In Chapter 8 we present a number of elicitation techniques that have proved to be useful in the context of knowledge analysis. This chapter contains practical guidelines for conducting interviews, as well as many other techniques.",
+      "en_sha256": "46d06c7e0db03c318d3bf139dc2ba890184d335cb3012f328932aab8aaa4bc6d",
+      "protected": false
+    },
+    {
+      "id": "u0025-007",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "In Chapter 9 we turn our attention to communications aspects. Knowledge systems communicate with humans and with other systems. More and more, our systems act as software agents in close interaction with other agents. This chapter provides you with the tools for modelling this interactive perspective. Together, Chapters 3 through 9 contain the baseline of the CommonKADS analysis methods. Chapter 10 illustrates the use of these methods through a case study of a small and easy-to-understand sample application concerned with assigning rental houses to applicants.",
+      "en_sha256": "93248e54f67e706d9c7ea43451e481a4a96a7ba12cb911d2c85c147dc3fc244a",
+      "protected": false
+    },
+    {
+      "id": "u0025-008",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "In the two subsequent chapters the focus is on system design and implementation. You learn how the analysis results can be turned relatively easily into a working software system. In Chapter 11 specialized CommonKADS system designs are discussed, using a popular object-oriented architecture as the baseline. In Chapter 12 you will see two",
+      "en_sha256": "7574d2fa6a632b0514af1dcf9cb38b0edc00a1420f89ba8301258c94763563dd",
+      "protected": false,
+      "continuation_to": "u0026-003"
+    },
+    {
+      "id": "u0026-001",
+      "page": 26,
+      "kind": "running_header",
+      "en": "Prologue: The Value of Knowledge",
+      "en_sha256": "e27d257ba6937c71ca35168bd9ba608afebc1bc13db385f963df21908462e9de",
+      "protected": false
+    },
+    {
+      "id": "u0026-002",
+      "page": 26,
+      "kind": "page_number",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0026-003",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "examples of system implementations for the housing case study described in Chapter 10.",
+      "en_sha256": "90098ca1b9bced5b78807dcc70985beedfd3acd5e201ba5fee71bfcf95cef506",
+      "protected": false,
+      "continuation_from": "u0025-008"
+    },
+    {
+      "id": "u0026-004",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "Chapter 13 tackles some more advanced knowledge analysis issues that extend the baseline methods presented earlier. The extensions include advanced domain modelling notations such as multiple subtype hierarchies as well as more complicated ways of modelling the reasoning process. CommonKADS uses UML as a baseline set of notations. In Chapter 14 we give an overview of the UML notations used in this book. This chapter can be used as a reference whenever a UML notation is encountered.",
+      "en_sha256": "8b95ee362fefb6c40c4605465e46bffc1771a6286c7a514d37909b3a2d3c9900",
+      "protected": false
+    },
+    {
+      "id": "u0026-005",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "Last but not least, in Chapter 15 we turn our attention to project management. Our approach adopts Boehm’s spiral approach, but it is specialized to suit the need of knowledge projects.",
+      "en_sha256": "0499991eb479a32b3ada2d0db91c1bf80e85191a1e1d7d1afb88151bcebf24ac",
+      "protected": false
+    },
+    {
+      "id": "u0026-006",
+      "page": 26,
+      "kind": "heading",
+      "en": "1.5 A Road Map for the Reader",
+      "en_sha256": "45f361c117395dec2dfa72aebc44f2fee0799e169af450c22bd62b8f121b015a",
+      "protected": false
+    },
+    {
+      "id": "u0026-007",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "We have made an effort to make this book interesting for readers with different backgrounds and goals. Not every part of this book will be of interest to every reader. In this section we sketch four typical routes for navigating this book. This road map is shown graphically in Figure 1.2.",
+      "en_sha256": "a74ca3e1309270d2ead1221fa5fbaab086182747739ca8750cc486cf01f0f12c",
+      "protected": false
+    },
+    {
+      "id": "u0026-008",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "Readers who are mainly into the analysis for knowledge-system development will find that the major part of the book is of direct interest. They should read at least Chapters 2, 3, 5, 6, 7, 8, and 10. Chapter 9 on communication modelling is strongly recommended. Chapter 13 tackles the more advanced analysis topics. Chapters 11 and 12 provide the support information that is needed for quickly building a validation prototype.",
+      "en_sha256": "522cae25724fca810568e66c0a71796670aa4ad8532897aab379c365b9d94c85",
+      "protected": false
+    },
+    {
+      "id": "u0026-009",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "Readers primarily interested in knowledge management should read Chapters 2, 3, and 4 as the core text. Chapters 5 and 6 are strongly recommended. These chapters provide details on knowledge analysis and knowledge-intensivetask patterns, and thus provide important background information for coarse-grained knowledge analysis. Also, we recommend the case study in Chapter 10. Many readers will find the material in Chapter 8 on elicitation techniques and in Chapter 15 on project management useful as well. Some of the topics of Chapter 13, in particular those with respect to advanced domain-knowledge modelling, will be relevant support material for knowledge management.",
+      "en_sha256": "72b1f4b1f6944aed06d7c82448899f71f6207a6c238b0c5741a5c0dd25e270e3",
+      "protected": false
+    },
+    {
+      "id": "u0026-010",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "People that are mainly interested in knowledge-system implementation should read at least Chapters 2 and 5 as a kind of minimal background information on CommonKADS-based systems analysis. It is also useful to take a look at a few of the task templates in Chapter 6 and at the case study in Chapter 10. Chapters 11 and 12 contain the core material on design and implementation.",
+      "en_sha256": "16a1aec55c636f4afdc6346c77641f80524f40eef258f3da848d4e7723702d67",
+      "protected": false
+    },
+    {
+      "id": "u0026-011",
+      "page": 26,
+      "kind": "paragraph",
+      "en": "Finally, readers interested in management of knowledge-system development projects will want to start with Chapters 2, 3, and 15. Chapters 5, 9, 10, and 11 give the necessary information about the content of the system-development work. Chapter 4 is likely to be of interest as well, because knowledge-system development takes place more and more in the context of a knowledge-management strategy of businesses.",
+      "en_sha256": "18b23ceb09a5d21b200ef0aea9d68e622c3ef7da01c061fb445458500d29b53d",
+      "protected": false
+    },
+    {
+      "id": "u0027-001",
+      "page": 27,
+      "kind": "running_header",
+      "en": "Chapter 1",
+      "en_sha256": "3178a647e0f2bcd284eaa96aab1750e61d3211c14aa60f2b45b6bdd27da6a159",
+      "protected": false
+    },
+    {
+      "id": "u0027-002",
+      "page": 27,
+      "kind": "page_number",
+      "en": "10",
+      "en_sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+      "protected": true
+    },
+    {
+      "id": "u0027-003",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge analyst",
+      "en_sha256": "5184bf62d2f93d8c8c93f4211d38313811165a1d96d6c9d050c2d272ab097b14",
+      "protected": false
+    },
+    {
+      "id": "u0027-004",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge manager",
+      "en_sha256": "f386defe9586b31888fa39254bb040d91ec55ea538949764a62e2e5e506a2d6f",
+      "protected": false
+    },
+    {
+      "id": "u0027-005",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge-system developer",
+      "en_sha256": "67929fc4cdb1544421388c1d99b787e2ecc0542a6908b063ba748de817b3dab2",
+      "protected": false
+    },
+    {
+      "id": "u0027-006",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Project manager",
+      "en_sha256": "a9cf46e3db81c132fb99feb2f5a1f49398eccb33dcee1cbd7fb37e6569e02f4d",
+      "protected": false
+    },
+    {
+      "id": "u0027-007",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge Engineering Basics",
+      "en_sha256": "37de77b415775af0648eb8accf62d429a5165dc2b9f0709e7026a5f971002168",
+      "protected": false
+    },
+    {
+      "id": "u0027-008",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-009",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-010",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-011",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-012",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 2",
+      "en_sha256": "ee7038232544d45da76d7687c482b0c09d775416b1037f812228e9a674bd6984",
+      "protected": false
+    },
+    {
+      "id": "u0027-013",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-014",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "The Task and its Organizational Context",
+      "en_sha256": "c96dd575d4c4a396c85488230ab13bea149c5b91db3b47676bc103fc58235317",
+      "protected": false
+    },
+    {
+      "id": "u0027-015",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-016",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-017",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 3",
+      "en_sha256": "889736a40a7de4a3f18b2ecee3fa03cccac62b894e030c668d1ec6d63b9bd482",
+      "protected": false
+    },
+    {
+      "id": "u0027-018",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-019",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 4",
+      "en_sha256": "4b68dc4106870a7e26cdd0e491042dbbc68ff6e270a8f622a8c4a690866e3017",
+      "protected": false
+    },
+    {
+      "id": "u0027-020",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0027-021",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-022",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-023",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge Model Components",
+      "en_sha256": "e48694b606ee1b85542029e495dd3c17c8a527bd5ffbab24470ee5e5801061c7",
+      "protected": false
+    },
+    {
+      "id": "u0027-024",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 5",
+      "en_sha256": "cc34db2435a66a55e17d2b70d47b8eb2dbfac59f4be7ac5885edb692213fc534",
+      "protected": false
+    },
+    {
+      "id": "u0027-025",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Template Knowledge Models",
+      "en_sha256": "9ae99465ee44f6055f75a8c2586031c7b9bb9079e7b8b26e395c96a50c856508",
+      "protected": false
+    },
+    {
+      "id": "u0027-026",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 6",
+      "en_sha256": "5e4d00f1412d0bcb7d48815340ebb0f6a2f5a96cdf675a8341a72efad482fbd3",
+      "protected": false
+    },
+    {
+      "id": "u0027-027",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-028",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-029",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge Model Construction",
+      "en_sha256": "80a116255bf6ef9b3086490600efac6f11e4eccd7f2a10333ab050cb5aed1b16",
+      "protected": false
+    },
+    {
+      "id": "u0027-030",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 7",
+      "en_sha256": "b1a48608b364266f1f18e46bd6de6c5fc52a10b0e0913cda00118b0ae33e1e8a",
+      "protected": false
+    },
+    {
+      "id": "u0027-031",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge Elicitation Techniques",
+      "en_sha256": "acfaabdaa48a7cf6073feba9106b32673d0658ef697b61edf525ae85487da2a4",
+      "protected": false
+    },
+    {
+      "id": "u0027-032",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-033",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 8",
+      "en_sha256": "50ba75961a27797d56533a01a456a9f31a1b75b2f86e07918258210f441d4bac",
+      "protected": false
+    },
+    {
+      "id": "u0027-034",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Modelling Communication Aspects",
+      "en_sha256": "0da270e6ee60453e830d3327bf14ec8e1862feee39b795c5f3854a9bd822b52c",
+      "protected": false
+    },
+    {
+      "id": "u0027-035",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 9",
+      "en_sha256": "cbde15e2f435a1729e6988dd2339b66ca202d573f9919023be9435008dc20344",
+      "protected": false
+    },
+    {
+      "id": "u0027-036",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-037",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Case Study The Housing Application",
+      "en_sha256": "789644df13fd45215beb6c5fa76a1ddc04f8ed5399e3f5249044aa583fb02be2",
+      "protected": false
+    },
+    {
+      "id": "u0027-038",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 10",
+      "en_sha256": "dedae370df156ea44305ffa471e5ebbf2615930b00973dba548f4a740f952201",
+      "protected": false
+    },
+    {
+      "id": "u0027-039",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0027-040",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 11",
+      "en_sha256": "d792e769a0fa7fc2187ef229db3973a560d2803f6bcecf6cbabbe9b232e201a5",
+      "protected": false
+    },
+    {
+      "id": "u0027-041",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-042",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Knowledge System Implementation",
+      "en_sha256": "55f78a70a6e29ff0ee8e0c6bcfd54c7d7ca012afb8e1a47e08e8e544bdca3095",
+      "protected": false
+    },
+    {
+      "id": "u0027-043",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-044",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 12",
+      "en_sha256": "053bf4bcedbd10758156d9633f5f0c178a0f5695f195e66cdf92012a893b10e4",
+      "protected": false
+    },
+    {
+      "id": "u0027-045",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0027-046",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 13",
+      "en_sha256": "4711d2c3d54e160172a088e7fb8c6795d6cf1f8ad20a4d65f27948bb593d7da5",
+      "protected": false
+    },
+    {
+      "id": "u0027-047",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "UML Notations used in CommonKADS",
+      "en_sha256": "7385b2451c6f6ee9659addeb340f434ca54c1d03e2dea7448518951e71a782db",
+      "protected": false
+    },
+    {
+      "id": "u0027-048",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 14",
+      "en_sha256": "c27029dcd29ac4609423bb3ace84c0f36bae16dfa66f0d5e39013314e6f8d0d0",
+      "protected": false
+    },
+    {
+      "id": "u0027-049",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "X",
+      "en_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "protected": false
+    },
+    {
+      "id": "u0027-050",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0027-051",
+      "page": 27,
+      "kind": "figure_label",
+      "en": "Ch. 15",
+      "en_sha256": "240185828102573cd2e8155dc9c07c5518498f92cd161925da0e3edf26a64eed",
+      "protected": false
+    },
+    {
+      "id": "u0027-052",
+      "page": 27,
+      "kind": "caption",
+      "en": "Figure 1.2 Road map for reading this book. Legend: cross = core text; bullet = recommended; circle = support material.",
+      "en_sha256": "128861b0f9a9f283511890ebdff3351d42ec29576e1f933fc80c54bf421c067d",
+      "protected": false
+    },
+    {
+      "id": "u0028-001",
+      "page": 28,
+      "kind": "running_header",
+      "en": "Prologue: The Value of Knowledge",
+      "en_sha256": "e27d257ba6937c71ca35168bd9ba608afebc1bc13db385f963df21908462e9de",
+      "protected": false
+    },
+    {
+      "id": "u0028-002",
+      "page": 28,
+      "kind": "page_number",
+      "en": "11",
+      "en_sha256": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+      "protected": true
+    },
+    {
+      "id": "u0028-003",
+      "page": 28,
+      "kind": "heading",
+      "en": "1.6 Bibliographical Notes and Further Reading",
+      "en_sha256": "65cdcb72487188922ea28e508a08b21359447bfd518e730ab9eef29442550887",
+      "protected": false
+    },
+    {
+      "id": "u0028-004",
+      "page": 28,
+      "kind": "paragraph",
+      "en": "For the growing value of knowledge in our economy and society, see for example the book entitled Intellectual Capital (1997) by Fortune magazine journalist Tom Stewart. The quotes from Peter Drucker are from his book Post-Capitalist Society (1993). Drucker is often credited with having coined terms such as “knowledge workers” and the “knowledge economy.” The study by James Brian Quinn called Intelligent Enterprise (1992) contains many data and insights on the growing role of the service sector of the economy, services that are usually information- and knowledge-intensive. There is an overwhelming literature on questions such as What is knowledge? that we cannot even start citing. Many books on knowledge management discuss this question in more or less depth, see the reading notes to Chapter 4. For a detailed perspective on the nature of competence as seen from organizational psychology and human resource management, see Spencer and Spencer (1993). The same question has of course been also extensively reflected upon in the fields of knowledge engineering, artificial intelligence and cognitive science. An interesting collection called Expertise in Context (Feltovich et al. 1997) contains a range of state-of-the-art contributions by authors from these different fields. On the benefits of knowledge systems in industrial and business practice, empirical studies have been carried out, for example, by Wong et al. (1994) and Martin (1996). The table on knowledge-system benefits in this chapter has been adapted from the latter study.",
+      "en_sha256": "bf24e05a4777c0ba0192ff846a0f65b3a5b6b78bf030ccaaf6a36c86458cd351",
+      "protected": false
+    },
+    {
+      "id": "u0030-001",
+      "page": 30,
+      "kind": "heading",
+      "en": "2",
+      "en_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "protected": true
+    },
+    {
+      "id": "u0030-002",
+      "page": 30,
+      "kind": "heading",
+      "en": "Knowledge-Engineering Basics",
+      "en_sha256": "9b174642f06a0f73140d4c1b9788b027fc2b8e75d3f655d9de676fa6de3d0e1b",
+      "protected": false
+    },
+    {
+      "id": "u0030-003",
+      "page": 30,
+      "kind": "figure_label",
+      "en": "Key points of this chapter:",
+      "en_sha256": "90ca6ab8ed946a7275ae91192b50b234c1172195040ed8b806471c8137b2eda7",
+      "protected": false
+    },
+    {
+      "id": "u0030-004",
+      "page": 30,
+      "kind": "figure_label",
+      "en": "• The need for a knowledge-engineering methodology.",
+      "en_sha256": "84cbdbf285c1e787de72165a87c01857c97c8a93e51b961c9cf84f81df4b7ee6",
+      "protected": false
+    },
+    {
+      "id": "u0030-005",
+      "page": 30,
+      "kind": "figure_label",
+      "en": "• The main principles underlying CommonKADS.",
+      "en_sha256": "a94a82cb2c0e18b6a1578b703bfea4f600f8daec20f2f9d50f67c7289e8395ea",
+      "protected": false
+    },
+    {
+      "id": "u0030-006",
+      "page": 30,
+      "kind": "figure_label",
+      "en": "• The CommonKADS suite of models, which acts as both a repository and a checklist for the knowledge-engineering process.",
+      "en_sha256": "c8d39631531e0969839790f4bfd899c4b2388e0134a63887ca90190b12f3d589",
+      "protected": false
+    },
+    {
+      "id": "u0030-007",
+      "page": 30,
+      "kind": "figure_label",
+      "en": "• Roles in knowledge-engineering projects.",
+      "en_sha256": "331e0eb107616ad183738e7503756283db1bb6bcfa9a26ea60a5d48c49670cb9",
+      "protected": false
+    },
+    {
+      "id": "u0030-008",
+      "page": 30,
+      "kind": "figure_label",
+      "en": "• Definitions of frequently used terms.",
+      "en_sha256": "780d63d0abbdfd80c4ed1f5afcff34bd4cebd9237c49c464a19caa0e64fafaeb",
+      "protected": false
+    },
+    {
+      "id": "u0030-009",
+      "page": 30,
+      "kind": "heading",
+      "en": "2.1 Historical Perspective",
+      "en_sha256": "2a91a8addc4c6d6ea64b2c0435903a54c8b63e68a9eaad0032cf038a4cfeca7d",
+      "protected": false
+    },
+    {
+      "id": "u0030-010",
+      "page": 30,
+      "kind": "paragraph",
+      "en": "The CommonKADS enterprise originates from the need to build industry-quality knowledge systems on a large scale, in a structured, controllable, and repeatable way. When the CommonKADS work started back in 1983, there was little interest in such methodological issues. At that time, the prevailing paradigm for knowledge systems was rapid prototyping of one-shot applications, using special-purpose hardware and software such as LISP machines, expert system shells, and so on. Also, it was thought that the structure of knowledge and knowledge systems was rather simple, as in the famous rule-based expert systems (see Figure 2.1).",
+      "en_sha256": "e0be6e943b6db93e127fbc7a423fbd86e086e34f752ec10a4511fc7e8551e98e",
+      "protected": false
+    },
+    {
+      "id": "u0030-011",
+      "page": 30,
+      "kind": "paragraph",
+      "en": "In Figure 2.2 we see a short history of knowledge systems since around 1965. Over the past 15 years, many developers and managers have started to realize that a structured approach to analysis, design, and management is just as necessary for knowledge systems as it is for other information systems. In addition, the architecture of knowledge has turned out to be much more complex and context-dependent than was realized in the first generation of expert systems. Nowadays, these insights are commonplace. Still, the point is how to do it. That is what this book is all about.",
+      "en_sha256": "4a84f35ef87922f39d81509bf0038a7da1ff16330541daccac8c4c59b74d2b68",
+      "protected": false
+    },
+    {
+      "id": "u0031-001",
+      "page": 31,
+      "kind": "running_header",
+      "en": "Chapter 2",
+      "en_sha256": "11012a8623e958a2b46fc910d209280c789328566b5ab5b3652c71c1ccf7b4fb",
+      "protected": false
+    },
+    {
+      "id": "u0031-002",
+      "page": 31,
+      "kind": "page_number",
+      "en": "14",
+      "en_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+      "protected": true
+    },
+    {
+      "id": "u0031-003",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "reasoning control",
+      "en_sha256": "7060801c16476b4a7c0482d6819ab2ca9890becd6a803d7e97f34d06246d7e34",
+      "protected": false
+    },
+    {
+      "id": "u0031-004",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "application domain knowledge",
+      "en_sha256": "8039b07e9e3c66f456519b0dbfecf73b2d7eee842de04fb4b428baf55fd197ab",
+      "protected": false
+    },
+    {
+      "id": "u0031-005",
+      "page": 31,
+      "kind": "caption",
+      "en": "Figure 2.1 The basic architecture of the first generation of expert systems: application knowledge as a big bag of domain facts and rules, controlled by a simple reasoning or inference engine.",
+      "en_sha256": "57037cfb64559226f1a9a033718ab58476924b2f6bcf974730cf723b0ec59e96",
+      "protected": false
+    },
+    {
+      "id": "u0031-006",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "general-purpose search engines (GPS)",
+      "en_sha256": "fdceccf483a8b8cf82504600adb25b7acf6cde1f2524c3cd2a289f0eb7d64112",
+      "protected": false
+    },
+    {
+      "id": "u0031-007",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "first-generation rule-based systems (MYCIN, XCON)",
+      "en_sha256": "7979044dc36dd61255b37e65872fa8a2ee204850a327878a0658428c4ef6f244",
+      "protected": false
+    },
+    {
+      "id": "u0031-008",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "emergence of structured methods (early KADS)",
+      "en_sha256": "0a3f80b34db944a00fa94617b4a660cd5b212c6f24e8f4c9b3817099e8114774",
+      "protected": false
+    },
+    {
+      "id": "u0031-009",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "mature methodologies (CommonKADS)",
+      "en_sha256": "c4c65a2a25283b09c158e25e28e6d91811e83a3e69f807749399f1f600e1e3d8",
+      "protected": false
+    },
+    {
+      "id": "u0031-010",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "1965",
+      "en_sha256": "d7c7673ba8ca7b0f04b1af4df026cbea7fed5b8acf59b27d33ef988c60eff054",
+      "protected": true
+    },
+    {
+      "id": "u0031-011",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "1985",
+      "en_sha256": "78e370b587b145920213731b7c7c725e512b3b6577c51c800218a7c764c532ae",
+      "protected": true
+    },
+    {
+      "id": "u0031-012",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "1975",
+      "en_sha256": "20ee235b5de5b36244da6f9aa1cbdd032a90867ba92276ccc8c38c0d0d57fcec",
+      "protected": true
+    },
+    {
+      "id": "u0031-013",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "1995",
+      "en_sha256": "e78f27ab3ef177a9926e6b90e572b9853ce6cf4d87512836e9ae85807ec9d7fe",
+      "protected": true
+    },
+    {
+      "id": "u0031-014",
+      "page": 31,
+      "kind": "figure_label",
+      "en": "=> from art to discipline =>",
+      "en_sha256": "c58751b519859f63119d733044588e4db105d8ea1e3687e2300c96e541b52a40",
+      "protected": false
+    },
+    {
+      "id": "u0031-015",
+      "page": 31,
+      "kind": "caption",
+      "en": "Figure 2.2 A short history of knowledge systems.",
+      "en_sha256": "a12026c4758385baadce265ab041a98d6293684f55e5e43228b5006f69bd5a84",
+      "protected": false
+    },
+    {
+      "id": "u0031-016",
+      "page": 31,
+      "kind": "heading",
+      "en": "2.2 The Methodological Pyramid",
+      "en_sha256": "ae6445fde5f75d03cd3fb0427ec358fe748905da04e4a324376cbc1b68e5cd01",
+      "protected": false
+    },
+    {
+      "id": "u0031-017",
+      "page": 31,
+      "kind": "paragraph",
+      "en": "A methodology such as CommonKADS or any other software-development approach consists of a number of elements. These elements can be depicted graphically in the form of a pyramid (see Figure 2.3). The methodological pyramid has five layers, where each consecutive layer is built on top of the previous one. In this chapter we mainly talk about the lowest layer: the “worldview” of the methodology. These are in fact the advertising slogans of an approach. These slogans need to be grounded in theory, methods tools and practical case studies which constitute the other four layers. This rest of this book treats these methodology components extensively.",
+      "en_sha256": "e17df3b8f369931beb357714d5fa0ff0eee10d4697ae495d90a540c3447da5c6",
+      "protected": false
+    },
+    {
+      "id": "u0031-018",
+      "page": 31,
+      "kind": "paragraph",
+      "en": "The slogans of CommonKADS can be formulated as a number of principles that form the baseline and rationale of the approach. The principles are based on the lessons learned about knowledge-system development in the past. We discuss them in some depth in the next section.",
+      "en_sha256": "58a7439d79dfb843d848088e25142db19ff0da2eb93dbd1546a0cb41f1735358",
+      "protected": false
+    },
+    {
+      "id": "u0032-001",
+      "page": 32,
+      "kind": "running_header",
+      "en": "Knowledge-Engineering Basics",
+      "en_sha256": "9b174642f06a0f73140d4c1b9788b027fc2b8e75d3f655d9de676fa6de3d0e1b",
+      "protected": false
+    },
+    {
+      "id": "u0032-002",
+      "page": 32,
+      "kind": "page_number",
+      "en": "15",
+      "en_sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+      "protected": true
+    },
+    {
+      "id": "u0032-003",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "use",
+      "en_sha256": "a3b142af6e97cfc3bb23e409ab83467af7d16ded7dc0632be6a6a9023e49ce8b",
+      "protected": false
+    },
+    {
+      "id": "u0032-004",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "feedback",
+      "en_sha256": "59bda3f8ee98128d543572e0d29f27ad5343f0c88c36e7bf4672c4c3ab6245b4",
+      "protected": false
+    },
+    {
+      "id": "u0032-005",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "case studies application projects",
+      "en_sha256": "9181f42690d8a8a97fc7fe2cbd11cafd1ddbb4bb9001e7446b5c8300b436e805",
+      "protected": false
+    },
+    {
+      "id": "u0032-006",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "CASE tools implementation environments",
+      "en_sha256": "cb77ba0294bd2bc97d4dd30237208b9fed7bb345b9a3fac643741913116947e0",
+      "protected": false
+    },
+    {
+      "id": "u0032-007",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "tools",
+      "en_sha256": "f9d35d43770d39092a663e665e82ae1d84a9e0da3d0d10c407acada6a40cd281",
+      "protected": false
+    },
+    {
+      "id": "u0032-008",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "life-cycle model, process model, guidelines, elicitation techniques",
+      "en_sha256": "4185839442d3a4b332164ab40f40060a4f6502a9c618c700394c5927c7d9b2cd",
+      "protected": false
+    },
+    {
+      "id": "u0032-009",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "methods",
+      "en_sha256": "3f3867313a9dbfd5be4028e351d67cc7ef77f4b2e3d685104cda3352a602e9cc",
+      "protected": false
+    },
+    {
+      "id": "u0032-010",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "graphical/textual notations worksheets, document structure",
+      "en_sha256": "af2143650261addaa949d33b311c636efeed3d1bcf64472c713539f40da40275",
+      "protected": false
+    },
+    {
+      "id": "u0032-011",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "theory",
+      "en_sha256": "f4397b4805e00143d361f46d3819ac488c025de6a9ac52ea6b14d8a33d12700d",
+      "protected": false
+    },
+    {
+      "id": "u0032-012",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "model-based knowledge engineering reuse of knowledge patterns",
+      "en_sha256": "2b1938c95d2494d24820511b9246f7507d6b60a6c5be80a86d68b03a37fb25da",
+      "protected": false
+    },
+    {
+      "id": "u0032-013",
+      "page": 32,
+      "kind": "figure_label",
+      "en": "world view",
+      "en_sha256": "388dece81620d1d4b2f08d3926c36a26cea076f0b94003beb4c594bfaf5867a1",
+      "protected": false
+    },
+    {
+      "id": "u0032-014",
+      "page": 32,
+      "kind": "caption",
+      "en": "Figure 2.3 The building blocks of a methodology: the worldview or “slogans,” the theoretical concepts, the methods for using the methodology, the tools for applying methods, and the experiences through use of the methodology. Feedback flows down along the pyramid. Once a world view changes, the fundament falls away under an approach, and the time is ripe for a paradigm shift.",
+      "en_sha256": "b5d07189d41091eb89efb002683995f7847738408ab6f4ae5bcc28b4ad1a4fbf",
+      "protected": false
+    },
+    {
+      "id": "u0032-015",
+      "page": 32,
+      "kind": "heading",
+      "en": "2.3 Principles",
+      "en_sha256": "c8d5fd2b8cdc757b24b5d038c43196ab12b398afa7486660664362cb5064e38d",
+      "protected": false
+    },
+    {
+      "id": "u0032-016",
+      "page": 32,
+      "kind": "paragraph",
+      "en": "The CommonKADS methodology offers a structured approach. It is based on a few basic thoughts or principles that have grown out of experience over the years. We briefly sketch the fundamental principles underlying modern knowledge engineering.",
+      "en_sha256": "b57c87b4eb27f3ec822cb3662df3224ce8613f526db707d92aa9d76717e17093",
+      "protected": false
+    },
+    {
+      "id": "u0032-017",
+      "page": 32,
+      "kind": "paragraph",
+      "en": "Knowledge engineering is not some kind of “mining from the expert’s head,” but consists of constructing different aspect models of human knowledge.",
+      "en_sha256": "468c13a362214230e7ecb10c89488a1b9dd6ab0b9b9a33b28a8fcedc99ce8bd2",
+      "protected": false
+    },
+    {
+      "id": "u0032-018",
+      "page": 32,
+      "kind": "paragraph",
+      "en": "Traditionally, knowledge engineering was viewed as a process of “extracting” or “mining from the expert’s head” and transporting it in computational form to a machine (Figure 2.4). This has turned out to be a crude and rather naive view. Today, knowledge engineering is approached as a modelling activity. A model is a purposeful abstraction of some part of reality. Modelling is constructing a good description (that is, good enough for your purpose) of only a few aspects of knowledge and leaving out the rest. Models in this sense are useful because all details of expert knowledge are neither sufficiently accessible to get a complete grip on, nor necessary for the knowledge goals of most projects. A model makes it possible to focus on certain aspects and ignore others. In the CommonKADS view, a knowledge project entails the construction of a set of aspect models which together are an important part of the products delivered by the project. The CommonKADS model suite is a convenient instrument to break down and structure the knowledge-engineering process.",
+      "en_sha256": "d12b2b1b82349cea6dbfe1d362447355f9b311a6683c1713c8fb1c1f28078194",
+      "protected": false
+    },
+    {
+      "id": "u0033-001",
+      "page": 33,
+      "kind": "running_header",
+      "en": "Chapter 2",
+      "en_sha256": "11012a8623e958a2b46fc910d209280c789328566b5ab5b3652c71c1ccf7b4fb",
+      "protected": false
+    },
+    {
+      "id": "u0033-002",
+      "page": 33,
+      "kind": "page_number",
+      "en": "16",
+      "en_sha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9",
+      "protected": true
+    },
+    {
+      "id": "u0033-003",
+      "page": 33,
+      "kind": "figure_label",
+      "en": "Figure 2.4 The old “mining” view of knowledge engineering.",
+      "en_sha256": "be4bc50f3d3f42d8fb2ee9a7e8d9ec70a0c47c841916e20c0c8500191a3fb627",
+      "protected": false
+    },
+    {
+      "id": "u0033-004",
+      "page": 33,
+      "kind": "figure_label",
+      "en": "The knowledge-level principle: in knowledge modelling, first concentrate on the conceptual structure of knowledge, and leave the programming details for later. Many software developers have an understandable tendency to take the computer system as the dominant reference point in their analysis and design activities. But there are two important reference points: the computational artefact to be built, but most importantly, there is the human side: the real-world situation that knowledge engineering addresses by studying experts, users, and their behavior at the workplace, embedded in the broader organizational context of problem-solving. In the CommonKADS approach, the latter is the foremost viewpoint. The knowledge-level principle, first put forward by Alan Newell (1982), states that knowledge is to be modelled at a conceptual level, in a way independent",
+      "en_sha256": "1e7e7a50b4a6bf90fb58c1716f5199b2c8f9a256e0f79de42d19d6ec3e90639b",
+      "protected": false
+    },
+    {
+      "id": "u0033-005",
+      "page": 33,
+      "kind": "paragraph",
+      "en": "of specific computational constructs and software implementations. The concepts used in the modelling of knowledge refer to and reflect (that is, model) the real-world domain and are expressed in a vocabulary understandable to the people involved. In the CommonKADS view, the artefact design of a knowledge system is called structure-preserving design, since it follows and preserves the analyzed conceptual structure of knowledge.",
+      "en_sha256": "e9d1dbfaa3fe313a1f9d941ebca67920dbdf764cbd8bdc7dba6df00d34c97d4c",
+      "protected": false
+    },
+    {
+      "id": "u0033-006",
+      "page": 33,
+      "kind": "paragraph",
+      "en": "Knowledge has a stable internal structure that is analyzable by distinguishing specific knowledge types and roles.",
+      "en_sha256": "36bebc38bc02c7e1d0cbfa63b7903302cc6f74a853155116632af1c35f2743af",
+      "protected": false
+    },
+    {
+      "id": "u0033-007",
+      "page": 33,
+      "kind": "paragraph",
+      "en": "It goes without saying that knowledge, reasoning, and problem-solving are extremely rich phenomena. Knowledge may be complex, but it is not chaotic: knowledge appears to have a rather stable internal structure, in which we see similar patterns over and over again. Although the architecture of knowledge is clearly more complicated than depicted in the rule-based systems of Figure 2.1, knowledge does have an understandable structure, and this is the practical hook for doing successful knowledge analysis. Conceptually, knowledge-level",
+      "en_sha256": "fa9e9243d71e3ec75a660d7d13e4ce50a9f83728a3a6f274643c77d0dc9706e8",
+      "protected": false,
+      "continuation_to": "u0034-003"
+    },
+    {
+      "id": "u0034-001",
+      "page": 34,
+      "kind": "running_header",
+      "en": "Knowledge-Engineering Basics",
+      "en_sha256": "9b174642f06a0f73140d4c1b9788b027fc2b8e75d3f655d9de676fa6de3d0e1b",
+      "protected": false
+    },
+    {
+      "id": "u0034-002",
+      "page": 34,
+      "kind": "page_number",
+      "en": "17",
+      "en_sha256": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3",
+      "protected": true
+    },
+    {
+      "id": "u0034-003",
+      "page": 34,
+      "kind": "paragraph",
+      "en": "models help us understand the universe of human problem-solving by elaborate knowledge typing. An important result of modern knowledge engineering is that human expertise can be sensibly analyzed in terms of stable and generic categories, patterns, and structures of knowledge. Thus, we model knowledge as a well-structured functional whole, the parts of which play different, restricted, and specialized roles in human problem solving. We will encounter this concept of limited roles of knowledge types and components in many different forms throughout this book. If you want the answer to what knowledge is, this is the way you’ll find it in this book, at the level of and in terms of an engineering science.",
+      "en_sha256": "e1f6b897402ad2a38ad48adba4b5bf90010ef2f12e14002473fed70447fd9666",
+      "protected": false,
+      "continuation_from": "u0033-007"
+    },
+    {
+      "id": "u0034-004",
+      "page": 34,
+      "kind": "paragraph",
+      "en": "A knowledge project must be managed by learning from your experiences in a controlled “spiral” way.",
+      "en_sha256": "69d18069ae7ac8e6b23148d79d877702b3f04b4a4013ba77c9fd426a4b9dac70",
+      "protected": false
+    },
+    {
+      "id": "u0034-005",
+      "page": 34,
+      "kind": "paragraph",
+      "en": "The development of simple or very well-known types of information systems usually proceeds along a fixed management route. This is especially clear in the so-called waterfall model of systems development. This consists of a number of predefined stages in a predefined sequence: prepare and plan the project; find out about the customer requirements; specify and design the system; program, test, and deliver it — and in this order only. Knowledge is too rich and too difficult to understand to fit into such a rigid approach. Rapid prototyping has therefore been very popular in knowledge systems because it enables learning on the spot and changing course whenever necessary. The drawback to rapid prototyping is its ad-hoc nature, difficult to predict and manage. CommonKADS therefore favors a configurable and balanced project management approach, more flexible than the waterfall model and more controlled than rapid prototyping. Knowledge project management follows a spiral approach that enables structured learning, whereby intermediate results or “states” of the CommonKADS models act as signposts to what steps to take next. In determining these steps, the notions of objectives and risks play a crucial role.",
+      "en_sha256": "e0b4f5f34b1e8f9ff6478bbe656513237203d075840d6fd3e9041fa2d359c311",
+      "protected": false
+    },
+    {
+      "id": "u0034-006",
+      "page": 34,
+      "kind": "heading",
+      "en": "2.4 Model Suite",
+      "en_sha256": "e121e07dbcc8a327f5ba56058d6fe4c78bc1466b77eba2d5c4fb0383d02f89a7",
+      "protected": false
+    },
+    {
+      "id": "u0034-007",
+      "page": 34,
+      "kind": "paragraph",
+      "en": "Figure 2.5 presents the CommonKADS model suite that is the practical expression of the above principles underlying knowledge analysis. It constitutes the core of the CommonKADS knowledge-engineering methodology.",
+      "en_sha256": "ab21651be1ff2bdf699e3bbde55500f6283fb8502d476a124d4ec8db8a3bf324",
+      "protected": false
+    },
+    {
+      "id": "u0034-008",
+      "page": 34,
+      "kind": "paragraph",
+      "en": "The figure shows three groups of models, because there are essentially three types of questions that must be answered:",
+      "en_sha256": "b765391954de2fdd952e8e8125a8fb2771ea7ea262cc628036625fcc686d77b9",
+      "protected": false
+    },
+    {
+      "id": "u0034-009",
+      "page": 34,
+      "kind": "paragraph",
+      "en": "1. Why? Why is a knowledge system a potential help or solution? For which problems? Which benefits, costs, and organizational impacts does it have? Understanding the organizational context and environment is the most important issue here.",
+      "en_sha256": "8b8fb1b4d191a1b08ccd4b705d818d4cc9085a2f197b0cf56ff5d17276b41027",
+      "protected": false
+    },
+    {
+      "id": "u0034-010",
+      "page": 34,
+      "kind": "paragraph",
+      "en": "2. What? What is the nature and structure of the knowledge involved? What is the nature and structure of the corresponding communication? The conceptual description of the knowledge applied in a task is the main issue here.",
+      "en_sha256": "063ea415ea94266e8f97bdb654fd8ba62679d24b5e9e6fbba3d9b4ccea258d9f",
+      "protected": false
+    },
+    {
+      "id": "u0035-001",
+      "page": 35,
+      "kind": "running_header",
+      "en": "Chapter 2",
+      "en_sha256": "11012a8623e958a2b46fc910d209280c789328566b5ab5b3652c71c1ccf7b4fb",
+      "protected": false
+    },
+    {
+      "id": "u0035-002",
+      "page": 35,
+      "kind": "page_number",
+      "en": "18",
+      "en_sha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+      "protected": true
+    },
+    {
+      "id": "u0035-003",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "organization model",
+      "en_sha256": "14cd156fb7df3327d378807f0844b9971b3fcbbc3545ade2df2828fc14ce0175",
+      "protected": false
+    },
+    {
+      "id": "u0035-004",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "task model",
+      "en_sha256": "bf7289039df03d6b0b38ece4c2c8bbc6647d161ea00fcf2f6f23a5f0b3fbe3e8",
+      "protected": false
+    },
+    {
+      "id": "u0035-005",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "agent model",
+      "en_sha256": "054b1c471b851c540a95eafc08a73e3ecca4543d1cb51c3b6efbc5543b596cd9",
+      "protected": false
+    },
+    {
+      "id": "u0035-006",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "Context",
+      "en_sha256": "a6e600a10fede40f648be37a700467776215ed2da3c271e9d02fa2987190a0a0",
+      "protected": false
+    },
+    {
+      "id": "u0035-007",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "Ch. 3",
+      "en_sha256": "889736a40a7de4a3f18b2ecee3fa03cccac62b894e030c668d1ec6d63b9bd482",
+      "protected": false
+    },
+    {
+      "id": "u0035-008",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "knowledge model",
+      "en_sha256": "1ca99ff039c1a261468f3f2e51816bfd0578389dd89a0ef63fa6bdf799a5d97e",
+      "protected": false
+    },
+    {
+      "id": "u0035-009",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "communication model",
+      "en_sha256": "f9827f114b2630d69fa6b945de1c578ca3bd2fd75d9f397b33c3dc28aea413c4",
+      "protected": false
+    },
+    {
+      "id": "u0035-010",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "Concept",
+      "en_sha256": "54287be80625eb6dcacb590762cf62c48e4b53407439e12463d75df68607d715",
+      "protected": false
+    },
+    {
+      "id": "u0035-011",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "Ch. 5 & 9",
+      "en_sha256": "46f8c53df2096970a5ec60b1852544dbc16c29fa4004d001410829b0738bb26a",
+      "protected": false
+    },
+    {
+      "id": "u0035-012",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "design model",
+      "en_sha256": "03005af0cf7863850c1e1e889e0eb7c6c2ab018e0c1b3b16b00db497a6f3362a",
+      "protected": false
+    },
+    {
+      "id": "u0035-013",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "Artifact",
+      "en_sha256": "e06171a1c467f2d4d883a386b5323dbd1a493627030e4bc6210d6c87c49f359e",
+      "protected": false
+    },
+    {
+      "id": "u0035-014",
+      "page": 35,
+      "kind": "figure_label",
+      "en": "Ch. 11-12",
+      "en_sha256": "f0a35f9410082f852dd6eca98669d081de92176e2169440922757f1b35a5c2b6",
+      "protected": false
+    },
+    {
+      "id": "u0035-015",
+      "page": 35,
+      "kind": "caption",
+      "en": "Figure 2.5 The CommonKADS model suite.",
+      "en_sha256": "e4cc9afe0e67c51122b31d6b7ec405dc986c68a8fc8bc7694baab548bdeb6ad0",
+      "protected": false
+    },
+    {
+      "id": "u0035-016",
+      "page": 35,
+      "kind": "paragraph",
+      "en": "3. How? How must the knowledge be implemented in a computer system? How do the software architecture and the computational mechanisms look? The technical aspects of the computer realization are the main focus here.",
+      "en_sha256": "525d02fe8463cdb7b0e4e1083ac53403b0c8cee35265a0c07a22a43f9c77c508",
+      "protected": false
+    },
+    {
+      "id": "u0035-017",
+      "page": 35,
+      "kind": "paragraph",
+      "en": "All these questions are answered by developing (pieces of) aspect models. CommonKADS has a predefined set of models, each of them focusing on a limited aspect, but together providing a comprehensive view:",
+      "en_sha256": "8964da5b993df63775e992ded9bb91623a48987ffd68b8ba2187c2fb06c29ed2",
+      "protected": false
+    },
+    {
+      "id": "u0035-018",
+      "page": 35,
+      "kind": "paragraph",
+      "en": "• Organization model The organization model supports the analysis of the major features of an organization, in order to discover problems and opportunities for knowledge systems, establish their feasibility, and assess the impacts on the organization of intended knowledge actions.",
+      "en_sha256": "c7453e99f5d701c23bbb97932a31a20af0fef3d320745a6201f0a57cc78835c1",
+      "protected": false
+    },
+    {
+      "id": "u0035-019",
+      "page": 35,
+      "kind": "paragraph",
+      "en": "• Task model Tasks are the relevant subparts of a business process. The task model analyzes the global task layout, its inputs and outputs, preconditions and performance criteria, as well as needed resources and competences.",
+      "en_sha256": "852ba6616fdeafdbf7720ed3cfc707cb78fbc09bbf4e37ce95d8a748ddec1f0d",
+      "protected": false
+    },
+    {
+      "id": "u0035-020",
+      "page": 35,
+      "kind": "paragraph",
+      "en": "• Agent model Agents are executors of a task. An agent can be human, an information system, or any other entity capable of carrying out a task. The agent model describes",
+      "en_sha256": "f1c3edaf4dc085a3c626cb0cc91d6fee321fa5c34b134cc879efa424a8d65d82",
+      "protected": false,
+      "continuation_to": "u0036-003"
+    },
+    {
+      "id": "u0036-001",
+      "page": 36,
+      "kind": "running_header",
+      "en": "Knowledge-Engineering Basics",
+      "en_sha256": "9b174642f06a0f73140d4c1b9788b027fc2b8e75d3f655d9de676fa6de3d0e1b",
+      "protected": false
+    },
+    {
+      "id": "u0036-002",
+      "page": 36,
+      "kind": "page_number",
+      "en": "19",
+      "en_sha256": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+      "protected": true
+    },
+    {
+      "id": "u0036-003",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "the characteristics of agents, in particular their competences, authority to act, and constraints in this respect. Furthermore, it lists the communication links between agents in carrying out a task.",
+      "en_sha256": "bba8f26c2eea99ab8a4d4b8b4576de641452100bea768cd8714690a5a26ef767",
+      "protected": false,
+      "continuation_from": "u0035-020"
+    },
+    {
+      "id": "u0036-004",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "• Knowledge model The purpose of the knowledge model is to explicate in detail the types and structures of the knowledge used in performing a task. It provides an implementation-independent description of the role that different knowledge components play in problem-solving, in a way that is understandable for humans. This makes the knowledge model an important vehicle for communication with experts and users about the problem-solving aspects of a knowledge system, during both development and system execution.",
+      "en_sha256": "2ca3b981312311ce727bc8d761fc4426d6bba860dd785607bb4f3f9ca429a6bc",
+      "protected": false
+    },
+    {
+      "id": "u0036-005",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "• Communication model Since several agents may be involved in a task, it is important to model the communicative transactions between the agents involved. This is done by the communication model, in a conceptual and implementation-independent way, just as with the knowledge model.",
+      "en_sha256": "0df892e2e75f8bc44186437b9a79a9115fe176df1c196dee25ca560ebf8f3f32",
+      "protected": false
+    },
+    {
+      "id": "u0036-006",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "• Design model The above CommonKADS models together can be seen as constituting the requirements specification for the knowledge system, broken down in different aspects. Based on these requirements, the design model gives the technical system specification in terms of architecture, implementation platform, software modules, representational constructs, and computational mechanisms needed to implement the functions laid down in the knowledge and communication models.",
+      "en_sha256": "20531dfce340a9dc8a26a76125399f41f87a3008c0b5af8ac894d541fabd29ad",
+      "protected": false
+    },
+    {
+      "id": "u0036-007",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "Together, the organization, task, and agent models analyze the organizational environment and the corresponding critical success factors for a knowledge system. The knowledge and communication models yield the conceptual description of problem-solvingfunctions and data that are to be handled and delivered by a knowledge system. The design model converts this into a technical specification that is the basis for software system implementation. This process is depicted in Figure 2.5. We note, however, that not always do all models have to be constructed. This depends on the goals of the project as well as the experiences gained in running the project. Thus, a judicious choice is to be made by the project management. Accordingly, a CommonKADS knowledge project produces three types of products or deliverables:",
+      "en_sha256": "9e240c0c46dbce0dba41489fdc189e6d22e1aa8acf170c1b46ca5d724195da03",
+      "protected": false
+    },
+    {
+      "id": "u0036-008",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "1. CommonKADS model documents;",
+      "en_sha256": "eda1299e93cb55a521800a95b0c25b42db2ce2b0950c285e623b33f2b15346f1",
+      "protected": false
+    },
+    {
+      "id": "u0036-009",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "2. project management information;",
+      "en_sha256": "204f9455934e5a678802cc2c402340a6408c5c52ae5a4cd978d9eb943386e81b",
+      "protected": false
+    },
+    {
+      "id": "u0036-010",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "3. knowledge system software.",
+      "en_sha256": "ad7f5e473e3adfbd3d64f88c27498710d8de2d175613c9aa336ff27f593e8dba",
+      "protected": false
+    },
+    {
+      "id": "u0036-011",
+      "page": 36,
+      "kind": "paragraph",
+      "en": "As a final note, we want to emphasize that knowledge systems and their engineering are not life forms totally unrelated to other species of information systems and management. In what follows, we will see that CommonKADS has been influenced by other methodologies, including structured systems analysis and design, object orientation, organization theory, process reengineering, and quality management. For example, the selling point of object orientation is often said to be the fact that objects in information systems",
+      "en_sha256": "3216d5fbee8ce3f1603655b998480f340f6ffc5ca743cd27c55933aab5c3404e",
+      "protected": false,
+      "continuation_to": "u0037-003"
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0037-003",
+      "page": 37,
+      "en": "model real-world entities in a natural fashion. This has clear similarities to the knowledge-level principle discussed above. (And the consequences of the limited-role concept, introduced later on, will show that there is more to information systems than objects alone!) Thus, there is a gradual transition. CommonKADS has integrated elements of other existing methodologies, and also makes it possible to switch to other methods at certain points. This is in line with the modern view of knowledge systems as enhancements embedded in already existing information infrastructures, instead of stand-alone expert systems. Hence, CommonKADS-style knowledge engineering is to be seen as an extension of existing methods: it is useful when tasks, processes, domains, or applications become knowledge intensive.",
+      "context_only": true
+    },
+    {
+      "id": "u0037-004",
+      "page": 37,
+      "en": "2.5 Process Roles",
+      "context_only": true
+    }
+  ]
+}

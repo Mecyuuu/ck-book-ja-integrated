@@ -1,0 +1,715 @@
+id	pdf_page	kind	protected	source_text	ja
+u0102-001	102	heading	True	5	
+u0102-002	102	heading	False	Knowledge Model Components	
+u0102-003	102	figure_label	False	Key points of this chapter:	
+u0102-004	102	figure_label	False	• Knowledge is a complex form of information.	
+u0102-005	102	figure_label	False	• Analyzing and modelling knowledge requires specialized tools.	
+u0102-006	102	figure_label	False	• The CommonKADS knowledge model is such a specialized tool.	
+u0102-007	102	figure_label	False	• The knowledge model contains the building blocks for constructing a knowledge model: “task,” “inference,” “domain schema” and “knowledge base.”	
+u0102-008	102	figure_label	False	• A combined graphical-textual representation is provided for describing the knowledge model.	
+u0102-009	102	heading	False	5.1 The Nature of “Knowledge”	
+u0102-010	102	paragraph	False	“Knowledge” is a term of which all of us have a good intuitive understanding of what it means, but which is hard to define in any formal way. Many people have tried to come up with satisfactory definitions, but these seem to be at best good approximations.	
+u0102-011	102	paragraph	False	Knowledge is closely related to “information.” We would say that the fact that a patient has a temperature of 39.0 °C is a piece of information, and that physicians have knowledge to derive from this fact that the patient has a fever. From a systems-engineering point of view, knowledge is probably best seen as a special type of information, namely “information about information.” Knowledge tells us something about certain information items. A simple form of knowledge is incorporated in subclass hierarchies, which have become a common tool in data modelling. A subclass link between two classes provides us with information about two classes. Knowledge thus typically has an “aboutness” character: it tells us about the way to understand some other piece(s) of information.	
+u0103-001	103	running_header	False	Chapter 5	
+u0103-002	103	page_number	True	86	
+u0103-003	103	paragraph	False	Knowledge can often be used to infer new information. To stay with the previous example, a subclass link can be used to inherit information from the superclass to the subclass. This generative property of knowledge has been used by some as the feature distinguishing between knowledge and information, but in practice this is difficult. For example, is a formula for computing the sales tax knowledge? In this book we take the (somewhat simplified) position that there is no hard borderline between knowledge and information. Knowledge is “just” complex information, typically telling us something about other information.	
+u0103-004	103	heading	False	5.2 Challenges in Representing Knowledge	
+u0103-005	103	paragraph	False	Before diving into the detailed issues related to modelling knowledge, let’s take a simple example. Consider a financial application concerned with providing loans to people. Two classes for this domain are shown in Figure 5.1 together with some typical attributes. The figure also illustrates the difference between information and knowledge. Information is typically that a person X has a loan Y. We would model this information with an information type, in this case something like a has-loan relation between person and loan. The figure also contains three statements that we intuitively would call knowledge. For example, all persons applying for a loan should be at least 18 years old. Note that the definition of knowledge as “information about information” holds here: the statements tell us something about the information stated above. The knowledge fragments tell us something about persons and loans in general, and not just about particular person-loan instances.	
+u0103-006	103	paragraph	False	If we look a bit closer at the knowledge fragments in Figure 5.1, we can see that there are patterns in there. For example, the two “rules” about the relation between the amount of the loan and the height of the person’s income have the same basic structure. One of the challenges for any knowledge-engineering methodology is to find appropriate ways of modelling knowledge in a schematic way. We do not just want to list all the possible pieces of knowledge, just as we do not list the contents of a database.	
+u0103-007	103	paragraph	False	What we do not want is one large flat knowledge base containing all the rules. Instead, we are striving for a fine-grained structure in which we divide the knowledge base up into small partitions (e.g., rule sets) that share a similar structure (see Figure 5.2). This is a requirement for any form of useful knowledge analysis, validation, and maintenance. In this chapter we will see how this goal of structuring knowledge can be achieved.	
+u0103-008	103	heading	False	5.3 The Knowledge Model	
+u0103-009	103	heading	False	5.3.1 Role of the Knowledge Model	
+u0103-010	103	paragraph	False	Detailed requirements engineering is split in CommonKADS into two parts. The knowledge model specifies the knowledge and reasoning requirements of the prospective system;	
+u0104-001	104	running_header	False	Knowledge Model Components	
+u0104-002	104	page_number	True	87	
+u0104-003	104	figure_label	False	person	
+u0104-004	104	figure_label	False	loan	
+u0104-005	104	figure_label	False	has loan	
+u0104-006	104	figure_label	False	age income	
+u0104-007	104	figure_label	False	amount interest	
+u0104-008	104	figure_label	False	INFORMATION	
+u0104-009	104	figure_label	False	John has a loan of $1,750 Harry has a loan of $2,500	
+u0104-010	104	figure_label	False	KNOWLEDGE	
+u0104-011	104	figure_label	False	A person with a loan should be at least 18 years old A person with an income up to $10,000 can get a maximum loan of $2,000 A person with an income between $10,000 and $20,000 can get a maximum loan of $3,000	
+u0104-012	104	caption	False	Figure 5.1 Two object classes in the loan domain with some corresponding information and knowledge items.	
+u0104-013	104	figure_label	False	Rule 1: IF ... THEN ...	
+u0104-014	104	figure_label	False	rules of type A	
+u0104-015	104	figure_label	False	rules of type B	
+u0104-016	104	figure_label	False	Rule 2: IF ... THEN ...	
+u0104-017	104	figure_label	False	Rule 3: IF ... THEN ...	
+u0104-018	104	figure_label	False	Rule 4: IF ... THEN ...	
+u0104-019	104	figure_label	False	Rule 5: IF ... THEN ...	
+u0104-020	104	figure_label	False	Rule 6: IF ... THEN ...	
+u0104-021	104	figure_label	False	Rule 7: IF ... THEN ...	
+u0104-022	104	figure_label	False	Rule 8: IF ... THEN ... Rule 9: IF ... THEN ... Rule 10: IF ... THEN ... Rule 11: IF ... THEN ...	
+u0104-023	104	figure_label	False	rules of type C	
+u0104-024	104	figure_label	False	rules of type D	
+u0104-025	104	figure_label	False	Rule 12: IF ... THEN ...	
+u0104-026	104	figure_label	False	<plus many others>	
+u0104-027	104	figure_label	False	multiple rule sets containing rules with similar structure	
+u0104-028	104	figure_label	False	single flat knowledge base	
+u0104-029	104	caption	False	Figure 5.2 CommonKADS moves away from the idea of one large knowledge base. Instead, the purpose is to identify parts of the knowledge base in which the knowledge fragments (e.g., rules) share a similar structure.	
+u0105-001	105	running_header	False	Chapter 5	
+u0105-002	105	page_number	True	88	
+u0105-003	105	figure_label	False	requirements specification for interaction functions	
+u0105-004	105	figure_label	False	task selected in feasibility study and further detailed in Task and Agent Models	
+u0105-005	105	figure_label	False	communication model	
+u0105-006	105	figure_label	False	organization model task model agent model	
+u0105-007	105	figure_label	False	knowledge-intensive task	
+u0105-008	105	figure_label	False	design model	
+u0105-009	105	figure_label	False	requirements specification for reasoning functions	
+u0105-010	105	figure_label	False	knowledge model	
+u0105-011	105	caption	False	Figure 5.3 Schematic view of the role of the knowledge model in relation to the other models.	
+u0105-012	105	paragraph	False	the communication model specifies the needs and desires with respect to the interfaces with other agents: i.e., a user interface or an interface with some software system. Together, the knowledge model and the communication model form the input for system design and implementation. Input for the knowledge-modelling process is a certain task identified in the organization model (see worksheet OM-3) and further detailed in the task model (see worksheets TM-1 and TM-2) and the agent model. We assume that the task selected is characterized as being knowledge intensive, and that formalization of the task and its related knowledge is considered a feasible enterprise from both a technical, economical and project perspective. Figure 5.3 gives a schematic view on the role of the knowledge model in relation to the other models.	
+u0105-013	105	paragraph	False	The knowledge model itself is a tool that helps us clarifying the structure of a knowledge-intensive information-processing task. The knowledge model of an application provides a specification of the data and knowledge structures required for the application. The model is developed as part of the analysis process. It is therefore phrased in the vocabulary of the application, meaning both the domain (e.g., cars, houses, ships) and the reasoning task (e.g., assessment, configuration, diagnosis). The knowledge model does not contain any implementation-specific terms. These are left for the design phase. It is seen as essential that during analysis implementation-specific considerations are left out as much	
+u0106-001	106	running_header	False	Knowledge Model Components	
+u0106-002	106	page_number	True	89	
+u0106-003	106	paragraph	False	as possible. For example, when we talk during analysis about “rules,” we mean the rules that the human experts talk about. Whether these natural rules are actually represented in the final system through a “rule” formalism, is purely a design issue, and not considered relevant during analysis. This clear separation frees the analyst from all worries concerning implementation-specific decisions. This requires, of course, that the analyst has a means of knowing that the knowledge models she writes down are “designable.” This issue is addressed in more detail in Chapter 11.	
+u0106-004	106	paragraph	False	The knowledge model has a structure that is in essence similar to traditional analysis models in software engineering. The reasoning task is described through a hierarchical decomposition of functions or “processes.” The data and knowledge types that the functions operate on are described through a schema that resembles a data model or object model. The notations are, on purpose, similar to the ones found in other contemporary methods. There are, of course, a number of crucial differences. At the end of this chapter we include a special section discussing in detail the differences between the CommonKADS knowledge model and analysis models in general software engineering. Experienced software engineers might first want to read that section before moving on.	
+u0106-005	106	heading	False	5.3.2 Knowledge Model Overview	
+u0106-006	106	paragraph	False	A knowledge model has three parts, each capturing a related group of knowledge structures. We call each part a knowledge category.	
+u0106-007	106	paragraph	False	The first category is called the domain knowledge. This category specifies the domain-specific knowledge and information types that we want to talk about in an application. For example, the domain knowledge of an application concerning medical diagnosis would contain definitions of relevant diseases, symptoms, and tests, as well as relationships between these types. A domain knowledge description is somewhat comparable to a “data model” or “object model” in software engineering.	
+u0106-008	106	paragraph	False	The second part of the knowledge model contains the inference knowledge. The inference knowledge describes the basic inference steps that we want to make using the domain knowledge. Inferences are best seen as the building blocks of the reasoning machine. In software engineering terms the inferences represent the lowest level of functional decomposition. Two sample inferences in a medical diagnosis application could be a “hypothesize” inference that associates symptoms with a possible disease, and a “verify” inference that identifies tests that can be used to ascertain that a certain disease is indeed the factor that causes the observed symptoms.	
+u0106-009	106	paragraph	False	The third category of knowledge is the task knowledge. Task knowledge describes what goal(s) an application pursues, and how these goals can be realized through a decomposition into subtasks and (ultimately) inferences. This “how” aspect includes a description of the dynamic behavior of tasks, i.e., their internal control. For example, a simple medical diagnosis application could have DIAGNOSIS as its top-level task, and define that it can be realized through a repeated sequence of invocations of the “hypothesize” and “verify”	
+u0107-001	107	running_header	False	Chapter 5	
+u0107-002	107	page_number	True	90	
+u0107-003	107	figure_label	False	Task knowledge	
+u0107-004	107	figure_label	False	task goals task decomposition task control	
+u0107-005	107	figure_label	False	DIAGNOSIS (task)	
+u0107-006	107	figure_label	False	Inference knowledge	
+u0107-007	107	figure_label	False	basic inferences roles	
+u0107-008	107	figure_label	False	hypothesize (inference)	
+u0107-009	107	figure_label	False	verify (inference)	
+u0107-010	107	figure_label	False	Domain knowledge domain types domain rules domain facts	
+u0107-011	107	figure_label	False	Disease (type)	
+u0107-012	107	figure_label	False	Symptom (type)	
+u0107-013	107	figure_label	False	Test (type)	
+u0107-014	107	caption	False	Figure 5.4 Overview of knowledge categories in the knowledge model. At the right some examples are shown of knowledge elements in a medical diagnosis domain.	
+u0107-015	107	paragraph	False	inferences. Task knowledge is similar to the higher levels of functional decomposition in software engineering, but also includes control over the functions involved.	
+u0107-016	107	paragraph	False	Figure 5.4 gives a brief overview of the three knowledge categories, as well as some sample knowledge elements in each category. In the following sections, we discuss each of the three categories in more detail.	
+u0107-017	107	heading	False	5.3.3 Knowledge-Model Notations	
+u0107-018	107	paragraph	False	As we will see in the next section, we model domain knowledge with a notation similar to a UML class diagram. A difference is that in knowledge modelling we do not model functions (i.e., operations, methods) within information objects. Thus, we will see that the notion of “concept” is almost the same as a UML class, but without any operations. This difference is due to the special role that functions (i.e., inferences and tasks) have within knowledge modelling. The reader is referred to the final section of this chapter for a more elaborate discussion of this topic.	
+u0107-019	107	paragraph	False	Task and inference knowledge have their own special graphical notations, as there is no direct UML equivalent. You will also note that the graphical notation is based on an underlying textual notation. We introduce this textual notation at some places (in particular for task knowledge) in a loose, informal manner. Where possible, we limit the knowledge-	
+u0108-001	108	running_header	False	Knowledge Model Components	
+u0108-002	108	page_number	True	91	
+u0108-003	108	paragraph	False	model notations to the diagrams. Details of the language can be found in the appendix. Additional detail and examples of knowledge models are available on the CommonKADS website, together with language support tools.	
+u0108-004	108	heading	False	5.4 Domain Knowledge	
+u0108-005	108	paragraph	False	The domain knowledge describes the main static information and knowledge objects in an application domain. A domain-knowledge description typically consists of two types of ingredients: namely one or more domain schemas and one or more knowledge bases:	
+u0108-006	108	paragraph	False	Domain schema A domain schema is a schematic description of the domain-specific knowledge and information through a number of type definitions. The schema describes the static information/knowledge structure of the application domain. As we will see in Chapter 13, it may also contain generalizations of the domain structures in several directions. From a general software-engineering point of view the domain schema resembles a data model or object model.	
+u0108-007	108	paragraph	False	Knowledge base A knowledge base contains instances of the types specified in a domain schema. A major difference between a knowledge system and, for example, a database application is that in database applications, one is, during analysis, seldom interested in the actual facts that have to be placed in the database. In a knowledge system, a knowledge base typically contains certain pieces of knowledge such as rules, which are of interest (although also to a limited extent, as we will see later on). In knowledge modelling we typically distinguish multiple knowledge bases containing different types of knowledge (e.g., instances of different rule types).	
+u0108-008	108	paragraph	False	In the remainder of this section we show how one can specify a domain schema and a knowledge base. As illustrations we use examples derived from a simple application concerning the diagnosis of problems with a car. Figure 5.5 shows in an intuitive fashion some pieces of knowledge that are found in in this domain.	
+u0108-009	108	heading	False	5.4.1 Domain-Schema Specification	
+u0108-010	108	paragraph	False	The knowledge model provides a set of modelling constructs to specify a domain schema of an application. Most constructs are similar to the ones encountered in modern O-O data models. In particular we follow as much as possible the notations provided by the UML class diagram. A synopsis of the class-diagram notation can be found in Section 14.4. As the UML description is written as a self-contained section, there is some overlap with the descriptions in this chapter.	
+u0108-011	108	paragraph	False	In addition to the class diagram, constructs are included to cover modelling aspects that are specific to knowledge-intensive systems. In practice, the three main modelling constructs are CONCEPT, RELATION, and RULE TYPE. In addition, several other constructs	
+u0109-001	109	running_header	False	Chapter 5	
+u0109-002	109	page_number	True	92	
+u0109-003	109	figure_label	False	fuse blown	
+u0109-004	109	figure_label	False	fuel tank empty	
+u0109-005	109	figure_label	False	battery low	
+u0109-006	109	figure_label	True	1	
+u0109-007	109	figure_label	True	4	
+u0109-008	109	figure_label	True	5	
+u0109-009	109	figure_label	True	2	
+u0109-010	109	figure_label	True	3	
+u0109-011	109	figure_label	True	6	
+u0109-012	109	figure_label	False	fuse inspection broken	
+u0109-013	109	figure_label	False	battery dial zero	
+u0109-014	109	figure_label	False	gas dial zero	
+u0109-015	109	figure_label	False	gas in engine false	
+u0109-016	109	figure_label	False	power off	
+u0109-017	109	figure_label	True	7	
+u0109-018	109	figure_label	True	8	
+u0109-019	109	figure_label	True	9	
+u0109-020	109	figure_label	False	engine behavior does not start	
+u0109-021	109	figure_label	False	engine behavior stops	
+u0109-022	109	caption	False	Figure 5.5 Knowledge pieces in the car-diagnosis domain.	
+u0109-023	109	paragraph	False	are available such as SUPERTYPE-OF/SUBTYPE-OF and AGGREGATE/PART. A basic set of constructs is introduced in this chapter. Chapter 13 describes some more advanced modelling constructs.	
+u0109-024	109	paragraph	False	Concept A CONCEPT describes a set of objects or instances which occur in the application domain and which share similar characteristics. The notion of concept is similar to what is called “class” or “object class” in other approaches. A difference with object-oriented approaches is that we do not include functions (i.e., operations, methods) in the concept descriptions. Examples of concepts in the car domain could be a gas tank and a battery. Concepts can be both concrete things in the world, like the examples above, or abstract entities such as a car design.	
+u0109-025	109	paragraph	False	Characteristics of concepts can be described in various ways. The simplest way is to define an ATTRIBUTE of a concept. An attribute can hold a VALUE: a piece of information that instances of the concept can hold. These pieces of information should be atomic, meaning that they are represented as simple values. Thus, a concept cannot have an attribute containing an instance of another concept as its value. Such things have to described using other constructs (typically relations; see further).	
+u0109-026	109	paragraph	False	For each attribute, a VALUE TYPE needs to be defined, specifying the allowable values for the attribute. Standard value types are provided such as boolean, number (real, integer, natural), number ranges, and text strings, as well as the possibility to define sets of symbols (e.g., “normal” and “abnormal”). The value type UNIVERSAL allows any value. In the appendix a full listing of standard value types can be found. By default, attributes have	
+u0110-001	110	running_header	False	Knowledge Model Components	
+u0110-002	110	page_number	True	93	
+u0110-003	110	figure_label	False	fuel tank	
+u0110-004	110	figure_label	False	gas dial	
+u0110-005	110	figure_label	False	status: {full, almost-empty, empty}	
+u0110-006	110	figure_label	False	value: dial-value	
+u0110-007	110	figure_label	False	CONCEPT gas dial; ATTRIBUTES: value: dial-value; END CONCEPT gas-dial;	
+u0110-008	110	figure_label	False	CONCEPT fuel-tank; ATTRIBUTES status:  {full, almost-empty, empty}; END CONCEPT fuel-tank;	
+u0110-009	110	figure_label	False	VALUE-TYPE dial-value; VALUE-LIST: {zero, low, normal}; TYPE: ORDINAL; END VALUE-TYPE dial-value;	
+u0110-010	110	caption	False	Figure 5.6 Graphical and textual specification of concepts and their attributes and corresponding value types. A concept is graphically represented as a box consisting of two parts. The concept name is written in the upper half. Attributes are listed in the lower half, together with the names of their value-types. The textual specification is an explicit value-type definition.	
+u0110-011	110	paragraph	False	a cardinality of 0–1, meaning that for each instance an attribute can optionally store one value. Other types of cardinality have to be defined explicitly.	
+u0110-012	110	paragraph	False	Two sample concept definitions with attributes are given in Figure 5.6. As can be seen in this figure, we use both textual and graphical representations for knowledge-model components. The textual representation is the “baseline,” and may contain details that are not easy (or not necessary) to represent graphically.	
+u0110-013	110	paragraph	False	Graphically, concepts are shown as a box consisting of two parts. The concept name is written in bold face in the upper half. Attributes are listed in the lower half, together with the names of their value types. The textual specification shows that the type for the attribute value of gas-dial is defined explicitly as a separate VALUE TYPE. This is typically useful if one expects more than one concept attribute to use this value type. If concepts occur at more than one place in diagrams, the attribute compartment can be omitted the second time.	
+u0110-014	110	paragraph	False	Figure 5.7 shows some other concepts, in this case connected to an apple-classification problem. In the right-hand part of this figure a number of instances of apple-class are shown. For instances the UML notation for objects is used: the name of the instance plus the name of the concept it belongs to are written in bold and underlined.	
+u0110-015	110	paragraph	False	Concepts are usually the starting point for domain modelling. One important reason for defining something as a separate concept and not as an attribute of another concept is that it deserves to have its own “existence” independent of other concepts. Identification	
+u0111-001	111	running_header	False	Chapter 5	
+u0111-002	111	page_number	True	94	
+u0111-003	111	figure_label	False	apple	
+u0111-004	111	figure_label	False	apple class	
+u0111-005	111	figure_label	False	has class	
+u0111-006	111	figure_label	False	color: {yellow, yellow-green, green} rusty-surface: boolean greasy-surface: boolean form: {flat, high}	
+u0111-007	111	figure_label	False	Granny Smith:	
+u0111-008	111	figure_label	False	Golden Delicious:	
+u0111-009	111	figure_label	False	apple class	
+u0111-010	111	figure_label	False	apple class	
+u0111-011	111	figure_label	False	Present of England:	
+u0111-012	111	figure_label	False	Grey Reinet:	
+u0111-013	111	figure_label	False	apple class	
+u0111-014	111	figure_label	False	apple class	
+u0111-015	111	caption	False	Figure 5.7 The concepts “apple” and “apple-class.” In the right-hand part of this figure a number of instances of apple-class are shown. For instances the UML notation for objects is used: the name of the instance plus the name of the concept it belongs to are written in bold and underlined.	
+u0111-016	111	paragraph	False	of concepts cannot be done in a neutral way: what is considered a concept depends on the context provided by the application domain. This scoping provided by the application (both by the domain itself and by the task) enables keeping the domain-modelling process “do-able.” If this context does not exist, inexperienced knowledge engineers either model too much or, alternatively, do not produce anything because they are scared off by the complexity that comes with a widely applicable schema.	
+u0111-017	111	paragraph	False	Relation Relations between concepts are defined with the RELATION or BINARY RELATION construct. Relations can be used in the standard entity-relationship (E-R) fashion, but can also be used for more complicated types of modelling. Relations are defined through a specification of ARGUMENTs. For each argument the CARDINALITY (sometimes called “multiplicity”) can be defined. The default cardinality is 1, meaning that the participation in the relation is obligatory. In addition, one can specify a ROLE for an argument, identifying the role the argument plays in the relation. Relations can have any number of arguments. However, the bulk of relations have precisely two arguments. Therefore, a specialized construct BINARY RELATION is provided. Relations may also have attributes, just like concepts. Such attributes are values that depend on the relation context, and not just on one of its arguments. The standard example of such an attribute is the wedding-date of the married-to relation between two people.	
+u0112-001	112	running_header	False	Knowledge Model Components	
+u0112-002	112	page_number	True	95	
+u0112-003	112	figure_label	False	a)	
+u0112-004	112	figure_label	False	car	
+u0112-005	112	figure_label	False	person	
+u0112-006	112	figure_label	True	0+	
+u0112-007	112	figure_label	True	0-1	
+u0112-008	112	figure_label	False	ownership	
+u0112-009	112	figure_label	False	b)	
+u0112-010	112	figure_label	False	car	
+u0112-011	112	figure_label	False	person	
+u0112-012	112	figure_label	False	owned-by	
+u0112-013	112	figure_label	False	c)	
+u0112-014	112	figure_label	False	car	
+u0112-015	112	figure_label	False	person	
+u0112-016	112	figure_label	False	ownership	
+u0112-017	112	figure_label	False	purchase date: date;	
+u0112-018	112	caption	False	Figure 5.8 Three graphical representations of a binary relation for the car example. Part a) shows the simple nondirectional representation. The name of the relation is written as a label next to the line connecting the relation arguments. The numbers indicate the minimum and maximum cardinality of the relation argument. Part b) shows the same relation, but with a directional name. An arrow is included to reflect the directional nature. Part c) shows a more complex representation, in which the relation becomes an object in its own right. The relation box is attached by a dashed line to the relation line. The relation box may contain attribute definitions. Also, the relation itself may be involved as an argument in other relations.	
+u0112-019	112	paragraph	False	Binary relations can be shown graphically in a number of ways. The simplest form is just to draw a line between two concepts and label it with the name of the relation. An example of this is shown in Figure 5.8a. The relation ownership holds between instances of car and instances of person. The number close to the concept box indicates the cardinality: a car can be owned by at most one person; a person can own any number of cars. If the name of a binary relation is of a directional nature, an arrow may point to indicate the direction. This is the case in Figure 5.8b. The relation owned-by has a direction from the car to the person who owns it. In the case of directional relation names, there may also	
+u0113-001	113	running_header	False	Chapter 5	
+u0113-002	113	page_number	True	96	
+u0113-003	113	paragraph	False	be a need to introduce an inverse relation (e.g., owns). Generally speaking, it is best to choose as much as possible nondirectional relation names. Nondirectional names emphasize the static characteristics of a relationship, and are thus the least likely to change when the functionality of the application changes.	
+u0113-004	113	paragraph	False	If a relation has attributes of its own, or if the relation itself takes part in other relations, this simple relation representation is not sufficient. In that case we omit the text label and draw the relation in a fashion similar to concepts: namely as a box with attributes connected with a dashed line to the relation line. This graphical representation is shown in Figure 5.8c. This particular representation is also called reification of a relation. Mathematically speaking, one treats a relation tuple as a single, complex object. Relation reification is a powerful modelling mechanism that can be used in many knowledge-intensive domains. The textual description follows quite naturally from the graphical one. An example is shown below:	
+u0113-005	113	code	True	"BINARY-RELATION owned-by;
+INVERSE: owns;
+ARGUMENT-1: car;
+CARDINALITY: 0-1;
+ARGUMENT-2: person;
+CARDINALITY: ANY;
+ATTRIBUTES:
+purchase-date: DATE;
+END BINARY-RELATION owned-by;"	
+u0113-006	113	paragraph	False	This sample specification captures a relation type that is a mix of Figure 5.8b+c. This relation is a binary relation and thus has exactly two arguments. The relation name is directional (from car to person), and thus the INVERSE slot is used to indicate the inverse relation name (owns, from person to car). Note that the implied meaning of the cardinality slot of an argument is that it specifies the number of times that one instance of the argument may participate in the relation with one particular related object. In the graphical representation it is common to draw it the other way around: the fact that a car can be owned by at most one person is indicated at the “person” side of the relation (see Figure 5.8). The sample relation also has an attribute purchase-date. This is necessary because the attribute value is dependent on both arguments car and person.	
+u0113-007	113	paragraph	False	Relations with three or more arguments are shown with a different notation. The relation name is placed in a diamond-shaped box, with arguments linked to the diamond. An example of a four-place relation is shown in Figure 5.9. In this figure we try to model an observation in a medical context. The relation has four arguments: (1) the agent making the observation, (2) the patient for which the observation is made, (3) the location in which the observation is made (hospital ward, outpatient clinic), and (4) the type of observable (e.g., skin color, heart sounds). Again, the relation is represented here as a reified relation. This is necessary because the relation itself has three attributes: namely the observed value and a time stamp (date plus time).	
+u0114-001	114	running_header	False	Knowledge Model Components	
+u0114-002	114	page_number	True	97	
+u0114-003	114	figure_label	False	agent	
+u0114-004	114	figure_label	False	patient	
+u0114-005	114	figure_label	False	name position	
+u0114-006	114	figure_label	False	name diagnosis	
+u0114-007	114	figure_label	False	location	
+u0114-008	114	figure_label	False	observable	
+u0114-009	114	figure_label	False	department hospital	
+u0114-010	114	figure_label	False	type	
+u0114-011	114	figure_label	False	observation	
+u0114-012	114	figure_label	False	value date time	
+u0114-013	114	caption	False	Figure 5.9 A four-place relation modelling an observation about a patient in a hospital setting. In these multiargument relations there should not be a relation argument which completely depends on another argument.	
+u0114-014	114	paragraph	False	Analysts usually try to reduce relations with three or more arguments to binary relations. This can be done if one of the relation arguments fully depends on another relation argument. This is not the case in the observation relation: each argument is necessary to uniquely identify a relation instance. For example, the same observable could be observed at the same location for a certain patient by two different agents (e.g., a doctor and a nurse). In this particular example we could even turn it into a five-place relation by introducing a time-stamp as an extra concept (replacing the time and date attributes in the relation itself). Again, such a decision depends on whether one views a time-stamp as being a “first-class” object in its own right in the context of this application (see the discussion before on concepts and attributes).	
+u0114-015	114	paragraph	False	Reified relations provide powerful forms of abstraction. The resulting concept can be treated in a similar way as “normal” concepts. From a formal point of view, reified relations are of the form of second-order relations. Reified relations occur in any domain with a certain degree of complexity (see, e.g., the application relation in Chapter 10).	
+u0114-016	114	paragraph	False	Sub/supertype The knowledge model supports the specification of generalization/specialization relations. Concepts can be organized in subtype hierarchies through the SUBTYPE-OF construct. The subtype definition is placed inside the definition of the subconcept. The examples in Figure 5.10 define two subconcepts of residence. Subconcepts inherit the attributes and relations of the supertype, and may add their own, such as the entrance-floor of an apartment. Defining subtypes is not limited to concepts. Rela-	
+u0115-001	115	running_header	False	Chapter 5	
+u0115-002	115	page_number	True	98	
+u0115-003	115	figure_label	False	residence	
+u0115-004	115	figure_label	False	"CONCEPT apartment; DESCRIPTION: ""part of of a larger estate""; SUB-TYPE-OF: residence; ATTRIBUTES: entrance-floor: NATURAL; lift-available: BOOLEAN; END CONCEPT apartment;"	
+u0115-005	115	figure_label	False	"CONCEPT house; DESCRIPTION: ""a residence with its own territory""; SUB-TYPE-OF: residence; ATTRIBUTES: square-meters: NATURAL; END CONCEPT house;"	
+u0115-006	115	figure_label	False	house	
+u0115-007	115	figure_label	False	apartment	
+u0115-008	115	figure_label	False	square-meters: natural	
+u0115-009	115	figure_label	False	entrance-floor: natural lift-available: boolean	
+u0115-010	115	caption	False	Figure 5.10 Subtype relations are shown graphically through unlabeled lines, with an large open arrowhead pointing to the supertype. In the textual description, the subtype specification should be part of the subconcept.	
+u0115-011	115	paragraph	False	tions can also have subtypes. For example, a relation ownership of a vehicle could be specialized into car-ownership and bicycle-ownership.	
+u0115-012	115	paragraph	False	Subtypes are shown graphically through unlabeled lines, with a large open arrowhead pointing to the supertype. Figure 5.11 shows subtypes of concepts in the car domain. There are two hierarchies, one for car-state and one for car-observable. This distinction between observables and states is a distinction made in many diagnostic applications. The states are further divided into states that we can notice in some way (and thus can give rise to a complaint) and states that are completely internal to the system (invisible-care-state). This figure in fact represents information about the nodes in Figure 5.5 plus a number of supertypes that give additional meaning to each node.	
+u0115-013	115	paragraph	False	Note that for most subtypes in Figure 5.11 no new attributes are added. Instead, the value set of an inherited attribute such as status is restricted. Typically, three types of specialization can be introduced when creating a subtype:	
+u0115-014	115	paragraph	False	1. New feature Add a new attribute or a new participation in a relation.	
+u0115-015	115	paragraph	False	2. Type restriction Restrict the value set of an attribute or the types of related concepts.	
+u0115-016	115	paragraph	False	3. Cardinality restriction Restrict the number of attribute values or the number of participations in a relation.	
+u0115-017	115	paragraph	False	Sometimes it is useful to introduce subtypes even without any specialized features. This is done if a term acts as a central concept in an application domain. Such subtypes can be seen as “blown-up attributes,” because technically speaking they can always be replaced by introducing an attribute, where the subtypes appear as possible values. These modelling issues are discussed in more detail in Chapter 7.	
+u0116-001	116	running_header	False	Knowledge Model Components	
+u0116-002	116	page_number	True	99	
+u0116-003	116	figure_label	False	car observable	
+u0116-004	116	figure_label	False	car state	
+u0116-005	116	figure_label	False	value: universal	
+u0116-006	116	figure_label	False	status: universal observable: boolean	
+u0116-007	116	figure_label	False	visible car state	
+u0116-008	116	figure_label	False	invisible car state	
+u0116-009	116	figure_label	False	observable: {true}	
+u0116-010	116	figure_label	False	observable: {false}	
+u0116-011	116	figure_label	False	gas dial	
+u0116-012	116	figure_label	False	battery dial	
+u0116-013	116	figure_label	False	fuse	
+u0116-014	116	figure_label	False	value: dial value	
+u0116-015	116	figure_label	False	value: dial-value	
+u0116-016	116	figure_label	False	status: {normal, blown}	
+u0116-017	116	figure_label	False	power	
+u0116-018	116	figure_label	False	fuse inspection	
+u0116-019	116	figure_label	False	battery	
+u0116-020	116	figure_label	False	status: {on, off}	
+u0116-021	116	figure_label	False	engine behavior	
+u0116-022	116	figure_label	False	status: {normal, low}	
+u0116-023	116	figure_label	False	value: {normal, broken}	
+u0116-024	116	figure_label	False	status: {normal, does-not-start, stops}	
+u0116-025	116	figure_label	False	fuel tank	
+u0116-026	116	figure_label	False	gas in engine	
+u0116-027	116	figure_label	False	status: boolean	
+u0116-028	116	figure_label	False	status: {full, almost-empty, empty}	
+u0116-029	116	caption	False	Figure 5.11 Subtype relations between concepts in the car-diagnosis domain.	
+u0116-030	116	paragraph	False	In Chapter 13 we introduce more sophisticated methods for defining sub- and supertypes. In particular, we allow for multiple subtype hierarchies along different dimensions, where each dimension represents a different “viewpoint” on a concept. The need for multiple hierarchies turns up in many real-life applications.	
+u0116-031	116	paragraph	False	Rule type So far, the reader may have wondered what the difference is between a domain schema and a traditional data model. However, the situation becomes more complex when we want to model the directed lines in Figure 5.5. These lines represent dependencies between car concepts. If we want to represent these dependencies in a schematic form (without listing all the instances), how can we do this? Take two examples of dependencies between car states that can be derived from this figure (represented in a simple intuitive logical language):	
+u0116-032	116	code	True	"FUEL-TANK.status = empty => GAS-IN-ENGINE.status = false
+BATTERY.status = low => POWER.status = off"	
+u0116-033	116	paragraph	False	These dependencies are a sort of natural rules, indicating a logical relationship between two logical statements. The logical statements in such rules are typically expressions about an attribute value of a concept. These rules are thus a special type of relation. The relation	
+u0117-001	117	running_header	False	Chapter 5	
+u0117-002	117	page_number	True	100	
+u0117-003	117	paragraph	False	is not (as usual) between concept instances themselves, but between expressions about concepts.	
+u0117-004	117	paragraph	False	In describing a domain schema for an application there is usually a need to describe such rules in a schematic way. For example, we would like to describe the general structure of the dependencies in Figure 5.5. The same is true for the knowledge rules in the beginning of this chapter in Figure 5.1. To model the structure of such rules we provide a RULE TYPE construct. The rule type for modelling the two rules listed above would look like this:	
+u0117-005	117	code	True	"RULE-TYPE state-dependency;
+ANTECEDENT: invisible-car-state;
+CARDINALITY: 1;
+CONSEQUENT: car-state;
+CARDINALITY: 1;
+CONNECTION-SYMBOL:
+causes;
+END RULE-TYPE state-dependency;"	
+u0117-006	117	paragraph	False	A rule-type definition looks a bit like a relation, where the ANTECEDENT and the CONSEQUENT can be seen seen as arguments. But the arguments are of a different nature. Antecedents and consequents of a rule type are not concept instances, but represent expressions about those instances. For example, the statement that invisible-car-state is the antecedent in this rule type means that the antecedent may contain any expression about invisible-car-state. Examples of instances of antecedent expressions are fuel-tank.status = empty and battery.status = low.	
+u0117-007	117	paragraph	False	The rule type state-dependency models six of the arrows in Figure 5.5, namely lines 2–3 and 6–9 (see the numbers in the figure), precisely those between concepts of type car-state. The other three dependencies do not follow the structure of the state-dependency rule type. The dependencies 1, 4, and 5 connect an invisible car state to an expression about a car-observable. These rules represent typical manifestations of these internal states. The rule type below models this rule structure:	
+u0117-008	117	code	True	"RULE-TYPE manifestation-rule;
+DESCRIPTION: ""Rule stating the relation between an internal state
+and its external behavior in terms of an observable value"";
+ANTECEDENT:
+invisible-car-state;
+CONSEQUENT:
+car-observable;
+CONNECTION-SYMBOL:
+has-manifestation;
+END RULE-TYPE manifestation-rule;"	
+u0117-009	117	paragraph	False	The rule-type construct enables us to realize the requirement posed earlier in this chapter, namely to structure a knowledge base into smaller partitions (e.g., rule sets) which share a similar structure (cf. Figure 5.2). A rule type describes “natural” rules: logical connections that experts tell you about in a domain. The rules need not (and usually are	
+u0118-001	118	running_header	False	Knowledge Model Components	
+u0118-002	118	page_number	True	101	
+u0118-003	118	paragraph	False	not) strictly logical dependencies such as implications. Often, they indicate some heuristic relationship between domain expressions. For this reason, we specify for each rule type a CONNECTION SYMBOL that can be used to connect the antecedent and the consequent, when writing down a rule instance. The examples of dependencies mentioned earlier in this section would look like this as instances of the state-dependency rule type:	
+u0118-004	118	code	True	"fuel-supply.status = blocked
+CAUSES
+gas-in-engine.status = false;"	
+u0118-005	118	code	True	"battery.status = low
+CAUSES
+power.value = off;"	
+u0118-006	118	paragraph	False	Note that the examples of rule types exploit the subtype hierarchy of Figure 5.11 to provide types for the antecedent and the consequent of the causal rules. Figure 5.12 shows the graphical representation of a rule type, using the two rule types of the car domain as examples. A directed line is drawn from the antecedent(s) to the connection symbol, and from the connection symbol to the consequent. The rule-type name is placed in an ellipse and connected with a dashed line to the connection symbol. The dashed-line notation is used because of the similarity between a rule type and a “relation as class”: instances of both are complex entities. The numbers connected to the lines indicate the cardinality. The cardinality is used to put restrictions on the minimum and maximum number of expressions in the antecedent and/or consequent. In this case the rules must have precisely one condition and conclusion.	
+u0118-007	118	paragraph	False	In this way we can build a number of rule types for a domain that capture in a schematic way knowledge types that we find useful to distinguish. In Figure 5.13 you see a rule type for the knowledge rules presented earlier this chapter as a challenge (see Figure 5.1). Below the schema itself the actual rules are listed as “instances” of this rule type. For the moment we assume an intuitive informal representation of these instances. Later (see Chapter 13) we introduce more precise syntax for writing down rule-type instances.	
+u0118-008	118	paragraph	False	Please note that the notion of “rule” as we use it here is not connected in any way to the implementation-specific rule formalisms. It might be the case that such a formalism turns out to be an adequate coding technique, but there is no guarantee nor a need for this to be true. The rule types are an analysis vehicle and should capture the structural logical dependencies that occur in an application domain, independent of their final representation in a software system.	
+u0118-009	118	heading	False	5.4.2 Knowledge Base	
+u0118-010	118	paragraph	False	A domain schema describes domain-knowledge types, such as concepts, relations, and rule types. A knowledge base contains instances of those knowledge types. For example, in the car-diagnosis domain we could have a knowledge base with instances of the rule types	
+u0119-001	119	running_header	False	Chapter 5	
+u0119-002	119	page_number	True	102	
+u0119-003	119	figure_label	True	1	
+u0119-004	119	figure_label	True	1	
+u0119-005	119	figure_label	False	invisible car state	
+u0119-006	119	figure_label	False	car state	
+u0119-007	119	figure_label	False	causes	
+u0119-008	119	figure_label	False	state dependency	
+u0119-009	119	figure_label	True	1	
+u0119-010	119	figure_label	True	1	
+u0119-011	119	figure_label	False	has manifestation	
+u0119-012	119	figure_label	False	car observable	
+u0119-013	119	figure_label	False	invisible car state	
+u0119-014	119	figure_label	False	manifestation rule	
+u0119-015	119	caption	False	Figure 5.12 Graphical representation of a rule type. A directed line is drawn from the antecedent(s) to the connection symbol, and from the connection symbol to the consequent. The rule-type name is placed in an ellipse and connected by a dashed line to the connection symbol. The numbers indicate the cardinality (the minimum/maximum number of expressions in the antecedent/consequent).	
+u0119-016	119	figure_label	False	person	
+u0119-017	119	figure_label	False	loan	
+u0119-018	119	figure_label	True	1+	
+u0119-019	119	figure_label	False	restricts	
+u0119-020	119	figure_label	False	name: string income: integer	
+u0119-021	119	figure_label	False	amount: integer interest-rate: number	
+u0119-022	119	figure_label	False	loan constraint	
+u0119-023	119	figure_label	False	person.income <= 10,000 RESTRICTS loan.amount <= 2,000	
+u0119-024	119	figure_label	False	person.income > 10,000 AND person.income <= 20,000 RESTRICTS loan.amount <= 3,000	
+u0119-025	119	caption	False	Figure 5.13 Rule type for loan-assessment knowledge.	
+u0120-001	120	running_header	False	Knowledge Model Components	
+u0120-002	120	page_number	True	103	
+u0120-003	120	paragraph	False	state-dependency and manifestation-rule. Figure 5.14 shows how we can define such a knowledge base. A knowledge-base specification consists of two parts:	
+u0120-004	120	paragraph	False	1. The USES slot defines which types of domain-knowledge instances are stored in the knowledge base. The format is:	
+u0120-005	120	paragraph	False	< type > FROM < domain schema >	
+u0120-006	120	paragraph	False	where the latter part defines in which domain schema the type is defined. In the car example we have only one schema, but we will see in Chapter 13 that in more complex applications there is often a need to introduce multiple domain schemas.	
+u0120-007	120	paragraph	False	2. The EXPRESSIONS slot contains the actual instances. The rule instances can be described in a semiformal way, where the connection symbol is used to separate the antecedent expression from the consequent. Alternatively, a formal language can be used here. It should be noted, however, that knowledge bases may easily change in form and extent during analysis, so it is important to avoid excessive formalization of the rule instances in cases where the knowledge type has not been verified and validated yet.	
+u0120-008	120	paragraph	False	Figure 5.14 shows a sample knowledge base, containing the causal model of the car application. It uses the two rule types defined in Figure 5.12. The instances in Figure 5.14 correspond to the knowledge pieces listed in Figure 5.5.	
+u0120-009	120	paragraph	False	The fact that a notion like a knowledge base exists is a typical characteristic of knowledge modelling. For a database one would not dream of writing part of the actual data set that will be stored in the database during analysis. In knowledge modelling, these instances are of interest: they contain the actual knowledge on which the reasoning process is based.	
+u0120-010	120	paragraph	False	This does not mean that our knowledge bases have to be completed during analysis. Often, the knowledge engineer will be satisfied in the early phases of development with a partial set of instances, and complete the knowledge bases once the knowledge model is stable enough.	
+u0120-011	120	paragraph	False	The separation of “domain schema” and “knowledge base” means that we have to reinterpret the term “knowledge acquisition” as consisting of at least two steps: (1) defining a knowledge type such as a rule type, and (2) eliciting the instances of this type and putting them in a knowledge base. There is often a feedback loop between these two steps, where the type definition can be seen as a hypothesis about the format of certain knowledge structures in a domain, and the knowledge-elicitation process functions as a verification or falsification of this hypothesis by answering the question: can we elicit (a sufficient amount of) knowledge of this form?	
+u0120-012	120	paragraph	False	The techniques that can be used for knowledge elicitation vary considerably. A wealth of techniques exist to support this, ranging from manual methods (e.g., interview techniques) to automated learning techniques. A discussion of this topic can be found in Chapter 8.	
+u0121-001	121	running_header	False	Chapter 5	
+u0121-002	121	page_number	True	104	
+u0121-003	121	code_comment	False	"KNOWLEDGE-BASE car-network;
+USES:
+state-dependency FROM car-diagnosis-schema,
+manifestation-rule FROM car-diagnosis-schema;
+EXPRESSIONS:
+/* state dependencies */"	
+u0121-004	121	code	True	"fuse.status = blown CAUSES power.status = off;
+battery.status = low
+CAUSES power.status = off;
+power.status = off CAUSES
+engine-behavior.status = does-not-start;
+fuel-tank.status = empty CAUSES gas-in-engine.status = false;
+gas-in-engine.status = false CAUSES
+engine-behavior.status = does-not-start;
+gas-in-engine.status = false CAUSES
+engine-behavior.status = stops;"	
+u0121-005	121	code_comment	False	/* manifestation rules */	
+u0121-006	121	code	True	"fuse.status = blown HAS-MANIFESTATION
+fuse-inspection.value = broken;
+battery.status = low HAS-MANIFESTATION battery-dial.value = zero;
+fuel-tank.status = empty HAS-MANIFESTATION gas-dial.value = zero;
+END KNOWLEDGE-BASE car-network;"	
+u0121-007	121	caption	False	Figure 5.14 The knowledge base “car-network” contains instances of the rule types state-dependency and manifestation-rule.	
+u0121-008	121	heading	False	5.5 Inference Knowledge	
+u0121-009	121	paragraph	False	Domain knowledge is described as a static information/knowledge structure of the application domain. In the inference knowledge we describe how these static structures can be used to carry out a reasoning process. The main ingredients of the inference knowledge are the inferences, the knowledge roles, and the transfer functions.	
+u0121-010	121	heading	False	5.5.1 What Are Inferences?	
+u0121-011	121	paragraph	False	The inference knowledge in the knowledge model describes the lowest level of functional decomposition. These basic information-processingunits are called “inferences” in knowledge modelling. An inference carries out a primitive reasoning step. Typically, an inference uses knowledge contained in some knowledge base to derive new information from its dynamic input.	
+u0121-012	121	paragraph	False	Why do we give primitive functions such a special status? A major reason is that inferences are indirectly related to the domain knowledge. This feature is realized through the notion of a knowledge role, as we will see further on in this section. This indirect	
+u0122-001	122	running_header	False	Knowledge Model Components	
+u0122-002	122	page_number	True	105	
+u0122-003	122	paragraph	False	coupling of inference and domain knowledge enables us to reuse inference descriptions, as we will see at length in Chapter 6.	
+u0122-004	122	paragraph	False	In software engineering it is common to request a process specification for every leaf function. The nature of the specification is usually left open: either procedural (algorithm, pseudocode) or declarative (pre- and post-conditions, invariants). In knowledge engineering, we take a more rigorous position:	
+u0122-005	122	paragraph	False	A leaf function (i.e., an inference) is fully described through a declarative specification of its input and output. The internal process of the inference is a black box, and is considered not of interest for knowledge modelling.	
+u0122-006	122	paragraph	False	This approach provides us with a guideline for deciding when to stop functional decomposition, a frequently occurring problem in system analysis. The guideline is in essence very simple: be satisfied with the grain size of your set of leaf functions, if and only if these inferences provide you with an understandable reasoning trace. This guideline builds on a property that many knowledge-intensive systems share: these systems need to explain their information-processing behavior in order for the results to be acceptable to the user.	
+u0122-007	122	heading	False	5.5.2 Inferences and Knowledge Roles	
+u0122-008	122	paragraph	False	The main feature that distinguishes an inference from a traditional “process” or “function” is the way in which the data on which the inference operates are described. Inference I/O is described in terms of functional roles: abstract names of data objects that indicate their role in the reasoning process. We call such a role a knowledge role. A typical example of a knowledge role is “hypothesis”: a functional name for a domain object that plays the role of a candidate solution.	
+u0122-009	122	paragraph	False	We distinguish two types of knowledge roles, namely dynamic roles and static roles. Dynamic roles are the run-time inputs and outputs of inferences. Each invocation of the inference typically has different instantiations of the dynamic roles. Let’s take an example inference. Assume we have a cover inference that uses a causal model to find explanations that could explain (“cover”) a complaint about the behavior of the car. Such an inference would have have two dynamic knowledge roles: (1) an input role complaint, denoting a	
+u0122-010	122	paragraph	False	domain object representing a complaint about the behavior of the system, and (2) an output role hypothesis, representing a single candidate solution.	
+u0122-011	122	paragraph	False	Static roles, on the other hand, are more or less stable over time. Static roles specify the collection of domain knowledge that is used to make the inference. For example, the above-mentioned inference cover could use the state-dependency network described in the previous section to find candidate solutions.	
+u0122-012	122	paragraph	False	Figure 5.15 shows a sample textual specification of the cover inference and its dynamic and static roles. The first part of the specification shows how the knowledge roles (both the dynamic and static ones) are bound to the domain. Objects of domain type visible-	
+u0123-001	123	running_header	False	Chapter 5	
+u0123-002	123	page_number	True	106	
+u0123-003	123	code	True	"INFERENCE cover;
+ROLES:
+INPUT: complaint;
+OUTPUT: hypothesis;
+STATIC: causal-model;
+SPECIFICATION:
+""Each time the inference is invoked, it generates a candidate
+solution that could have caused the complaint. The output
+should be an initial state in the state-dependency network
+which causally ‘covers’ the input complaint."";
+END INFERENCE cover;"	
+u0123-004	123	code	True	"KNOWLEDGE-ROLE complaint;
+TYPE: DYNAMIC;
+DOMAIN-MAPPING: visible-state;
+END KNOWLEDGE-ROLE complaint;"	
+u0123-005	123	code	True	"KNOWLEDGE-ROLE hypothesis;
+TYPE: DYNAMIC;
+DOMAIN-MAPPING: invisible-state;
+END KNOWLEDGE-ROLE hypothesis;"	
+u0123-006	123	code	True	"KNOWLEDGE-ROLE causal-model;
+TYPE: STATIC;
+DOMAIN-MAPPING: state-dependency FROM car-network;
+END KNOWLEDGE-ROLE causal-model;"	
+u0123-007	123	caption	False	Figure 5.15 The inference “cover” has two dynamic knowledge roles: the input role “complaint” and the output role “hypothesis.” The output is supposed to be a causal explanation of the complaint. The static knowledge role “causal model” provides the knowledge needed for making the inference.	
+u0123-008	123	paragraph	False	state can play the role of complaint. In our miniexample, this means that only instances of engine-behavior can be complaints (see Figure 5.11). The role hypothesis can be played	
+u0123-009	123	figure_label	False	by all invisible-states. The static role causal-model	
+u0123-010	123	figure_label	False	maps to the state dependencies in the	
+u0123-011	123	paragraph	False	knowledge base car-network.	
+u0123-012	123	paragraph	False	Figure 5.16a depicts in a graphical way how an inference is bound to domain-knowledge types via the intermediate route of knowledge roles. The graphical conventions used in this figure are discussed further on. The inference-domain mappings realize in fact a function-data decoupling, a feature we discuss in more detail in the final section of the chapter. As we will see, knowledge modelling differs in this significantly from standard methods, where the name of the domain object types would have been directly associated with the function. Figure 5.16b shows the data-flow diagram (DFD) representation of Figure 5.16a. In this figure the knowledge roles have disappeared and are replaced with domain-specific data types. The DFD representation is much simpler but makes reuse of inference knowledge more difficult. As we will see in Chapter 6, the introduction of knowl-	
+u0124-001	124	running_header	False	Knowledge Model Components	
+u0124-002	124	page_number	True	107	
+u0124-003	124	figure_label	False	inference knowledge	
+u0124-004	124	figure_label	False	dynamic input role	
+u0124-005	124	figure_label	False	inference	
+u0124-006	124	figure_label	False	dynamic output role	
+u0124-007	124	figure_label	False	complaint	
+u0124-008	124	figure_label	False	hypothesis	
+u0124-009	124	figure_label	False	cover	
+u0124-010	124	figure_label	False	static role	
+u0124-011	124	figure_label	False	a)	
+u0124-012	124	figure_label	False	causal model	
+u0124-013	124	figure_label	False	inference-domain mapping	
+u0124-014	124	figure_label	False	inference-domain mapping	
+u0124-015	124	figure_label	False	inference-domain mapping	
+u0124-016	124	figure_label	False	invisible car state	
+u0124-017	124	figure_label	False	state dependency	
+u0124-018	124	figure_label	False	visible car state	
+u0124-019	124	figure_label	False	rule type	
+u0124-020	124	figure_label	False	concept	
+u0124-021	124	figure_label	False	concept	
+u0124-022	124	figure_label	False	domain knowledge	
+u0124-023	124	figure_label	False	visible car state	
+u0124-024	124	figure_label	False	invisible car state	
+u0124-025	124	figure_label	False	cover	
+u0124-026	124	figure_label	False	b)	
+u0124-027	124	figure_label	False	state dependencies	
+u0124-028	124	caption	False	Figure 5.16 Part a): The sample inference “cover” has three knowledge roles, each of which is bound to domain objects that can play this role. Here, knowledge modelling differs significantly from standard methods, where the name of the domain object types would have been directly associated with the function. Part b) shows the data-flow diagram (DFD) representation.	
+u0125-001	125	running_header	False	Chapter 5	
+u0125-002	125	page_number	True	108	
+u0125-003	125	paragraph	False	edge roles enables us to construct catalogs of recurring reasoning patterns. The price we have to pay is the increased complexity of the specification of leaf functions.	
+u0125-004	125	paragraph	False	The notion of “knowledge role” gives us a separate vocabulary for talking about the behavior of domain objects in the reasoning process. Each reasoning task has its own role vocabulary, independent of the domain the task is performed in. For example, in diagnostic	
+u0125-005	125	figure_label	False	(= the active	
+u0125-006	125	figure_label	False	set of hypotheses), finding	
+u0125-007	125	figure_label	False	, complaint	
+u0125-008	125	figure_label	False	, differential	
+u0125-009	125	figure_label	False	tasks we encounter knowledge roles such as hypothesis	
+u0125-010	125	figure_label	False	, and evidence	
+u0125-011	125	figure_label	True	.	
+u0125-012	125	heading	False	5.5.3 Transfer Functions: Communicating with the External World	
+u0125-013	125	paragraph	False	In the knowledge model we abstract from the communication with other agents: users, other systems. The emphasis lies on the structure of the reasoning process. However, one cannot completely leave out the interaction with the external world. Some of these interactions play a role in the reasoning process itself, for example, obtaining additional observations in a diagnostic process. For this reason, we introduce the notion of transfer function. A transfer function is a function that transfers an information item between the reasoning agent described in the knowledge model and the outside world (another system, some user). Transfer functions are black boxes from the knowledge-model point of view: only their name and I/O are described. Detailed specifications of the transfer functions should be placed in the communication model (see Chapter 9).	
+u0125-014	125	paragraph	False	Transfer functions have standard names. These names are based on two properties that transfer functions have: who has the initiative and who is in possession of the information item being transferred? Based on these properties we distinguish four types of transfer functions:	
+u0125-015	125	paragraph	False	1. Obtain The reasoning agent requests a piece of information from an external agent. The reasoning agent has the initiative. The external agent holds the information item.	
+u0125-016	125	paragraph	False	2. Receive The reasoning agent gets a piece of information from an external agent. The external agent has the initiative and also holds the information item.	
+u0125-017	125	paragraph	False	3. Present The reasoning agent presents a piece of information to an external agent. The reasoning agent has the initiative and also holds the information item.	
+u0125-018	125	paragraph	False	4. Provide The system provides an external agent with a piece of information. The external agent has the initiative. The reasoning agent holds the information item.	
+u0125-019	125	paragraph	False	Figure 5.17 shows this typology of transfer functions based on the dimensions “initiative” and “information holder.” The transfer functions obtain and receive are the ones most commonly found in knowledge models. In particular, obtain is frequently used; receive appears in many real-time tasks and is typically associated with asynchronous control. Figure 5.18 shows the specification of the transfer function to obtain a finding in the car-diagnosis example. The transfer function is a black box from the knowledge-model point of view and defines just the input-output roles and the transfer-function type. Other information about the transfer function should be placed in the communication model.	
+u0126-001	126	running_header	False	Knowledge Model Components	
+u0126-002	126	page_number	True	109	
+u0126-003	126	figure_label	False	system initiative	
+u0126-004	126	figure_label	False	external initiative	
+u0126-005	126	figure_label	False	external information	
+u0126-006	126	figure_label	False	obtain	
+u0126-007	126	figure_label	False	receive	
+u0126-008	126	figure_label	False	internal information	
+u0126-009	126	figure_label	False	present	
+u0126-010	126	figure_label	False	provide	
+u0126-011	126	caption	False	Figure 5.17 Typology of transfer functions based on the “initiative” and “information-holder” dimensions.	
+u0126-012	126	code	True	"TRANSFER-FUNCTION obtain;
+TYPE:
+OBTAIN;
+ROLES:
+INPUT: expected-finding;
+OUTPUT: actual-finding;
+END TRANSFER-FUNCTION obtain;"	
+u0126-013	126	caption	False	Figure 5.18 Specification of a transfer function to obtain a finding. The transfer function is a black box from the knowledge-model point of view and defines just the input-output roles and the transfer-function type (obtain, receive, present, or provide).	
+u0126-014	126	heading	False	5.5.4 Depicting Data Dependencies between Inferences	
+u0126-015	126	paragraph	False	Together, the inferences form the building blocks for a reasoning system. They define the basic inference actions that the system can perform and the roles the domain objects can play. The combined set of inferences specifies the basic inference capability of the target system. The set of inferences can be represented graphically in an inference structure. Figure 5.19 shows an example of such an inference structure for the car-diagnosis problem. In an inference structure the following graphical conventions are used:	
+u0126-016	126	paragraph	False	• Rectangles represent dynamic knowledge roles. The name of the knowledge role is written in the rectangle.	
+u0126-017	126	paragraph	False	• Ovals represent inferences. Arrows are used to indicate input-output dependencies between roles and inferences.	
+u0127-001	127	running_header	False	Chapter 5	
+u0127-002	127	page_number	True	110	
+u0127-003	127	figure_label	False	complaint	
+u0127-004	127	figure_label	True		
+u0127-005	127	figure_label	False	causal model	
+u0127-006	127	figure_label	False	actual finding	
+u0127-007	127	figure_label	False	obtain	
+u0127-008	127	figure_label	False	cover	
+u0127-009	127	figure_label	False	expected finding	
+u0127-010	127	figure_label	False	hypothesis	
+u0127-011	127	figure_label	False	predict	
+u0127-012	127	figure_label	False	compare	
+u0127-013	127	figure_label	False	manifestation model	
+u0127-014	127	figure_label	False	result	
+u0127-015	127	caption	False	Figure 5.19 Inference structure for a simple diagnosis application.	
+u0127-016	127	paragraph	False	• A rounded-boxnotation is used to indicate a transfer function. An example is the obtain function in Figure 5.19.	
+u0127-017	127	paragraph	False	• A static role name is written between two thick horizontal lines. This representation is purposely similar to data stores in DFDs, as static roles incorporate the same “storage” notion. Static roles are connected via a directed line to the inference in which they are used. Including static roles is traditionally optional in inference structures, where the main emphasis lies on the dynamic data-flow aspects. We usually include static roles in the inference structure during the construction process.	
+u0127-018	127	paragraph	False	• A knowledge role constitutes a functional name for a set of domain objects that can play this role. Some inferences operate on or produce one particular object, others work on a set of these objects. This can lead to ambiguities in inference structures, for example, if one inference produces one object and another inference works on a set of these objects, possibly generated by some repeated invocation of the first inference. The graphical notation allows for making this distinction explicit: if a data-dependency line starts with a small solid circle, it indicates that the input or output should be interpreted as a set of objects playing this role. This notation is used in various places in this book, e.g., the inference structure for classification in the next chapter (see Figure 6.3).	
+u0127-019	127	paragraph	False	Figure 5.19 shows examples of the graphical conventions. It depicts an inference structure for the car-diagnosis example. The cover inference takes as input the dynamic role	
+u0127-020	127	figure_label	False	and produces a hypothesis	
+u0127-021	127	figure_label	False	as output. The causal-model	
+u0127-022	127	figure_label	False	is used as a static role	
+u0127-023	127	figure_label	False	complaint	
+u0128-001	128	running_header	False	Knowledge Model Components	
+u0128-002	128	page_number	True	111	
+u0128-003	128	figure_label	False	engine does not start	
+u0128-004	128	figure_label	False	complaint	
+u0128-005	128	figure_label	True		
+u0128-006	128	figure_label	False	state dependency rules	
+u0128-007	128	figure_label	False	gas dial = normal	
+u0128-008	128	figure_label	False	causal model	
+u0128-009	128	figure_label	False	actual finding	
+u0128-010	128	figure_label	False	obtain	
+u0128-011	128	figure_label	False	cover	
+u0128-012	128	figure_label	False	expected finding	
+u0128-013	128	figure_label	False	hypothesis	
+u0128-014	128	figure_label	False	predict	
+u0128-015	128	figure_label	False	compare	
+u0128-016	128	figure_label	False	empty fuel tank	
+u0128-017	128	figure_label	False	gas dial = zero/low	
+u0128-018	128	figure_label	False	manifestation model	
+u0128-019	128	figure_label	False	not equal	
+u0128-020	128	figure_label	False	manifestation rules	
+u0128-021	128	figure_label	False	result	
+u0128-022	128	caption	False	Figure 5.20 Inference structure in which the roles are annotated with domain-specific examples.	
+u0128-023	128	paragraph	False	by this inference. The predict inference delivers an expected finding for the hypothesis, typically some observation that could act as support evidence for this hypothesis. The inference structure also contains a transfer function obtain (cf. the rounded-box notation) for “getting” the actual finding. The third inference is a simple comparison of the actual finding with the expected finding. The result is some equality value.	
+u0128-024	128	paragraph	False	An inference structure is an abstract representation of the possible steps in the reasoning process. To make it a bit less abstract one can also construct an annotated inference structure. In this figure all knowledge roles are annotated with domain-specific examples. Figure 5.20 shows an annotated version of the inference structure for the car-diagnosis example. It should be noted that, although there are some similarities between inference structures and DFDs, the differences are also significant. The static roles typically correspond to data stores in DFDs; the dynamic roles would need to be represented as data flows. Control flows are obsolete in inference structures. Actors are not shown in inference structures, as those would be part of the communication model.	
+u0128-025	128	paragraph	False	The inference structure summarizes the basic inference capabilities of the prospective system. It also defines the vocabulary and dependencies for control, but not the control itself. This latter type of knowledge is specified as task knowledge.	
+u0129-001	129	running_header	False	Chapter 5	
+u0129-002	129	page_number	True	112	
+u0129-003	129	heading	False	5.6 Task Knowledge	
+u0129-004	129	paragraph	False	Reasoning always has a “reason.” In other words, an important aspect of knowledge is what we want to do with it. What are the goals we intend to achieve by applying knowledge? We mention some typical goals:	
+u0129-005	129	paragraph	False	• We want to assess a mortgage application in order to minimize the risk of losing money.	
+u0129-006	129	paragraph	False	• We want to find the cause of a malfunction in a photocopier in order to restore service as quickly as possible.	
+u0129-007	129	paragraph	False	• We want to design an elevator for a new building.	
+u0129-008	129	paragraph	False	Task knowledge is the knowledge category that describes these goals and the strategies that will be employed for realizing goals. Task knowledge is typically described in a hierarchical fashion: top-level tasks such as DESIGN-ELEVATOR are decomposed into smaller tasks, which in turn can be split up into even smaller tasks. At the lowest level of task decomposition, the tasks are linked to inferences and transfer functions.	
+u0129-009	129	paragraph	False	Two knowledge types play a prominent role in the description of task knowledge: the task and the task method. A task defines a reasoning goal in terms of an input-output pair. For example, a DIAGNOSIS task typically has as input a complaint, and produces as output a fault category plus the supporting evidence. A task method describes how a task can be realized through a decomposition into subfunctions plus a control regimen over the execution of the subfunctions. The task and the task method can best be understood as respectively the “what” view (what needs to be done) and the “how” view (how is it done) on reasoning tasks.	
+u0129-010	129	paragraph	False	Figure 5.21 shows a graphical representation of the hierarchical structure of task knowledge. In this case, a top-level task DIAGNOSIS is decomposed by a task method	
+u0129-011	129	paragraph	False	DIAGNOSIS-THROUGH-GENERATE-AND-TEST. This leads to the four subfunctions we already encountered in the previous section: three inferences and one transfer function. In most real-life models, one level of decomposition is insufficient. In that case, a top-level task is decomposed in several new tasks, which again are decomposed through other methods, and so on. At the lowest level of decomposition, the inferences and transfer functions appear. Tasks that are not decomposed further into other tasks are called primitive tasks; the other tasks are called composite tasks.	
+u0129-012	129	heading	False	5.6.1 Task	
+u0129-013	129	paragraph	False	A task defines a complex reasoning function. The top-level task typically corresponds to a task identified in the task model (cf. Chapter 3). The specification of a task tells us what the inputs and the outputs of the task are. The main difference with traditional nonleaf function descriptions in DFDs is that the data manipulated by a task are described in a domain-independent way. For example, the output of a medical diagnosis task would not be a “disease,” but an abstract name such as “fault category.”	
+u0130-001	130	running_header	False	Knowledge Model Components	
+u0130-002	130	page_number	True	113	
+u0130-003	130	figure_label	False	diagnosis	
+u0130-004	130	figure_label	False	task	
+u0130-005	130	figure_label	False	diagnosis through generate-and-test	
+u0130-006	130	figure_label	False	task method	
+u0130-007	130	figure_label	False	decomposition	
+u0130-008	130	figure_label	False	obtain	
+u0130-009	130	figure_label	False	cover	
+u0130-010	130	figure_label	False	compare	
+u0130-011	130	figure_label	False	predict	
+u0130-012	130	figure_label	False	inferences	
+u0130-013	130	figure_label	False	transfer function	
+u0130-014	130	caption	False	Figure 5.21 Task-decomposition diagram for the car-diagnosis application showing the two main task-knowledge types: “task and “task method.” Only one single level of task-decomposition is present, so diagnosis is defined here as a primitive task, which decomposes directly into leaf functions.	
+u0130-015	130	paragraph	False	Figure 5.22 shows a simple specification of the DIAGNOSE task. The GOAL and	
+u0130-016	130	paragraph	False	SPECIFICATION slots give an informal textual description of, respectively, the goal of the task and the relation between task input and output. Note that there is no domain-dependent term to be found in the definition. The specification talks about a “system” about which we have received a “complaint.” As we shall see, this type of definition may sometimes be a bit harder to read because of its generic character, but it enables us to employ powerful forms of reuse.	
+u0130-017	130	paragraph	False	Task I/O is, just like inferences, specified in terms of functional role names. There are, however, two main differences with inferences:	
+u0130-018	130	paragraph	False	1. We do not include static roles in task specifications. Static roles are only introduced at the level of inferences.	
+u0130-019	130	paragraph	False	2. We do not specify the mapping of the roles onto domain-specific terms. The mapping is an indirect one: task roles are linked to inference roles through the control structure (see the next subsection). Inference roles each have an associated mapping to domain constructs.	
+u0131-001	131	running_header	False	Chapter 5	
+u0131-002	131	page_number	True	114	
+u0131-003	131	code	True	"TASK car-diagnosis;
+GOAL:
+""Find a likely cause for the complaint of the user"";
+ROLES:
+INPUT:
+complaint: ""Complaint about the behavior of the car"";
+OUTPUT:
+fault-category: ""A hypothesis explained by the evidence"";
+evidence: ""Set of observations obtained during the
+diagnostic process"";
+SPEC:
+""Find an initial state that explains the complaint and is
+consistent with the evidence obtained"";
+END TASK car-diagnosis;"	
+u0131-004	131	caption	False	Figure 5.22 Specification of the car-diagnosis task.	
+u0131-005	131	paragraph	False	Each task should have a corresponding task method that describes how the task is realized in terms of subtasks and/or inferences1.	
+u0131-006	131	heading	False	5.6.2 Task Method	
+u0131-007	131	paragraph	False	A task method describes how a task is realized through a decomposition into subfunctions. Such subfunctions can either be another task, an inference defined in the inference knowledge, or a transfer function such as obtain. The core part of a method is formed by the so-called control structure. This control structure describes in what order the subfunctions should be carried out. The control structure typically reads like a small program, in which the subfunctions are the procedures and the roles act as parameters of the procedures. The control structure is intended to capture the reasoning strategy employed in solving a problem.	
+u0131-008	131	paragraph	False	A task method may define additional task roles, which are used to store temporary reasoning results. A typical example of such an additional task role is a hypothesis in	
+u0131-009	131	paragraph	False	which the candidate solution that is currently being pursued is stored. In Figure 5.23 a sample task method for the task DIAGNOSE is given. The method decomposes the task into four subfunctions: three inferences and one transfer function. The control specifies a generate-and-test strategy:	
+u0131-010	131	paragraph	False	1. At the start of the task the inference cover is invoked to generate a candidate solution (the hypothesis) on the basis of the original complaint.	
+u0131-011	131	figure_label	False	1Actually, it is allowed to define multiple methods for the same task. In that case, we need additional knowledge to choose dynamically a particular method. This leads to a much more complicated but also more flexible system. We come back to this issue in Chapter 13.	
+u0132-001	132	running_header	False	Knowledge Model Components	
+u0132-002	132	page_number	True	115	
+u0132-003	132	code	True	"TASK-METHOD diagnosis-through-generate-and-test;
+REALIZES: car-diagnosis;
+DECOMPOSITION:
+INFERENCES: cover, predict, compare;
+TRANSFER-FUNCTIONS: obtain;
+ROLES:
+INTERMEDIATE:
+hypothesis: ""A candidate solution"";
+expected-finding: ""The finding predicted,
+in case the hypothesis is true"";
+actual-finding: ""The finding actually observed"";
+result: ""The result of the comparison"";
+CONTROL-STRUCTURE:"	
+u0132-004	132	code	True	"WHILE NEW-SOLUTION cover(complaint -> hypothesis);
+DO
+predict(hypothesis -> expected-finding);
+obtain(expected-finding -> actual-finding);
+evidence := evidence ADD actual-finding;
+compare(expected-finding + actual-finding -> result);
+IF result == equal;
+THEN ""break from loop"";
+END IF
+END WHILE"	
+u0132-005	132	code	True	"IF result == equal
+THEN fault-category := hypothesis;
+ELSE ""no solution found"";
+END IF"	
+u0132-006	132	code	True	END TASK-METHOD diagnosis-through-generate-and-test;	
+u0132-007	132	caption	False	Figure 5.23 Example task method for the car-diagnosis task. This method follows a generate-and-test strategy.	
+u0132-008	132	paragraph	False	2. Subsequently, the candidate solution is tested to see whether it is consistent with other data. This test consists of specifying an expected finding for the hypothesis (the inference predict), obtaining the actual value of the finding from the user or some other external agent (the transfer function obtain), and finally comparing the actual and the expected finding to see whether these are equal.	
+u0132-009	132	figure_label	False	3. The observations made by obtain are added to the knowledge role evidence	
+u0132-010	132	figure_label	False	, the second	
+u0132-011	132	paragraph	False	output of diagnosis which collects all additional data gathered.	
+u0132-012	132	paragraph	False	4. If the comparison delivers a difference, the cover inference is invoked again to generate another hypothesis, and the testing process is repeated,	
+u0132-013	132	paragraph	False	5. The task method for diagnosis terminates if either the inference compare returns an equal value (in which case the current hypothesis becomes the solution) or the cover	
+u0133-001	133	running_header	False	Chapter 5	
+u0133-002	133	page_number	True	116	
+u0133-003	133	paragraph	False	inference fails to produce a new hypothesis, in which case the task method fails to find a solution.	
+u0133-004	133	paragraph	False	The strategy sketched is of course just one possibility. In this particular example, the method apparently assumes that there exist observations that can verify the existence of a hypothesis. In Chapter 6 we will see a somewhat more comprehensive diagnostic strategy, in which all candidate solutions are generated in the first step.	
+u0133-005	133	paragraph	False	In the appendix a full description of the pseudocode language is given. Here, it suffices to say that the imperative pseudocode for control structures typically consists of the following elements:	
+u0133-006	133	paragraph	False	• A simple “procedure” call, i.e., an invocation of a task, an inference, or a transfer function. Note that we only use the dynamic roles as arguments for inference invocations, because these vary over time.	
+u0133-007	133	paragraph	False	• Data operations on role values: e.g., assign a value to a role, add a set of values to a role, and so on.	
+u0133-008	133	paragraph	False	• The usual control primitives for iteration and selection: repeat-until, while-do, if-then-else.	
+u0133-009	133	paragraph	False	• Conditions used in control statements (e.g., until ....) are typically statements about values of roles (e.g., “result == equal”).	
+u0133-010	133	paragraph	False	• There are two special types of conditions. First, one can ask of an inference whether it is capable of producing a new solution. This is typically used in loop conditions. An example of the use of the NEW-SOLUTION predicate can be found at the start of the control structure in Figure 5.23. Second, one can ask whether an inference produces a solution with a particular input. This predicate is called HAS-SOLUTION. It is particularly useful for inferences that can fail, such as tests and verifications. The method for assessment (see Figure 6.5) contains an example of the use of HAS-SOLUTION. These two special conditions are a direct consequence of the specific way in which the control of inferences should be viewed from a task perspective. We assume that within the execution of a certain task an inference has a memory, and that each invocation will produce a new value (in the context of this task). An inference fails if it can produce no more solutions.	
+u0133-011	133	paragraph	False	An alternative for the pseudocode is to model the method control with the help of an activity diagram. This UML notation is described in Section 14.2. Figure 5.24 shows the method control for the car-diagnosis task. Some people will probably prefer this graphical notation.	
+u0133-012	133	paragraph	False	During knowledge-modelconstruction the task decomposition often changes a number of times. What was viewed as an inference early on might later be viewed as a task which itself can be decomposed. The main guideline to be followed here is:	
+u0133-013	133	paragraph	False	If the internal behavior of a function is important for explaining the behavior of the system as a whole, then one needs to define this function as a task.	
+u0134-001	134	running_header	False	Knowledge Model Components	
+u0134-002	134	page_number	True	117	
+u0134-003	134	figure_label	False	start diagnosis through generate-and-test	
+u0134-004	134	figure_label	False	cover	
+u0134-005	134	figure_label	False	[result = not equal]	
+u0134-006	134	figure_label	False	[no more solutions of cover]	
+u0134-007	134	figure_label	False	no solution found	
+u0134-008	134	figure_label	False	[new solution of cover]	
+u0134-009	134	figure_label	False	solution found	
+u0134-010	134	figure_label	False	[result = equal]	
+u0134-011	134	figure_label	False	predict	
+u0134-012	134	figure_label	False	obtain	
+u0134-013	134	figure_label	False	compare	
+u0134-014	134	caption	False	Figure 5.24 Alternative representation of method control using an activity diagram.	
+u0134-015	134	paragraph	False	This guideline is based on the fact that inferences are treated as black boxes. The behavior of the inference is assumed to be self-explanatory if one looks at the inputs and outputs. Note that the black box view of inferences is only true in the context of the knowledge model. The inference might well be realized in the final system by a complex computational technique. Inferences provide us with a potentially powerful abstraction technique in the analysis stage, which helps us to shift much of the burden to the design phase. We come back to this issue in the chapter on the process of knowledge-model construction (Chapter 7).	
+u0134-016	134	heading	False	5.7 Typographic Conventions	
+u0134-017	134	paragraph	False	In this book we use typographic conventions to indicate knowledge-model component types such as task, role, inference, and so on. The conventions are listed in Table 5.1.	
+u0135-001	135	running_header	False	Chapter 5	
+u0135-002	135	page_number	True	118	
+u0135-003	135	figure_label	False	Construct	
+u0135-004	135	figure_label	False	Typography	
+u0135-005	135	figure_label	False	Example	
+u0135-006	135	figure_label	False	Task	
+u0135-007	135	figure_label	False	Capital letters	
+u0135-008	135	figure_label	False	DIAGNOSIS	
+u0135-009	135	figure_label	False	Method	
+u0135-010	135	figure_label	False	Small capitals	
+u0135-011	135	figure_label	False	GENERATE & TEST	
+u0135-012	135	figure_label	False	abstract, obtain	
+u0135-013	135	figure_label	False	Inference, transfer function	
+u0135-014	135	figure_label	False	Sans serif	
+u0135-015	135	figure_label	False	hypothesis	
+u0135-016	135	figure_label	False	Role	
+u0135-017	135	figure_label	False	Bold underlined	
+u0135-018	135	figure_label	False	Domain type	
+u0135-019	135	figure_label	False	Bold	
+u0135-020	135	figure_label	False	car	
+u0135-021	135	figure_label	False	Domain instance	
+u0135-022	135	figure_label	False	Fixed-width	
+u0135-023	135	code	True	my-car	
+u0135-024	135	figure_label	False	Metatype	
+u0135-025	135	figure_label	False	Bold capitals	
+u0135-026	135	figure_label	False	CONCEPT	
+u0135-027	135	caption	False	Table 5.1 Typographic conventions used in this book for knowledge-model components. The category “metatype” is used to indicate elements of the language itself.	
+u0135-028	135	heading	False	5.8 Comparison with Other Analysis Approaches	
+u0135-029	135	paragraph	False	At several places in this chapter we have made remarks about the similarities and differences between knowledge analysis in CommonKADS and general analysis techniques. We summarize the main issues because a good insight may help to understand and appreciate the specific demands and requirements of knowledge-intensive applications.	
+u0135-030	135	heading	False	5.8.1 Four Major Differences	
+u0135-031	135	paragraph	False	There are four crucial differences between the CommonKADS knowledge model and more general analysis approaches. These differences all arise from the specific nature of knowledge analysis.	
+u0135-032	135	paragraph	False	Difference 1: “Data model” contains both data and knowledge The “data model” of a knowledge model contains elements that are usually not found in traditional data models. As we saw in the car example, the representation of even simple pieces of knowledge poses specific problems. This results from the fact that knowledge can be seen as “information about information.” It implies that parts of the “data model” describe how we should interpret or use other parts. For example, if we have information types for observations and diseases of patients, we also want to describe a domain-knowledge type that allows us to infer the latter from the former. This requires specialized modelling tools, in particular the construct RULE TYPE discussed in this chapter.	
+u0135-033	135	paragraph	False	Difference 2: “Functions” are described datamodel-independent In describing functions, knowledge engineering has transgressed to a more sophisticated level than general software-engineering approaches. This is not a real surprise, because the scope of the application tasks covered is much smaller, namely only knowledge-intensive tasks. In the knowledge-engineering literature, a typology of such tasks has been developed, together with standard functional decompositions that have proved useful for a particular task type. Example knowledge-intensive task types are assessment, planning, and diagnosis.	
+u0136-001	136	running_header	False	Knowledge Model Components	
+u0136-002	136	page_number	True	119	
+u0136-003	136	paragraph	False	The availability of a catalog of functional decompositions is a powerful tool for the system analyst, as we will see in Chapter 6. However, this feature of knowledge modelling requires that all functions are described in a domain-independent terminology. This means that the input/output of functions in an knowledge model is not described in terms of data-model elements, but in terms of task-oriented “role” names. These “roles” act as placeholders for data-model elements. Effectively, knowledge roles decouple the description of the static information structure on the one hand and the functions on the other hand.	
+u0136-004	136	paragraph	False	Decoupling of functions and data makes a knowledge model more complex, but it enables exploitation of powerful forms of reuse. The function-data decoupling is the main area in which CommonKADS differs from object-oriented approaches (see Figure 5.25).	
+u0136-005	136	paragraph	False	Difference 3: The need to represent “internal” control So far we we have mainly looked at the way functions and data are represented. There is also difference with respect to the specification of control.	
+u0136-006	136	paragraph	False	In approaches such as Modern Structured Analysis and OMT, control is specified through state-transition diagrams. Such diagrams are especially useful for systems in which information processing is mainly driven by external events. In reasoning tasks, however, there is usually a clear need to represent also the internal control of the reasoning process. The way in which the reasoning functions are ordered is an important element of expertise. Experts employ sophisticated reasoning strategies, which we want to capture in our specifications. This means that in knowledge modelling more emphasis is placed on specifying the sequencing of reasoning steps. Thus, the emphasis is on internal control.	
+u0136-007	136	paragraph	False	Difference 4: Knowledge model abstracts from communication aspects The emphasis on internal control also arises from the fact that knowledge model abstracts from all issues concerning interaction with the outside world. Communication is described only with the help of transfer functions. All details of agent-agent interaction are described in a separate model: the communication model (see Chapter 9).	
+u0136-008	136	paragraph	False	Keeping these differences in mind, will hopefully enable the reader to understand the rationale underlying the knowledge model, and explain how the elements relate to general software-engineering concepts.	
+u0136-009	136	heading	False	5.8.2 The Data-Function Debate	
+u0136-010	136	paragraph	False	If we take a somewhat broader view, we can indicate the position CommonKADS takes in what can be called the “data-function” debate. This term refers to the point made by the advocates of object-oriented analysis approaches. They reject the traditional functional decomposition approaches such as Structured Analysis in which the “data” are secondary to the functions. O-O people state that the information structures (“data”) are usually much more stable (and thus less likely to change) than the functions of a system. Therefore, in O-O analysis, the data view is the entry point for modelling an application domain.	
+u0137-001	137	running_header	False	Chapter 5	
+u0137-002	137	page_number	True	120	
+u0137-003	137	figure_label	False	"static information structure is starting point functions are grouped with the data reuse of data/function groups (""objects"")"	
+u0137-004	137	figure_label	False	Object-Oriented Analysis (OMT, Booch, ....)	
+u0137-005	137	figure_label	False	DATA viewpoint	
+u0137-006	137	figure_label	False	CommonKADS: function-data decoupling	
+u0137-007	137	figure_label	False	parallel function/data description reusable functional decompositions reusable data/knowledge types	
+u0137-008	137	figure_label	False	FUNCTION viewpoint	
+u0137-009	137	figure_label	False	Structured Analysis (Yourdon)	
+u0137-010	137	figure_label	False	functional decomposition is starting point data types are derived from DFDs	
+u0137-011	137	caption	False	Figure 5.25 Schematic view of the data-function debate. In the Yourdon approach, functional decomposition is the starting point of analysis; in the modern object-oriented approaches the “data” are the initial focus of attention. CommonKADS takes an intermediate position,assuming both data and function descriptions can be stable and reusable.	
+u0137-012	137	paragraph	False	In CommonKADS we take a position between these two approaches. As you will see in Chapter 6 we claim that functional decompositions can also be stable and potentially reusable, similar to the static information and knowledge structures. To enable reuse of both “functions” and “data”, CommonKADS employs a data-function decoupling with the help of knowledge roles. This dual approach can also be found in the guidelines of Chapter 7, where we advise you to do an initial task analysis and a domain conceptualization in parallel.	
+u0137-013	137	paragraph	False	Figure 5.25 gives a schematic view of the various positions taken in the data-function debate.	
+u0138-001	138	running_header	False	Knowledge Model Components	
+u0138-002	138	page_number	True	121	
+u0138-003	138	heading	False	5.9 Bibliographical Notes and Further Reading	
+u0138-004	138	paragraph	False	The CommonKADS knowledge model is one of a series of modelling frameworks proposed in the knowledge engineering literature. Some other well-known ap-	
+u0138-005	138	text_fragment	False	proaches are PROTÉGÉ (Tu et al. 1995), Generic Tasks (Chandrasekaran 1988), Role-	
+u0138-006	138	paragraph	False	Limiting Methods (Marcus 1988), Components of Expertise (Steels 1993), DIDS (Runkel et al. 1996), MIKE (Angele et al. 1998), and DESIRE (Brazier et al. 1996). Examples of the use of these approaches using the same data set can be found in two special issues of the International Journal of Human-Computer Studies (Linster 1994, Schreiber and Birmingham 1996).	
+u0138-007	138	paragraph	False	The literature on analysis models in general software engineering is immense. The book by Yourdon (1989), Modern Structured Analysis, is a good description of this almost classic approach (in the positive sense of the word). Two influential object-oriented analysis methods are the OMT approach (Rumbaugh et al. 1991) and the approach advocated by Booch (1994). A unification of these approaches has been proposed in the form of a Unified Modelling Language for object-oriented analysis (Booch et al. 1998).	

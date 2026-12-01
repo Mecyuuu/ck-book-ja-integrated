@@ -1,0 +1,489 @@
+id	pdf_page	kind	protected	source_text	ja
+u0232-001	232	heading	True	9	
+u0232-002	232	heading	False	Modelling Communication Aspects	
+u0232-003	232	figure_label	False	Key points of this chapter:	
+u0232-004	232	figure_label	False	• The communication model specifies the information exchange between tasks carried out by different agents.	
+u0232-005	232	figure_label	False	• How to construct a communication model step by step, by means of three consecutive layers: overall communication plan, individual transactions, detailed information exchange specification.	
+u0232-006	232	figure_label	False	• The communication plan describes the full dialogue between two agents.	
+u0232-007	232	figure_label	False	• Transactions are the basic building blocks for a dialogue, and act as the go-between of two tasks carried out by different agents.	
+u0232-008	232	figure_label	False	• Transactions in their turn may consist of one or more messages which are detailed in the information exchange specification. Predefined communication types and patterns allow the buildup of message protocols in a structured way.	
+u0232-009	232	figure_label	False	• Various techniques are available to verify and validate a communication model.	
+u0232-010	232	heading	False	9.1 Role and Overview of the Communication Model	
+u0232-011	232	paragraph	False	To become effective, produced knowledge has to be transferred to the various parties that use it to perform their own tasks. It is the purpose of the CommonKADS communication model to specify the information exchange procedures to realize the knowledge transfer between agents. Figure 9.1 gives an overview of the main components of the communication model and how it relates to the other CommonKADS models.	
+u0232-012	232	paragraph	False	In brief, a task that is carried out by one agent may produce results in the form of information objects that need to be communicated to other agents. A simple example is the basic system-user interaction, where the knowledge system presents reasoning results	
+u0233-001	233	running_header	False	Chapter 9	
+u0233-002	233	page_number	True	216	
+u0233-003	233	figure_label	False	Task Model	
+u0233-004	233	figure_label	False	Agent Model	
+u0233-005	233	figure_label	False	Task	
+u0233-006	233	figure_label	False	Agent	
+u0233-007	233	figure_label	False	I/O info objects .....	
+u0233-008	233	figure_label	False	capabilities .....	
+u0233-009	233	figure_label	False	involved-in	
+u0233-010	233	figure_label	False	involved-in	
+u0233-011	233	figure_label	False	Information Exchange Specification	
+u0233-012	233	figure_label	False	Transaction	
+u0233-013	233	figure_label	False	Communication Plan	
+u0233-014	233	figure_label	False	identifier/name I/O info objects agents involved communication plan constraints info exchange spec	
+u0233-015	233	figure_label	False	part-of	
+u0233-016	233	figure_label	False	part-of	
+u0233-017	233	figure_label	False	communication type message content message control info form/medium	
+u0233-018	233	figure_label	False	dialogue diagram transaction control	
+u0233-019	233	figure_label	False	involved-in	
+u0233-020	233	figure_label	False	Task structure	
+u0233-021	233	figure_label	False	transfer functions .....	
+u0233-022	233	figure_label	False	Knowledge Model	
+u0233-023	233	caption	False	Figure 9.1 Overview of the communication model and how it relates to the other CommonKADS models.	
+u0233-024	233	paragraph	False	to the user, or, alternatively, the user provides input data to the knowledge system. The description of the agents involved, together with their capabilities, stems from the agent model. The tasks, as well as their (input/output) information objects and their assignment to the various agents, originate from the task model. If tasks are knowledge intensive, they are usually refined in the knowledge model. The latter has a special leaf subtask type called a transfer function, indicating that input or output reasoning information has to be obtained from or delivered to another agent.	
+u0233-025	233	paragraph	False	The key communication-model component describing such communicative acts is called a transaction. A transaction tells what information objects are exchanged between	
+u0234-001	234	running_header	False	Modelling Communication Aspects	
+u0234-002	234	page_number	True	217	
+u0234-003	234	paragraph	False	what agents and what tasks. It is, so to speak, the go-between of two tasks carried out by different agents. Transactions are the building blocks for the full dialogue between two agents, which is described in the communication plan. Transactions themselves may consist of several messages, which are then detailed in the information exchange specification. This specification is based on predefined communication types and patterns, which make it easy to build up message protocols in a structured way.	
+u0234-004	234	paragraph	False	Accordingly, the process of constructing the CommonKADS communication model goes in terms of three subsequent layers, from global to detailed specifications, as follows (see also Figure 9.1):	
+u0234-005	234	paragraph	False	1. the overall communication plan, which governs the full dialogue between the agents;	
+u0234-006	234	paragraph	False	2. the individual transactions that link two (leaf) tasks carried out by two different agents;	
+u0234-007	234	paragraph	False	3. the information exchange specification that details the internal message structure of a transaction.	
+u0234-008	234	paragraph	False	This chapter explains this stepwise construction process, offers a number of specific techniques, and discusses how to verify and validate the communication model. We illustrate the main points through an application coming from the energy distribution industry.	
+u0234-009	234	heading	False	9.2 The Communication Plan	
+u0234-010	234	paragraph	False	In constructing the CommonKADS communication model, it is easiest to begin with the overall communication plan. The entry point of the communication analysis is: consider two agents that carry out a shared or distributed top task. For successful completion, they need to communicate and exchange information. The communication plan aims to give an overview of all the needed exchanges. Thus, it covers the full top-level dialogue corresponding to performing this shared top task. For example, if a knowledge system and its human user are the considered two agents, the communication plan gives the human-computer dialogue — in this case typically consisting of data input, asking or answering questions and presentation of reasoning results — associated with a single but complete session with the system.	
+u0234-011	234	heading	False	9.2.1 Constructing the Dialogue Diagram	
+u0234-012	234	paragraph	False	Since the entry point of the analysis is a top task distributed over more than one agent, it is evident that constructing the communication model crucially depends on information from other CommonKADS models. In order to start with communication modelling, the following information needs to be available:	
+u0234-013	234	paragraph	False	• From the task model, the list of tasks carried out by the considered agent. For the communication model, we are interested in the leaf tasks, i.e., those that are not decomposed further, together with their input/output information objects.	
+u0235-001	235	running_header	False	Chapter 9	
+u0235-002	235	page_number	True	218	
+u0235-003	235	figure_label	False	Dialogue	
+u0235-004	235	figure_label	False	Agent A (e.g.  user)	
+u0235-005	235	figure_label	False	Agent B (e.g. system)	
+u0235-006	235	figure_label	False	Task A1	
+u0235-007	235	figure_label	False	Task B1	
+u0235-008	235	figure_label	False	Transaction Tr. 1	
+u0235-009	235	figure_label	False	Task B2	
+u0235-010	235	figure_label	False	Task A2	
+u0235-011	235	figure_label	False	Transaction Tr. 2	
+u0235-012	235	figure_label	False	Task A3	
+u0235-013	235	figure_label	False	Transaction Tr. 3	
+u0235-014	235	figure_label	False	Task A4	
+u0235-015	235	figure_label	False	Task B3	
+u0235-016	235	figure_label	False	Transaction Tr. 4	
+u0235-017	235	figure_label	False	Task A5	
+u0235-018	235	figure_label	False	Task B4	
+u0235-019	235	caption	False	Figure 9.2 The general layout of a dialogue diagram. It forms the central part of the communication plan, as it shows the overall information flow related to agent communication.	
+u0235-020	235	paragraph	False	• From the knowledge model, the set of so-called transfer functions, that is, leaf nodes in the task/inference structure that depend on data from or deliver reasoning results to the outside world. (Recall that a task/inference structure in the knowledge model is a refinement of a nonleaf, knowledge-intensive task stemming from the task model).	
+u0235-021	235	paragraph	False	• From the agent model, the description of relevant agents, with their knowledge (or more generally, capabilities), responsibilities and constraints. The communication model must be constructed such that it satisfies the ensuing agent requirements, but in its turn it may also add requirements for communicative capabilities of an agent.	
+u0235-022	235	paragraph	False	This is depicted in Figure 9.1. Thus, normally the knowledge engineer will have already done a significant part of task, agent, and knowledge analysis, before starting with communicating modelling. This also follows by looking at the main steps in constructing the communication plan.	
+u0236-001	236	running_header	False	Modelling Communication Aspects	
+u0236-002	236	page_number	True	219	
+u0236-003	236	paragraph	False	1. Go through all task-model leaf tasks and knowledge model transfer functions. Make a list of all tasks that have input or output information objects that must be exchanged with another agent. Do this for each agent.	
+u0236-004	236	paragraph	False	2. From this list, identify the set of associated agent-agent transactions. Here, a transaction is simply defined as the communication link needed between two leaf tasks (including transfer functions) carried out by two different agents. Transactions are the basic building blocks of the communication plan. Give each transaction an understandable name. Typically, this is a verb-noun combination indicating the communicative act performed with the information object (e.g., present diagnostic conclusions to the user).	
+u0236-005	236	paragraph	False	3. The results of the previous two steps can be conveniently combined in a so-called dialogue diagram, where in a single picture we see an overview of all transactions and the tasks they are linking for every agent. The general form of a dialogue diagram is shown in Figure 9.2. The dialogue diagram presents the complete information-flow part of the communication plan.	
+u0236-006	236	paragraph	False	4. Finally, the communication plan is completed by adding control over the transactions. This may be done in pseudocode or state-transition diagram form. In basic practical cases it is often a simple sequence that follows straightforwardly from the information flow. But when, for example, exception or outside event handling is involved, a control specification is usually needed.	
+u0236-007	236	heading	False	9.2.2 Control over Transactions	
+u0236-008	236	paragraph	False	The dialogue diagram shown in Figure 9.2 is useful for displaying the flow of discourse between two agents. But it does not show control. In strongly reasoning-oriented tasks, control over transactions is often a quite simple sequence that follows the flow of information objects. However, this is not good enough in situations where, for example, external events occur that conditionally trigger tasks or transactions. In such cases, we need some way to describe control over transactions. In the CommonKADS communication model we do this in a conventional way, either by means of some kind of structured control language or pseudocode, or by means of state diagrams.	
+u0236-009	236	paragraph	False	As these are well-known techniques from software and information engineering, there is no need to give a long-winded elaboration of them. For state diagrams in the communication model we can employ the object-oriented Unified Modelling Language (UML) notation. Likewise, Table 9.1 contains the constructs, i.e., basic communication operators and control constructs, specialized to the communication model. We note that this approach to control will be used both for specifying the control over transactions and for specifying control within transactions, the internal structure of which may contain different messages of different types (as we will see later on in discussing the third layer of the communication model). Below we discuss a practical industrial application.	
+u0237-001	237	running_header	False	Chapter 9	
+u0237-002	237	page_number	True	220	
+u0237-003	237	figure_label	False	Communication model	
+u0237-004	237	figure_label	False	Specifying control over transactions and messages	
+u0237-005	237	figure_label	False	Construct	
+u0237-006	237	figure_label	False	Arguments	
+u0237-007	237	figure_label	False	Description	
+u0237-008	237	figure_label	False	SEND	
+u0237-009	237	figure_label	False	(transaction or message)	
+u0237-010	237	figure_label	False	Elementary communication operator	
+u0237-011	237	figure_label	False	RECEIVE	
+u0237-012	237	figure_label	False	(transaction or message)	
+u0237-013	237	figure_label	False	Elementary communication operator	
+u0237-014	237	figure_label	False	CARRY-OUT	
+u0237-015	237	figure_label	False	(transaction)	
+u0237-016	237	figure_label	False	SEND/RECEIVE combination	
+u0237-017	237	figure_label	False	WAIT-until/while	
+u0237-018	237	figure_label	False	(condition)	
+u0237-019	237	figure_label	False	Represents the null action in communication	
+u0237-020	237	figure_label	False	PROCESS	
+u0237-021	237	figure_label	False	(task)	
+u0237-022	237	figure_label	False	Part of an agent’s tasks outside the communication model	
+u0237-023	237	figure_label	True	;	
+u0237-024	237	figure_label	False	(transaction-1; transaction-2)	
+u0237-025	237	figure_label	False	SEQUENCE operator, elementary control construct (similarly for messages)	
+u0237-026	237	figure_label	False	REPEAT-until/while	
+u0237-027	237	figure_label	False	(condition)	
+u0237-028	237	figure_label	False	Elementary control construct	
+u0237-029	237	figure_label	False	IF	
+u0237-030	237	figure_label	False	(condition)	
+u0237-031	237	figure_label	False	Elementary control construct	
+u0237-032	237	figure_label	False	THEN	
+u0237-033	237	figure_label	False	(transaction-1)	
+u0237-034	237	figure_label	False	(similarly for messages)	
+u0237-035	237	figure_label	False	ELSE	
+u0237-036	237	figure_label	False	(transaction-2)	
+u0237-037	237	figure_label	True	&	
+u0237-038	237	figure_label	False	(transaction-1 & transaction-2)	
+u0237-039	237	figure_label	False	AND operator (similarly for messages)	
+u0237-040	237	figure_label	False	(transaction-1 | transaction-2)	
+u0237-041	237	figure_label	False	CHOICE operator, denoting exclusive either/or operation (similarly for messages)	
+u0237-042	237	figure_label	True	|	
+u0237-043	237	figure_label	False	(transaction-1 ∨ transaction-2)	
+u0237-044	237	figure_label	False	OR operator, denoting nonexclusive either/or operation (similarly for messages)	
+u0237-045	237	figure_label	True	∨	
+u0237-046	237	figure_label	True	, .	
+u0237-047	237	figure_label	False	Syntactic separators for the control specification	
+u0237-048	237	caption	False	Table 9.1 Specifying control over transactions and messages in the communication model by means of basic communication operators and control constructs in pseudocode form.	
+u0237-049	237	heading	False	9.3 Case: Homebots — A Multiagent System for Energy Management	
+u0237-050	237	heading	False	9.3.1 Industrial Context	
+u0237-051	237	paragraph	False	Due to the deregulation of the European energy market, the electric utility industry is in a transition from being a regulated and rather monopolistic power generation industry, to a business operating in a dynamic and competitive free market environment. For the utility industry a new business paradigm is therefore emerging. The usual business of generating, distributing, and billing customers for kilowatt hours — essentially a pure product-oriented delivery concept — is being transformed into offering different kinds of new value-added	
+u0238-001	238	running_header	False	Modelling Communication Aspects	
+u0238-002	238	page_number	True	221	
+u0238-003	238	figure_label	False	customer	
+u0238-004	238	figure_label	False	customer	
+u0238-005	238	figure_label	False	utility	
+u0238-006	238	figure_label	False	utility	
+u0238-007	238	figure_label	False	kWh	
+u0238-008	238	figure_label	False	kWh	
+u0238-009	238	figure_label	True	+	
+u0238-010	238	figure_label	False	info	
+u0238-011	238	caption	False	Figure 9.3 Paradigm shift in energy utilities due to the new information society: from a pure product delivery concept to two-way customer-oriented services.	
+u0238-012	238	paragraph	False	customer services (Figure 9.3). These vary from automated metering and billing-at-a-distance, advice on optimizing energy use, tailored rates and contracts, to home automation, home energy management, and demand-side management at the customer’s premises. This paradigm shift will open up new opportunities, but will also necessitate new ways of thinking for most utilities, as it requires two-way communication between the utility and the customer. Here, utilities are facing the fact that proper utilization of information and knowledge is a key component in a competitive market. The traditional power distribution net must be supplemented with an information network allowing for extensive two-way communication between customers and the utility, in order to provide the new services mentioned above. Information and communication technologies (ICTs) are crucial enablers here.	
+u0238-013	238	paragraph	False	Recent advances in ICTs have made it technologically and financially possible to equip many different types of nodes in the electrical network (including 230V and other substations, industrial loads and even household equipment) with significant communication (230V power grid, radio, cable TV, conventional copper lines, etc.) as well as computing capabilities of their own. In this way, nodes in the electrical network will obtain the capabilities to act as intelligent and interacting agents on behalf of the customer and the utility. There are quite a number of different advanced information technologies that jointly act as enablers here, such as: (a) cheap programmable chips that can be built in into many types of equipment; (b) advanced telecommunications technology; (c) knowledge and software engineering: object and knowledge technology and multiagent systems; and (d) emerging facilities and standards for using the power grid (also) as an integrated information infrastructure.	
+u0238-014	238	paragraph	False	In Sweden, a large project called ISES (Information Society Energy System) has performed research and development for new services based on these recent advances in ICTs. One of the new service applications that are foreseen is that the electric network nodes themselves act as intelligent agents to take care of energy management. Such intelligent agents we call “Homebots” This energy management would lead (a) for the utility, to a better utilization of the power grid as a result of reduction of peak (valley) loads of the power net; and (b) for the customer, to a minimization of the overall energy cost, while maintaining a specified (individual) comfort level.	
+u0239-001	239	running_header	False	Chapter 9	
+u0239-002	239	page_number	True	222	
+u0239-003	239	figure_label	False	A Society of Intelligent Loads: Homebots	
+u0239-004	239	figure_label	False	Every load in the system is represented by an intelligent agent (a piece of computer software) that buys and sells power on a computational market.	
+u0239-005	239	figure_label	False	Figure 9.4 Devices and loads are equipped with smart small software programs. These software agents communicate, act, and cooperate as representatives assisting the customer, to achieve given goals such as power load management.	
+u0239-006	239	figure_label	False	This provides the supplying utility with new opportunities for power load management and demand saving in the distribution grid. Better load management and demand saving have a significant impact on reducing and postponing investments by utility industries. At the same time, they serve the customer’s interest, since they allow for cost reduction by	
+u0239-007	239	paragraph	False	taking advantage of tailored and more flexible tariffs and client contracts.	
+u0239-008	239	heading	False	9.3.2 Intelligent Multiagent System Solution	
+u0239-009	239	paragraph	False	Existing forms of energy load management are limited to a low number of large facilities since manual control still plays an important part. The benefits of multiagent systems for load management are a higher level of automation, a much larger scale, and more flexibility and distributedness.	
+u0239-010	239	paragraph	False	An innovative approach is to achieve dynamic and automatic load balancing by means of software agent technology. Devices can now be equipped with communication and information-processing capabilities, by supplying them with networked, communicating	
+u0240-001	240	running_header	False	Modelling Communication Aspects	
+u0240-002	240	page_number	True	223	
+u0240-003	240	figure_label	False	Computational Market:	
+u0240-004	240	figure_label	False	bids at an auction	
+u0240-005	240	figure_label	False	I buy 2.1 kWh for 0.49 SEK.	
+u0240-006	240	figure_label	False	I buy 2.1 kWh for 0.49 SEK.	
+u0240-007	240	figure_label	False	I buy 2.1 kWh for 0.49 SEK.	
+u0240-008	240	figure_label	False	I buy 2.1 kWh for 0.49 SEK.	
+u0240-009	240	figure_label	False	I buy 2.1 kWh for 0.49 SEK.	
+u0240-010	240	figure_label	False	I buy 2 kWh for 0.5 SEK.	
+u0240-011	240	figure_label	False	I buy 3 kWh for 0.4 SEK.	
+u0240-012	240	figure_label	False	Figure 9.5 Distributed load management is implemented in terms of an auction, whereby software agents representing the utility and the customers bid and negotiate to buy and sell power demand.	
+u0240-013	240	figure_label	False	microprocessors together with smart software running on top of them, as depicted in Figure 9.4. In everyday language, it is now technologically possible for software-equipped	
+u0240-014	240	paragraph	False	communicating devices to “talk to,” “negotiate,” “make decisions,” and “cooperate” with each other over the low-voltage grid and other media. This enables radically new approaches to utility applications. We use this concept to achieve distributed load management in a novel fashion: by a cooperating “society of intelligent devices.” Knowledge plus communication are the ingredients of intelligence in systems.	
+u0240-015	240	paragraph	False	Every device or load, such as heaters, radiators, and boilers in a household, is represented by a software agent responsible for efficient and optimal use of energy, while taking the customer preferences into account. We call these agents Homebots. A key idea is that the communication and cooperation between devices for the purpose of load management takes the form of a computational market where they can buy and sell power demand. Individual equipment agents communicate and negotiate, in a free-market bidding-like manner, to achieve energy and cost savings for both the utility and the customer. The market models adapted from business, such as auctions, offer promising concepts to automatically manage large distributed technical systems. This is a decentralized way to reduce unwanted peak loads.	
+u0241-001	241	running_header	False	Chapter 9	
+u0241-002	241	page_number	True	224	
+u0241-003	241	paragraph	False	Informally, the task distribution over agents is as follows. To begin with, a software agent representing the utility (say, at the level of a transformer station) announces the start of a load management action to the customer agents (which may represent a smart electricity meter in a household or plant, or equipment beyond that such as radiators). For example, if its goal is to reduce current energy consumption, it may offer a price or tariff different from the usual one. The customer agents then determine to what extent they are interested in participating in the load management action. This is based on the customer’s preferences and is, of course, also changeable and programmable by the customer. On this basis, the customer agents prepare bids to sell some power (that is: to postpone or reduce energy use) in return for a financial rebate as offered by the utility, cf. Figure 9.5.	
+u0241-004	241	paragraph	False	The totality of bids is then assessed in an auction as in a free competitive market. The auction results in a reallocation of the available power. In our system, power is treated as any resource or commodity that is traded on a market. In a load management action there is a certain (limited) supply of it. Both the utility and the customer agents also have a certain demand for it, for which they are willing to pay a certain price. How much everyone gets, and at what price, is determined automatically in the auction.	
+u0241-005	241	paragraph	False	In realizing an auction on the computer, we employ long-established formal theory on the functioning of competitive markets, which is available from economic science (especially from the field known as micro-economic theory). Customer preferences are in this framework expressed in terms of so-called utility functions. They represent the value for the customer for getting a certain amount of power in a numerical way: the higher the number, the higher the demand. Due to its rigorous mathematical form, this theory is readily adaptable for implementation on a computer. The corresponding algorithms that calculate the market equilibrium have been adapted from numerical analysis and optimization (since market mechanisms can be reformulated as a kind of optimum search problems).	
+u0241-006	241	paragraph	False	Market negotiation and computation continues until a market equilibrium is established. This is the case when supply becomes equal to demand in the auction process. Then, each participating agent achieves the best possible deal in terms of obtaining power use versus spending financial budget. Economic market equilibrium can be shown to correspond to the optimum allocation of available power over all involved equipment agents. No agent will then gain any further by buying or selling power, and so the load management action as a market process is completed.	
+u0241-007	241	paragraph	False	After the auction has been completed, its outcomes — that is, the allocation of power corresponding to the market equilibrium — are awarded and communicated to all agents involved. Next, the loads are scheduled in accordance with the awarded power over some agreed period (say, the next hour). This is implemented through appropriate on/off switching of the involved loads, whereby telecommunication over the power line will play a role. Finally, agreed results as well as implemented outcomes are monitored by all parties, providing a database of the facts needed in the contracts between utility and customer. This whole process is carried out automatically.	
+u0242-001	242	running_header	False	Modelling Communication Aspects	
+u0242-002	242	page_number	True	225	
+u0242-003	242	figure_label	False	Utility	
+u0242-004	242	figure_label	False	Customer	
+u0242-005	242	figure_label	False	Announce	
+u0242-006	242	figure_label	False	Express Preferences	
+u0242-007	242	figure_label	False	C O M M U N I C A T E	
+u0242-008	242	figure_label	False	Bid	
+u0242-009	242	figure_label	False	Assess	
+u0242-010	242	figure_label	False	Award	
+u0242-011	242	figure_label	False	Schedule	
+u0242-012	242	figure_label	False	Implement	
+u0242-013	242	figure_label	False	Monitor	
+u0242-014	242	figure_label	False	Monitor	
+u0242-015	242	caption	False	Figure 9.6 Dialogue diagram of the Homebots system: tasks in the power auction for electricity load management, with their communication links.	
+u0242-016	242	heading	False	9.3.3 Homebots Agent Communication Plan	
+u0242-017	242	paragraph	False	This informal task description leads us to a top view of the communication plan in the Homebots system in a straightforward way, as seen in the dialogue diagram of Figure 9.6. The important transactions, with their input/output information objects, in this announce-bid-award computational market scheme are the following:	
+u0242-018	242	paragraph	False	1. kickoff the auction: sends a trigger signal to the customer agents to commence a load management action;	
+u0242-019	242	paragraph	False	2. submit the bids: transmits the bids from the customer agents to the auctioneer for further processing;	
+u0242-020	242	paragraph	False	3. present the awarded power allocation: informs the customer agents about the results of the auction;	
+u0242-021	242	paragraph	False	4. present the associated real-time schedule: provides the customer agents with the calculated schedule that implements the awarded allocation;	
+u0243-001	243	running_header	False	Chapter 9	
+u0243-002	243	page_number	True	226	
+u0243-003	243	figure_label	False	Auction Completed & Awards Communicated	
+u0243-004	243	figure_label	False	Auction Running	
+u0243-005	243	figure_label	False	[Reduction need? Yes] /Announce & Kick-off	
+u0243-006	243	figure_label	False	[Convergence? No] /Next Round	
+u0243-007	243	figure_label	False	[Convergence? Yes] /Award & Present	
+u0243-008	243	figure_label	False	[Interested? Yes] /Express Preferences	
+u0243-009	243	figure_label	False	[Interested? No] /Opt out	
+u0243-010	243	figure_label	False	Resource Allocation Computed	
+u0243-011	243	figure_label	False	Preferences Calculated	
+u0243-012	243	figure_label	False	Opted Out	
+u0243-013	243	figure_label	False	[Power Need?] /Bid & Submit	
+u0243-014	243	figure_label	False	[Bids Received?] /Assess	
+u0243-015	243	figure_label	False	Bid Submitted	
+u0243-016	243	caption	False	Figure 9.7 Communication plan control in the auction process of the Homebots system in state diagram form. The UML state-diagram notation has been used here.	
+u0243-017	243	paragraph	False	5. receive the resulting real-time implementation data: transmits the actual metering data. This is needed for billing as well as for assessment of the need for further load management actions.	
+u0243-018	243	paragraph	False	For simplicity, we have given the simplest possible task distribution and agent architecture. Other architectures and scenarios are very well possible. For example, it is probably preferable to separate the utility agent (representing the interests of the utility) from the actual auctioneer agent supervising the bidding process. In large-scale applications, customer agents will be hierarchically ordered. The initiative of various tasks can also be different. In so-called direct load management, the initiative to an auction lies with the utility agent, but in indirect load management the customer may take the initiative, though within a pre-set contractual framework. Also, the scheduling task can be allocated to agents in different ways. The computational market approach is very flexible in this respect. Figure 9.6 thus only intends to show the basics of a power load management scenario.	
+u0243-019	243	paragraph	False	In this basic scenario, control within the communication plan is straightforward, as it follows the information flow from the subtasks. The top-level control is shown in Figure 9.7 with the help of a state diagram. Information about the UML state diagrams can be found in Section 14.3. As an notational extension, agent task-transaction pairs are indicated by an ampersand (Announce & Kick-off, Bid & Submit, Award & Present). Only the auction part of the load management action has been given in the figure. Generally, a state-based representation is convenient, as the formal semantics of agent communication languages such as KQML and FIPA-ACL is based upon agent states.	
+u0244-001	244	running_header	False	Modelling Communication Aspects	
+u0244-002	244	page_number	True	227	
+u0244-003	244	figure_label	False	identifier & name	
+u0244-004	244	figure_label	False	communication plan	
+u0244-005	244	figure_label	False	agents involved	
+u0244-006	244	figure_label	False	TRANSACTION	
+u0244-007	244	figure_label	False	constraints	
+u0244-008	244	figure_label	False	information objects	
+u0244-009	244	figure_label	False	information exchange specification	
+u0244-010	244	figure_label	False	Figure 9.8 The components that together specify a transaction in the CommonKADS communication model.	
+u0244-011	244	figure_label	True	9.4	
+u0244-012	244	figure_label	False	Transactions between Agents	
+u0244-013	244	paragraph	False	When we have finished the communication plan, we have the agent-to-agent dialogue, in terms of the transactions that form the communicative go-betweens linking two tasks. At this point, we do have the set of transactions, the related communication flow of information objects, and the control over the transactions. However, we have not yet specified much about the individual transactions themselves, other than that they have an identifier and name stating what their communicative purpose is. Hence, the second layer of the communication model contains a description of the properties of individual transactions.	
+u0244-014	244	heading	False	9.4.1 Specification of Individual Transactions	
+u0244-015	244	paragraph	False	The elements needed to specify an individual transaction are shown in Figure 9.8. For the specification itself we can use the transaction description (worksheet CM-1) displayed in Table 9.2. Most of it is rather self-explanatory. Collecting all this information within a single worksheet helps to make the transaction description self-contained, and thus more suitable for inspection and review.	
+u0244-016	244	paragraph	False	If the communication plan has been properly constructed, some components of the transaction description easily follow from the dialogue diagram: in particular the name of the transaction, and the agents and tasks it links. In addition to a name, it is helpful to give a brief explanation of purpose and context of the transaction. The heart of a transaction, of course, is transmitting some information object, and this is noted in the worksheet as the core information object (as we shall see later on, there may also be auxiliary, noncore	
+u0245-001	245	running_header	False	Chapter 9	
+u0245-002	245	page_number	True	228	
+u0245-003	245	figure_label	False	Communication model	
+u0245-004	245	figure_label	False	Transaction Description Worksheet CM-1	
+u0245-005	245	figure_label	False	TRANSACTION IDENTIFIER/NAME	
+u0245-006	245	figure_label	False	A transaction is to be defined for each information object that is output from some leaf task in the task model or in the knowledge model (i.e., a transfer function), and that must be communicated to another agent for use in its own tasks. The name must reflect, in a user-understandable way, what is done with this information object by the transaction. In addition to the name, give a brief explanation here of the purpose of the transaction.	
+u0245-007	245	figure_label	False	INFORMATION OBJECT	
+u0245-008	245	figure_label	False	Indicate the (core) information object, and between which two tasks it is to be transmitted.	
+u0245-009	245	figure_label	False	AGENTS INVOLVED	
+u0245-010	245	figure_label	False	Indicate the agent that is sender of the information object, and the agent that is receiving it.	
+u0245-011	245	figure_label	False	COMMUNICATION PLAN	
+u0245-012	245	figure_label	False	Indicate the communication plan of which this transaction is a component.	
+u0245-013	245	figure_label	False	CONSTRAINTS	
+u0245-014	245	figure_label	False	Specify the requirements and (pre)conditions that must be fulfilled so that the transaction can be carried out. Sometimes, it is also useful to state post-conditions that are assumed to be valid after the transaction.	
+u0245-015	245	figure_label	False	INFORMATION EXCHANGE SPECIFICATION	
+u0245-016	245	figure_label	False	Transactions can have an internal structure, in that they consist of several messages of different types, and/or handle additional supporting information objects such as explanation or help items. This is detailed in worksheet CM-2. At this point, only a reference or pointer needs to be given to a later info exchange spec.	
+u0245-017	245	caption	False	Table 9.2 Worksheet CM-1: Specifying the transactions that make up the dialogue between two agents in the communication model.	
+u0245-018	245	paragraph	False	information items that have a facilitating role). Furthermore, we indicate the communication plan of which this transaction is a component. Note that this is of course trivial when there is only one communication plan. However, in multiagent systems, for example, there might be several communication plans covering different groups and types of agents.	
+u0245-019	245	paragraph	False	The worksheet component concerning constraints is used to specify the preconditions that must be fulfilled before the transaction can be carried out. This might be various things, such as the availability of certain data measurements needed as input, a needed agent capability (e.g., sensory capabilities related to sound or vision) when relevant information comes in a certain form or medium, or the occurrence of an outside triggering event as is often the case in real-time embedded systems. Sometimes, it is also useful to state postconditions that are assumed to be valid after the transaction. In state administration and legal matters, it is usually assumed that “every citizen knows the law” in all its often intricate detail, whether this is actually true or not. Likewise, a transaction may simply suppose that a transmitted information object is correctly received and processed by the receiving agent, without actually asking for an acknowledgment. That this is a non-trivial postcondition, and therefore worth reflecting about in communication modelling, is something we all are familiar with from lost letters in both regular and electronic mail.	
+u0245-020	245	paragraph	False	The final component of a transaction description is called the information exchange specification. Basically, it gives the type, content and form of the message that “packages” the information object that is transmitted. In very simple cases, e.g., when only data strings	
+u0246-001	246	running_header	False	Modelling Communication Aspects	
+u0246-002	246	page_number	True	229	
+u0246-003	246	paragraph	False	are exchanged between two systems, it can be sufficient to give the content of the message as a proposition or predicate statement here. However, it is well possible that a single transaction contains more than one message. For example, this occurs in a buying/selling negotiation task running between two parties. Then there is one transaction linking the buy and sell tasks, but this transaction has an internal structure consisting of a bid-react-rebid pattern of messages. Moreover, it is sometimes necessary to be able to state in what form or through which medium information in a transaction is conveyed. For all these reasons, the information exchange specification is usually not given directly as a basic component in worksheet CM-1, but a reference is given instead to a separate (worksheet) description. How to describe this detailed information exchange specification is discussed in the next section.	
+u0246-004	246	heading	False	9.5 Detailing the Information Exchange	
+u0246-005	246	paragraph	False	After the communication plan and the transaction description, the information exchange specification constitutes the third layer of the communication model. It contains the lowest level of detail. As such, it provides several important inputs for the design model and associated knowledge system implementation, concerning agent communication protocols, messages, and human-computer interaction and interfacing.	
+u0246-006	246	heading	False	9.5.1 Information Exchange Specification	
+u0246-007	246	paragraph	False	An information exchange specification refines the transaction description discussed previously, in two ways. First, it gives the internal message typing and structure of the transaction. Second, it gives syntactic form and medium information about the messages. This is done by means of a separate information exchange specification (worksheet CM-2), given in Table 9.3.	
+u0246-008	246	paragraph	False	Some of the information in this worksheet is already available in the transaction description, such as transaction name and involved agents. It is mainly incorporated to make the specification self-contained, and easier for review and inspection. Also, the core information object that is to be transferred is already found in the transaction description. This is, however, not the case with the so-called supporting information items. In many cases it is helpful to not only transmit the core information object that is needed in the agents’ task structure but also to facilitate better understanding of the transaction. This can be achieved by means of additional explanations, help texts, and the like. This covers, for example, traces of how reasoning conclusions were reached by a knowledge system, explanatory texts related to complex domain-knowledge items, wizard-like help in answering posed questions and retrieving information from other agent sources (e.g., a connected database), or system notifications or warnings to the user who is manipulating system information. These are all supporting information items, and they are specified as such, including the	
+u0247-001	247	running_header	False	Chapter 9	
+u0247-002	247	page_number	True	230	
+u0247-003	247	figure_label	False	Communication model	
+u0247-004	247	figure_label	False	Information Exchange Specification Worksheet CM-2	
+u0247-005	247	figure_label	False	TRANSACTION	
+u0247-006	247	figure_label	False	Give the transaction identifier and the name of which this information exchange specification is a part.	
+u0247-007	247	figure_label	False	AGENTS INVOLVED	
+u0247-008	247	figure_label	False	1. Sender; agent sending the information item(s) 2. Receiver: agent receiving the information item(s)	
+u0247-009	247	figure_label	False	INFORMATION ITEMS	
+u0247-010	247	figure_label	False	List all information items that are to be transmitted in this transaction. This includes the (‘core’) information object the transfer of which is the purpose of the transaction. However, it may contain other, supporting, information items, that, for example, provide help or explanation. For each information item, describe the following:	
+u0247-011	247	figure_label	False	1. Role: whether it is a core object, or a support item.	
+u0247-012	247	figure_label	False	2. Form: the syntactic form in which it transmitted to another agent , e.g., data string, canned text, a certain type of diagram, 2D or 3D plot.	
+u0247-013	247	figure_label	False	3. Medium: the medium through which it is handled in the agent-agent interaction, e.g., a pop-up window, navigation and selection within a menu, command-line interface, human intervention.	
+u0247-014	247	figure_label	False	MESSAGE SPECIFICATIONS	
+u0247-015	247	figure_label	False	Describe all messages that make up the transaction. For each individual message describe:	
+u0247-016	247	figure_label	False	1. Communication type: the communication type of the message describing its intention (“illocutionary force,” in speech-act terminology), according to Table 9.4 and Figure 9.9.	
+u0247-017	247	figure_label	False	2. Content: the statement or proposition contained in the message.	
+u0247-018	247	figure_label	False	3. Reference: in certain cases, it may be useful to add a reference to, for example, what domain knowledge model or agent capability is required to be able to send or process the message.	
+u0247-019	247	figure_label	False	CONTROL OVER MESSAGES	
+u0247-020	247	figure_label	False	Give, if necessary, a control specification over the messages within the transaction. This can be done in pseudocode format or in a state-transition diagram, similar to how the control over transaction within the communication plan is specified. See for this Figure 9.7 and Table 9.1. The difference is just the level of detail.	
+u0247-021	247	caption	False	Table 9.3 Worksheet CM-2: Specifying the messages and information items that make up an individual transaction within the communication model.	
+u0247-022	247	paragraph	False	syntactic form and medium through which they are conveyed. Evidently, this is crucial information directly related and input to design model, system implementation and user-interface issues.	
+u0247-023	247	heading	False	9.5.2 Typing the Intention of Messages and Transactions	
+u0247-024	247	paragraph	False	The most characteristic element of our information exchange specification, however, is the way in which the messages that make up the transaction are described. The reason is that transaction sentences are often composite and convey, in one shot, different types of information.	
+u0247-025	247	paragraph	False	As an everyday example, let us consider the following sentence, viewed as a transaction between two agents: “I’m getting cold, so could you please shut the window?” If we	
+u0248-001	248	running_header	False	Modelling Communication Aspects	
+u0248-002	248	page_number	True	231	
+u0248-003	248	paragraph	False	think about it, it becomes clear that this sentence actually consists of several messages that, moreover, have a different intent. Specifically:	
+u0248-004	248	paragraph	False	1. The first part, “I’m getting cold,” is, strictly speaking, no more than a bare information or notification message, stating that the speaking agent apparently does not find the current temperature comfortable anymore. Note that this notification message does not necessarily imply any action on the part of either agent.	
+u0248-005	248	paragraph	False	2. In contrast, the second part, “Could you please shut the window?,” is directly aimed at eliciting activity by the other agent, here in the form of a request for action.	
+u0248-006	248	paragraph	False	So, within one transaction sentence, we have two messages here, differing in content as well as intent. That this is a rather general situation will be clear upon reflecting about variations of the sketched transaction. Take, for example, the alternative sentence: “I’m getting cold, why were you so stupid to open the window?” Or consider alternative answers to the original question such as “Of course, dear” vs. “I’m watching this world champion football match on TV, so why don’t you do it yourself?” Note also that in all these cases the connective “so” has nothing to do with any form of logical deduction. This is why such statements have to be broken down into more than one message. To do otherwise even feels very artificial. It is easy to come up with other illustrations that are quite interesting from a communication model viewpoint. As an example, we leave it as an exercise to the reader to make a communication analysis of the following message: “It’s the economy, stupid!”	
+u0248-007	248	paragraph	False	It goes without saying that the pragmatics of human communication is often quite delicate. We believe, however, that considerations like those above are also relevant in the modelling of communication where information and knowledge systems are concerned. Nowadays, systems that involve multiagent communication, such as information systems based on the Internet or the World Wide Web, have to confront such issues. In such systems, agent communication is often inspired by the so-called speech act theory, which distinguishes between the actual content (“locutionary nature”) of a speech act or message — what is actually being said — and its intended effect (“illocutionary force”) upon the other agent.	
+u0248-008	248	paragraph	False	This distinction is employed in many agent communication models and languages, and also in CommonKADS. This can be practically done by associating each message with a set of predefined communication types, which must be filled in as indicated in worksheet CM-2, cf. Table 9.3.	
+u0248-009	248	paragraph	False	A possible set of communication types is presented in Table 9.4. We do not pretend any originality here: this set is a basic and simplified version of communication types found in various agent communication languages, a currently very active and still changing research area. In organizing the communication types, we use two dimensions: the first dimension is the purpose of a message — task delegation, task adoption, or pure information exchange —, whereas the second dimension indicates the degree of commitment or strength one is exerting this purpose. So, in a nutshell one may say that for typing the intention of a	
+u0249-001	249	running_header	False	Chapter 9	
+u0249-002	249	page_number	True	232	
+u0249-003	249	figure_label	False	Communication model	
+u0249-004	249	figure_label	False	Predefined communication types	
+u0249-005	249	figure_label	False	Task delegation	
+u0249-006	249	figure_label	False	Request	
+u0249-007	249	figure_label	False	Require	
+u0249-008	249	figure_label	False	Order	
+u0249-009	249	figure_label	False	Reject-td	
+u0249-010	249	figure_label	False	Task adoption	
+u0249-011	249	figure_label	False	Propose	
+u0249-012	249	figure_label	False	Offer	
+u0249-013	249	figure_label	False	Agree	
+u0249-014	249	figure_label	False	Reject-ta	
+u0249-015	249	figure_label	False	Pure information exchange	
+u0249-016	249	figure_label	False	Ask	
+u0249-017	249	figure_label	False	Reply	
+u0249-018	249	figure_label	False	Report	
+u0249-019	249	figure_label	False	Inform	
+u0249-020	249	caption	False	Table 9.4 Predefined communication types, used in specifying the intention (intended effect on the receiving agent) with which a message is sent.	
+u0249-021	249	paragraph	False	message, we have that intention = purpose × commitment. In the table, this leads to 3 × 4 = 12 predefined basic communication types. The semantics of the communication types in Table 9.4 is as follows:	
+u0249-022	249	paragraph	False	• Request/Propose: refer to a message sent by an agent that sees a potential for cooperation, but wishes to negotiate on the terms of this cooperation. Loosely: “I have an interest, but not yet a commitment.”	
+u0249-023	249	paragraph	False	• Require/Offer: refer to a message indicating that the sending agent already has made a precommitment, and intending to prompt the receiving agent for its commitment. This type thus denotes a conditional commitment.	
+u0249-024	249	paragraph	False	• Order/Agree: the message types indicating that the agent has made a commitment, and thus will act accordingly in carrying out its tasks.	
+u0249-025	249	paragraph	False	• Reject-td/ta: denote that the agent does not want to commit or cooperate in task delegation (td) or adoption (ta).	
+u0249-026	249	paragraph	False	• Ask/Reply: evidently refer to messages that have as intent a query for information from another agent, and delivery of such information in return.	
+u0249-027	249	paragraph	False	• Report: types a message sent after an agent has acted toward a (previously) agreed-upon task goal, with the intention of letting the other agent know the status of achievement (e.g., success, failure, outcome of the action).	
+u0249-028	249	paragraph	False	• Inform: refers to a message type that just delivers, provides or presents information objects to another agent. It indicates an independent informative action, where no previous request or agreement is involved (in contrast to reply or report messages).	
+u0249-029	249	paragraph	False	We see that we now have at our disposal a rather rich vocabulary to specify the intention of messages. (Other, and richer proposals exist in the agent software literature, but the present one does cover a wide range of practical knowledge systems.) It is also seen that only giving the (propositional) content of messages is very limited, and that additional, explicit specification of intention greatly improves the understanding of communicative acts. And this is what the communication model aims at. This is further magnified by realizing that the above communication types are not only suitable for characterizing sep-	
+u0250-001	250	running_header	False	Modelling Communication Aspects	
+u0250-002	250	page_number	True	233	
+u0250-003	250	figure_label	False	Communication type patterns	
+u0250-004	250	figure_label	False	ORDER	
+u0250-005	250	figure_label	False	INFORM	
+u0250-006	250	figure_label	False	REQUIRE	
+u0250-007	250	figure_label	False	REQUEST	
+u0250-008	250	figure_label	False	AGREE	
+u0250-009	250	figure_label	False	REJECT-ta	
+u0250-010	250	figure_label	False	PROPOSE	
+u0250-011	250	figure_label	False	OFFER	
+u0250-012	250	figure_label	False	REJECT-ta	
+u0250-013	250	figure_label	False	REPORT	
+u0250-014	250	figure_label	True	1)	
+u0250-015	250	figure_label	True	5)	
+u0250-016	250	figure_label	True	7)	
+u0250-017	250	figure_label	True	3)	
+u0250-018	250	figure_label	False	OFFER	
+u0250-019	250	figure_label	False	ASK	
+u0250-020	250	figure_label	False	AGREE	
+u0250-021	250	figure_label	False	PROPOSE	
+u0250-022	250	figure_label	False	ORDER	
+u0250-023	250	figure_label	False	REJECT-td	
+u0250-024	250	figure_label	False	REQUEST	
+u0250-025	250	figure_label	False	REQUIRE	
+u0250-026	250	figure_label	False	REJECT-td	
+u0250-027	250	figure_label	False	REPLY	
+u0250-028	250	figure_label	False	REPORT	
+u0250-029	250	figure_label	True	8)	
+u0250-030	250	figure_label	True	2)	
+u0250-031	250	figure_label	True	4)	
+u0250-032	250	figure_label	True	6)	
+u0250-033	250	caption	False	Figure 9.9 Library of message patterns, built from the predefined communication types. Branching arrows indicate (exclusive) alternatives.	
+u0250-034	250	paragraph	False	arate messages. The communication types lend themselves very well to construct typed patterns or chains of messages that naturally belong together. A possible library of such patterns, adapted on software agent work done at Daimler-Chrysler, is presented in Figure 9.9. These communication patterns also constitute a currently very active and open agent research area; they are sometimes known as conversation policies.	
+u0250-035	250	paragraph	False	Question/answer patterns are a straightforward example occurring in many knowledge systems. Negotiation tasks and associated bidding protocols provide another, more complex, pattern. In the following section we show an example of this, relating to our market-based program for energy management.	
+u0250-036	250	heading	False	9.6 The Homebots System Example Continued	
+u0250-037	250	paragraph	False	The Homebots system contains several transactions, as discussed above. Some are rather simple, especially the transaction linked to the announce task serving to kickoff the auction (cf. Figures 9.6 and 9.7). The second transaction, whereby the bids are calculated (bid task carried out by the customer agents) and subsequently submitted to the auctioneer, is much more interesting. For reasons of space, we only treat this transaction in some detail, see Table 9.5.	
+u0251-001	251	running_header	False	Chapter 9	
+u0251-002	251	page_number	True	234	
+u0251-003	251	figure_label	False	Communication model	
+u0251-004	251	figure_label	False	Transaction Description Worksheet CM-1: Homebots System	
+u0251-005	251	figure_label	False	TRANSACTION IDENTIFIER/NAME	
+u0251-006	251	figure_label	False	Transaction 2: Submit-the-bid: transmits the bids from the customer agents to the auctioneer for further processing. The auctioneer then does intermediate calculations (of the going price and/or the going allocation), and in its turn transmits these to the customer agents to enable bid revision.	
+u0251-007	251	figure_label	False	INFORMATION OBJECT	
+u0251-008	251	figure_label	False	Linking the bid and assess tasks: (1) customer bids; (2) intermediate auctioneer calculations (going price or going allocation).	
+u0251-009	251	figure_label	False	AGENTS INVOLVED	
+u0251-010	251	figure_label	False	Customer agents, sending bids and receiving the going market data; the auctioneer agent (in base version identified with the utility agent) receiving bids and sending out the going market data.	
+u0251-011	251	figure_label	False	COMMUNICATION PLAN	
+u0251-012	251	figure_label	False	Homebots (base version).	
+u0251-013	251	figure_label	False	CONSTRAINTS	
+u0251-014	251	figure_label	False	During the transaction a decision procedure (e.g., how often to retry and how long to wait) is needed telling what to do when agents do not submit bids, as this might be due to a communication failure. A post-condition derives from the convergence condition for market equilibrium (e.g., all agent bid prices must have become the same).	
+u0251-015	251	figure_label	False	INFORMATION EXCHANGE SPECIFICATION	
+u0251-016	251	figure_label	False	see the worksheet CM-2 below.	
+u0251-017	251	caption	False	Table 9.5 Worksheet CM-1: The submit-the-bid transaction in the Homebots system.	
+u0251-018	251	paragraph	False	We thus see that the submit-the-bid transaction is composite. It is a single transaction because it is an exchange link between two tasks, but it handles more than one core information object. Both types of agents are problem-solving and reasoning agents, both are acting as sender and receiver in this transaction, and both hold part of the overall initiative. This is a typical multiagent situation that contrasts with the one usually encountered in conventional knowledge systems. A more detailed specification of the information exchange is given in Table 9.6.	
+u0251-019	251	paragraph	False	For the control specification of the submit-the-bid transaction in worksheet CM-2, we now use the pseudocode format as presented in Table 9.1. The specification is shown in Figure 9.10.	
+u0251-020	251	paragraph	False	In multiagent systems, transactions related to task adoption and delegation come into play. In contrast, conventional knowledge systems that have an advisory function (e.g., assessment of housing applications, or diagnosis of technical systems) are characterized by the fact that most communication refers to basic information exchange. Core information objects are either simply provided or delivered (INFORM message type), or exchanged through a question-and-answer pattern (ASK/REPLY communication types). Supporting information items such as help and explanation texts belong to a different type, however. Since such items are only presented as an open option to the user, the related support item messages are typically of the OFFER communication type. Hence, for intelligent multiagent systems we indeed need a richer repertoire in communication modelling.	
+u0252-001	252	running_header	False	Modelling Communication Aspects	
+u0252-002	252	page_number	True	235	
+u0252-003	252	figure_label	False	Communication Model	
+u0252-004	252	figure_label	False	Information Exchange Specification Worksheet CM-2: Homebots system	
+u0252-005	252	figure_label	False	TRANSACTION	
+u0252-006	252	figure_label	False	Transaction 2: Submit-the-bid	
+u0252-007	252	figure_label	False	AGENTS INVOLVED	
+u0252-008	252	figure_label	False	1. Sender (customer): bid.	
+u0252-009	252	figure_label	False	2. Receiver (auctioneer): bid.	
+u0252-010	252	figure_label	False	3. Sender (auctioneer): going market data.	
+u0252-011	252	figure_label	False	4. Receiver (customer): going market data.	
+u0252-012	252	figure_label	False	INFORMATION ITEMS	
+u0252-013	252	figure_label	False	We have for bids as well as for going market data (price and/or allocation):	
+u0252-014	252	figure_label	False	1. Role: both are core information objects. No support items are defined in this transaction.	
+u0252-015	252	figure_label	False	2. Form: both are normally numerical data strings (real). Depending on the problem-solving method chosen, they might be scalar, or a pair of reals. Several variants are possible, and this has an impact on computational efficiency and communication speed.	
+u0252-016	252	figure_label	False	3. Medium: not of interest here, as the agent-agent interaction is fully electronic within a standard software environment and communication protocol.	
+u0252-017	252	figure_label	False	MESSAGE SPECIFICATIONS:	
+u0252-018	252	figure_label	False	1. BID-MESSAGE	
+u0252-019	252	figure_label	False	Type: PROPOSE	
+u0252-020	252	figure_label	False	Content: bid (structure depends on reference theory)	
+u0252-021	252	figure_label	False	Reference: market theory.	
+u0252-022	252	figure_label	False	From: customer agents	
+u0252-023	252	figure_label	False	To: auctioneer	
+u0252-024	252	figure_label	False	2. OPT-OUT-MESSAGE	
+u0252-025	252	figure_label	False	Type: REJECT-ta	
+u0252-026	252	figure_label	False	Content: no further participation in bidding	
+u0252-027	252	figure_label	False	From: customer agents	
+u0252-028	252	figure_label	False	To: auctioneer	
+u0252-029	252	figure_label	False	3. AUCTION-DATA-MESSAGE	
+u0252-030	252	figure_label	False	Type: INFORM	
+u0252-031	252	figure_label	False	Content: going market data (see reference theory)	
+u0252-032	252	figure_label	False	Reference: theory underlying market protocol	
+u0252-033	252	figure_label	False	From: auctioneer	
+u0252-034	252	figure_label	False	To: customer agents	
+u0252-035	252	figure_label	False	4. NEXT-ROUND-MESSAGE	
+u0252-036	252	figure_label	False	Type: REQUEST	
+u0252-037	252	figure_label	False	Content: trigger signal for new round of the auction	
+u0252-038	252	figure_label	False	From: auctioneer	
+u0252-039	252	figure_label	False	To: customer agents	
+u0252-040	252	figure_label	False	Control over messages	
+u0252-041	252	figure_label	False	See pseudo-code specification given in main text.	
+u0252-042	252	caption	False	Table 9.6 Worksheet CM-2: The submit-the-bid messages and their communication types in the Homebots system.	
+u0253-001	253	running_header	False	Chapter 9	
+u0253-002	253	page_number	True	236	
+u0253-003	253	code	True	"REPEAT
+WHILE <market convergence condition not satisfied>
+IF <interest in load management>
+THEN PROCESS(bid-task);
+SEND(BID-MESSAGE)
+ELSE SEND(OPT-OUT-MESSAGE)
+END-IF
+IF <bids received>
+THEN PROCESS(assess-task)
+ELSE PROCESS(decision sub-procedure [e.g. WAIT...])
+END-IF
+SEND(AUCTION-DATA-MESSAGE)
+&
+SEND(NEXT-ROUND-MESSAGE)
+END-REPEAT"	
+u0253-004	253	code	True	"PROCESS(award-task)
+(et cetera)."	
+u0253-005	253	caption	False	Figure 9.10 Control specification of the submit-the-bid transaction.	
+u0253-006	253	heading	False	9.7 Validating and Balancing the Communication Model	
+u0253-007	253	paragraph	False	Various techniques are available to verify and validate a communication model. We discuss some simple but useful ones below.	
+u0253-008	253	heading	False	9.7.1 Communication Plan Walk-through	
+u0253-009	253	paragraph	False	A very straightforward technique to validate a communication model is a communication plan walk-through. Walk-throughs are encountered in software engineering at many points and in many guises. A walk-through is a form of peer group review: colleagues of the responsible knowledge engineer or developer undertake to evaluate the communication plan and give their comments back to the knowledge engineer.	
+u0253-010	253	paragraph	False	A walk-through is a suitable technique to validate the communication model in an early stage, as it is well possible to “mentally simulate” the flow of transactions in a communication plan, and it is helpful that this is done by (relative) outsiders. This procedure is useful in order to:	
+u0253-011	253	paragraph	False	• check the adequacy of the transaction structure;	
+u0253-012	253	paragraph	False	• identify whether the list of information objects is complete;	
+u0253-013	253	paragraph	False	• detect the need for additional help or explanation items.	
+u0253-014	253	paragraph	False	Different, more or less formal, setups can be used for a walk-through session. One possibility is to do it in the form of a prepared meeting, with a starting presentation by the	
+u0254-001	254	running_header	False	Modelling Communication Aspects	
+u0254-002	254	page_number	True	237	
+u0254-003	254	text_fragment	False	• Present a simple and natural dialogue. • Speak the user’s language. • Minimize the user’s memory load. • Maintain consistency in terminology. • Give feedback about what is going on. • Show clearly marked exits from unwanted states. • Offer shortcuts for the experienced user. • Give help, explanations, and documentation. • Provide good error messages. • Even better: design to prevent errors.	
+u0254-004	254	caption	False	Table 9.7 Nielsen’s heuristic evaluation guidelines for usability.	
+u0254-005	254	paragraph	False	knowledge engineer, and a round of commentary and discussion, finalized by short formal minutes with recommendations from the reviewers.	
+u0254-006	254	heading	False	9.7.2 The Wizard of Oz	
+u0254-007	254	paragraph	False	The “Wizard of Oz” is an experimental technique to validate communication with a knowledge system. In a Wizard of Oz experiment, a human expert plays the role of a (prospective) knowledge system and mimics its behavior toward an end user. In order to make the validation experiment as realistic as possible, the expert and the user sit in separate rooms, and communicate with each other only via a computer terminal.	
+u0254-008	254	paragraph	False	A Wizard of Oz setup is ideally suited to test the question-and-answer patterns that often occur in knowledge systems. In such cases, it is helpful that the relevant parts of the task and knowledge models have been developed before, and that the expert’s repertoire and actions are constrained accordingly. The communication model in the discussed Homebots case study may, of course, be tested in a Wizard of Oz setting with nonexperts (since even intelligent heaters remain rather dumb systems compared to humans). Alternatively, in that case the communication generated by the negotiations could also be tested directly by means of mock-up software.	
+u0254-009	254	paragraph	False	The Wizard of Oz technique will help to ensure that the end user understands and accepts the shared task-inference structures and their knowledge contents. The technique is more elaborate than the communication plan walk-through, but has the potential to reveal more and deeper information concerning the handling of knowledge by the end users. Note also that the technique may be very well used before any system development has taken place.	
+u0254-010	254	heading	False	9.7.3 Engineering for Usability: Heuristic Evaluation	
+u0254-011	254	paragraph	False	Clearly, a significant part of the communication model will often be tied in with user-interface issues. As this constitutes a whole computer science field in itself, we will not	
+u0255-001	255	running_header	False	Chapter 9	
+u0255-002	255	page_number	True	238	
+u0255-003	255	paragraph	False	treat these issues here but refer instead to the vast literature on user interface design. Nevertheless, we would like to list a number of heuristics and guidelines presented by Nielsen in his book Usability Engineering (1998). His approach is called “heuristic evaluation” of usability. The associated guidelines are shown in Table 9.7. They may, for example, serve as a set of evaluation criteria to be used in inspection sessions, like the communication plan walk-through discussed previously. Empirical studies have shown that one should have several evaluators, and a number of about five seems to give the best cost-benefit ratio.	
+u0255-004	255	heading	False	9.7.4 Guidelines for Balancing the Communication Model against Other Models	
+u0255-005	255	paragraph	False	The relation of the communication model to the other models has been explained in the introduction to this Chapter, and is also shown in Figure 9.1. On this basis, we have defined a number of rules and guidelines for what the boundaries and connections should be of the	
+u0255-006	255	text_fragment	False	communication model vis-à-vis the other models. These rules and guidelines are:	
+u0255-007	255	paragraph	False	• Leaf tasks from the task model as well as the knowledge model are key inputs to the communication model, insofar as they handle information objects that must be exchanged between agents. (Such leaf tasks in the knowledge model are called transfer functions.) The foremost rule for communication modelling says that a separate transaction must be defined for each information object exchanged, and for each distinct pair of leaf tasks.	
+u0255-008	255	paragraph	False	• The agent model describes the agent capabilities (knowledge), responsibilities, and constraints. Check whether these are compatible with the constraints for the transactions in the communication model. It may be that communication requires additional capabilities from an agent. If so, add these by revising the agent model.	
+u0255-009	255	paragraph	False	• As a double-check, verify whether the communication plan is compatible with structure, power/culture, process, and resources in the organization model.	
+u0255-010	255	paragraph	False	• The rule of structure-preserving design in the design model also holds for the communication model constructs, in the same way as it holds for the knowledge-model structure.	
+u0255-011	255	paragraph	False	• A borderline case between the design and communication models are the syntactic form and media aspects of information items in the detail information exchange specification. They might belong to either one. The demarcation criterion is that if there is an intrinsic conceptual reason that information items take on a certain form or are carried by a certain medium, this is to be modelled in the communication model. Otherwise, it is a matter of implementation choice, as a consequence of which it belongs to the design model. For example, some information objects “must” come with a certain form or medium. For example, a signature authorizing a purchase or expense might not be considered legally valid if it is given in electronic form. Such a constraint is part of the communication model. The general rule is to model form and media aspects in the design model, unless there is a good conceptual reason not to.	
+u0256-001	256	running_header	False	Modelling Communication Aspects	
+u0256-002	256	page_number	True	239	
+u0256-003	256	text_fragment	False	1. Identify the core information objects to be exchanged between agents. Do this by checking, for each agent, the list of leaf tasks from the task model and the knowledge model (the transfer functions). 2. Identify the associated list of transactions, as exchange links between two tasks, and give each transaction a suitable, i.e., user-understandable, name. 3. Now, construct the dialogue diagram so that you have a pictorial overview of the overall communication plan. If needed, add a specification of the control over the transactions. This yields a complete communication plan. 4. Describe all individual transactions, following the format given in Figure 9.8 and worksheet CM-1. 5. Describe the internal structure of each transaction where necessary, by filling in the information exchange specification according to worksheet CM-2. 6. Validate and balance the communication model according to the techniques and guidelines given.	
+u0256-004	256	caption	False	Table 9.8 Steps in communication-model construction.	
+u0256-005	256	paragraph	False	• Decisions as to what supporting information items to introduce belong to the communication model, and not to the design model, because they are a matter of user task support, not system implementation.	
+u0256-006	256	heading	False	9.8 A Structured Process for Communication Modelling	
+u0256-007	256	paragraph	False	We have outlined how the communication model specifies the information exchange between tasks carried out by different agents. It is constructed stepwise by means of three consecutive layers: overall communication plan, individual transactions, and detailed information exchange specification. The communication plan describes the full dialogue between two agents. Transactions are the basic building blocks for a dialogue, and act as the go-between for two tasks carried out by different agents. Transactions in their turn may consist of one or more messages which are detailed in the information exchange specification. Predefined communication types and patterns, features familiar from agent communication languages, allow the buildup of message protocols in a structured way. We have shown how to break down communication modelling into natural steps, and for all steps in communication modelling we have presented simple and practical techniques such as worksheets and diagrams. So, we have outlined how the specification of agent communication is approached in CommonKADS as a structured analysis process, necessary for building quality system applications.	
+u0256-008	256	paragraph	False	As a summary, we list in Table 9.8 the guidelines for communication model development laying out the various activities that need to be undertaken by the system developer:	
+u0257-001	257	running_header	False	Chapter 9	
+u0257-002	257	page_number	True	240	
+u0257-003	257	heading	False	9.9 Bibliographical Notes and Further Reading	
+u0257-004	257	paragraph	False	The growing capabilities of electronic communication such as the Internet and the World Wide Web currently have a strong influence on developments in knowledge engineering and management. There is increased attention for distributed enterprises and associated information-system applications, exemplified in new concepts such as virtual organizations, chain management, information and knowledge sharing, distributed intelligence, intelligent agents, and multiagent technology. These developments try to come to grips with the fact that knowledge processes are becoming more and more inherently distributed.	
+u0257-005	257	paragraph	False	In the software world, this leads from large and relatively monolithic information and knowledge systems to relatively independent interacting software agents. A recent collection on software agents can be found in Bradshaw (1997). Modelling of communication in intelligent agent systems is of prime importance, but significantly more complex than in conventional knowledge systems. Bradshaw’s book contains a chapter on the KQML agent communicationlanguage referred to in this chapter. The mentioned Daimler-Chrysler work on communication in distributed intelligent systems is found in Haddadi (1995). The original version of the CommonKADS communication model was developed by Waern et al. (1993) for conventional knowledge systems; the report contains a good case study of a conventional single-system/single-user expert system for diagnosis of telecommunication equipment in the field. The version of the CommonKADS communication model expanded to intelligent multiagent systems presented in this chapter was developed by Akkermans et al. (1998). More information related to the Homebots case study is found elsewhere (Akkermans et al. 1996, Ygge 1998).	

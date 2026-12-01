@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp061-072",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0060-006",
+      "page": 60,
+      "kind": "heading",
+      "en": "3.4.4 Scope and Feasibility Decision-making",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0060-007",
+      "page": 60,
+      "kind": "paragraph",
+      "en": "Given the above results of the organization model study, ample material is now available for well-founded decision-making on feasibility and scope. Very briefly, following the format given for this in worksheet OM-5 the main proposed conclusions and decisions are as follows.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0060-008",
+      "page": 60,
+      "kind": "paragraph",
+      "en": "Business feasibility From the study it is clear that building a knowledge system for decision-making will not, in itself, solve the problem. Higher benefits in speeding up the overall process can be expected by focusing on improvements in archiving and reporting instead. Quantitative indicators have been given above. The knowledge-system solution would be limited with respect to needed changes in the organization. It would require a more decentralized PC-based computer infrastructure, and associated changes with respect to the individual offices. Also, the position of the testers would clearly change, while people at the intake might lose some of their discretionary power in making “gray area” decisions. If archiving and reporting is chosen as the target area, the impact on the organization is likely to be much more important. As can be seen by comparing the structure and process/task components of the organization model, several different departments play a role, and moreover these tasks reoccur at different places in the overall process. Even the external computer center, largely outside the control of the organization, would have to be involved.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0073-047",
+      "page": 73,
+      "kind": "caption",
+      "en": "Table 3.13 Worksheet OM-3: Top-level task breakdown for the ice-cream product development process.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0073-048",
+      "page": 73,
+      "kind": "paragraph",
+      "en": "are focusing on. In Table 3.14 a small fragment is shown of the knowledge asset analysis related to the feasibility task within the product development process. The task typically requires knowledge from a number of different areas, and moreover it is performed by staff from different departments. Thus, communication and sharing of knowledge is highly important, the more so because ice-cream products are becoming increasingly complex. This is why ice-cream processing knowledge (mixing, freezing, extrusion, etc.) is sometimes at the wrong place — available at one department, but needed at another one. Furthermore, ice-cream processing knowledge is often heuristic, experiential, and incomplete, so that its quality is an issue. In contrast, finished product specifications can be clearly nailed down, but a more appropriate and faster form (more electronic, less paper-based) would facilitate knowledge sharing.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0074-033",
+      "page": 74,
+      "kind": "caption",
+      "en": "Table 3.14 Worksheet OM-4: An excerpt from the knowledge assets analysis.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

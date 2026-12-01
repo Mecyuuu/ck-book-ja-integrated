@@ -1,0 +1,39 @@
+{
+  "format": "ck-reading-ink-verification-v1",
+  "passed": true,
+  "method": "Archived independent WOFF glyph ink and SVG Type3 bitmap-mask bounds; immutable reference hashes and all original source SVG hashes are checked on every run.",
+  "html_sha256": "a8aa41c816fc3dd68fe8327e5aa1a3a76efaef21f5c7b2ed200ac11435871ead",
+  "source_native_records": 23697,
+  "native_visible_glyph_outlines": 786559,
+  "type3_bitmap_masks": 592,
+  "figure_owned_text_records_checked": 11386,
+  "figure_owned_text_bounds_fully_contained": 11386,
+  "nonowned_ink_crop_comparisons": 16451,
+  "nonowned_ink_crop_intersections": 0,
+  "inline_symbols_with_original_shape": 268,
+  "reference_inputs": [
+    {
+      "file": "source.pdf",
+      "sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489",
+      "expected_sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489",
+      "passed": true
+    },
+    {
+      "file": "verification/reading-baseline.json",
+      "sha256": "8368fa359eb7497818116048a516c3d01a4c2b08b642cc36a7ee659b5c0df88f",
+      "expected_sha256": "8368fa359eb7497818116048a516c3d01a4c2b08b642cc36a7ee659b5c0df88f",
+      "passed": true
+    },
+    {
+      "file": "verification/reading-independent-ink-bounds.json",
+      "sha256": "8fceba7ddf325238159a709472387ee87ed54840fa75d2700a9d3df8cdd30d62",
+      "expected_sha256": "8fceba7ddf325238159a709472387ee87ed54840fa75d2700a9d3df8cdd30d62",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "limits": [
+    "Checks source outline and mask geometry, not renderer-specific antialiasing.",
+    "OCR boxes are checked as coordinates; recognition accuracy is not certified."
+  ]
+}

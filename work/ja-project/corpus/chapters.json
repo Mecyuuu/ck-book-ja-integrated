@@ -1,0 +1,122 @@
+[
+  {
+    "id": "front",
+    "page": 1,
+    "title_en": "Front matter",
+    "page_end": 17
+  },
+  {
+    "id": "ch01",
+    "page": 18,
+    "title_en": "Prologue: The Value of Knowledge",
+    "page_end": 29
+  },
+  {
+    "id": "ch02",
+    "page": 30,
+    "title_en": "Knowledge-Engineering Basics",
+    "page_end": 41
+  },
+  {
+    "id": "ch03",
+    "page": 42,
+    "title_en": "The Task and Its Organizational Context",
+    "page_end": 85
+  },
+  {
+    "id": "ch04",
+    "page": 86,
+    "title_en": "Knowledge Management",
+    "page_end": 101
+  },
+  {
+    "id": "ch05",
+    "page": 102,
+    "title_en": "Knowledge Model Components",
+    "page_end": 139
+  },
+  {
+    "id": "ch06",
+    "page": 140,
+    "title_en": "Template Knowledge Models",
+    "page_end": 183
+  },
+  {
+    "id": "ch07",
+    "page": 184,
+    "title_en": "Knowledge Model Construction",
+    "page_end": 203
+  },
+  {
+    "id": "ch08",
+    "page": 204,
+    "title_en": "Knowledge-Elicitation Techniques",
+    "page_end": 231
+  },
+  {
+    "id": "ch09",
+    "page": 232,
+    "title_en": "Modelling Communication Aspects",
+    "page_end": 257
+  },
+  {
+    "id": "ch10",
+    "page": 258,
+    "title_en": "Case Study: The Housing Application",
+    "page_end": 287
+  },
+  {
+    "id": "ch11",
+    "page": 288,
+    "title_en": "Designing Knowledge Systems",
+    "page_end": 311
+  },
+  {
+    "id": "ch12",
+    "page": 312,
+    "title_en": "Knowledge-System Implementation",
+    "page_end": 333
+  },
+  {
+    "id": "ch13",
+    "page": 334,
+    "title_en": "Advanced Knowledge Modelling",
+    "page_end": 363
+  },
+  {
+    "id": "ch14",
+    "page": 364,
+    "title_en": "UML Notations Used in CommonKADS",
+    "page_end": 393
+  },
+  {
+    "id": "ch15",
+    "page": 394,
+    "title_en": "Project Management",
+    "page_end": 419
+  },
+  {
+    "id": "appendix-420",
+    "page": 420,
+    "title_en": "Appendix: Knowledge-Model Language",
+    "page_end": 449
+  },
+  {
+    "id": "appendix-450",
+    "page": 450,
+    "title_en": "Glossary of Graphical Notations",
+    "page_end": 457
+  },
+  {
+    "id": "appendix-458",
+    "page": 458,
+    "title_en": "References",
+    "page_end": 463
+  },
+  {
+    "id": "index",
+    "page": 464,
+    "title_en": "Index",
+    "page_end": 472
+  }
+]

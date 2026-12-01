@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp265-276",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0264-040",
+      "page": 264,
+      "kind": "heading",
+      "en": "10.3.3 OM-4: Knowledge Assets in the Housing Domain",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0264-041",
+      "page": 264,
+      "kind": "paragraph",
+      "en": "The fourth worksheet gives a short description of the main knowledge assets in the part of the organization we are focusing on. In the housing case three knowledge assets are listed (see also OM-2). The first knowledge asset concerns knowledge about assessment criteria for applications. The main issue concerned with this asset refers to its form: we would like to have it in electronic form in order to make it available for automation. The knowledge concerning assignment rules has no associated problems. This is not a surprise, because it is possessed by a program that uses this knowledge.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0264-042",
+      "page": 264,
+      "kind": "paragraph",
+      "en": "The knowledge concerning urgent cases is apparently the most difficult to get a grip on. The reason for this is that it consists of rules and regulations from different sources at different periods in time. Also, the criteria and definitions used are open to interpretation. The project we describe here has refrained from tackling a task in which this type of knowledge is featured. However, in a future project it might useful to develop this type of knowledge, e.g., to increase its quality. Worksheet OM-4 is a typical focus point for knowledge-management activities in which we are interested in describing knowledge at a coarse-grained level and defining strategies for knowledge development and distribution in the organization (see also Chapter 4).",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0277-005",
+      "page": 277,
+      "kind": "caption",
+      "en": "Figure 10.9 Specification of the top-level task “assess-case.” For the housing application we structured the task knowledge into one overall task and two subtasks.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0277-006",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "The task control within the ASSESS-CASE task is a simple sequence of the two sub-",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0277-009",
+      "page": 277,
+      "kind": "paragraph",
+      "en": "example of an intermediate reasoning result, introduced by the decomposition.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

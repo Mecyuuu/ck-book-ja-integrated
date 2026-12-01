@@ -1,0 +1,369 @@
+{
+  "agent": "/root",
+  "status": "pending_independent_review",
+  "basis": "All cited frozen source units read individually; definitions and relation types require independent correction/approval. Category, type, part, and instance relations are distinguished explicitly; all require independent review.",
+  "terms": [
+    {
+      "en": "user interface",
+      "ja": "ユーザーインターフェース",
+      "definition_ja": "システムと利用者との接点。第5章では、通信モデルが要求を記述する、他のエージェントとのインターフェースの一つとして示される。第12章のソフトウェア要素間の契約を表すinterfaceとは区別する。",
+      "source_unit_ids": [
+        "u0105-012",
+        "u0312-009",
+        "u0326-005"
+      ],
+      "source_pdf_pages": [
+        105,
+        312,
+        326
+      ],
+      "conceptual_category": "software_concept",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "interface"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "domain type",
+      "ja": "領域型",
+      "definition_ja": "領域スキーマで定義される型。第7章では、個別ケースのデータとなるインスタンスをもつ情報型と、知識ベースの内容となるインスタンスをもつ知識型を区別する。",
+      "source_unit_ids": [
+        "u0200-004",
+        "u0200-005",
+        "u0200-006",
+        "u0200-007"
+      ],
+      "source_pdf_pages": [
+        200
+      ],
+      "conceptual_category": "domain_construct",
+      "relations": [
+        {
+          "type": "has_category",
+          "target_en": "information type"
+        },
+        {
+          "type": "has_category",
+          "target_en": "knowledge type"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "case data",
+      "ja": "ケースデータ",
+      "definition_ja": "個別ケースを表すデータインスタンス。情報型のインスタンスであり、知識モデル自体の構成部分ではない。本文では、シナリオのケースを具体化するときに考慮するものとして説明される。",
+      "source_unit_ids": [
+        "u0200-005",
+        "u0200-007"
+      ],
+      "source_pdf_pages": [
+        200
+      ],
+      "conceptual_category": "domain_instance",
+      "relations": [
+        {
+          "type": "instances_of",
+          "target_en": "information type"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "knowledge base"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "knowledge-model validation",
+      "ja": "知識モデルの妥当性確認",
+      "definition_ja": "知識モデルの内部整合性や、利用者の要求に合う問題解決の振る舞いを表せているかを確かめる活動。内部の確認と外部の要求に照らした確認を区別し、後者の主な方法として振る舞いのシミュレーションを用いる。",
+      "source_unit_ids": [
+        "u0198-009",
+        "u0198-013",
+        "u0198-014",
+        "u0198-015",
+        "u0198-016"
+      ],
+      "source_pdf_pages": [
+        198
+      ],
+      "conceptual_category": "quality_activity",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "validation"
+        },
+        {
+          "type": "uses",
+          "target_en": "paper-based simulation"
+        },
+        {
+          "type": "uses",
+          "target_en": "simulation through a mock-up system"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "simulation through a mock-up system",
+      "ja": "モックアップシステムによるシミュレーション",
+      "definition_ja": "知識モデルの仕様と必要最小限の実装固有コードを読み込み、短時間でモデルの振る舞いを試せる環境を使う検証方法。紙上でシナリオをたどる方法と対比される。",
+      "source_unit_ids": [
+        "u0199-034",
+        "u0199-035",
+        "u0199-036",
+        "u0199-037",
+        "u0199-038"
+      ],
+      "source_pdf_pages": [
+        199
+      ],
+      "conceptual_category": "quality_activity",
+      "relations": [
+        {
+          "type": "used_for",
+          "target_en": "knowledge-model validation"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "paper-based simulation"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "online protocol analysis",
+      "ja": "オンライン型プロトコル分析",
+      "definition_ja": "専門家が問題を解く様子を記録しながら、同時に解説を得るプロトコル分析。遂行する本人が話す自己報告と、別の専門家が逐次解説するシャドーイングという下位の方法を含む。",
+      "source_unit_ids": [
+        "u0213-004",
+        "u0213-005"
+      ],
+      "source_pdf_pages": [
+        213
+      ],
+      "conceptual_category": "elicitation_technique",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "protocol analysis"
+        },
+        {
+          "type": "supertype_of",
+          "target_en": "shadowing"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "checking elicited knowledge",
+      "ja": "獲得した知識の確認",
+      "definition_ja": "専門家から得た知識の真偽や適用範囲などを、専門家へ提示し直して確かめ、必要なら修正する活動。ティーチバックは、中間表現を教え返してこの確認を支える技法である。",
+      "source_unit_ids": [
+        "u0212-003"
+      ],
+      "source_pdf_pages": [
+        212
+      ],
+      "conceptual_category": "quality_activity",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "knowledge elicitation"
+        },
+        {
+          "type": "uses",
+          "target_en": "teach-back"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "expert typology",
+      "ja": "専門家の類型",
+      "definition_ja": "知識獲得における専門家の違いを捉えるため、第8章で示す概略的な分類。学者型・実務家型・サムライ型を区別するが、実際の専門家は複数の型の要素を併せ持ちうる。",
+      "source_unit_ids": [
+        "u0206-006",
+        "u0206-009",
+        "u0206-010",
+        "u0207-003",
+        "u0207-005"
+      ],
+      "source_pdf_pages": [
+        206,
+        207
+      ],
+      "conceptual_category": "knowledge_group",
+      "relations": [
+        {
+          "type": "has_category",
+          "target_en": "academic"
+        },
+        {
+          "type": "has_category",
+          "target_en": "practitioner"
+        },
+        {
+          "type": "has_category",
+          "target_en": "samurai"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "knowledge-elicitation method",
+      "ja": "知識獲得手法",
+      "definition_ja": "専門家の専門知識を引き出すための手法。第8章では、専門家が自然に用いるような方法と、人為的な課題を設定する方法に大別し、面接・プロトコル分析・ラダリング・概念分類・レパートリーグリッドを扱う。",
+      "source_unit_ids": [
+        "u0208-008",
+        "u0209-003",
+        "u0209-004",
+        "u0209-005",
+        "u0209-006",
+        "u0209-007",
+        "u0209-008",
+        "u0209-009"
+      ],
+      "source_pdf_pages": [
+        208,
+        209
+      ],
+      "conceptual_category": "elicitation_technique",
+      "relations": [
+        {
+          "type": "used_for",
+          "target_en": "knowledge elicitation"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "Prolog implementation architecture",
+      "ja": "Prologによる実装アーキテクチャ",
+      "definition_ja": "第12章の住宅申請事例で用いるProlog実装の構成。オブジェクト指向の基盤、汎用CommonKADSオブジェクト、個別アプリケーションという三つの層に、追加の推論手法ライブラリを備える。層は構成上の区分であり、型の継承階層ではない。",
+      "source_unit_ids": [
+        "u0313-018",
+        "u0313-019",
+        "u0314-003",
+        "u0314-004",
+        "u0314-005"
+      ],
+      "source_pdf_pages": [
+        313,
+        314
+      ],
+      "conceptual_category": "implementation_construct",
+      "relations": [
+        {
+          "type": "has_component",
+          "target_en": "baseline architecture"
+        },
+        {
+          "type": "has_component",
+          "target_en": "CommonKADS layer"
+        },
+        {
+          "type": "has_component",
+          "target_en": "application layer"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "Aion implementation architecture",
+      "ja": "Aionによる実装アーキテクチャ",
+      "definition_ja": "第12章のAionによる住宅申請実装の構成。フレームワーク、CommonKADS、タスクテンプレート、アプリケーションの四層からなり、タスク固有で領域非依存の部分と、アプリケーション領域固有の部分を分けて再利用しやすくする。",
+      "source_unit_ids": [
+        "u0323-063",
+        "u0323-064",
+        "u0323-065",
+        "u0323-066",
+        "u0324-015",
+        "u0324-016",
+        "u0324-017"
+      ],
+      "source_pdf_pages": [
+        323,
+        324
+      ],
+      "conceptual_category": "implementation_construct",
+      "relations": [
+        {
+          "type": "has_component",
+          "target_en": "framework layer"
+        },
+        {
+          "type": "has_component",
+          "target_en": "CommonKADS layer"
+        },
+        {
+          "type": "has_component",
+          "target_en": "task-template layer"
+        },
+        {
+          "type": "has_component",
+          "target_en": "application layer"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "inference implementation class",
+      "ja": "推論の実装クラス",
+      "definition_ja": "第12章のAion実装におけるInferenceクラス。FrameAgentの下位クラスとして、活性化・終了などの状態をもつ能動的なオブジェクトを表す。知識モデル内の推論という機能概念とは区別する。",
+      "source_unit_ids": [
+        "u0326-008",
+        "u0326-009",
+        "u0327-021"
+      ],
+      "source_pdf_pages": [
+        326,
+        327
+      ],
+      "conceptual_category": "implementation_construct",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "frame agent"
+        },
+        {
+          "type": "implements",
+          "target_en": "inference"
+        }
+      ],
+      "decision": "pending_independent_review"
+    },
+    {
+      "en": "task implementation class",
+      "ja": "タスクの実装クラス",
+      "definition_ja": "第12章のAion実装におけるタスクを表すクラス。図ではTaskObjectがFrameAgentの下位クラスであり、TaskはTaskObjectの下位クラスである。タスクの開始・終了や状態を扱う実装上のクラス継承であり、知識モデルのタスク分解とは別の関係である。",
+      "source_unit_ids": [
+        "u0325-019",
+        "u0325-020",
+        "u0326-004",
+        "u0326-008",
+        "u0327-028"
+      ],
+      "source_pdf_pages": [
+        325,
+        326,
+        327
+      ],
+      "conceptual_category": "implementation_construct",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "frame agent"
+        },
+        {
+          "type": "implements",
+          "target_en": "task"
+        }
+      ],
+      "decision": "pending_independent_review"
+    }
+  ]
+}

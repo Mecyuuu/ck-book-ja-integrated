@@ -1,0 +1,83 @@
+{
+  "proposed_by": "/root",
+  "status": "pending_independent_review",
+  "source_pdf_sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489",
+  "entries": [
+    {
+      "id": "u0125-010",
+      "source_bbox": [
+        246.9666,
+        189.00938,
+        301.39395,
+        202.55754
+      ],
+      "source_en_sha256": "c0cc45d1edf187d69d2832e4d730389ded663ab330772027563b3d03a8d9c1a1",
+      "source_ja": "、証拠といった知識ロールが現れる",
+      "constraints": {
+        "bottom": 200.311975
+      },
+      "reason": "隣接する下線の終端と日本語の下端が触れない範囲に収める。"
+    },
+    {
+      "id": "u0132-010",
+      "source_bbox": [
+        453.17029,
+        537.72937,
+        500.4209,
+        551.01947
+      ],
+      "source_en_sha256": "4c762c9473df29fa8c28c2cba061e1ba3d5f444bc78ceb5ab65d1e7c086eb445",
+      "source_ja": "証拠は、診断の第2の",
+      "constraints": {
+        "left": 455.548012
+      },
+      "reason": "隣接する下線付き原語の終端との交差を避ける。"
+    },
+    {
+      "id": "u0171-011",
+      "source_bbox": [
+        339.9859,
+        208.18173,
+        362.19034,
+        216.69586
+      ],
+      "source_en_sha256": "0762224abb8c8ee326236613ed6576567ec48153801c2310d1c6abbdf1c90418",
+      "source_ja": "含意する",
+      "constraints": {
+        "right": 359.725
+      },
+      "reason": "右上の点線が日本語末尾の字形に触れないよう内側へ収める。"
+    },
+    {
+      "id": "u0193-004",
+      "source_bbox": [
+        283.25021,
+        175.01895,
+        348.14124,
+        182.74103
+      ],
+      "source_en_sha256": "3f67d5dcc52476b9b418cbec67aedc1c011ca80799ad3029c4ec80a4e7d32622",
+      "source_ja": "制御を定義する",
+      "constraints": {
+        "bottom": 180.618982
+      },
+      "reason": "白いラベル背景の下端181.0189819より0.4pt内側へ収め、背景の下から続く縦線と字形を分離する。"
+    },
+    {
+      "id": "u0199-020",
+      "source_bbox": [
+        258.23999,
+        270.98111,
+        309.18481,
+        283.67755
+      ],
+      "source_en_sha256": "ca8ab427f46a4be420fb3d69c7612dc9092bfbc90b00ca527ed11b3ced2920e3",
+      "source_ja": "照合：結果",
+      "constraints": {
+        "bottom": 281.431909
+      },
+      "reason": "元のラベル下線を保ち、日本語を下線より上の表示領域へ収める。"
+    }
+  ],
+  "recovery_note": "Reconstructed from previously observed source-rule geometry; must be independently rechecked against the current PDF and rendered glyphs before use."
+}

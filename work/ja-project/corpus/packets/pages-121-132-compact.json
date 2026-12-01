@@ -1,0 +1,1877 @@
+{
+  "packet_id": "pp121-132",
+  "page_start": 121,
+  "page_end": 132,
+  "source_words": 3681,
+  "target_ids": [
+    "u0121-001",
+    "u0121-002",
+    "u0121-003",
+    "u0121-004",
+    "u0121-005",
+    "u0121-006",
+    "u0121-007",
+    "u0121-008",
+    "u0121-009",
+    "u0121-010",
+    "u0121-011",
+    "u0121-012",
+    "u0122-001",
+    "u0122-002",
+    "u0122-003",
+    "u0122-004",
+    "u0122-005",
+    "u0122-006",
+    "u0122-007",
+    "u0122-008",
+    "u0122-009",
+    "u0122-010",
+    "u0122-011",
+    "u0122-012",
+    "u0123-001",
+    "u0123-002",
+    "u0123-003",
+    "u0123-004",
+    "u0123-005",
+    "u0123-006",
+    "u0123-007",
+    "u0123-008",
+    "u0123-009",
+    "u0123-010",
+    "u0123-011",
+    "u0123-012",
+    "u0124-001",
+    "u0124-002",
+    "u0124-003",
+    "u0124-004",
+    "u0124-005",
+    "u0124-006",
+    "u0124-007",
+    "u0124-008",
+    "u0124-009",
+    "u0124-010",
+    "u0124-011",
+    "u0124-012",
+    "u0124-013",
+    "u0124-014",
+    "u0124-015",
+    "u0124-016",
+    "u0124-017",
+    "u0124-018",
+    "u0124-019",
+    "u0124-020",
+    "u0124-021",
+    "u0124-022",
+    "u0124-023",
+    "u0124-024",
+    "u0124-025",
+    "u0124-026",
+    "u0124-027",
+    "u0124-028",
+    "u0125-001",
+    "u0125-002",
+    "u0125-003",
+    "u0125-004",
+    "u0125-005",
+    "u0125-006",
+    "u0125-007",
+    "u0125-008",
+    "u0125-009",
+    "u0125-010",
+    "u0125-011",
+    "u0125-012",
+    "u0125-013",
+    "u0125-014",
+    "u0125-015",
+    "u0125-016",
+    "u0125-017",
+    "u0125-018",
+    "u0125-019",
+    "u0126-001",
+    "u0126-002",
+    "u0126-003",
+    "u0126-004",
+    "u0126-005",
+    "u0126-006",
+    "u0126-007",
+    "u0126-008",
+    "u0126-009",
+    "u0126-010",
+    "u0126-011",
+    "u0126-012",
+    "u0126-013",
+    "u0126-014",
+    "u0126-015",
+    "u0126-016",
+    "u0126-017",
+    "u0127-001",
+    "u0127-002",
+    "u0127-003",
+    "u0127-004",
+    "u0127-005",
+    "u0127-006",
+    "u0127-007",
+    "u0127-008",
+    "u0127-009",
+    "u0127-010",
+    "u0127-011",
+    "u0127-012",
+    "u0127-013",
+    "u0127-014",
+    "u0127-015",
+    "u0127-016",
+    "u0127-017",
+    "u0127-018",
+    "u0127-019",
+    "u0127-020",
+    "u0127-021",
+    "u0127-022",
+    "u0127-023",
+    "u0128-001",
+    "u0128-002",
+    "u0128-003",
+    "u0128-004",
+    "u0128-005",
+    "u0128-006",
+    "u0128-007",
+    "u0128-008",
+    "u0128-009",
+    "u0128-010",
+    "u0128-011",
+    "u0128-012",
+    "u0128-013",
+    "u0128-014",
+    "u0128-015",
+    "u0128-016",
+    "u0128-017",
+    "u0128-018",
+    "u0128-019",
+    "u0128-020",
+    "u0128-021",
+    "u0128-022",
+    "u0128-023",
+    "u0128-024",
+    "u0128-025",
+    "u0129-001",
+    "u0129-002",
+    "u0129-003",
+    "u0129-004",
+    "u0129-005",
+    "u0129-006",
+    "u0129-007",
+    "u0129-008",
+    "u0129-009",
+    "u0129-010",
+    "u0129-011",
+    "u0129-012",
+    "u0129-013",
+    "u0130-001",
+    "u0130-002",
+    "u0130-003",
+    "u0130-004",
+    "u0130-005",
+    "u0130-006",
+    "u0130-007",
+    "u0130-008",
+    "u0130-009",
+    "u0130-010",
+    "u0130-011",
+    "u0130-012",
+    "u0130-013",
+    "u0130-014",
+    "u0130-015",
+    "u0130-016",
+    "u0130-017",
+    "u0130-018",
+    "u0130-019",
+    "u0131-001",
+    "u0131-002",
+    "u0131-003",
+    "u0131-004",
+    "u0131-005",
+    "u0131-006",
+    "u0131-007",
+    "u0131-008",
+    "u0131-009",
+    "u0131-010",
+    "u0131-011",
+    "u0132-001",
+    "u0132-002",
+    "u0132-003",
+    "u0132-004",
+    "u0132-005",
+    "u0132-006",
+    "u0132-007",
+    "u0132-008",
+    "u0132-009",
+    "u0132-010",
+    "u0132-011",
+    "u0132-012",
+    "u0132-013"
+  ],
+  "context_before": [
+    {
+      "id": "u0120-011",
+      "page": 120,
+      "en": "The separation of “domain schema” and “knowledge base” means that we have to reinterpret the term “knowledge acquisition” as consisting of at least two steps: (1) defining a knowledge type such as a rule type, and (2) eliciting the instances of this type and putting them in a knowledge base. There is often a feedback loop between these two steps, where the type definition can be seen as a hypothesis about the format of certain knowledge structures in a domain, and the knowledge-elicitation process functions as a verification or falsification of this hypothesis by answering the question: can we elicit (a sufficient amount of) knowledge of this form?",
+      "context_only": true
+    },
+    {
+      "id": "u0120-012",
+      "page": 120,
+      "en": "The techniques that can be used for knowledge elicitation vary considerably. A wealth of techniques exist to support this, ranging from manual methods (e.g., interview techniques) to automated learning techniques. A discussion of this topic can be found in Chapter 8.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0121-001",
+      "page": 121,
+      "kind": "running_header",
+      "en": "Chapter 5",
+      "en_sha256": "0940a074c41a3180574787bd455a928ea3b09aade3959e7595193eeba07bbc4d",
+      "protected": false
+    },
+    {
+      "id": "u0121-002",
+      "page": 121,
+      "kind": "page_number",
+      "en": "104",
+      "en_sha256": "5ef6fdf32513aa7cd11f72beccf132b9224d33f271471fff402742887a171edf",
+      "protected": true
+    },
+    {
+      "id": "u0121-003",
+      "page": 121,
+      "kind": "code_comment",
+      "en": "KNOWLEDGE-BASE car-network;\nUSES:\nstate-dependency FROM car-diagnosis-schema,\nmanifestation-rule FROM car-diagnosis-schema;\nEXPRESSIONS:\n/* state dependencies */",
+      "en_sha256": "a4944235b76e1124abee19209169930903639a9c08708f8a1a7fdbe61f002a32",
+      "protected": false
+    },
+    {
+      "id": "u0121-004",
+      "page": 121,
+      "kind": "code",
+      "en": "fuse.status = blown CAUSES power.status = off;\nbattery.status = low\nCAUSES power.status = off;\npower.status = off CAUSES\nengine-behavior.status = does-not-start;\nfuel-tank.status = empty CAUSES gas-in-engine.status = false;\ngas-in-engine.status = false CAUSES\nengine-behavior.status = does-not-start;\ngas-in-engine.status = false CAUSES\nengine-behavior.status = stops;",
+      "en_sha256": "5d2323dfa843418fa82a2b0af9aad691a9bfd7c209d2e23dc2b6d1d243a43b85",
+      "protected": true
+    },
+    {
+      "id": "u0121-005",
+      "page": 121,
+      "kind": "code_comment",
+      "en": "/* manifestation rules */",
+      "en_sha256": "dde8cdc5a92d351507b9d8d2f21f30e6a68cc708dfb3a1f553e1552eaa030267",
+      "protected": false
+    },
+    {
+      "id": "u0121-006",
+      "page": 121,
+      "kind": "code",
+      "en": "fuse.status = blown HAS-MANIFESTATION\nfuse-inspection.value = broken;\nbattery.status = low HAS-MANIFESTATION battery-dial.value = zero;\nfuel-tank.status = empty HAS-MANIFESTATION gas-dial.value = zero;\nEND KNOWLEDGE-BASE car-network;",
+      "en_sha256": "16b40fe20d54f72d33c38211d5ab4a7d27a84be887a671ed692d4249a1537d27",
+      "protected": true
+    },
+    {
+      "id": "u0121-007",
+      "page": 121,
+      "kind": "caption",
+      "en": "Figure 5.14 The knowledge base “car-network” contains instances of the rule types state-dependency and manifestation-rule.",
+      "en_sha256": "c4c9316ecc73e66634a0bbf6e5fc53e8ef8afbc5e3c89ee3ab7cb51debe8552e",
+      "protected": false
+    },
+    {
+      "id": "u0121-008",
+      "page": 121,
+      "kind": "heading",
+      "en": "5.5 Inference Knowledge",
+      "en_sha256": "cf4731a1533de9415e9fe714beda3ca2234ebf39fa04c0ec5f04e54c6c928d75",
+      "protected": false
+    },
+    {
+      "id": "u0121-009",
+      "page": 121,
+      "kind": "paragraph",
+      "en": "Domain knowledge is described as a static information/knowledge structure of the application domain. In the inference knowledge we describe how these static structures can be used to carry out a reasoning process. The main ingredients of the inference knowledge are the inferences, the knowledge roles, and the transfer functions.",
+      "en_sha256": "cb3d70af63a02bbd629cc304ab4c8fd7ecc624296fb9f4b67fbced6c404c175c",
+      "protected": false
+    },
+    {
+      "id": "u0121-010",
+      "page": 121,
+      "kind": "heading",
+      "en": "5.5.1 What Are Inferences?",
+      "en_sha256": "158657a29ee1c5e1065d6a4153b447070e693d02f7b5917c697df885c9c52a2c",
+      "protected": false
+    },
+    {
+      "id": "u0121-011",
+      "page": 121,
+      "kind": "paragraph",
+      "en": "The inference knowledge in the knowledge model describes the lowest level of functional decomposition. These basic information-processingunits are called “inferences” in knowledge modelling. An inference carries out a primitive reasoning step. Typically, an inference uses knowledge contained in some knowledge base to derive new information from its dynamic input.",
+      "en_sha256": "f63a3f8cefe8d30ea8452eba2f260647978138fb8d77e87e544f3e00b0a61aae",
+      "protected": false
+    },
+    {
+      "id": "u0121-012",
+      "page": 121,
+      "kind": "paragraph",
+      "en": "Why do we give primitive functions such a special status? A major reason is that inferences are indirectly related to the domain knowledge. This feature is realized through the notion of a knowledge role, as we will see further on in this section. This indirect",
+      "en_sha256": "35e6d61e118aeb232284741dc23c8b4103f3e01e1a50fda1037a7b82bc12c083",
+      "protected": false,
+      "continuation_to": "u0122-003"
+    },
+    {
+      "id": "u0122-001",
+      "page": 122,
+      "kind": "running_header",
+      "en": "Knowledge Model Components",
+      "en_sha256": "e48694b606ee1b85542029e495dd3c17c8a527bd5ffbab24470ee5e5801061c7",
+      "protected": false
+    },
+    {
+      "id": "u0122-002",
+      "page": 122,
+      "kind": "page_number",
+      "en": "105",
+      "en_sha256": "1253e9373e781b7500266caa55150e08e210bc8cd8cc70d89985e3600155e860",
+      "protected": true
+    },
+    {
+      "id": "u0122-003",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "coupling of inference and domain knowledge enables us to reuse inference descriptions, as we will see at length in Chapter 6.",
+      "en_sha256": "c9401771f5283cf2aa812e08654a9500342758089d8532117393e94177d1f0d6",
+      "protected": false,
+      "continuation_from": "u0121-012"
+    },
+    {
+      "id": "u0122-004",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "In software engineering it is common to request a process specification for every leaf function. The nature of the specification is usually left open: either procedural (algorithm, pseudocode) or declarative (pre- and post-conditions, invariants). In knowledge engineering, we take a more rigorous position:",
+      "en_sha256": "4c3ebd8eaad92f2caba6004ce4ae3005016d7808b36efb1f35358a4399f90254",
+      "protected": false
+    },
+    {
+      "id": "u0122-005",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "A leaf function (i.e., an inference) is fully described through a declarative specification of its input and output. The internal process of the inference is a black box, and is considered not of interest for knowledge modelling.",
+      "en_sha256": "685c328eccdcd10cf6dd226f6b7cf529273bd4d8f402de84cbac17e26e779c00",
+      "protected": false
+    },
+    {
+      "id": "u0122-006",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "This approach provides us with a guideline for deciding when to stop functional decomposition, a frequently occurring problem in system analysis. The guideline is in essence very simple: be satisfied with the grain size of your set of leaf functions, if and only if these inferences provide you with an understandable reasoning trace. This guideline builds on a property that many knowledge-intensive systems share: these systems need to explain their information-processing behavior in order for the results to be acceptable to the user.",
+      "en_sha256": "eb21ad0bbef5692154cb9831cb3a2ccebb181db17f795917521336de726e6107",
+      "protected": false
+    },
+    {
+      "id": "u0122-007",
+      "page": 122,
+      "kind": "heading",
+      "en": "5.5.2 Inferences and Knowledge Roles",
+      "en_sha256": "edeff7dbec7cfdc2b665831d6be7d87eb4b487834becbe9b36c303cf8cb2ef61",
+      "protected": false
+    },
+    {
+      "id": "u0122-008",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "The main feature that distinguishes an inference from a traditional “process” or “function” is the way in which the data on which the inference operates are described. Inference I/O is described in terms of functional roles: abstract names of data objects that indicate their role in the reasoning process. We call such a role a knowledge role. A typical example of a knowledge role is “hypothesis”: a functional name for a domain object that plays the role of a candidate solution.",
+      "en_sha256": "ca7d846e59b41913a62eabcc5cd818b32c2b5cc2afb6c3fc515511da2a90a8bd",
+      "protected": false
+    },
+    {
+      "id": "u0122-009",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "We distinguish two types of knowledge roles, namely dynamic roles and static roles. Dynamic roles are the run-time inputs and outputs of inferences. Each invocation of the inference typically has different instantiations of the dynamic roles. Let’s take an example inference. Assume we have a cover inference that uses a causal model to find explanations that could explain (“cover”) a complaint about the behavior of the car. Such an inference would have have two dynamic knowledge roles: (1) an input role complaint, denoting a",
+      "en_sha256": "c6ce4a8c5bda2e4959c04bf3e9995c397003345400978f5a3001f24df32ff5df",
+      "protected": false
+    },
+    {
+      "id": "u0122-010",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "domain object representing a complaint about the behavior of the system, and (2) an output role hypothesis, representing a single candidate solution.",
+      "en_sha256": "d7a6bd9c5612c778e0baadb6b2b1ebbb570b22427d380d90ce59249b3e5d33d6",
+      "protected": false
+    },
+    {
+      "id": "u0122-011",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "Static roles, on the other hand, are more or less stable over time. Static roles specify the collection of domain knowledge that is used to make the inference. For example, the above-mentioned inference cover could use the state-dependency network described in the previous section to find candidate solutions.",
+      "en_sha256": "29b3b5917755ca4a6413a33bfaa269edbd5e6568eb15839272acab8e231d1737",
+      "protected": false
+    },
+    {
+      "id": "u0122-012",
+      "page": 122,
+      "kind": "paragraph",
+      "en": "Figure 5.15 shows a sample textual specification of the cover inference and its dynamic and static roles. The first part of the specification shows how the knowledge roles (both the dynamic and static ones) are bound to the domain. Objects of domain type visible-",
+      "en_sha256": "0de050f991bce9ca128b56e3441ff807ba7e25396891e742916cb43d940de91c",
+      "protected": false
+    },
+    {
+      "id": "u0123-001",
+      "page": 123,
+      "kind": "running_header",
+      "en": "Chapter 5",
+      "en_sha256": "0940a074c41a3180574787bd455a928ea3b09aade3959e7595193eeba07bbc4d",
+      "protected": false
+    },
+    {
+      "id": "u0123-002",
+      "page": 123,
+      "kind": "page_number",
+      "en": "106",
+      "en_sha256": "482d9673cfee5de391f97fde4d1c84f9f8d6f2cf0784fcffb958b4032de7236c",
+      "protected": true
+    },
+    {
+      "id": "u0123-003",
+      "page": 123,
+      "kind": "code",
+      "en": "INFERENCE cover;\nROLES:\nINPUT: complaint;\nOUTPUT: hypothesis;\nSTATIC: causal-model;\nSPECIFICATION:\n\"Each time the inference is invoked, it generates a candidate\nsolution that could have caused the complaint. The output\nshould be an initial state in the state-dependency network\nwhich causally ‘covers’ the input complaint.\";\nEND INFERENCE cover;",
+      "en_sha256": "b4ef5417b6ce1a66cf70b332485ac67fbaf5e027e5a4bd2907609f45bb675bef",
+      "protected": true
+    },
+    {
+      "id": "u0123-004",
+      "page": 123,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE complaint;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING: visible-state;\nEND KNOWLEDGE-ROLE complaint;",
+      "en_sha256": "eccd9ced00b284b3a65615b545e8385916bf46e4f201cc69f3ce3709a30e48e8",
+      "protected": true
+    },
+    {
+      "id": "u0123-005",
+      "page": 123,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE hypothesis;\nTYPE: DYNAMIC;\nDOMAIN-MAPPING: invisible-state;\nEND KNOWLEDGE-ROLE hypothesis;",
+      "en_sha256": "72c378a1c23fe87876d64ff6cf2a397378f15cbe138284c49f32c845d9ceda33",
+      "protected": true
+    },
+    {
+      "id": "u0123-006",
+      "page": 123,
+      "kind": "code",
+      "en": "KNOWLEDGE-ROLE causal-model;\nTYPE: STATIC;\nDOMAIN-MAPPING: state-dependency FROM car-network;\nEND KNOWLEDGE-ROLE causal-model;",
+      "en_sha256": "ace4b2eabe21f486dd10cce6b637e87d89a9eec28d22184e70293d31ddb83205",
+      "protected": true
+    },
+    {
+      "id": "u0123-007",
+      "page": 123,
+      "kind": "caption",
+      "en": "Figure 5.15 The inference “cover” has two dynamic knowledge roles: the input role “complaint” and the output role “hypothesis.” The output is supposed to be a causal explanation of the complaint. The static knowledge role “causal model” provides the knowledge needed for making the inference.",
+      "en_sha256": "fb1bdda676ade19495766f4a4cf639e0952c84df33c864b4de826192299ebd4c",
+      "protected": false
+    },
+    {
+      "id": "u0123-008",
+      "page": 123,
+      "kind": "paragraph",
+      "en": "state can play the role of complaint. In our miniexample, this means that only instances of engine-behavior can be complaints (see Figure 5.11). The role hypothesis can be played",
+      "en_sha256": "f4ae4fb878433b91f6865be10235f5e634b4fc0923a5e54c661fad7ba24b19c8",
+      "protected": false
+    },
+    {
+      "id": "u0123-009",
+      "page": 123,
+      "kind": "figure_label",
+      "en": "by all invisible-states. The static role causal-model",
+      "en_sha256": "78a60421a5af8a60f54346a781dbfbea47b1dea353b0a7aec3cec0fbfcd3ce55",
+      "protected": false
+    },
+    {
+      "id": "u0123-010",
+      "page": 123,
+      "kind": "figure_label",
+      "en": "maps to the state dependencies in the",
+      "en_sha256": "28847e792f287c6139ea0e11840a31c98d5473e9478387ba3390f62e93669392",
+      "protected": false
+    },
+    {
+      "id": "u0123-011",
+      "page": 123,
+      "kind": "paragraph",
+      "en": "knowledge base car-network.",
+      "en_sha256": "274138c5abef6ccad6b48a47ae5e9153af2de1a7d7cca7351a367faf4271b09f",
+      "protected": false
+    },
+    {
+      "id": "u0123-012",
+      "page": 123,
+      "kind": "paragraph",
+      "en": "Figure 5.16a depicts in a graphical way how an inference is bound to domain-knowledge types via the intermediate route of knowledge roles. The graphical conventions used in this figure are discussed further on. The inference-domain mappings realize in fact a function-data decoupling, a feature we discuss in more detail in the final section of the chapter. As we will see, knowledge modelling differs in this significantly from standard methods, where the name of the domain object types would have been directly associated with the function. Figure 5.16b shows the data-flow diagram (DFD) representation of Figure 5.16a. In this figure the knowledge roles have disappeared and are replaced with domain-specific data types. The DFD representation is much simpler but makes reuse of inference knowledge more difficult. As we will see in Chapter 6, the introduction of knowl-",
+      "en_sha256": "179a5c92398988723a3b75f0c82c8c7efdb2b566be650cf7f896e717b374da03",
+      "protected": false
+    },
+    {
+      "id": "u0124-001",
+      "page": 124,
+      "kind": "running_header",
+      "en": "Knowledge Model Components",
+      "en_sha256": "e48694b606ee1b85542029e495dd3c17c8a527bd5ffbab24470ee5e5801061c7",
+      "protected": false
+    },
+    {
+      "id": "u0124-002",
+      "page": 124,
+      "kind": "page_number",
+      "en": "107",
+      "en_sha256": "3346f2bbf6c34bd2dbe28bd1bb657d0e9c37392a1d5ec9929e6a5df4763ddc2d",
+      "protected": true
+    },
+    {
+      "id": "u0124-003",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "inference knowledge",
+      "en_sha256": "d79ea26f86d9f830db8aed3c2f5fff6a40a06b4316b9eda18ca70d47466af2dc",
+      "protected": false
+    },
+    {
+      "id": "u0124-004",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "dynamic input role",
+      "en_sha256": "c444927303b816026949a02e7bb8ff7deeaf09f71fb14eb64e868225c7579a17",
+      "protected": false
+    },
+    {
+      "id": "u0124-005",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "inference",
+      "en_sha256": "925733dafd743699fa17409329abdb2728da89ba5736e44ad0fd4a67836e9f9c",
+      "protected": false
+    },
+    {
+      "id": "u0124-006",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "dynamic output role",
+      "en_sha256": "660bdbcfd208e04f4e42f0f91d7b83bd2bcfce68ccb76b8518cec75c6fe0db36",
+      "protected": false
+    },
+    {
+      "id": "u0124-007",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "complaint",
+      "en_sha256": "5d08b02d678fc068788ca5ade565148e494083821ac8d1bce4c3fba092bc634e",
+      "protected": false
+    },
+    {
+      "id": "u0124-008",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "hypothesis",
+      "en_sha256": "7beb7f4a57251263ca5d7274880aa4ba470a8b32e18885340ca2fd40a588fe23",
+      "protected": false
+    },
+    {
+      "id": "u0124-009",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "cover",
+      "en_sha256": "3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6",
+      "protected": false
+    },
+    {
+      "id": "u0124-010",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "static role",
+      "en_sha256": "0a2f84c473c02dfa481013972f075e380f00770088d54c7e8bbf3ebfb66aa19c",
+      "protected": false
+    },
+    {
+      "id": "u0124-011",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "a)",
+      "en_sha256": "15dce557bffbc9fe7d3b9df1014380a6ea308da2ee400ed1e882b6a4c6f7eaf0",
+      "protected": false
+    },
+    {
+      "id": "u0124-012",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "causal model",
+      "en_sha256": "5926fc4ac986a3ae968fde31350d5035afb69bf49fe1301446f2c5740fb98f61",
+      "protected": false
+    },
+    {
+      "id": "u0124-013",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "inference-domain mapping",
+      "en_sha256": "e6a20c1415f03d1b386a29445caba187d20c083763d7d999abc5c7a5e753a9f8",
+      "protected": false
+    },
+    {
+      "id": "u0124-014",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "inference-domain mapping",
+      "en_sha256": "e6a20c1415f03d1b386a29445caba187d20c083763d7d999abc5c7a5e753a9f8",
+      "protected": false
+    },
+    {
+      "id": "u0124-015",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "inference-domain mapping",
+      "en_sha256": "e6a20c1415f03d1b386a29445caba187d20c083763d7d999abc5c7a5e753a9f8",
+      "protected": false
+    },
+    {
+      "id": "u0124-016",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "invisible car state",
+      "en_sha256": "5d2fec179d81773e63cbcffb9ddaf09d1c03328ffe7696e3708ae7134cec86c3",
+      "protected": false
+    },
+    {
+      "id": "u0124-017",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "state dependency",
+      "en_sha256": "7d369c34ae801d9fbd2952b5df3afc12294b4b2b997d06c34a09f25b709f97af",
+      "protected": false
+    },
+    {
+      "id": "u0124-018",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "visible car state",
+      "en_sha256": "3d00a98e986392b6af5eacff66efa73842ff9ffaf4136df7d2d49ac18240affe",
+      "protected": false
+    },
+    {
+      "id": "u0124-019",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "rule type",
+      "en_sha256": "de8609594c796c1a19567284d20843907d24c690641e8128daebcd2e7a164dfc",
+      "protected": false
+    },
+    {
+      "id": "u0124-020",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "concept",
+      "en_sha256": "da5e11efa36720a4211ac89acf1479952e99b35636f006a70bcede07495289d6",
+      "protected": false
+    },
+    {
+      "id": "u0124-021",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "concept",
+      "en_sha256": "da5e11efa36720a4211ac89acf1479952e99b35636f006a70bcede07495289d6",
+      "protected": false
+    },
+    {
+      "id": "u0124-022",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "domain knowledge",
+      "en_sha256": "3b8fbfc4981ce4a4a8c33cb355c3ab9b27b1a686e6799186103382abefb742d9",
+      "protected": false
+    },
+    {
+      "id": "u0124-023",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "visible car state",
+      "en_sha256": "3d00a98e986392b6af5eacff66efa73842ff9ffaf4136df7d2d49ac18240affe",
+      "protected": false
+    },
+    {
+      "id": "u0124-024",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "invisible car state",
+      "en_sha256": "5d2fec179d81773e63cbcffb9ddaf09d1c03328ffe7696e3708ae7134cec86c3",
+      "protected": false
+    },
+    {
+      "id": "u0124-025",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "cover",
+      "en_sha256": "3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6",
+      "protected": false
+    },
+    {
+      "id": "u0124-026",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "b)",
+      "en_sha256": "301d35f1042e1eac9fdef8839fd13a4e28c835ee233a085d1b55bbea353eb5b9",
+      "protected": false
+    },
+    {
+      "id": "u0124-027",
+      "page": 124,
+      "kind": "figure_label",
+      "en": "state dependencies",
+      "en_sha256": "e8f828d06f4d7b8a3b94a1d543ed85683605e8371b4190d60df16d11d64efd3e",
+      "protected": false
+    },
+    {
+      "id": "u0124-028",
+      "page": 124,
+      "kind": "caption",
+      "en": "Figure 5.16 Part a): The sample inference “cover” has three knowledge roles, each of which is bound to domain objects that can play this role. Here, knowledge modelling differs significantly from standard methods, where the name of the domain object types would have been directly associated with the function. Part b) shows the data-flow diagram (DFD) representation.",
+      "en_sha256": "4186338411abe51d797c6d1247a52a56d228731a025e9a9e49725a7f5df4c319",
+      "protected": false
+    },
+    {
+      "id": "u0125-001",
+      "page": 125,
+      "kind": "running_header",
+      "en": "Chapter 5",
+      "en_sha256": "0940a074c41a3180574787bd455a928ea3b09aade3959e7595193eeba07bbc4d",
+      "protected": false
+    },
+    {
+      "id": "u0125-002",
+      "page": 125,
+      "kind": "page_number",
+      "en": "108",
+      "en_sha256": "9537f32ec7599e1ae953af6c9f929fe747ff9dadf79a9beff1f304c550173011",
+      "protected": true
+    },
+    {
+      "id": "u0125-003",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "edge roles enables us to construct catalogs of recurring reasoning patterns. The price we have to pay is the increased complexity of the specification of leaf functions.",
+      "en_sha256": "7fe24c8727e3340afba5b2dcb154cfd2d842663e81816f256aa67142f0c3903d",
+      "protected": false
+    },
+    {
+      "id": "u0125-004",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "The notion of “knowledge role” gives us a separate vocabulary for talking about the behavior of domain objects in the reasoning process. Each reasoning task has its own role vocabulary, independent of the domain the task is performed in. For example, in diagnostic",
+      "en_sha256": "bbaacb47c7a8ea4635fc6019fd2b3e3ae1b810b9db504aa584ebd6b3e1b1d9c5",
+      "protected": false
+    },
+    {
+      "id": "u0125-005",
+      "page": 125,
+      "kind": "figure_label",
+      "en": "(= the active",
+      "en_sha256": "107f7f8e72497e25e2f2861d370be9772587a2be58964b2283b32e4d75734e59",
+      "protected": false
+    },
+    {
+      "id": "u0125-006",
+      "page": 125,
+      "kind": "figure_label",
+      "en": "set of hypotheses), finding",
+      "en_sha256": "016a625cb63410bbe33af0aada705b9f19303bc5ace72e6463ee1930bfcd3b77",
+      "protected": false
+    },
+    {
+      "id": "u0125-007",
+      "page": 125,
+      "kind": "figure_label",
+      "en": ", complaint",
+      "en_sha256": "80f3ddeb61df46ad69af683dec5069841fb7536222972e23b7275bbb9cfb73e0",
+      "protected": false
+    },
+    {
+      "id": "u0125-008",
+      "page": 125,
+      "kind": "figure_label",
+      "en": ", differential",
+      "en_sha256": "750cc6af8af678c5654cf141fe5fe51b67e7f28e81c6660339bd01f49f2532a1",
+      "protected": false
+    },
+    {
+      "id": "u0125-009",
+      "page": 125,
+      "kind": "figure_label",
+      "en": "tasks we encounter knowledge roles such as hypothesis",
+      "en_sha256": "1e9f09b97fdbce5377d2efa9646370865668f5f041703a60e0b7d301eebb69cf",
+      "protected": false
+    },
+    {
+      "id": "u0125-010",
+      "page": 125,
+      "kind": "figure_label",
+      "en": ", and evidence",
+      "en_sha256": "c0cc45d1edf187d69d2832e4d730389ded663ab330772027563b3d03a8d9c1a1",
+      "protected": false
+    },
+    {
+      "id": "u0125-011",
+      "page": 125,
+      "kind": "figure_label",
+      "en": ".",
+      "en_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+      "protected": true
+    },
+    {
+      "id": "u0125-012",
+      "page": 125,
+      "kind": "heading",
+      "en": "5.5.3 Transfer Functions: Communicating with the External World",
+      "en_sha256": "c114ac50810c0746b1f7fdac045cb8d2d4f37d33ae0a24194c011c0ee8b7577b",
+      "protected": false
+    },
+    {
+      "id": "u0125-013",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "In the knowledge model we abstract from the communication with other agents: users, other systems. The emphasis lies on the structure of the reasoning process. However, one cannot completely leave out the interaction with the external world. Some of these interactions play a role in the reasoning process itself, for example, obtaining additional observations in a diagnostic process. For this reason, we introduce the notion of transfer function. A transfer function is a function that transfers an information item between the reasoning agent described in the knowledge model and the outside world (another system, some user). Transfer functions are black boxes from the knowledge-model point of view: only their name and I/O are described. Detailed specifications of the transfer functions should be placed in the communication model (see Chapter 9).",
+      "en_sha256": "5933ba2591754a0b2b19b1324d0bcd0bfb995899cf3ea5ab5ea4d6f6c888e4bd",
+      "protected": false
+    },
+    {
+      "id": "u0125-014",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "Transfer functions have standard names. These names are based on two properties that transfer functions have: who has the initiative and who is in possession of the information item being transferred? Based on these properties we distinguish four types of transfer functions:",
+      "en_sha256": "7974ea12b950d4dcd6f44bf85e87349cfccffaf9eb2c442c268a9652a4e4503f",
+      "protected": false
+    },
+    {
+      "id": "u0125-015",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "1. Obtain The reasoning agent requests a piece of information from an external agent. The reasoning agent has the initiative. The external agent holds the information item.",
+      "en_sha256": "01892117985ff55bc29315750b88763769afcf3c3abe775838c272f9f3c57b52",
+      "protected": false
+    },
+    {
+      "id": "u0125-016",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "2. Receive The reasoning agent gets a piece of information from an external agent. The external agent has the initiative and also holds the information item.",
+      "en_sha256": "93035649fe4d48cc3cc6139cd7723ce15d511778d4a53e81247e7b9b33665f6d",
+      "protected": false
+    },
+    {
+      "id": "u0125-017",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "3. Present The reasoning agent presents a piece of information to an external agent. The reasoning agent has the initiative and also holds the information item.",
+      "en_sha256": "d7d0a87b8008eb51372c1778c81eac7ab3a7cc9b0169430a749c416ed8843a6d",
+      "protected": false
+    },
+    {
+      "id": "u0125-018",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "4. Provide The system provides an external agent with a piece of information. The external agent has the initiative. The reasoning agent holds the information item.",
+      "en_sha256": "84a5eba1fb6c1554d62ca10d378dcfc89da6392f19cb1d539ec5bd679cbcde3b",
+      "protected": false
+    },
+    {
+      "id": "u0125-019",
+      "page": 125,
+      "kind": "paragraph",
+      "en": "Figure 5.17 shows this typology of transfer functions based on the dimensions “initiative” and “information holder.” The transfer functions obtain and receive are the ones most commonly found in knowledge models. In particular, obtain is frequently used; receive appears in many real-time tasks and is typically associated with asynchronous control. Figure 5.18 shows the specification of the transfer function to obtain a finding in the car-diagnosis example. The transfer function is a black box from the knowledge-model point of view and defines just the input-output roles and the transfer-function type. Other information about the transfer function should be placed in the communication model.",
+      "en_sha256": "b7e434a6d8b95ae1285d4d8719ad43a6fcde8b34cbc5c8f2ee0c65a077a8cf8f",
+      "protected": false
+    },
+    {
+      "id": "u0126-001",
+      "page": 126,
+      "kind": "running_header",
+      "en": "Knowledge Model Components",
+      "en_sha256": "e48694b606ee1b85542029e495dd3c17c8a527bd5ffbab24470ee5e5801061c7",
+      "protected": false
+    },
+    {
+      "id": "u0126-002",
+      "page": 126,
+      "kind": "page_number",
+      "en": "109",
+      "en_sha256": "0fd42b3f73c448b34940b339f87d07adf116b05c0227aad72e8f0ee90533e699",
+      "protected": true
+    },
+    {
+      "id": "u0126-003",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "system initiative",
+      "en_sha256": "d82158d5326792346c0512f158835479fedb5ad37f7a6e9a33cf66e6e0bcdf9d",
+      "protected": false
+    },
+    {
+      "id": "u0126-004",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "external initiative",
+      "en_sha256": "6892772ea28e1bd91565531047712acd06d0b31003089fe109e3ceb452c6d956",
+      "protected": false
+    },
+    {
+      "id": "u0126-005",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "external information",
+      "en_sha256": "70c473023a75b68fe3d6899457d7ea872acb48fc8b6daca528439fb4ecd1f308",
+      "protected": false
+    },
+    {
+      "id": "u0126-006",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "obtain",
+      "en_sha256": "cf3c3437a865359b6bdba561df9b47b9286f32dcb62351b3335b386c762f505f",
+      "protected": false
+    },
+    {
+      "id": "u0126-007",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "receive",
+      "en_sha256": "95100519be0342216c9c23348de6ab31630e6bd1c5c0b5b95e03f15c6b52a00b",
+      "protected": false
+    },
+    {
+      "id": "u0126-008",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "internal information",
+      "en_sha256": "311e57353f09fbfbe5c0202e7620b70c7c158abac5c3b640d590a1555e4cf37e",
+      "protected": false
+    },
+    {
+      "id": "u0126-009",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "present",
+      "en_sha256": "4d4c7eee2e28d03cb2dbf3df639c3290ade66e18755e83caade2d8f37bd8c044",
+      "protected": false
+    },
+    {
+      "id": "u0126-010",
+      "page": 126,
+      "kind": "figure_label",
+      "en": "provide",
+      "en_sha256": "405abc33f5f3b06b881c7330aab9bf808b29801e9d5f6d0848336867d6e6edcb",
+      "protected": false
+    },
+    {
+      "id": "u0126-011",
+      "page": 126,
+      "kind": "caption",
+      "en": "Figure 5.17 Typology of transfer functions based on the “initiative” and “information-holder” dimensions.",
+      "en_sha256": "e072cdca6c93f5b6f6efb2160893c3de84516866485c44340a7139ebb2333cac",
+      "protected": false
+    },
+    {
+      "id": "u0126-012",
+      "page": 126,
+      "kind": "code",
+      "en": "TRANSFER-FUNCTION obtain;\nTYPE:\nOBTAIN;\nROLES:\nINPUT: expected-finding;\nOUTPUT: actual-finding;\nEND TRANSFER-FUNCTION obtain;",
+      "en_sha256": "9af8409304189860cd150567c25fdc42e74c6ea6b71addffc1c9e284a926ae95",
+      "protected": true
+    },
+    {
+      "id": "u0126-013",
+      "page": 126,
+      "kind": "caption",
+      "en": "Figure 5.18 Specification of a transfer function to obtain a finding. The transfer function is a black box from the knowledge-model point of view and defines just the input-output roles and the transfer-function type (obtain, receive, present, or provide).",
+      "en_sha256": "de7b2e16f1386a7f18d835cbfe7487aab9223c128afd1dbc576a021135dde29d",
+      "protected": false
+    },
+    {
+      "id": "u0126-014",
+      "page": 126,
+      "kind": "heading",
+      "en": "5.5.4 Depicting Data Dependencies between Inferences",
+      "en_sha256": "6faab46891774b828fd11d05ff8529b36ba7a77ed7cbd869df31ede1f9bfa965",
+      "protected": false
+    },
+    {
+      "id": "u0126-015",
+      "page": 126,
+      "kind": "paragraph",
+      "en": "Together, the inferences form the building blocks for a reasoning system. They define the basic inference actions that the system can perform and the roles the domain objects can play. The combined set of inferences specifies the basic inference capability of the target system. The set of inferences can be represented graphically in an inference structure. Figure 5.19 shows an example of such an inference structure for the car-diagnosis problem. In an inference structure the following graphical conventions are used:",
+      "en_sha256": "a2d43cd1c0b5c957621f981f83c9026f48d702a7f7d7da35898b489b29170885",
+      "protected": false
+    },
+    {
+      "id": "u0126-016",
+      "page": 126,
+      "kind": "paragraph",
+      "en": "• Rectangles represent dynamic knowledge roles. The name of the knowledge role is written in the rectangle.",
+      "en_sha256": "19140d70d02f192318f5322c007d78ce2ef43bc1ed4392aef3892e4334dc1e5d",
+      "protected": false
+    },
+    {
+      "id": "u0126-017",
+      "page": 126,
+      "kind": "paragraph",
+      "en": "• Ovals represent inferences. Arrows are used to indicate input-output dependencies between roles and inferences.",
+      "en_sha256": "26fdaae370af3d508ef1bd1e6c1a0d244167aaf64bf2cd3d00bcc6e8b12dd2ba",
+      "protected": false
+    },
+    {
+      "id": "u0127-001",
+      "page": 127,
+      "kind": "running_header",
+      "en": "Chapter 5",
+      "en_sha256": "0940a074c41a3180574787bd455a928ea3b09aade3959e7595193eeba07bbc4d",
+      "protected": false
+    },
+    {
+      "id": "u0127-002",
+      "page": 127,
+      "kind": "page_number",
+      "en": "110",
+      "en_sha256": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3",
+      "protected": true
+    },
+    {
+      "id": "u0127-003",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "complaint",
+      "en_sha256": "5d08b02d678fc068788ca5ade565148e494083821ac8d1bce4c3fba092bc634e",
+      "protected": false
+    },
+    {
+      "id": "u0127-004",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected": true
+    },
+    {
+      "id": "u0127-005",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "causal model",
+      "en_sha256": "5926fc4ac986a3ae968fde31350d5035afb69bf49fe1301446f2c5740fb98f61",
+      "protected": false
+    },
+    {
+      "id": "u0127-006",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "actual finding",
+      "en_sha256": "69be29a2d6096cde5fa246f27dddee6c9e44c8de37973c9096a03a7a699dbc8a",
+      "protected": false
+    },
+    {
+      "id": "u0127-007",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "obtain",
+      "en_sha256": "cf3c3437a865359b6bdba561df9b47b9286f32dcb62351b3335b386c762f505f",
+      "protected": false
+    },
+    {
+      "id": "u0127-008",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "cover",
+      "en_sha256": "3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6",
+      "protected": false
+    },
+    {
+      "id": "u0127-009",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "expected finding",
+      "en_sha256": "72c56104e7d307e4f00e90b72a4e4b009bebdfbe8732398a68e6a5b8d1398630",
+      "protected": false
+    },
+    {
+      "id": "u0127-010",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "hypothesis",
+      "en_sha256": "7beb7f4a57251263ca5d7274880aa4ba470a8b32e18885340ca2fd40a588fe23",
+      "protected": false
+    },
+    {
+      "id": "u0127-011",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "predict",
+      "en_sha256": "8e9afe9d1df3927e713c246259f2e697abc1daeee11b8f7ed14ee4181f2f474f",
+      "protected": false
+    },
+    {
+      "id": "u0127-012",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "compare",
+      "en_sha256": "1241626eb8ca542931d74f9ac0f6b294e791ff041ab106789b514331e74c9830",
+      "protected": false
+    },
+    {
+      "id": "u0127-013",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "manifestation model",
+      "en_sha256": "320ba4c79216aff9ecb9505452488aae52f65211ff8830579e54084e494c0f8a",
+      "protected": false
+    },
+    {
+      "id": "u0127-014",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "result",
+      "en_sha256": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+      "protected": false
+    },
+    {
+      "id": "u0127-015",
+      "page": 127,
+      "kind": "caption",
+      "en": "Figure 5.19 Inference structure for a simple diagnosis application.",
+      "en_sha256": "539eeb7228a495f5891a013c5602e36808554bd8f4921f3af6528f29af86e3a6",
+      "protected": false
+    },
+    {
+      "id": "u0127-016",
+      "page": 127,
+      "kind": "paragraph",
+      "en": "• A rounded-boxnotation is used to indicate a transfer function. An example is the obtain function in Figure 5.19.",
+      "en_sha256": "9bb75b517b4bf47a7ee43b599a3a83ca1d0fc90ca86218acf085fe0d1af84d5a",
+      "protected": false
+    },
+    {
+      "id": "u0127-017",
+      "page": 127,
+      "kind": "paragraph",
+      "en": "• A static role name is written between two thick horizontal lines. This representation is purposely similar to data stores in DFDs, as static roles incorporate the same “storage” notion. Static roles are connected via a directed line to the inference in which they are used. Including static roles is traditionally optional in inference structures, where the main emphasis lies on the dynamic data-flow aspects. We usually include static roles in the inference structure during the construction process.",
+      "en_sha256": "7915396f26f530dd506e6f30ea8207b3b4e77336042f19145c9c4ccc0c8e5bd1",
+      "protected": false
+    },
+    {
+      "id": "u0127-018",
+      "page": 127,
+      "kind": "paragraph",
+      "en": "• A knowledge role constitutes a functional name for a set of domain objects that can play this role. Some inferences operate on or produce one particular object, others work on a set of these objects. This can lead to ambiguities in inference structures, for example, if one inference produces one object and another inference works on a set of these objects, possibly generated by some repeated invocation of the first inference. The graphical notation allows for making this distinction explicit: if a data-dependency line starts with a small solid circle, it indicates that the input or output should be interpreted as a set of objects playing this role. This notation is used in various places in this book, e.g., the inference structure for classification in the next chapter (see Figure 6.3).",
+      "en_sha256": "5dc4134e4a4dece47b6655febe178dd867e0027b2ca9a41f130da49d77a2d6b3",
+      "protected": false
+    },
+    {
+      "id": "u0127-019",
+      "page": 127,
+      "kind": "paragraph",
+      "en": "Figure 5.19 shows examples of the graphical conventions. It depicts an inference structure for the car-diagnosis example. The cover inference takes as input the dynamic role",
+      "en_sha256": "7dfa231d9a1df4563cce606909c1541318b80e5817b86d132be2286e1a2368b7",
+      "protected": false
+    },
+    {
+      "id": "u0127-020",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "and produces a hypothesis",
+      "en_sha256": "33742717f4b8a6f92de84676f310f59e4c865fb163f2c059ea83169587bed65f",
+      "protected": false
+    },
+    {
+      "id": "u0127-021",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "as output. The causal-model",
+      "en_sha256": "4ce9a73575fd9068d163e95c7c2ddf43a4afc1869319be7df9d12051c436d484",
+      "protected": false
+    },
+    {
+      "id": "u0127-022",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "is used as a static role",
+      "en_sha256": "615b15a800c366f7590899e32e67a183adc6ba6ff5c1eb44c679663173c4bf49",
+      "protected": false
+    },
+    {
+      "id": "u0127-023",
+      "page": 127,
+      "kind": "figure_label",
+      "en": "complaint",
+      "en_sha256": "5d08b02d678fc068788ca5ade565148e494083821ac8d1bce4c3fba092bc634e",
+      "protected": false
+    },
+    {
+      "id": "u0128-001",
+      "page": 128,
+      "kind": "running_header",
+      "en": "Knowledge Model Components",
+      "en_sha256": "e48694b606ee1b85542029e495dd3c17c8a527bd5ffbab24470ee5e5801061c7",
+      "protected": false
+    },
+    {
+      "id": "u0128-002",
+      "page": 128,
+      "kind": "page_number",
+      "en": "111",
+      "en_sha256": "f6e0a1e2ac41945a9aa7ff8a8aaa0cebc12a3bcc981a929ad5cf810a090e11ae",
+      "protected": true
+    },
+    {
+      "id": "u0128-003",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "engine does not start",
+      "en_sha256": "74beace0874a0c74a9129ed4712f44dd626a36908afbc1fca0c6606f9336b9ac",
+      "protected": false
+    },
+    {
+      "id": "u0128-004",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "complaint",
+      "en_sha256": "5d08b02d678fc068788ca5ade565148e494083821ac8d1bce4c3fba092bc634e",
+      "protected": false
+    },
+    {
+      "id": "u0128-005",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected": true
+    },
+    {
+      "id": "u0128-006",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "state dependency rules",
+      "en_sha256": "832963e5f75ada06091e024418926412688bcb2af74dcc877d6151434297390c",
+      "protected": false
+    },
+    {
+      "id": "u0128-007",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "gas dial = normal",
+      "en_sha256": "9b604dc2449034d233a7ad5347bc8d4193192b2ab61ab4a2012cda5557bae160",
+      "protected": false
+    },
+    {
+      "id": "u0128-008",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "causal model",
+      "en_sha256": "5926fc4ac986a3ae968fde31350d5035afb69bf49fe1301446f2c5740fb98f61",
+      "protected": false
+    },
+    {
+      "id": "u0128-009",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "actual finding",
+      "en_sha256": "69be29a2d6096cde5fa246f27dddee6c9e44c8de37973c9096a03a7a699dbc8a",
+      "protected": false
+    },
+    {
+      "id": "u0128-010",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "obtain",
+      "en_sha256": "cf3c3437a865359b6bdba561df9b47b9286f32dcb62351b3335b386c762f505f",
+      "protected": false
+    },
+    {
+      "id": "u0128-011",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "cover",
+      "en_sha256": "3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6",
+      "protected": false
+    },
+    {
+      "id": "u0128-012",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "expected finding",
+      "en_sha256": "72c56104e7d307e4f00e90b72a4e4b009bebdfbe8732398a68e6a5b8d1398630",
+      "protected": false
+    },
+    {
+      "id": "u0128-013",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "hypothesis",
+      "en_sha256": "7beb7f4a57251263ca5d7274880aa4ba470a8b32e18885340ca2fd40a588fe23",
+      "protected": false
+    },
+    {
+      "id": "u0128-014",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "predict",
+      "en_sha256": "8e9afe9d1df3927e713c246259f2e697abc1daeee11b8f7ed14ee4181f2f474f",
+      "protected": false
+    },
+    {
+      "id": "u0128-015",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "compare",
+      "en_sha256": "1241626eb8ca542931d74f9ac0f6b294e791ff041ab106789b514331e74c9830",
+      "protected": false
+    },
+    {
+      "id": "u0128-016",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "empty fuel tank",
+      "en_sha256": "2b66521a9af12bc8363832b5e62b87357c64153cdd0b6338656170dec7c261db",
+      "protected": false
+    },
+    {
+      "id": "u0128-017",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "gas dial = zero/low",
+      "en_sha256": "fd46690dbfbfcc78ed6dd1c9e5ccef74d47149ab32204e39094d2f85848807d9",
+      "protected": false
+    },
+    {
+      "id": "u0128-018",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "manifestation model",
+      "en_sha256": "320ba4c79216aff9ecb9505452488aae52f65211ff8830579e54084e494c0f8a",
+      "protected": false
+    },
+    {
+      "id": "u0128-019",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "not equal",
+      "en_sha256": "5aeb8776966928ac2ea10306bbb09c48e47b795dc73e1684c46b2b6e0ee4706e",
+      "protected": false
+    },
+    {
+      "id": "u0128-020",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "manifestation rules",
+      "en_sha256": "3a3dcc72442ad62ef10c4d042446d7422d503c314c93515f0d4ba2c55ef53d38",
+      "protected": false
+    },
+    {
+      "id": "u0128-021",
+      "page": 128,
+      "kind": "figure_label",
+      "en": "result",
+      "en_sha256": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+      "protected": false
+    },
+    {
+      "id": "u0128-022",
+      "page": 128,
+      "kind": "caption",
+      "en": "Figure 5.20 Inference structure in which the roles are annotated with domain-specific examples.",
+      "en_sha256": "50b6a6e3b312d1b0670a9ec20224d7c1e028bec529ca0d12800ee2565a5442a1",
+      "protected": false
+    },
+    {
+      "id": "u0128-023",
+      "page": 128,
+      "kind": "paragraph",
+      "en": "by this inference. The predict inference delivers an expected finding for the hypothesis, typically some observation that could act as support evidence for this hypothesis. The inference structure also contains a transfer function obtain (cf. the rounded-box notation) for “getting” the actual finding. The third inference is a simple comparison of the actual finding with the expected finding. The result is some equality value.",
+      "en_sha256": "5c72a66c75aa585f7996130d20e6471037d9b233ec5fc8d056bbd3dd5364b8a7",
+      "protected": false
+    },
+    {
+      "id": "u0128-024",
+      "page": 128,
+      "kind": "paragraph",
+      "en": "An inference structure is an abstract representation of the possible steps in the reasoning process. To make it a bit less abstract one can also construct an annotated inference structure. In this figure all knowledge roles are annotated with domain-specific examples. Figure 5.20 shows an annotated version of the inference structure for the car-diagnosis example. It should be noted that, although there are some similarities between inference structures and DFDs, the differences are also significant. The static roles typically correspond to data stores in DFDs; the dynamic roles would need to be represented as data flows. Control flows are obsolete in inference structures. Actors are not shown in inference structures, as those would be part of the communication model.",
+      "en_sha256": "1c3d457ff23b5dbc5be10a724e85950c882686257e96222f11e897f8d0b6d3e0",
+      "protected": false
+    },
+    {
+      "id": "u0128-025",
+      "page": 128,
+      "kind": "paragraph",
+      "en": "The inference structure summarizes the basic inference capabilities of the prospective system. It also defines the vocabulary and dependencies for control, but not the control itself. This latter type of knowledge is specified as task knowledge.",
+      "en_sha256": "c17c8e6c0d2bfd38e2a7fe0d714a012567de27b8d60621cf3af818c806ae250d",
+      "protected": false
+    },
+    {
+      "id": "u0129-001",
+      "page": 129,
+      "kind": "running_header",
+      "en": "Chapter 5",
+      "en_sha256": "0940a074c41a3180574787bd455a928ea3b09aade3959e7595193eeba07bbc4d",
+      "protected": false
+    },
+    {
+      "id": "u0129-002",
+      "page": 129,
+      "kind": "page_number",
+      "en": "112",
+      "en_sha256": "b1556dea32e9d0cdbfed038fd7787275775ea40939c146a64e205bcb349ad02f",
+      "protected": true
+    },
+    {
+      "id": "u0129-003",
+      "page": 129,
+      "kind": "heading",
+      "en": "5.6 Task Knowledge",
+      "en_sha256": "5536969c1d12758c40f7c56015d6c79bbb63baadd88cc991d4f45749a7c688b7",
+      "protected": false
+    },
+    {
+      "id": "u0129-004",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "Reasoning always has a “reason.” In other words, an important aspect of knowledge is what we want to do with it. What are the goals we intend to achieve by applying knowledge? We mention some typical goals:",
+      "en_sha256": "1dc54531d804a066d0e940f77d44cf11ecbf1aa10cf3fc3f13591fcf3698bd74",
+      "protected": false
+    },
+    {
+      "id": "u0129-005",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "• We want to assess a mortgage application in order to minimize the risk of losing money.",
+      "en_sha256": "078f429cbbebe2e27f4301c60be18b1a72a8b5bfef9cf2b045d10d73ab20c0e5",
+      "protected": false
+    },
+    {
+      "id": "u0129-006",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "• We want to find the cause of a malfunction in a photocopier in order to restore service as quickly as possible.",
+      "en_sha256": "5ce2642329bcd533a07b58be925343e5f04325d07464096297e6d92b22a74477",
+      "protected": false
+    },
+    {
+      "id": "u0129-007",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "• We want to design an elevator for a new building.",
+      "en_sha256": "27842a6df848112106ebbae12e194ec7472e69fe8564390b294874eab93181aa",
+      "protected": false
+    },
+    {
+      "id": "u0129-008",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "Task knowledge is the knowledge category that describes these goals and the strategies that will be employed for realizing goals. Task knowledge is typically described in a hierarchical fashion: top-level tasks such as DESIGN-ELEVATOR are decomposed into smaller tasks, which in turn can be split up into even smaller tasks. At the lowest level of task decomposition, the tasks are linked to inferences and transfer functions.",
+      "en_sha256": "8198565f4f4e3b2a0e92e3187c8a4f35ce6e006232d4f905a52be2d44f9a573c",
+      "protected": false
+    },
+    {
+      "id": "u0129-009",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "Two knowledge types play a prominent role in the description of task knowledge: the task and the task method. A task defines a reasoning goal in terms of an input-output pair. For example, a DIAGNOSIS task typically has as input a complaint, and produces as output a fault category plus the supporting evidence. A task method describes how a task can be realized through a decomposition into subfunctions plus a control regimen over the execution of the subfunctions. The task and the task method can best be understood as respectively the “what” view (what needs to be done) and the “how” view (how is it done) on reasoning tasks.",
+      "en_sha256": "789e81fb2cc3157698acc85a4f588307d29755b1e2f03f84838477c11680dcae",
+      "protected": false
+    },
+    {
+      "id": "u0129-010",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "Figure 5.21 shows a graphical representation of the hierarchical structure of task knowledge. In this case, a top-level task DIAGNOSIS is decomposed by a task method",
+      "en_sha256": "2779803add26d995c8bdba75c8d569a73db270325c5e0bf5d52f4cec36223818",
+      "protected": false
+    },
+    {
+      "id": "u0129-011",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "DIAGNOSIS-THROUGH-GENERATE-AND-TEST. This leads to the four subfunctions we already encountered in the previous section: three inferences and one transfer function. In most real-life models, one level of decomposition is insufficient. In that case, a top-level task is decomposed in several new tasks, which again are decomposed through other methods, and so on. At the lowest level of decomposition, the inferences and transfer functions appear. Tasks that are not decomposed further into other tasks are called primitive tasks; the other tasks are called composite tasks.",
+      "en_sha256": "a0708955ed765ff069e6a54032c19c5b9d22d2712633d2db9eaa6aa9bb99b91f",
+      "protected": false
+    },
+    {
+      "id": "u0129-012",
+      "page": 129,
+      "kind": "heading",
+      "en": "5.6.1 Task",
+      "en_sha256": "9cca53722bf0846561694548df916dd9df1af8846f0a28ee31d1f2ad984b07fb",
+      "protected": false
+    },
+    {
+      "id": "u0129-013",
+      "page": 129,
+      "kind": "paragraph",
+      "en": "A task defines a complex reasoning function. The top-level task typically corresponds to a task identified in the task model (cf. Chapter 3). The specification of a task tells us what the inputs and the outputs of the task are. The main difference with traditional nonleaf function descriptions in DFDs is that the data manipulated by a task are described in a domain-independent way. For example, the output of a medical diagnosis task would not be a “disease,” but an abstract name such as “fault category.”",
+      "en_sha256": "7ac99b62326d24f83c02a0bc2786eb9645100a88ab8e6705ec4565f40a603800",
+      "protected": false
+    },
+    {
+      "id": "u0130-001",
+      "page": 130,
+      "kind": "running_header",
+      "en": "Knowledge Model Components",
+      "en_sha256": "e48694b606ee1b85542029e495dd3c17c8a527bd5ffbab24470ee5e5801061c7",
+      "protected": false
+    },
+    {
+      "id": "u0130-002",
+      "page": 130,
+      "kind": "page_number",
+      "en": "113",
+      "en_sha256": "6c658ee83fb7e812482494f3e416a876f63f418a0b8a1f5e76d47ee4177035cb",
+      "protected": true
+    },
+    {
+      "id": "u0130-003",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "diagnosis",
+      "en_sha256": "b54e2b152c2135f45dfca42c67ec11c8a8d6076f1796f3deaa64a752c1d4efa8",
+      "protected": false
+    },
+    {
+      "id": "u0130-004",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "task",
+      "en_sha256": "0ebb429fa86d481c2630fac53db1c91cffed5d4d41d1021c179444eb67e7ee0b",
+      "protected": false
+    },
+    {
+      "id": "u0130-005",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "diagnosis through generate-and-test",
+      "en_sha256": "7fb81c2052e628248221e7eee3184f58f33c8ad38245c9242f7efc7c30c1461f",
+      "protected": false
+    },
+    {
+      "id": "u0130-006",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "task method",
+      "en_sha256": "02b791dfa82582d6a93dde13f06eced7fb504b5c195dcdb748bf35617e910604",
+      "protected": false
+    },
+    {
+      "id": "u0130-007",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "decomposition",
+      "en_sha256": "717704126a5464e0b5296d4438d801c34178700a3395bf4de9ea8009949a4e88",
+      "protected": false
+    },
+    {
+      "id": "u0130-008",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "obtain",
+      "en_sha256": "cf3c3437a865359b6bdba561df9b47b9286f32dcb62351b3335b386c762f505f",
+      "protected": false
+    },
+    {
+      "id": "u0130-009",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "cover",
+      "en_sha256": "3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6",
+      "protected": false
+    },
+    {
+      "id": "u0130-010",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "compare",
+      "en_sha256": "1241626eb8ca542931d74f9ac0f6b294e791ff041ab106789b514331e74c9830",
+      "protected": false
+    },
+    {
+      "id": "u0130-011",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "predict",
+      "en_sha256": "8e9afe9d1df3927e713c246259f2e697abc1daeee11b8f7ed14ee4181f2f474f",
+      "protected": false
+    },
+    {
+      "id": "u0130-012",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "inferences",
+      "en_sha256": "52487dc672d0c61996100eb2b98f6df7f6dce51a8e6daca98b0087d1e9070187",
+      "protected": false
+    },
+    {
+      "id": "u0130-013",
+      "page": 130,
+      "kind": "figure_label",
+      "en": "transfer function",
+      "en_sha256": "c63c69321437dc39fbe2412e96d891cea598169d3752c9b3163ba08813776185",
+      "protected": false
+    },
+    {
+      "id": "u0130-014",
+      "page": 130,
+      "kind": "caption",
+      "en": "Figure 5.21 Task-decomposition diagram for the car-diagnosis application showing the two main task-knowledge types: “task and “task method.” Only one single level of task-decomposition is present, so diagnosis is defined here as a primitive task, which decomposes directly into leaf functions.",
+      "en_sha256": "071e61afc92bc2cd55165f1fbd79242f6a524c7107da5d1efd0455afc4abca89",
+      "protected": false
+    },
+    {
+      "id": "u0130-015",
+      "page": 130,
+      "kind": "paragraph",
+      "en": "Figure 5.22 shows a simple specification of the DIAGNOSE task. The GOAL and",
+      "en_sha256": "ba871bf8193deb468795b38e0eec601adaa7bbd65ae75149b5f8b80a7640b321",
+      "protected": false
+    },
+    {
+      "id": "u0130-016",
+      "page": 130,
+      "kind": "paragraph",
+      "en": "SPECIFICATION slots give an informal textual description of, respectively, the goal of the task and the relation between task input and output. Note that there is no domain-dependent term to be found in the definition. The specification talks about a “system” about which we have received a “complaint.” As we shall see, this type of definition may sometimes be a bit harder to read because of its generic character, but it enables us to employ powerful forms of reuse.",
+      "en_sha256": "f71cc06d30661a3065ed0d7ada59b9ae326e9ebdfe1686a1ff4262f7d6fe5b6f",
+      "protected": false
+    },
+    {
+      "id": "u0130-017",
+      "page": 130,
+      "kind": "paragraph",
+      "en": "Task I/O is, just like inferences, specified in terms of functional role names. There are, however, two main differences with inferences:",
+      "en_sha256": "80f248efc7840ffcbc58aaf70e82754d359623d1c519027e8511b45c5eb2ba66",
+      "protected": false
+    },
+    {
+      "id": "u0130-018",
+      "page": 130,
+      "kind": "paragraph",
+      "en": "1. We do not include static roles in task specifications. Static roles are only introduced at the level of inferences.",
+      "en_sha256": "ca7364c208fbe3b637cee1842f8c208aa76ccc900a1629e146d352afee2c5643",
+      "protected": false
+    },
+    {
+      "id": "u0130-019",
+      "page": 130,
+      "kind": "paragraph",
+      "en": "2. We do not specify the mapping of the roles onto domain-specific terms. The mapping is an indirect one: task roles are linked to inference roles through the control structure (see the next subsection). Inference roles each have an associated mapping to domain constructs.",
+      "en_sha256": "de78614922e02fde9bb5421c72f54755e3d7da47325d6791d6c2ede991909c97",
+      "protected": false
+    },
+    {
+      "id": "u0131-001",
+      "page": 131,
+      "kind": "running_header",
+      "en": "Chapter 5",
+      "en_sha256": "0940a074c41a3180574787bd455a928ea3b09aade3959e7595193eeba07bbc4d",
+      "protected": false
+    },
+    {
+      "id": "u0131-002",
+      "page": 131,
+      "kind": "page_number",
+      "en": "114",
+      "en_sha256": "9f1f9dce319c4700ef28ec8c53bd3cc8e6abe64c68385479ab89215806a5bdd6",
+      "protected": true
+    },
+    {
+      "id": "u0131-003",
+      "page": 131,
+      "kind": "code",
+      "en": "TASK car-diagnosis;\nGOAL:\n\"Find a likely cause for the complaint of the user\";\nROLES:\nINPUT:\ncomplaint: \"Complaint about the behavior of the car\";\nOUTPUT:\nfault-category: \"A hypothesis explained by the evidence\";\nevidence: \"Set of observations obtained during the\ndiagnostic process\";\nSPEC:\n\"Find an initial state that explains the complaint and is\nconsistent with the evidence obtained\";\nEND TASK car-diagnosis;",
+      "en_sha256": "72c564341a0f2d0286cc5a9d39a0e987a2b780ec60a546770e8ede234c44cc8b",
+      "protected": true
+    },
+    {
+      "id": "u0131-004",
+      "page": 131,
+      "kind": "caption",
+      "en": "Figure 5.22 Specification of the car-diagnosis task.",
+      "en_sha256": "4ac411f73c34dd0a6adfb44942cffecdec322dcf6022b765fc34a652056b958b",
+      "protected": false
+    },
+    {
+      "id": "u0131-005",
+      "page": 131,
+      "kind": "paragraph",
+      "en": "Each task should have a corresponding task method that describes how the task is realized in terms of subtasks and/or inferences1.",
+      "en_sha256": "0ba82396bbcd80713dbd96839040d11005ce24e1d7787648d660eb5832dad543",
+      "protected": false
+    },
+    {
+      "id": "u0131-006",
+      "page": 131,
+      "kind": "heading",
+      "en": "5.6.2 Task Method",
+      "en_sha256": "43633baed51a1e351649489dd67f2db0f8221b6fb481912fb1a64c1226395893",
+      "protected": false
+    },
+    {
+      "id": "u0131-007",
+      "page": 131,
+      "kind": "paragraph",
+      "en": "A task method describes how a task is realized through a decomposition into subfunctions. Such subfunctions can either be another task, an inference defined in the inference knowledge, or a transfer function such as obtain. The core part of a method is formed by the so-called control structure. This control structure describes in what order the subfunctions should be carried out. The control structure typically reads like a small program, in which the subfunctions are the procedures and the roles act as parameters of the procedures. The control structure is intended to capture the reasoning strategy employed in solving a problem.",
+      "en_sha256": "c42424f3b3cf0304c2e765b1f1feb33c1a6003e091f67e2edc666bd539d68ea9",
+      "protected": false
+    },
+    {
+      "id": "u0131-008",
+      "page": 131,
+      "kind": "paragraph",
+      "en": "A task method may define additional task roles, which are used to store temporary reasoning results. A typical example of such an additional task role is a hypothesis in",
+      "en_sha256": "c61e69f94a80a73dc9ee744c04c1f74d629a192221864cb8dc257a1ac48a7a3b",
+      "protected": false
+    },
+    {
+      "id": "u0131-009",
+      "page": 131,
+      "kind": "paragraph",
+      "en": "which the candidate solution that is currently being pursued is stored. In Figure 5.23 a sample task method for the task DIAGNOSE is given. The method decomposes the task into four subfunctions: three inferences and one transfer function. The control specifies a generate-and-test strategy:",
+      "en_sha256": "921c0dcdf41f83d3b5b58cba3f8e1c2acfd49a8d3cb167631c3476a35aa9dab7",
+      "protected": false
+    },
+    {
+      "id": "u0131-010",
+      "page": 131,
+      "kind": "paragraph",
+      "en": "1. At the start of the task the inference cover is invoked to generate a candidate solution (the hypothesis) on the basis of the original complaint.",
+      "en_sha256": "1e2abe6d9a4c92b71732aa5da60b78dda0ba48fd7e01a17890f3ce2e1116fb07",
+      "protected": false
+    },
+    {
+      "id": "u0131-011",
+      "page": 131,
+      "kind": "figure_label",
+      "en": "1Actually, it is allowed to define multiple methods for the same task. In that case, we need additional knowledge to choose dynamically a particular method. This leads to a much more complicated but also more flexible system. We come back to this issue in Chapter 13.",
+      "en_sha256": "cae196f75a199492ee52fe0dbc413081aa769e9f9a571c71f0a4e9a079953416",
+      "protected": false
+    },
+    {
+      "id": "u0132-001",
+      "page": 132,
+      "kind": "running_header",
+      "en": "Knowledge Model Components",
+      "en_sha256": "e48694b606ee1b85542029e495dd3c17c8a527bd5ffbab24470ee5e5801061c7",
+      "protected": false
+    },
+    {
+      "id": "u0132-002",
+      "page": 132,
+      "kind": "page_number",
+      "en": "115",
+      "en_sha256": "28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14",
+      "protected": true
+    },
+    {
+      "id": "u0132-003",
+      "page": 132,
+      "kind": "code",
+      "en": "TASK-METHOD diagnosis-through-generate-and-test;\nREALIZES: car-diagnosis;\nDECOMPOSITION:\nINFERENCES: cover, predict, compare;\nTRANSFER-FUNCTIONS: obtain;\nROLES:\nINTERMEDIATE:\nhypothesis: \"A candidate solution\";\nexpected-finding: \"The finding predicted,\nin case the hypothesis is true\";\nactual-finding: \"The finding actually observed\";\nresult: \"The result of the comparison\";\nCONTROL-STRUCTURE:",
+      "en_sha256": "b41f4e44df773ccea5148bffd4e22d5f990b30c63881fc540b636f76a751d8fc",
+      "protected": true
+    },
+    {
+      "id": "u0132-004",
+      "page": 132,
+      "kind": "code",
+      "en": "WHILE NEW-SOLUTION cover(complaint -> hypothesis);\nDO\npredict(hypothesis -> expected-finding);\nobtain(expected-finding -> actual-finding);\nevidence := evidence ADD actual-finding;\ncompare(expected-finding + actual-finding -> result);\nIF result == equal;\nTHEN \"break from loop\";\nEND IF\nEND WHILE",
+      "en_sha256": "8151ba4c0191c027c3c4e8b0de2e6fe8bee1c3a13bc36f27bb8110780670a700",
+      "protected": true
+    },
+    {
+      "id": "u0132-005",
+      "page": 132,
+      "kind": "code",
+      "en": "IF result == equal\nTHEN fault-category := hypothesis;\nELSE \"no solution found\";\nEND IF",
+      "en_sha256": "8c86de10d657492bb17efb54fcdb87aa2be7a925cae04d3a8239d1f47b344d17",
+      "protected": true
+    },
+    {
+      "id": "u0132-006",
+      "page": 132,
+      "kind": "code",
+      "en": "END TASK-METHOD diagnosis-through-generate-and-test;",
+      "en_sha256": "002d7f97a8fc27c7dcab3e4f58e8fcc86dbde3b0df61a46e7407264bb80283a2",
+      "protected": true
+    },
+    {
+      "id": "u0132-007",
+      "page": 132,
+      "kind": "caption",
+      "en": "Figure 5.23 Example task method for the car-diagnosis task. This method follows a generate-and-test strategy.",
+      "en_sha256": "c5db3b118d4a3db1964f4759fc46bc56dc4b22dec95d137870b9d7b08f40fdaf",
+      "protected": false
+    },
+    {
+      "id": "u0132-008",
+      "page": 132,
+      "kind": "paragraph",
+      "en": "2. Subsequently, the candidate solution is tested to see whether it is consistent with other data. This test consists of specifying an expected finding for the hypothesis (the inference predict), obtaining the actual value of the finding from the user or some other external agent (the transfer function obtain), and finally comparing the actual and the expected finding to see whether these are equal.",
+      "en_sha256": "0bcea01666382ad8c183f50aa053d30bbea68479d9758d017bcf4ca9b0c2b886",
+      "protected": false
+    },
+    {
+      "id": "u0132-009",
+      "page": 132,
+      "kind": "figure_label",
+      "en": "3. The observations made by obtain are added to the knowledge role evidence",
+      "en_sha256": "1d0d2c8c10a702ae3f18e486cfed2d9c1c2ad9fa483501389cc8afe8b54d4e3a",
+      "protected": false
+    },
+    {
+      "id": "u0132-010",
+      "page": 132,
+      "kind": "figure_label",
+      "en": ", the second",
+      "en_sha256": "4c762c9473df29fa8c28c2cba061e1ba3d5f444bc78ceb5ab65d1e7c086eb445",
+      "protected": false
+    },
+    {
+      "id": "u0132-011",
+      "page": 132,
+      "kind": "paragraph",
+      "en": "output of diagnosis which collects all additional data gathered.",
+      "en_sha256": "9c5a5c6d033e65a684c02ba12fb4738a5e91080a3c576cf3b75ee68f50b28da6",
+      "protected": false
+    },
+    {
+      "id": "u0132-012",
+      "page": 132,
+      "kind": "paragraph",
+      "en": "4. If the comparison delivers a difference, the cover inference is invoked again to generate another hypothesis, and the testing process is repeated,",
+      "en_sha256": "d78b2d3609862f4458bd58d9c1aebea509fe40818773cfcb823ded8cc21ef408",
+      "protected": false
+    },
+    {
+      "id": "u0132-013",
+      "page": 132,
+      "kind": "paragraph",
+      "en": "5. The task method for diagnosis terminates if either the inference compare returns an equal value (in which case the current hypothesis becomes the solution) or the cover",
+      "en_sha256": "97481267c531b15b576daa4d4aaa8db6e8291193ba237ae3d5f31ede11b9eedf",
+      "protected": false,
+      "continuation_to": "u0133-003"
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0133-003",
+      "page": 133,
+      "en": "inference fails to produce a new hypothesis, in which case the task method fails to find a solution.",
+      "context_only": true
+    },
+    {
+      "id": "u0133-004",
+      "page": 133,
+      "en": "The strategy sketched is of course just one possibility. In this particular example, the method apparently assumes that there exist observations that can verify the existence of a hypothesis. In Chapter 6 we will see a somewhat more comprehensive diagnostic strategy, in which all candidate solutions are generated in the first step.",
+      "context_only": true
+    }
+  ]
+}

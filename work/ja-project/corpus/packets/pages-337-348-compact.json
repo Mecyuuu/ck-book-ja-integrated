@@ -1,0 +1,1765 @@
+{
+  "packet_id": "pp337-348",
+  "page_start": 337,
+  "page_end": 348,
+  "source_words": 3875,
+  "target_ids": [
+    "u0337-001",
+    "u0337-002",
+    "u0337-003",
+    "u0337-004",
+    "u0337-005",
+    "u0337-006",
+    "u0337-007",
+    "u0337-008",
+    "u0337-009",
+    "u0337-010",
+    "u0337-011",
+    "u0337-012",
+    "u0337-013",
+    "u0337-014",
+    "u0337-015",
+    "u0337-016",
+    "u0337-017",
+    "u0337-018",
+    "u0337-019",
+    "u0337-020",
+    "u0337-021",
+    "u0337-022",
+    "u0338-001",
+    "u0338-002",
+    "u0338-003",
+    "u0338-004",
+    "u0338-005",
+    "u0338-006",
+    "u0338-007",
+    "u0338-008",
+    "u0338-009",
+    "u0338-010",
+    "u0338-011",
+    "u0339-001",
+    "u0339-002",
+    "u0339-003",
+    "u0339-004",
+    "u0339-005",
+    "u0339-006",
+    "u0339-007",
+    "u0339-008",
+    "u0339-009",
+    "u0339-010",
+    "u0339-011",
+    "u0339-012",
+    "u0339-013",
+    "u0339-014",
+    "u0339-015",
+    "u0339-016",
+    "u0339-017",
+    "u0339-018",
+    "u0339-019",
+    "u0339-020",
+    "u0339-021",
+    "u0339-022",
+    "u0340-001",
+    "u0340-002",
+    "u0340-003",
+    "u0340-004",
+    "u0340-005",
+    "u0340-006",
+    "u0340-007",
+    "u0340-008",
+    "u0340-009",
+    "u0340-010",
+    "u0340-011",
+    "u0340-012",
+    "u0340-013",
+    "u0340-014",
+    "u0340-015",
+    "u0340-016",
+    "u0340-017",
+    "u0340-018",
+    "u0340-019",
+    "u0340-020",
+    "u0341-001",
+    "u0341-002",
+    "u0341-003",
+    "u0341-004",
+    "u0341-005",
+    "u0341-006",
+    "u0341-007",
+    "u0341-008",
+    "u0341-009",
+    "u0341-010",
+    "u0341-011",
+    "u0341-012",
+    "u0341-013",
+    "u0341-014",
+    "u0342-001",
+    "u0342-002",
+    "u0342-003",
+    "u0342-004",
+    "u0342-005",
+    "u0342-006",
+    "u0342-007",
+    "u0342-008",
+    "u0342-009",
+    "u0342-010",
+    "u0342-011",
+    "u0342-012",
+    "u0342-013",
+    "u0343-001",
+    "u0343-002",
+    "u0343-003",
+    "u0343-004",
+    "u0343-005",
+    "u0343-006",
+    "u0343-007",
+    "u0343-008",
+    "u0343-009",
+    "u0343-010",
+    "u0343-011",
+    "u0343-012",
+    "u0343-013",
+    "u0343-014",
+    "u0343-015",
+    "u0344-001",
+    "u0344-002",
+    "u0344-003",
+    "u0344-004",
+    "u0344-005",
+    "u0344-006",
+    "u0344-007",
+    "u0344-008",
+    "u0344-009",
+    "u0344-010",
+    "u0344-011",
+    "u0344-012",
+    "u0345-001",
+    "u0345-002",
+    "u0345-003",
+    "u0345-004",
+    "u0345-005",
+    "u0345-006",
+    "u0345-007",
+    "u0345-008",
+    "u0345-009",
+    "u0345-010",
+    "u0345-011",
+    "u0345-012",
+    "u0345-013",
+    "u0345-014",
+    "u0345-015",
+    "u0346-001",
+    "u0346-002",
+    "u0346-003",
+    "u0346-004",
+    "u0346-005",
+    "u0346-006",
+    "u0347-001",
+    "u0347-002",
+    "u0347-003",
+    "u0347-004",
+    "u0347-005",
+    "u0347-006",
+    "u0347-007",
+    "u0347-008",
+    "u0347-009",
+    "u0347-010",
+    "u0347-011",
+    "u0347-012",
+    "u0347-013",
+    "u0347-014",
+    "u0347-015",
+    "u0347-016",
+    "u0347-017",
+    "u0347-018",
+    "u0347-019",
+    "u0347-020",
+    "u0347-021",
+    "u0347-022",
+    "u0347-023",
+    "u0347-024",
+    "u0347-025",
+    "u0347-026",
+    "u0347-027",
+    "u0347-028",
+    "u0347-029",
+    "u0347-030",
+    "u0347-031",
+    "u0348-001",
+    "u0348-002",
+    "u0348-003",
+    "u0348-004",
+    "u0348-005",
+    "u0348-006",
+    "u0348-007",
+    "u0348-008",
+    "u0348-009",
+    "u0348-010"
+  ],
+  "context_before": [
+    {
+      "id": "u0336-010",
+      "page": 336,
+      "en": "Constructing subtype hierarchies is usually seen as an important activity in data modelling in general, and thus also in domain-knowledge modelling. Subtypes provide the analyst with a powerful abstraction mechanism, and have the well-known advantages of parsimony (through attribute inheritance) and reuse (through domain generalization). In some domains such as classification of a flora species, the knowledge engineer will find large predefined hierarchies. However, in most domains, these hierarchies need to be constructed by the knowledge engineer.",
+      "context_only": true
+    },
+    {
+      "id": "u0336-011",
+      "page": 336,
+      "en": "There are usually several possible ways to organize a subtype hierarchy. Figure 13.2 shows a typical example of a problem frequently encountered in hierarchy organization. The figure shows a small fragment of a hierarchy of infections organized in two different ways. In the left tree, pneumonia has viral pneumonia and bacterial pneumonia as its immediate subtypes. One level lower, the distinction between acute and chronic is made. In the tree fragment at the right, these two levels are inverted. The problem is often",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0337-001",
+      "page": 337,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0337-002",
+      "page": 337,
+      "kind": "page_number",
+      "en": "320",
+      "en_sha256": "88820462180e5c893eff2ed73f4ec33e205d1cd5acc4d17fa7b2bca2495d3448",
+      "protected": true
+    },
+    {
+      "id": "u0337-003",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "infection",
+      "en_sha256": "3f36e4307cf5d409bb92dbe13b4478bf2ddd1f93e9a3150e4c6b8a76e4f408d5",
+      "protected": false
+    },
+    {
+      "id": "u0337-004",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "infection",
+      "en_sha256": "3f36e4307cf5d409bb92dbe13b4478bf2ddd1f93e9a3150e4c6b8a76e4f408d5",
+      "protected": false
+    },
+    {
+      "id": "u0337-005",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "meningitis",
+      "en_sha256": "d17319f88b572f2313342402d4fc5039f44993aaa5e5e47f97f54a4f721403f1",
+      "protected": false
+    },
+    {
+      "id": "u0337-006",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "pneumonia",
+      "en_sha256": "72a8df6694d5ca048ceff27150a6513bf8b9077c214662b1736a2a6e92efcbd4",
+      "protected": false
+    },
+    {
+      "id": "u0337-007",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "meningitis",
+      "en_sha256": "d17319f88b572f2313342402d4fc5039f44993aaa5e5e47f97f54a4f721403f1",
+      "protected": false
+    },
+    {
+      "id": "u0337-008",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "pneumonia",
+      "en_sha256": "72a8df6694d5ca048ceff27150a6513bf8b9077c214662b1736a2a6e92efcbd4",
+      "protected": false
+    },
+    {
+      "id": "u0337-009",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "viral pneumonia",
+      "en_sha256": "52c6bf6af1f8bc69cbdcb1790e079b0bdf273469427ffa42cc4615b3dc059312",
+      "protected": false
+    },
+    {
+      "id": "u0337-010",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "bacterial pneumonia",
+      "en_sha256": "bf4ac62a7790f9096e48d9da3c1fd44053062ac242e0890916075ab9083aaddf",
+      "protected": false
+    },
+    {
+      "id": "u0337-011",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "acute pneumonia",
+      "en_sha256": "ea1e32ce3f308a1710bf42792ee137cbf66433996864e8bb6f52eb50caf7f4ec",
+      "protected": false
+    },
+    {
+      "id": "u0337-012",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "chronic pneumonia",
+      "en_sha256": "10041c30c598b9a2453253f38029f5696c2a7afef8016a2f6825ad59f4f161f3",
+      "protected": false
+    },
+    {
+      "id": "u0337-013",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "acute viral pneumonia",
+      "en_sha256": "9e02d2d3dc24e846f4af695cc33353f3c1aeaa3e4a5bfe20d229ba768abaf322",
+      "protected": false
+    },
+    {
+      "id": "u0337-014",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "chronic viral pneumonia",
+      "en_sha256": "b78facd5569942470d2a0400ec2ef1ef08b0ecdc9ae5b6a05bdf60ad9701ae04",
+      "protected": false
+    },
+    {
+      "id": "u0337-015",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "acute viral pneumonia",
+      "en_sha256": "9e02d2d3dc24e846f4af695cc33353f3c1aeaa3e4a5bfe20d229ba768abaf322",
+      "protected": false
+    },
+    {
+      "id": "u0337-016",
+      "page": 337,
+      "kind": "figure_label",
+      "en": "acute bacterial pneumonia",
+      "en_sha256": "0449eb483090306c49adab5073a5bc30a2f8629ee9664cbe7977769361f15d36",
+      "protected": false
+    },
+    {
+      "id": "u0337-017",
+      "page": 337,
+      "kind": "caption",
+      "en": "Figure 13.2 A fragment of two alternative subtype hierarchies.",
+      "en_sha256": "a2224bd815de6f2b0050f74dfdc59d0d89e6bee645a298dc747b3bdc3a56411d",
+      "protected": false
+    },
+    {
+      "id": "u0337-018",
+      "page": 337,
+      "kind": "paragraph",
+      "en": "that neither tree is satisfactory. For example, in the tree on the left we cannot talk about acute pneumonia; the same is true for viral pneumonia in the tree on the right.",
+      "en_sha256": "3de32b9f91a8b26513db9937e2ff261722f168e8cdb940d831267a9213e9f871",
+      "protected": false
+    },
+    {
+      "id": "u0337-019",
+      "page": 337,
+      "kind": "paragraph",
+      "en": "The problem lies in the fact that levels in a subtype tree are often not really subordinate to each other. For example, the distinction between “acute” and “chronic” infections has an equal standing when compared to “viral” and “bacterial” infections. Both can be seen as dimensions along which subtypes are defined. In fact, each level in Figure 13.2 can be viewed as such a dimension:",
+      "en_sha256": "7190e4fb042512bb4a2638038983cff4aa27cb92822614844461d077cc10ee97",
+      "protected": false
+    },
+    {
+      "id": "u0337-020",
+      "page": 337,
+      "kind": "paragraph",
+      "en": "• The first distinction between the diseases is made on the basis of localization of the infection: the meninges of the brain (meningitis) or the lung (pneumonia).",
+      "en_sha256": "e498ab0acac564d4b8c36c859bb2547b66f1666160a4b9e4a8f7dc5080a9d93c",
+      "protected": false
+    },
+    {
+      "id": "u0337-021",
+      "page": 337,
+      "kind": "paragraph",
+      "en": "• The second and third dimensions are the time factor (acute vs. chronic) and the causal agent (viral vs. bacterial, also called “etiology” in medicine).",
+      "en_sha256": "9e82f533ae11f78bad72489b61b0a582161dd6e9dc5187dd2ac3f5d6ecda6025",
+      "protected": false
+    },
+    {
+      "id": "u0337-022",
+      "page": 337,
+      "kind": "paragraph",
+      "en": "If there is not a clear ordering of the dimensions in a particular domain, it is usually better to define these dimensions at the same level of abstraction. CommonKADS provides the notion of viewpoint for this purpose. The term “viewpoint” is used here because a dimension is a way to “view” a certain object. A VIEWPOINT definition is similar to a SUPERTYPE-OF definition. The main difference is that the dimension along which the subtypes are defined is explicitly stated. Figure 13.3 shows an alternative definition of infection and its subtypes. The convention is that we use supertype-of to define the main or dominating subtype dimension. In the case of infection we decided to make localization the main dimension. Alternatively, we could have defined this dimension also as a third viewpoint, thus giving all dimensions the same status. The graphical representation of this definition is shown in Figure 13.4. Using these three dimensions we can now",
+      "en_sha256": "c8dae408d1b1c6cbabcfde8b49410c0c08570511acbc2d9000e9c28001712ad8",
+      "protected": false
+    },
+    {
+      "id": "u0338-001",
+      "page": 338,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0338-002",
+      "page": 338,
+      "kind": "page_number",
+      "en": "321",
+      "en_sha256": "8d23cf6c86e834a7aa6eded54c26ce2bb2e74903538c61bdd5d2197997ab2f72",
+      "protected": true
+    },
+    {
+      "id": "u0338-003",
+      "page": 338,
+      "kind": "code",
+      "en": "CONCEPT infection;\nSUPER-TYPE-OF:\nmeningitis, pneumonia;\nVIEWPOINTS:\ntime-factor:\nacute-infection, chronic-infection;\ncausal-agent:\nviral-infection, bacterial-infection;\nEND CONCEPT infection;",
+      "en_sha256": "85e97eaa1608fe7e0986c272f4037e8b92985e96865b0b227cfeae1e8ef861b7",
+      "protected": true
+    },
+    {
+      "id": "u0338-004",
+      "page": 338,
+      "kind": "paragraph",
+      "en": "< definitions of meningitis, viral-infection, etc. >",
+      "en_sha256": "23496075fa3497fc7746ff3eb4a41a1b1e111d7d9268f4c857a4ad2ab9d19d99",
+      "protected": false
+    },
+    {
+      "id": "u0338-005",
+      "page": 338,
+      "kind": "code",
+      "en": "CONCEPT acute-viral-meningitis;\nSUB-TYPE-OF:\nmeningitis, acute-infection, viral-infection;\nEND CONCEPT acute-viral-meningitis;",
+      "en_sha256": "1bc07765410f5470c1b6beb8e9524b4fca25e65f1377350974334d4ce3c1171e",
+      "protected": true
+    },
+    {
+      "id": "u0338-006",
+      "page": 338,
+      "kind": "caption",
+      "en": "Figure 13.3 Defining viewpoints in CommonKADS. Each viewpoint is defined through a dimension such as “causal agent” (or “etiology”) along which subtypes are organized. These subtypes can subsequently be used to define concepts through multiple inheritance (see “acute-viral-meningitis”).",
+      "en_sha256": "9ca705a28ed5ce2990c981fd9df85a046ecc3305f65b4e5b8e08026ffe8bc6a6",
+      "protected": false
+    },
+    {
+      "id": "u0338-007",
+      "page": 338,
+      "kind": "paragraph",
+      "en": "define an infection subtype such as acute-viral-meningitis as a subtype of three concepts. Note that in Figure 13.4 we have introduced a number of new concepts that we were not able to represent in the first hierarchy in Figure 13.2: acute-infection, chronic-infection, viral-infection, and bacterial-infection.",
+      "en_sha256": "7dd5cbb4b22b63ae279a0af7623aa4e72b25ed507c4f174edf15a1fc5a0a9acf",
+      "protected": false
+    },
+    {
+      "id": "u0338-008",
+      "page": 338,
+      "kind": "paragraph",
+      "en": "Subtype dimensions occur in almost any domain. For example, in the house assignment domain described in Chapter 10 one encounters two subtype trees of houses (see Figure 13.5). A residence can be both characterized in terms of its building type (house or apartment) or through the type of “ownership” (rented residence, etc.).",
+      "en_sha256": "67c711b9a5a69e1392ebe2fc29a3797cf79ca36ae8b7db6adc68fb12122a275a",
+      "protected": false
+    },
+    {
+      "id": "u0338-009",
+      "page": 338,
+      "kind": "heading",
+      "en": "13.2.3 Aggregates",
+      "en_sha256": "efcdc8065704297571a01918c72bab469b1c45e95c989bb3d5f626a92af54252",
+      "protected": false
+    },
+    {
+      "id": "u0338-010",
+      "page": 338,
+      "kind": "paragraph",
+      "en": "In many applications we encounter part-whole relations. For example, a personal computer consists of a processor, internal memory, a hard disk, and so on. Of course, we can model these relations by introducing a relation with a name such as “consist-of.” But this still leaves the intended meaning of the relation open. Because part-whole relations are often important notions in capturing the structure of a domain, we introduce a special language construct for it.",
+      "en_sha256": "bdfbc9d6b6e709eb07e09aed3a6ade4ccce0e2373fb84b1f664806207869fe9b",
+      "protected": false
+    },
+    {
+      "id": "u0338-011",
+      "page": 338,
+      "kind": "paragraph",
+      "en": "Figure 13.6 shows an example of a part-whole specification. In a concept definition we can introduce a HAS-PART slot to indicate that the concept is actually an aggregate entity consisting of subparts. Such parts need not be “real” physical parts, but also can be of a more conceptual nature. The main rationale for using HAS-PART is that a term such as “part-of” or “consist-of” is intuitively appealing from an application-domain point of view.",
+      "en_sha256": "3dab54f5af6236ac6702d2098e544dd7e6f03db2bab0b5e901899eabbb0e9854",
+      "protected": false
+    },
+    {
+      "id": "u0339-001",
+      "page": 339,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0339-002",
+      "page": 339,
+      "kind": "page_number",
+      "en": "322",
+      "en_sha256": "f10d91a7596bf5a6773579ff1306afdc363b0be08602c768907c09261cad3a56",
+      "protected": true
+    },
+    {
+      "id": "u0339-003",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "infection",
+      "en_sha256": "3f36e4307cf5d409bb92dbe13b4478bf2ddd1f93e9a3150e4c6b8a76e4f408d5",
+      "protected": false
+    },
+    {
+      "id": "u0339-004",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "causal agent",
+      "en_sha256": "85e935041f11a8ece2531640b94a9933180b35bdb34275ec4dbc5b98be0e455d",
+      "protected": false
+    },
+    {
+      "id": "u0339-005",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "time factor",
+      "en_sha256": "1a9664ebb7488dd4bb7289a0b106846577d2b886c9817e500142823530092a04",
+      "protected": false
+    },
+    {
+      "id": "u0339-006",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "acute infection",
+      "en_sha256": "549b5db1fb1acac1546dab26af10c887b699386e1314516eb72b5f21eb5a535e",
+      "protected": false
+    },
+    {
+      "id": "u0339-007",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "chronic infection",
+      "en_sha256": "af0e1e544bb6887f4bbe8dae2d84e13c65411979805532350c2044d4923c787d",
+      "protected": false
+    },
+    {
+      "id": "u0339-008",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "bacterial infection",
+      "en_sha256": "c926265c12bc2ae64854728d8f234853eb50ca4c163e732fb7dd2eca26125311",
+      "protected": false
+    },
+    {
+      "id": "u0339-009",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "meningitis",
+      "en_sha256": "d17319f88b572f2313342402d4fc5039f44993aaa5e5e47f97f54a4f721403f1",
+      "protected": false
+    },
+    {
+      "id": "u0339-010",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "pneumonia",
+      "en_sha256": "72a8df6694d5ca048ceff27150a6513bf8b9077c214662b1736a2a6e92efcbd4",
+      "protected": false
+    },
+    {
+      "id": "u0339-011",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "viral infection",
+      "en_sha256": "f962b1f630211a355d6c9875c4ea7be3a5922a1d9aa6036fc1a01d3e280b7321",
+      "protected": false
+    },
+    {
+      "id": "u0339-012",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "acute viral meningitis",
+      "en_sha256": "d714dda48a0162042fd0756bc3087d005e726516d16c37a10da86a9b8855b645",
+      "protected": false
+    },
+    {
+      "id": "u0339-013",
+      "page": 339,
+      "kind": "caption",
+      "en": "Figure 13.4 Graphical representation of the viewpoints defined on “infection” and their use in multiple inheritance.",
+      "en_sha256": "904587a0a476ec63cadbf69346fb19859a10ade0d872aed68ceac00d78aa4214",
+      "protected": false
+    },
+    {
+      "id": "u0339-014",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "residence",
+      "en_sha256": "13d00b4f50b002bfb1c7aa658696baba0f3c42034a8daecffaeae5aa0fd436a9",
+      "protected": false
+    },
+    {
+      "id": "u0339-015",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "owner status",
+      "en_sha256": "8ad025804021710e7642d3ba5f78ed75df85b26a33d0feea7d7f50d1be810ab5",
+      "protected": false
+    },
+    {
+      "id": "u0339-016",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "house",
+      "en_sha256": "d6e21286621a8586f7e54720ab5a39c93acc2f4b8fba7a16ec1c24d69a08c613",
+      "protected": false
+    },
+    {
+      "id": "u0339-017",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "apartment",
+      "en_sha256": "6f347b04efac92cf6edc676ee3eb09ffb73c2d1fecf2bb4fdf2072917c8f1238",
+      "protected": false
+    },
+    {
+      "id": "u0339-018",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "rented residence",
+      "en_sha256": "b453b77948c536659a5a95478f27cdb50895328d686dd182c59a2c5887dfad44",
+      "protected": false
+    },
+    {
+      "id": "u0339-019",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "own property residence",
+      "en_sha256": "8b1173a1a51f23ee8ec5a65a8eff15ca71a48ef4cb2ffb09cfe6050407d2f64a",
+      "protected": false
+    },
+    {
+      "id": "u0339-020",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "free sector residence",
+      "en_sha256": "baa163abc2a8324d2d0fe9e8e9a09ddd998485f31c1b79e88d9d8ea77ae3b82c",
+      "protected": false
+    },
+    {
+      "id": "u0339-021",
+      "page": 339,
+      "kind": "figure_label",
+      "en": "subsidizable residence",
+      "en_sha256": "964632b6a003a8e433a34baa747a6ea9b1df7279af34e6bc34ce4e951aead904",
+      "protected": false
+    },
+    {
+      "id": "u0339-022",
+      "page": 339,
+      "kind": "caption",
+      "en": "Figure 13.5 Two sets of subtypes of “residence.” The left part of the tree is defined along the “owner status” dimension.",
+      "en_sha256": "40ac030b8e34c795ee01045b1ba50c8d2afa9c07c59accdc1a6ec3fe0d99ea53",
+      "protected": false
+    },
+    {
+      "id": "u0340-001",
+      "page": 340,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0340-002",
+      "page": 340,
+      "kind": "page_number",
+      "en": "323",
+      "en_sha256": "3949ac1596ec77106a709a618bf5adcb19b77537ce8bcbdf54ff830169cdd084",
+      "protected": true
+    },
+    {
+      "id": "u0340-003",
+      "page": 340,
+      "kind": "code",
+      "en": "CONCEPT patient-visit-record;\nPROPERTIES:\ndate-of-visit: DATE;\nattending-physician: NAME;\nHAS-PARTS:\npatient-data;\nanamnesis;\nphysical-examination;\ntest;\nCARDINALITY: 0+;\nROLE: test-done;\nEND CONCEPT patient-visit-record;",
+      "en_sha256": "c2bd8b053060ad1a4c9300a79001e62b2ead1d66eea2bb6243fc7cd6c0d19bcf",
+      "protected": true
+    },
+    {
+      "id": "u0340-004",
+      "page": 340,
+      "kind": "caption",
+      "en": "Figure 13.6 Specification of a part-whole relation through the “has-parts” construct. The default cardinality is precisely one, meaning that each instance of the aggregate has exactly one instance of the part. Thus, a patient-visit-record consists of precisely one instance of patient-data, anamnesis and physical-examination, and of any number of tests. Each part can be given a role name.",
+      "en_sha256": "41374048877f982b8d50709c75ee0c703d7291a291d0e7ca3336fc4238dd4279",
+      "protected": false
+    },
+    {
+      "id": "u0340-005",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "patient visit record",
+      "en_sha256": "6bf502ba2eb7a0962e45b2c448aeea94f16de6197f2fd1ccf8711ea8075456c6",
+      "protected": false
+    },
+    {
+      "id": "u0340-006",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "data-of-visit physician",
+      "en_sha256": "de754c7698cfa8421b5006ad3e739a3813fd4ae765f7a9a8e27370afed266a86",
+      "protected": false
+    },
+    {
+      "id": "u0340-007",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "0+",
+      "en_sha256": "281ef7e12257350ba3033553ad035e7c84b016b48d6cc36d452b74947b591064",
+      "protected": true
+    },
+    {
+      "id": "u0340-008",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "patient data",
+      "en_sha256": "9af3b7f17238c58464537ba9fc9cd954a911501222b5f7c10fcf5d62110f541a",
+      "protected": false
+    },
+    {
+      "id": "u0340-009",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "anamnesis",
+      "en_sha256": "f21fe8708292c32c0b3beeec5f7213a32917ce6d0391f1c32dca060dbcb291ed",
+      "protected": false
+    },
+    {
+      "id": "u0340-010",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "physical examination",
+      "en_sha256": "2d71a17d8d6de50a091e06d35ea8d968d52b7fa367d8c9218e011d5bea762e4d",
+      "protected": false
+    },
+    {
+      "id": "u0340-011",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "test",
+      "en_sha256": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+      "protected": false
+    },
+    {
+      "id": "u0340-012",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "name date-of-birth sex",
+      "en_sha256": "c724872944f4bd555e2bd0ff523356c5d714eb099f14c60895f0d7d07b31d2fe",
+      "protected": false
+    },
+    {
+      "id": "u0340-013",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "main complaint additional symptoms history",
+      "en_sha256": "6b95ba113cee9aab3bbc5d4b3ced1d5b96738e35bd94737f273aed3087d3c8d4",
+      "protected": false
+    },
+    {
+      "id": "u0340-014",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "feces test",
+      "en_sha256": "17c18db59a0766b863b67211c7492b11ac85b7d73ad8150fdad0718b2e5ec4a1",
+      "protected": false
+    },
+    {
+      "id": "u0340-015",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "blood test",
+      "en_sha256": "b2571e0e227388606867a485753be78f7e7ba1e8ba955b42d3adf4c9202beded",
+      "protected": false
+    },
+    {
+      "id": "u0340-016",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "urine test",
+      "en_sha256": "f2605f3f3b94e5617807030e1ed6b67ea5e8372ac1e9e46ca2b39bb4deee6812",
+      "protected": false
+    },
+    {
+      "id": "u0340-017",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "inspection",
+      "en_sha256": "3b1957f394d1b896c8064464feca7a2fcdcacad82e22ee7413eca63e5e7cc596",
+      "protected": false
+    },
+    {
+      "id": "u0340-018",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "auscultation",
+      "en_sha256": "2df480646c14dd69380227855360c6e0f9a51a0106d6d8da364ca07e264dd33c",
+      "protected": false
+    },
+    {
+      "id": "u0340-019",
+      "page": 340,
+      "kind": "figure_label",
+      "en": "percussion",
+      "en_sha256": "f16adb0cad8f6f294005f22f5278600384b6ba4d23a3349a5a5e6fecd19cfa63",
+      "protected": false
+    },
+    {
+      "id": "u0340-020",
+      "page": 340,
+      "kind": "caption",
+      "en": "Figure 13.7 An example of a part-whole relation in a medical domain. The part-whole relation is visualized by adding a diamond symbol to the “whole” side of the relation. On the “part” side the cardinality of the part-whole relation can be indicated in the usual manner.",
+      "en_sha256": "535549516b8e054b835b82fe8ed0fe1272d2b5f9813fa624a33f7af47e5d8bb6",
+      "protected": false
+    },
+    {
+      "id": "u0341-001",
+      "page": 341,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0341-002",
+      "page": 341,
+      "kind": "page_number",
+      "en": "324",
+      "en_sha256": "1038e0b72d98745fac0fb015fd9c56704862adf11392936242a2ff5a65629f50",
+      "protected": true
+    },
+    {
+      "id": "u0341-003",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "The default cardinality is precisely one, meaning that each instance of the aggregate has exactly one instance of the part. Each part can be given a role name, similar to the general relation construct. The default role names are “part” and “whole.”",
+      "en_sha256": "620bc463708212a6ac246bc2ba2ea930d22211d15a11ad0a403855c09dbaa4fb",
+      "protected": false
+    },
+    {
+      "id": "u0341-004",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "Figure 13.7 shows a graphical representation of the specification in Figure 13.6. The part-whole relation is visualized by adding a diamond symbol to the “whole” side of the relation. On the “part” side the cardinality of the part-whole relation can be indicated in the usual manner. In the example, a patient-visit-record consists of patient-data, anamnesis, physical-examination and any number of tests. As one can see, physical-examination itself is an aggregate concept consisting of three subparts.",
+      "en_sha256": "888876dae54549c334f1daab29b3b8b697a08e387e687ee30d6b8d8f8dec8779",
+      "protected": false
+    },
+    {
+      "id": "u0341-005",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "It most applications it is intuitively clear what the part-whole relations should be. If in doubt, refrain from using it and use the more neutral relation construct instead.",
+      "en_sha256": "29f89803ebfa85edfe104428903aca517c4db294054ad63e4f67cdd3a9296eba",
+      "protected": false
+    },
+    {
+      "id": "u0341-006",
+      "page": 341,
+      "kind": "heading",
+      "en": "13.2.4 Expressions and Formulas",
+      "en_sha256": "d53b7194eba53314b7d2a041cc7fe0a591a1bccf7fc923789f95e5e9ff2b2a02",
+      "protected": false
+    },
+    {
+      "id": "u0341-007",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "In many domains there is a need to express some mathematical domain theory. The standard data-modelling primitives do not support the specification of such theories very well. Therefore, we imported into the CommonKADS knowledge-modelling language a format for writing down equations, expressions, and complete mathematical models. The format we use is the neutral model format (NMF).",
+      "en_sha256": "19b8e13d523cc4c58e39e8443def7c92707f5cb501254cacda35a7736cf4c458",
+      "protected": false
+    },
+    {
+      "id": "u0341-008",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "NMF is a language for expressing mathematical models. The main objectives of NMF are (1) to make a distinction between a model and the simulation environment in which the model can be executed, and (2) that models should be easy to understand and express for nonexperts. Standardization of NMF is in progress. NMF is currently used by the American Society of Heating, Refrigerating, and Air-Conditioning Engineers.",
+      "en_sha256": "b759ec0fd8c0014b7db82cfc1a5baa6e8fdc53bd586541cca2680a6121092432",
+      "protected": false
+    },
+    {
+      "id": "u0341-009",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "In NMF one can express mathematical formulas and mathematical models (with parameterization). One of the ideas is that the models are stored in reusable libraries and can thus be shared.",
+      "en_sha256": "4d597f7c007599a152ab00588c9052ecb58576d94ff711ee7ebcb3d2282dcc18",
+      "protected": false
+    },
+    {
+      "id": "u0341-010",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "Most of the equation syntax of NMF will be familiar to programmers. Consult the appendix for details on how to use the NMF syntax and how it is embedded into the CommonKADS knowledge-modelling language.",
+      "en_sha256": "ca8a10f6de7b306e8a0c302ab77e9806b7cadae8c9e773bc6951501db0a6b1df",
+      "protected": false
+    },
+    {
+      "id": "u0341-011",
+      "page": 341,
+      "kind": "heading",
+      "en": "13.2.5 Rule Types and Rule Instances",
+      "en_sha256": "6109a02835965e5cc0b924d9bf0ea34210df4a4be25ac0ab739147e8fc2b7b50",
+      "protected": false
+    },
+    {
+      "id": "u0341-012",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "Rule types The notion of rule type is an important modelling technique in CommonKADS knowledge models. It is there that most of the the real differences with traditional data models reside. It is worth taking the following guidelines into account when using rule types:",
+      "en_sha256": "3dbc353de49bfb5446050888a84a99f857554725e9f8c77da3815f51649eb50a",
+      "protected": false
+    },
+    {
+      "id": "u0341-013",
+      "page": 341,
+      "kind": "paragraph",
+      "en": "Guideline 13-1: SPEND TIME TO FIND APPROPRIATE NAMES FOR THE RULE TYPE",
+      "en_sha256": "2eb8afc534641a4032c157c415b7cf67cde1b9734854b8b4d258eee1a9760e6b",
+      "protected": false
+    },
+    {
+      "id": "u0341-014",
+      "page": 341,
+      "kind": "text_fragment",
+      "en": "ITSELF AND FOR THE CONNECTION SYMBOL",
+      "en_sha256": "d4bcf07a2ff46e595df2bc057fa8fa8ac4cb541923cf4e0f83fa4e94a2da4a10",
+      "protected": false
+    },
+    {
+      "id": "u0342-001",
+      "page": 342,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0342-002",
+      "page": 342,
+      "kind": "page_number",
+      "en": "325",
+      "en_sha256": "9e11c362bc3d3572970b973d5cd86c073da358b6f9bceaa3be65d1a6487f8819",
+      "protected": true
+    },
+    {
+      "id": "u0342-003",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "Rationale: Choosing the right names can greatly enhance the understandability of the domain-knowledge specification. It is hard to underestimate this name-giving enterprise. The rule-type name (the label of the ellipse in the graphical notation) should be a name applicable to the rule as a whole. The connection symbol should enable readability of the rule: it should make a logical connection between the antecedent and the consequent.",
+      "en_sha256": "fcda0577cac1232f88f605066775e8bdabe09e0a302dea340cfe455939f50664",
+      "protected": false
+    },
+    {
+      "id": "u0342-004",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "Guideline 13-2: WHEN A SHORT NAME CANNOT BE FOUND, DO NOT BE AFRAID OF",
+      "en_sha256": "4e5d43262eb764732598cd5b09bbe3b880dbd8194d7d3375cc4df981bb0d89ba",
+      "protected": false
+    },
+    {
+      "id": "u0342-005",
+      "page": 342,
+      "kind": "text_fragment",
+      "en": "LONG NAMES",
+      "en_sha256": "ddf2e20ec90a9884cea24b413a7dd1828219bd6d647f6efe6995924d6f9b0878",
+      "protected": false,
+      "continuation_to": "u0342-006"
+    },
+    {
+      "id": "u0342-006",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "Rationale: Our human vocabulary is targeted at things that we see or talk about every day. For that reason it is usually simple to find appropriate names for simple information entities (age, person, employee, company), but much more difficult for complicated concepts used in reasoning processes. We just do not have words for them! That means that a proper name will always be some sort of circumscription of the thing we want to model, e.g., “potential causal dependency.”",
+      "en_sha256": "97551ae6a6d0cfff61a5edffc8950dc4008687d0107b340cb9b4cd7a3a0ff413",
+      "protected": false,
+      "continuation_from": "u0342-005"
+    },
+    {
+      "id": "u0342-007",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "Guideline 13-3: RULE TYPES MODEL REAL-WORLD “RULES” OR DEPENDENCIES,",
+      "en_sha256": "022a93e35c0dfda21a4a48a494042c8cec33bf3dd2e586fb7fd20ca23f0319a0",
+      "protected": false
+    },
+    {
+      "id": "u0342-008",
+      "page": 342,
+      "kind": "text_fragment",
+      "en": "NOT AN IMPLEMENTATION CONSTRUCT",
+      "en_sha256": "1ea05d448efbf315117dba527490a94a5fc7c55c1bdc0518b4bd8b7049d0650f",
+      "protected": false,
+      "continuation_to": "u0342-009"
+    },
+    {
+      "id": "u0342-009",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "Rationale: Rule types specify some knowledge-rich dependency between concepts and/or relations. This is what we often call a rule in conversation. This notion of rule is quite different, and actually much broader, than the notion of rule as an implementation construct. Be careful not to confuse these two.",
+      "en_sha256": "16b44587e39dc015f7ed1ebf154649d15636aa7c44a6d8910cc60f88a50520e6",
+      "protected": false,
+      "continuation_from": "u0342-008"
+    },
+    {
+      "id": "u0342-010",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "One variation of a rule-type definition was not mentioned in Chapter 5. Sometimes, we have knowledge about a certain type of concept without a clear antecedent or consequent. An example is knowledge about restrictions of attribute values of a component in a configuration-design task. This type of knowledge is usually called “constraints.” The rule-type definition allows you to specify constraints. The textual and graphical notations are simple and straightforward. An example of a constraint definition is shown in Figure 13.8. This rule type models a set of logical formulas concerning a component. The notation is simpler, because a connection symbol is not required.",
+      "en_sha256": "d678f8c5d006859d65b6c9ba9be3e7c6357fc685b898ee1ce784bd97f9741d50",
+      "protected": false
+    },
+    {
+      "id": "u0342-011",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "Rule instances In this book we use an semiformal notation for writing down instances of rule types. As an example, let’s take the “requirement” rule from Chapter 10:",
+      "en_sha256": "39ec8921574b5013c102d77295a9ee194725903e0bf5b3dbc0a5ddaff31879cd",
+      "protected": false
+    },
+    {
+      "id": "u0342-012",
+      "page": 342,
+      "kind": "code",
+      "en": "residence-application.applicant.household-type = single-person\nresidence-application.applicant.age-category = up-to-22\nresidence-application.applicant.income < 28000\nresidence-application.residence.rent < 545\nINDICATES\nrent-fits-income.truth-value = true;",
+      "en_sha256": "69080ef8ab7a6221af3706e3587fc33ae2e2aba6f239d5454d7c6c8624a6fccf",
+      "protected": true
+    },
+    {
+      "id": "u0342-013",
+      "page": 342,
+      "kind": "paragraph",
+      "en": "If one takes a close look at this rule from a formal point of view, it turns out that it contains at least two tacit assumptions:",
+      "en_sha256": "22fab64481a3008ee702fe3d7a25173e283cbb1313f0db90f5d1f944bddfa758",
+      "protected": false
+    },
+    {
+      "id": "u0343-001",
+      "page": 343,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0343-002",
+      "page": 343,
+      "kind": "page_number",
+      "en": "326",
+      "en_sha256": "a4e987d17584557e2fbed011cddf66dc5185338bc3ef33d4226f86c32b7364dd",
+      "protected": true
+    },
+    {
+      "id": "u0343-003",
+      "page": 343,
+      "kind": "figure_label",
+      "en": "RULE-TYPE component-constraint; CONSTRAINT: component; END RULE-TYPE component-constraint;",
+      "en_sha256": "279484845debf4aed881562e1c3a83099d94f0b852e862bbd12907946d874b1d",
+      "protected": false
+    },
+    {
+      "id": "u0343-004",
+      "page": 343,
+      "kind": "figure_label",
+      "en": "component",
+      "en_sha256": "6985ca1f4daa5a584a28eae043a239cb96689af1337ea13afb63e00c2bf512fa",
+      "protected": false
+    },
+    {
+      "id": "u0343-005",
+      "page": 343,
+      "kind": "figure_label",
+      "en": "Example constraints  (car is a component):",
+      "en_sha256": "e9cccd5996c45fc828c1b7202597b02212606e581b7f7147c50499b18308bf61",
+      "protected": false
+    },
+    {
+      "id": "u0343-006",
+      "page": 343,
+      "kind": "figure_label",
+      "en": "car.weight < 500 kg car.length < 5.5 m",
+      "en_sha256": "47c150437bead0eedacb02475caa6275fc4f289a4c18fb6fcbfc0c84c9232adc",
+      "protected": false
+    },
+    {
+      "id": "u0343-007",
+      "page": 343,
+      "kind": "figure_label",
+      "en": "component constraint",
+      "en_sha256": "9016ae563639150956fae70cb1e161216611dfbb27a4e51f7c0d3c603e72356c",
+      "protected": false
+    },
+    {
+      "id": "u0343-008",
+      "page": 343,
+      "kind": "caption",
+      "en": "Figure 13.8 Graphical and textual notation for constraints: rule types which model expressions about one type of concept.",
+      "en_sha256": "6843461347b4aaeb53bd2258c077d43a1658a80efc9b4de536312c2045cde42b",
+      "protected": false
+    },
+    {
+      "id": "u0343-009",
+      "page": 343,
+      "kind": "paragraph",
+      "en": "1. The statements about residence-application in the antecedent should be interpreted as universally quantified statements about residence applications in general. Thus, we really want to say in this rule:",
+      "en_sha256": "19999eb6de093a3612a53571309988172d3ef5600586244031363d266ebb888e",
+      "protected": false
+    },
+    {
+      "id": "u0343-010",
+      "page": 343,
+      "kind": "code",
+      "en": "FORALL x:residence-application\nx.applicant.household-type = single-person\nx.applicant.age-category = up-to-22\nx.applicant.income < 28000\nx,residence.rent < 545\nINDICATES\nrent-fits-income.truth-value = true;",
+      "en_sha256": "1263b6cea4fb82e9cb24adca769a9b33ae517cc79cb94e35403d720f99c6e0c9",
+      "protected": true
+    },
+    {
+      "id": "u0343-011",
+      "page": 343,
+      "kind": "paragraph",
+      "en": "The symbol x is here a logical variable of the type residence-application.",
+      "en_sha256": "218163c775fe920cede2cb500ece0e5907040a62870d0efea96c28da7e6eb479",
+      "protected": false
+    },
+    {
+      "id": "u0343-012",
+      "page": 343,
+      "kind": "paragraph",
+      "en": "2. The statement about the rent-fit-income criterion says something about a value of concept (i.e., class). The universal quantification is not applicable here.",
+      "en_sha256": "8c0e52d0dfc4cb26c88daa8d2fe4041179bde15bc2320ce53faf1bc0201b37eb",
+      "protected": false
+    },
+    {
+      "id": "u0343-013",
+      "page": 343,
+      "kind": "paragraph",
+      "en": "In fact, we are here at crossroads. From a formal point of view, the sloppy notation is ambiguous and even inconsistent. However, from a pragmatic point of view it turns out that statements such as the first rule above hardly ever lead to ambiguities. In fact, most people have more problems understanding the correct formal representation than the (technically speaking) incorrect intuitive rule representation!",
+      "en_sha256": "811e499c8b9ac822fdc28fb8d96b6a9ecd4353708fc446a310ee16f705e55a53",
+      "protected": false
+    },
+    {
+      "id": "u0343-014",
+      "page": 343,
+      "kind": "paragraph",
+      "en": "Our advice is simple: keep to the representation with which you are most familiar, but be wary of complicated formal representations as the only representation of knowledge in a knowledge model. The reason for this is that a knowledge model is a communication vehicle: it should serve as documentation of your modelling work, and inform newcomers of what has been done.",
+      "en_sha256": "8d8d7fc8d8ba4b3db4823659452acbd1b193ef2cc0585b7f26281b5d28c32251",
+      "protected": false
+    },
+    {
+      "id": "u0343-015",
+      "page": 343,
+      "kind": "paragraph",
+      "en": "Please note that this statement is not a condemnation of formal techniques. On the contrary, formal techniques have a clear role, particularly in model verification (van Harmelen 1998). But usually it is a good idea to complement a formal knowledge representation with a less formal, more intuitive format.",
+      "en_sha256": "0d5ff50f96327960530c650d55d0b35b642e9ec0c232b59eab9532815e97b488",
+      "protected": false
+    },
+    {
+      "id": "u0344-001",
+      "page": 344,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0344-002",
+      "page": 344,
+      "kind": "page_number",
+      "en": "327",
+      "en_sha256": "02cca3803b564ede11ccf9f303c9910b39c532061e7a8c3b773169bc3d3c140b",
+      "protected": true
+    },
+    {
+      "id": "u0344-003",
+      "page": 344,
+      "kind": "paragraph",
+      "en": "The intuitive format used in the rule above works well, as long there is no need to talk explicitly about different instances of the same type. If the latter is the case, the implicit universal quantification becomes ambiguous. You will have to introduce variables to be able to reference certain instances in your rule. The following rule shows the use of variables in defining the concept of “smoker / nonsmoker” conflict in a room allocation problem:",
+      "en_sha256": "36668f956d4464d3073f06900dad5ca301229d96ba1cc77967786f45efe4150f",
+      "protected": false
+    },
+    {
+      "id": "u0344-004",
+      "page": 344,
+      "kind": "code_comment",
+      "en": "/* ambiguous rule */\nemployee.smoker = true AND\nemployee.smoker = false\nIMPLIES-CONFLICT\nsmoker-and-non-smoker.truth-value =true;",
+      "en_sha256": "dbbeef7bde27ca578c2698e55028ed2dab0225dec27a3304e99bf238a77d60a7",
+      "protected": false
+    },
+    {
+      "id": "u0344-005",
+      "page": 344,
+      "kind": "code_comment",
+      "en": "/* use of variables to remove the ambiguity */",
+      "en_sha256": "e61b8c2d37d92ea7ce8eeadf8fdd8a01478041032f93dba877a8271d99ccfd7e",
+      "protected": false
+    },
+    {
+      "id": "u0344-006",
+      "page": 344,
+      "kind": "code",
+      "en": "VAR x, y: employee;",
+      "en_sha256": "3330e1aa02d2e793fba2deba523f69669bd39d2c33e3926d0df4fa0b5328d78a",
+      "protected": true
+    },
+    {
+      "id": "u0344-007",
+      "page": 344,
+      "kind": "code",
+      "en": "x.smoker = true AND\ny.smoker = false\nIMPLIES-CONFLICT\nsmoker-and-non-smoker.truth-value =true;",
+      "en_sha256": "84e357aeef93d068497c2074770362efb74eb983eae26395c0e0c1db5ed1440a",
+      "protected": true
+    },
+    {
+      "id": "u0344-008",
+      "page": 344,
+      "kind": "paragraph",
+      "en": "The first rule really does not convey the meaning we want to attach to the rule. Here we really need to introduce variables to understand the intended meaning of the rule.",
+      "en_sha256": "2c6012235131a83dba46a310b2974ef4e4ba748ab8555bda13fe465ff94b489e",
+      "protected": false
+    },
+    {
+      "id": "u0344-009",
+      "page": 344,
+      "kind": "paragraph",
+      "en": "The CommonKADS conceptual modelling language supports a syntax for specifying rule instances within knowledge bases. The rules above and also the rules in the sample knowledge model in the appendix comply with this syntax. The syntax has the NMF format (see above) for equations as its basis, with a number of rule-specific extensions. You will have to consult the BNF syntax definition in the appendix for details.",
+      "en_sha256": "1f7747b656aca7ab710ef14e49f995c5a9ebabf1e9bcaa9678e4c40c3bea4412",
+      "protected": false
+    },
+    {
+      "id": "u0344-010",
+      "page": 344,
+      "kind": "paragraph",
+      "en": "Rule types and knowledge bases In most cases knowledge bases will contain instances of rule types. You can follow the guideline that there should be a separate knowledge base for each rule type. In general, however, there can be many-to-many relationships between rules and knowledge bases. Rules of similar types or role can be placed together, particularly if rule sets are small. One should take care that rule types in the same knowledge base have different connection symbols. Otherwise, the rule types cannot be distinguished. Also, rules of the same type may be spread over several knowledge bases if they play different roles in the reasoning process. This means that the structure of knowledge bases is much more bound to the structure of the reasoning process than the rule types.",
+      "en_sha256": "53609d7640c5ce8c874c4725ad9f00f7e0739ac36ee0f97f7e71f2d24fb563ae",
+      "protected": false
+    },
+    {
+      "id": "u0344-011",
+      "page": 344,
+      "kind": "heading",
+      "en": "13.2.6 Schema Modularization through the Import Mechanism",
+      "en_sha256": "d35f1fcb2c2b5b968dd3193b222158ec8e78e9e503209958476cbcd7d41ed6bf",
+      "protected": false
+    },
+    {
+      "id": "u0344-012",
+      "page": 344,
+      "kind": "paragraph",
+      "en": "If a domain schema gets too large, it is good engineering practice to split it up into parts or modules. A guideline one can use here is the size of the schema:",
+      "en_sha256": "cb7ed23ad97ddb70b506648ca8514dee6a50ef550e49fc1deb312e8a260e7a1a",
+      "protected": false
+    },
+    {
+      "id": "u0345-001",
+      "page": 345,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0345-002",
+      "page": 345,
+      "kind": "page_number",
+      "en": "328",
+      "en_sha256": "2452984f72ef1195df62ab3f23748777dbf39767229425f1bfd0862d476e5840",
+      "protected": true
+    },
+    {
+      "id": "u0345-003",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "Guideline 13-4: IF THE SCHEMA DIAGRAM DOES NOT FIT ON A SINGLE PAGE, THEN",
+      "en_sha256": "737b5ee42ff4729bac47e7375d43f6ff72bdfe3dff609920c10ac24ba3fed686",
+      "protected": false
+    },
+    {
+      "id": "u0345-004",
+      "page": 345,
+      "kind": "text_fragment",
+      "en": "CONSIDER SPLITTING THE SCHEMA INTO MODULES",
+      "en_sha256": "65c6cf93e7907c674bb156db0e1b289525d9d7ad3d8e636d771ff8665fdaf9b6",
+      "protected": false,
+      "continuation_to": "u0345-005"
+    },
+    {
+      "id": "u0345-005",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "Rationale: This is an extremely pragmatic guideline. People like figures, and we should be able to tell the full story of a schema in one figure. If this cannot be done, it makes sense to break down the element (in this case, the domain schema) into parts. Be careful not to cheat, e.g., by decreasing font sizes. This only has the undesirable effect of making the figure unreadable, and makes matters worse.",
+      "en_sha256": "ed7d9098da338d5c1c5de2c0210a2f1b55489d3d07815da9383f271cbfe6fee6",
+      "protected": false,
+      "continuation_from": "u0345-004"
+    },
+    {
+      "id": "u0345-006",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "Schema modularization can be achieved with the USES construct. For each domain-schema we can define which other schemas are being used. There are two options:",
+      "en_sha256": "7279cf398051e2bab76a705f8bbe8c6acb6e6852ef71b858a2b8c3be7e273520",
+      "protected": false
+    },
+    {
+      "id": "u0345-007",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "1. A full domain schema is imported into the current schema. This has the effect of making all definitions of the used schema also part of the using schema. The syntax is:",
+      "en_sha256": "594900e9df5a24b325596130068528b0b5dc0125924745b3b47b4621a19ee979",
+      "protected": false
+    },
+    {
+      "id": "u0345-008",
+      "page": 345,
+      "kind": "code_comment",
+      "en": "DOMAIN-SCHEMA system-connections;\nUSES: system-components;\n/* The imported schema\n*/\n.....",
+      "en_sha256": "20efdc50c5dc5c481b9ad1d40bad9cba5bce7ddcaf92cc56850a9bd56769b626",
+      "protected": false
+    },
+    {
+      "id": "u0345-009",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "2. A selected set of definitions of a certain schema is included in the current domain schema. This makes only those definitions part of the using schema. The syntax is:",
+      "en_sha256": "22271be4b13b323bf412698aeac17e3b0180dc8b4867007fdeab612bdb09648a",
+      "protected": false
+    },
+    {
+      "id": "u0345-010",
+      "page": 345,
+      "kind": "code",
+      "en": "DOMAIN-SCHEMA liver-disease;\nUSES:\ndisease FROM general-medical-concepts;\nfinding FROM general-medical-concepts;\norgan FROM general-medical-concept;",
+      "en_sha256": "abc1ed1b6fcacb1b81f2b95b370a747019078d5158ea3d07118e7f72a3c5f1f7",
+      "protected": true
+    },
+    {
+      "id": "u0345-011",
+      "page": 345,
+      "kind": "code",
+      "en": ".....",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "protected": true
+    },
+    {
+      "id": "u0345-012",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "The USES construct is a first step in schema organization. In the next section we see more ways of working with multiple schemas.",
+      "en_sha256": "aed525569b207e263fb8d32f9d66027c1db234bc80b1ffacfdd97adaaf746e95",
+      "protected": false
+    },
+    {
+      "id": "u0345-013",
+      "page": 345,
+      "kind": "heading",
+      "en": "13.2.7 Domain-Schema Generalization",
+      "en_sha256": "cb346bcdb0d983a1555b9f3555c80c292ba59d2c9ea88fbd6a408d620f93e358",
+      "protected": false
+    },
+    {
+      "id": "u0345-014",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "One can describe a domain schema at several levels of abstraction. For example, if we model a computer system we can describe it in terms of specific elements such as “CPU,” “memory,” and “screen.” We can also generalize from this description, and introduce an abstract notion such as “component.” In knowledge analysis one is often interested in making schema generalizations, because these make the schema more general and thus more widely applicable.",
+      "en_sha256": "259d84729c2b3743aa9c1c7e50f66589af23df60577877e984b13a9fd84eb06b",
+      "protected": false
+    },
+    {
+      "id": "u0345-015",
+      "page": 345,
+      "kind": "paragraph",
+      "en": "There are different ways in which one can generalize a domain schema, based on different types of generalizations. We can distinguish four types of domain schemas:",
+      "en_sha256": "6227dd74afc2d5aa2f8dd122f0dcdbc1257bb68062b78da99109e19778098c16",
+      "protected": false
+    },
+    {
+      "id": "u0346-001",
+      "page": 346,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0346-002",
+      "page": 346,
+      "kind": "page_number",
+      "en": "329",
+      "en_sha256": "0791963ca2667a23cf3268ad25d7bb6ca0ed287b192869703cdbcf0e87934c33",
+      "protected": true
+    },
+    {
+      "id": "u0346-003",
+      "page": 346,
+      "kind": "paragraph",
+      "en": "1. Domain-specific schema. Domain-specific schemas are domain schemas that are specific for a particular type of system or artifact. Examples of domain-specific schemas could be domain schemas for ships, cars, rental housing, or electrical networks. A domain-specific schema generalizes over particular application tasks in that domain. Thus, a domain-specific schema for ship design could be used by both a design-assessment application as well as by a design-construction application. In the housing domain we could say that the part of the schema concerning applicants and residences is domain-specific, as it may well be used in other applications in the same organization.",
+      "en_sha256": "98cfc80e52321fbdf8d8b7001419a466d6058bec1584496bbdb3813b089e8260",
+      "protected": false
+    },
+    {
+      "id": "u0346-004",
+      "page": 346,
+      "kind": "paragraph",
+      "en": "2. Generic domain schema . A generic domain schema describes a “top-level category.” One can see a generic domain schema as a basic mechanism for “carving up the world.” It is related to the Aristotelian notion of categories. The main difference is that as a knowledge engineer we are not aiming at a complete set of generic domain schemas, but are only interested in those categories that frequently occur and repeatedly prove to be of use in practical applications. Examples of useful top-level categories that have been identified are notions such as physical, functional, and behavioral entities, connectedness, part-whole, and topology. Although in principle generic domain schemas are extremely useful, their use in current practice is limited. The “distance” between the generic concepts and applications terms just seems to be too large. However, this view might well change in the near future, as there are numerous research projects active in this area. In the short term, the most promising generic domain schemas are probably those which generalize over particular artifacts, and describe general features of artifacts. Such generic domain schemas usually define a viewpoint related to some physical process type: flow, heat, energy, power, electricity. Such processes reappear in many different technical domains. For example, flow processes occur in many technical systems as well as biological systems.",
+      "en_sha256": "de21939b23c1421dd188b4aed778cafb203750565e38f6e57479109b23e8b982",
+      "protected": false
+    },
+    {
+      "id": "u0346-005",
+      "page": 346,
+      "kind": "paragraph",
+      "en": "3. Method-specific domain schema . The method-specific domain schema contains the conceptualizations required by a certain method for realizing a task. It is the most specific domain schema from the use perspective. This perspective is important, because the way we look at knowledge is often dependent on its use. The domain schemas in Chapter 6 are examples of such method-specific domain schemas. As you may have noticed, these schemas do not contain any domain-specific terms. For example, the assessment schema is in many respects similar to the schema for the housing application (see Chapter 10), but all domain-specific concepts have been replaced by domain-neutral terms. This makes it easier to reuse the domain-knowledge schema in combination with the task template in a new assessment domain.",
+      "en_sha256": "6abf4cca7016b73e80e846f99b0e2f59de2d54b4aa496d510f249dc6435c8da4",
+      "protected": false
+    },
+    {
+      "id": "u0346-006",
+      "page": 346,
+      "kind": "paragraph",
+      "en": "4. Task-specific domain schema. In Chapter 6 we have given only one method per task type, sometimes with slight variations. If one would compare different method-",
+      "en_sha256": "3542836a0c91f53039f91a948e76ce6b4e2f47416cef663f4eaa063387b93d0f",
+      "protected": false
+    },
+    {
+      "id": "u0347-001",
+      "page": 347,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0347-002",
+      "page": 347,
+      "kind": "page_number",
+      "en": "330",
+      "en_sha256": "5426d2ca50f244fb43fe9eafc82da08f33f3b4f8d9140802bd0102e780b629d6",
+      "protected": true
+    },
+    {
+      "id": "u0347-003",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "action type",
+      "en_sha256": "b876fad383e9725d9f618aa72aa772c0db3b89b0cb93be1276367c9f859a3f71",
+      "protected": false
+    },
+    {
+      "id": "u0347-004",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0347-005",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "fix",
+      "en_sha256": "1c6e6c4c02e55178e85890fc9bbed4ce046415ec8122bf38f711b779184ae2a0",
+      "protected": false
+    },
+    {
+      "id": "u0347-006",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "preference",
+      "en_sha256": "bc5ece60fff82ba42305bc10aebbf9722f71da00a50d6650fe0d2e41a5b19d0e",
+      "protected": false
+    },
+    {
+      "id": "u0347-007",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "fix action",
+      "en_sha256": "bff474a5e54c198b5fba5f73d92fc68d93b47c3e10bcba627368c1c7e9c17d9b",
+      "protected": false
+    },
+    {
+      "id": "u0347-008",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "constraint",
+      "en_sha256": "bd00a996380547acaa70a1f1da3d10cd4d5a4586e29eccbd6b556709920a0eec",
+      "protected": false
+    },
+    {
+      "id": "u0347-009",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "rating: universal",
+      "en_sha256": "0f3f46748c32166de3aa79e38fa05b1528750be60da4ea800d55dfdcbe4eadf7",
+      "protected": false
+    },
+    {
+      "id": "u0347-010",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "constraint expression",
+      "en_sha256": "d4c1cf543ab748e8a4b315f58f25c95514f0b0393a8e024092b0c5f8a956bee0",
+      "protected": false
+    },
+    {
+      "id": "u0347-011",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "implies",
+      "en_sha256": "0762224abb8c8ee326236613ed6576567ec48153801c2310d1c6abbdf1c90418",
+      "protected": false
+    },
+    {
+      "id": "u0347-012",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0347-013",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0347-014",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "defines preference",
+      "en_sha256": "4655349400850fb407d72ad0032f37fb94e0ea0dec79de897a9e816aeb1b188a",
+      "protected": false
+    },
+    {
+      "id": "u0347-015",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "design element",
+      "en_sha256": "38d0f3f2efa6eeae4758e3e3b239668d1051d60ce05a29ceedb287fe6aff3854",
+      "protected": false
+    },
+    {
+      "id": "u0347-016",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "design element",
+      "en_sha256": "38d0f3f2efa6eeae4758e3e3b239668d1051d60ce05a29ceedb287fe6aff3854",
+      "protected": false
+    },
+    {
+      "id": "u0347-017",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "computes",
+      "en_sha256": "8a1b12670e9ea570ec2489f07006cd0f82a9497d60f71b90b4db3e08741a4467",
+      "protected": false
+    },
+    {
+      "id": "u0347-018",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0347-019",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "calculation expression",
+      "en_sha256": "47aa03d1cbdf4d23e247be1b2bea1e9607886336e52aad149dab609a1af16ed4",
+      "protected": false
+    },
+    {
+      "id": "u0347-020",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "preference expression",
+      "en_sha256": "2f824c22bc67897807c387940bfe802cb8e705c1768dd50b4d3a86bc0393cf40",
+      "protected": false
+    },
+    {
+      "id": "u0347-021",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "0+",
+      "en_sha256": "281ef7e12257350ba3033553ad035e7c84b016b48d6cc36d452b74947b591064",
+      "protected": true
+    },
+    {
+      "id": "u0347-022",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "component",
+      "en_sha256": "6985ca1f4daa5a584a28eae043a239cb96689af1337ea13afb63e00c2bf512fa",
+      "protected": false
+    },
+    {
+      "id": "u0347-023",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "parameter",
+      "en_sha256": "6390361dfdff141a9223d632accf61242133a92d83f2a71be7233bb1cdbacca2",
+      "protected": false
+    },
+    {
+      "id": "u0347-024",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "component",
+      "en_sha256": "6985ca1f4daa5a584a28eae043a239cb96689af1337ea13afb63e00c2bf512fa",
+      "protected": false
+    },
+    {
+      "id": "u0347-025",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "model list: list",
+      "en_sha256": "b5d655f9f741569438aaa762737b65f493ec844a876e04df6147909cf5e88846",
+      "protected": false
+    },
+    {
+      "id": "u0347-026",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "value: universal",
+      "en_sha256": "ff6dc41780cd3b82569bee18513116151fca238d2abd72f01067b468c14d0b6c",
+      "protected": false
+    },
+    {
+      "id": "u0347-027",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "has-parameter",
+      "en_sha256": "7fff6adadcb59d24ea7ec2c70ad64f3f2a779b3700d50b919b989e8d021f858b",
+      "protected": false
+    },
+    {
+      "id": "u0347-028",
+      "page": 347,
+      "kind": "figure_label",
+      "en": "1+",
+      "en_sha256": "dd5862237d2dda48a843f52f9459959ea8d6dc7d335812b02cfbcdcf368fec0d",
+      "protected": true
+    },
+    {
+      "id": "u0347-029",
+      "page": 347,
+      "kind": "caption",
+      "en": "Figure 13.9 The domain schema of the propose-and-revise method revisited. The nongray part can be seen as the “representation core” needed by every configuration-design task, and thus constitutes the task-specific domain schema for configuration design. The gray area denotes the method-specific extensions required for the propose-and-revise method.",
+      "en_sha256": "008364732a7a694f4b2d2c7669228727f88b25c55e6c01ee5c895fddcaef9555",
+      "protected": false
+    },
+    {
+      "id": "u0347-030",
+      "page": 347,
+      "kind": "paragraph",
+      "en": "specific domain schemas for the same task type, we would note that there is a general core of knowledge types. This “intersection” of all method-specific domain schemas is called the task-specific domain schema. This domain schema contains the minimal conceptualizations required to carry out a certain type of task. For example, a study in configuration design (Schreiber and Birmingham 1996) showed that part of the domain schema in Figure 13.9 (see Chapter 6) is actually such a task-specific domain schema for configuration. This domain schema is shown in Figure 13.9. The figure is derived from the domain schema for the propose-and-revisetask method described in Chapter 6 (see Figure 6.18). The nongray area represents the task-specific domain schema for configuration design. Thus, components, parameters, constraints and calculations are needed for every configuration-design problem. The knowledge types within the grey area are the method-specific extensions required by the propose-and-revise method: fixes and corresponding actions to modify the design (see the method description in Chapter 6).",
+      "en_sha256": "7f5dc03c213eaee30946a9a8f1afb5be52c734928eeb6a81e9b23948f7dbe35c",
+      "protected": false
+    },
+    {
+      "id": "u0347-031",
+      "page": 347,
+      "kind": "paragraph",
+      "en": "Now, you might be wondering, what kind of domain schemas are the car-diagnosis schema and the house-assessment schema in earlier chapters? These contain both domain-",
+      "en_sha256": "66e7f715f2a552b48065d5a0a4a5c2d44df1593f8d4bc99490178cdbed608945",
+      "protected": false,
+      "continuation_to": "u0348-003"
+    },
+    {
+      "id": "u0348-001",
+      "page": 348,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0348-002",
+      "page": 348,
+      "kind": "page_number",
+      "en": "331",
+      "en_sha256": "0bba869d7f392cbcaca6b8935ddc7fc3a8c50846d884959333fb7da475957511",
+      "protected": true
+    },
+    {
+      "id": "u0348-003",
+      "page": 348,
+      "kind": "paragraph",
+      "en": "specific terms (e.g., house, applicant), but also task-specific terms (e.g., decision, requirement). Domain schemas for particular applications are in fact amalgamates of different types of domain schemas. Such an amalgamation is not a bad thing in itself. The application actually requires this tight coupling of domain schemas in order to be able to make a system work. For this amalgamation of domain- and use-specific knowledge types, we use the term application domain schema.",
+      "en_sha256": "d94aeb05878c567f7ceb3dbdcfdfede71642e8b17a612ae6074a264f16c23001",
+      "protected": false,
+      "continuation_from": "u0347-031"
+    },
+    {
+      "id": "u0348-004",
+      "page": 348,
+      "kind": "paragraph",
+      "en": "Using multiple schemas for knowledge sharing and reuse One program of work in current knowledge-engineering research is to study the nature of types of schema generalizations. Generalized domain schemas are called “ontologies,” a term borrowed from philosophy. Ontologies are supposed to contain an explicit description of the semantics (“meaning”) of the types introduced. The aim of ontology research is, roughly speaking, twofold:",
+      "en_sha256": "398f6305e7a618bb6d86b11ae457a8df33086803981aa0517fa42f742aa0bf13",
+      "protected": false
+    },
+    {
+      "id": "u0348-005",
+      "page": 348,
+      "kind": "paragraph",
+      "en": "1. To reuse ontologies in other application domains or tasks. If applicable, the availability of such reusable ontologies can speed up the knowledge-engineering process considerably. The method-specific ontologies in Chapter 6 can be seen as a small step in this direction.",
+      "en_sha256": "df4e2ff2ee9b1a95977df2385a3e4e6d16ccae417df56c243e642e3891132c0f",
+      "protected": false
+    },
+    {
+      "id": "u0348-006",
+      "page": 348,
+      "kind": "paragraph",
+      "en": "2. Knowledge bases cost a lot to develop, but in practice are difficult to reuse. One purpose of ontologies could be to use these as semantic descriptions of knowledge bases, thus enabling a better understanding of the meaning of knowledge pieces in a knowledge base. In a special issue of the International Journal of Human-Computer Studies (Schreiber and Birmingham 1996) one can find efforts to enable reuse of a large knowledge base with the help of a configuration-design ontology.",
+      "en_sha256": "4961225373f24ab9b5cc0ad741260f0c046032cd1efabf1df5410dad0996c544",
+      "protected": false
+    },
+    {
+      "id": "u0348-007",
+      "page": 348,
+      "kind": "paragraph",
+      "en": "Ontologies should be seen as a “natural next step”on the road to more expressive information modelling. In this new era, where there is a tremendous need for more intelligent, knowledge-intensive search, storage, and communication facilities, this type of development is crucial. In particular, knowledge management will increasingly be dealing with constructing, sharing and reusing organization-wide ontologies.",
+      "en_sha256": "5876807ba78dcbc1a6e3ee78ffa6ac5780b08d463f937bc86fc6608a593960bb",
+      "protected": false
+    },
+    {
+      "id": "u0348-008",
+      "page": 348,
+      "kind": "heading",
+      "en": "13.3 Inference Knowledge",
+      "en_sha256": "a16f494698d1de0e367f0ec6c823d5ccab9f2a95723156706307e2282aa92839",
+      "protected": false
+    },
+    {
+      "id": "u0348-009",
+      "page": 348,
+      "kind": "heading",
+      "en": "13.3.1 Inference Standardization",
+      "en_sha256": "510723716227a188ffed97cf08b1d8d2d627d37841ca1734f7e4731dfccde832",
+      "protected": false
+    },
+    {
+      "id": "u0348-010",
+      "page": 348,
+      "kind": "paragraph",
+      "en": "Inferences are important components of knowledge models. Inferences act as the building blocks of the reasoning process. From the start, people have been interested in getting a standard set of these building blocks. There is a parallel here with design tasks. As we pointed out in Chapter 6, a design task can only be automized if the design is made up from predefined building blocks of a sufficiently large grain size. The same holds more or less for knowledge engineering itself. If we would have a standard set of inferences, the knowledge-modelling problem would be a much easier task.",
+      "en_sha256": "0882592ac99d2a5b5ae79ba18f681c81048939f83caf5c3d46f30093285ab0c3",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0349-003",
+      "page": 349,
+      "en": "Unfortunately, no such standard set exists to date. Several proposals have been put forward. A good overview and discussion of the issues involved can be found in the work of Aben (1995). Still, when we choose names for inferences we do so carefully, trying to be as precise as possible. In this book we have tried to keep the same intuitive interpretation whenever an inference was used at more than one place. However, there is no formal theory behind it.",
+      "context_only": true
+    },
+    {
+      "id": "u0349-004",
+      "page": 349,
+      "en": "For the moment, the best we can do is offer you a small catalog of the inferences used in this book. This catalog is a structured textual description. For each inference we briefly indicate the following characteristics:",
+      "context_only": true
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "agent": "/root/review_029_030",
+  "status": "independently_reviewed",
+  "basis": "PDF337–360の原文とdraft全414単位を一つずつ実読対照。図13.2–13.9、形式仕様・コード、推論カタログ全10ページを原画像でも確認。9語の採用語・定義・関係を個別に審査。",
+  "proposal_path": "standards/proposals/draft_029_030_terms.json",
+  "proposal_hash": "0fbe7ee1cd899b3d0e51d98e76521da16ababc08f9910dc6a2b4cdb1135b15af",
+  "source_hashes": {
+    "pp337-348": "70c6e83b98f46288005c7006fbe16bd311a954e15c7195e5db45c41c740baabf",
+    "pp349-360": "db9c5df58ce814f6cd5dd1d44f46b3201f671885dc099bbd078a4999d1a7af9a"
+  },
+  "terms": [
+    {
+      "en": "schema modularization",
+      "ja": "スキーマのモジュール化",
+      "definition_ja": "大きな領域スキーマを部分・モジュールに分割して扱うこと。USES構成要素では、他のスキーマ全体、または選択した定義だけを取り込める。型の一般化とは区別する。",
+      "source_unit_ids": [
+        "u0344-011",
+        "u0344-012",
+        "u0345-006",
+        "u0345-007",
+        "u0345-009"
+      ],
+      "source_pdf_pages": [
+        344,
+        345
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "acts_on",
+          "target_en": "domain schema"
+        }
+      ],
+      "review_reason": "PDF344–345の二つのUSES構文を確認。大きな領域スキーマの分割と、全定義または選択定義の取り込みを扱い、型の一般化・下位型関係とは異なる。採用語とacts_on関係を認める。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "decision": "accept",
+      "relations_checked": true
+    },
+    {
+      "en": "universal quantification",
+      "ja": "全称量化",
+      "definition_ja": "ある型のすべてのインスタンスに対して成り立つ記述として扱うこと。住宅申請のルール前件では暗黙に仮定されるが、概念自体の値について述べる後件には同じ仮定がそのまま適用されないと本文は説明する。",
+      "source_unit_ids": [
+        "u0343-009",
+        "u0343-010",
+        "u0343-012",
+        "u0344-003"
+      ],
+      "source_pdf_pages": [
+        343,
+        344
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "rule type"
+        }
+      ],
+      "review_reason": "PDF343のFORALLと本文の二つの暗黙の仮定を確認。前件の住宅申請一般と、後件の概念（クラス）の値に関する記述を区別している。本文の形式上の問題を、翻訳側で解決済みのものに変えない定義を認める。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "decision": "accept",
+      "relations_checked": true
+    },
+    {
+      "en": "logical variable",
+      "ja": "論理変数",
+      "definition_ja": "形式記述の中で、ある型のインスタンスを参照するために導入する変数。住宅申請の例ではx、従業員の例ではxとyを使い、同じ型の異なる対象を区別する。",
+      "source_unit_ids": [
+        "u0343-010",
+        "u0343-011",
+        "u0344-003",
+        "u0344-006",
+        "u0344-007"
+      ],
+      "source_pdf_pages": [
+        343,
+        344
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "universal quantification"
+        }
+      ],
+      "review_reason": "x:residence-application、VAR x, y:employeeと二従業員の例を確認。変数が参照するインスタンスと型の定義を区別し、異なる対象への参照が必要になるという説明に一致。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "decision": "accept",
+      "relations_checked": true
+    },
+    {
+      "en": "representation core",
+      "ja": "表現の中核",
+      "definition_ja": "あるタスク型に対する各手法固有の領域スキーマに共通する、最低限必要な概念化の部分。構成設計の例では図13.9の灰色でない領域に当たり、タスク固有の領域スキーマを構成する。",
+      "source_unit_ids": [
+        "u0347-029",
+        "u0347-030"
+      ],
+      "source_pdf_pages": [
+        347
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "task-specific domain schema"
+        }
+      ],
+      "review_reason": "図13.9の灰色でない領域と本文のintersectionを照合。特定タスク型に対する複数の手法固有スキーマに共通する最低限の知識型を指し、灰色の修正策・行動は手法固有の拡張である。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "decision": "accept",
+      "relations_checked": true
+    },
+    {
+      "en": "empirical-validation pattern",
+      "ja": "実証的妥当性確認のパターン",
+      "definition_ja": "世界の状態について仮説を立て、データ収集によって検査し、仮説と実際の観測結果を比較して採用または棄却する推論パターン。多くのタスク固有の手法に共通して現れ、PSMはタスク固有の専門用語に依存せずこのパターンを捉えられる。",
+      "source_unit_ids": [
+        "u0359-009"
+      ],
+      "source_pdf_pages": [
+        359
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "problem-solving method"
+        }
+      ],
+      "review_reason": "PDF359は同じパターンが多くのタスク固有手法に現れることを述べている。仮説の提示・データ収集による検査・実観測との比較・採用／棄却はすべて確認できる。一方、当該パターン自身をループで反復するという規定はないため、定義の『反復可能な』を、複数の手法に共通するという説明へ修正する。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revise_for_source_precision",
+      "decision": "accept_with_definition_revision",
+      "relations_checked": true,
+      "definition_before": "世界の状態について仮説を立て、データ収集によって検査し、仮説と実際の観測を比較して採用または棄却する反復可能な推論パターン。PSMはタスク固有の専門用語に依存せずこのパターンを捉えられる。"
+    },
+    {
+      "en": "organization-specific task template",
+      "ja": "組織固有のタスクテンプレート",
+      "definition_ja": "各アプリケーションで使うタスクと手法を記録し、組織の領域や用語に合わせて蓄積するテンプレート。汎用的なテンプレートとは利用範囲が異なり、カタログの開始・開発・維持は通常知識管理者の責任に置くべきとされる。",
+      "source_unit_ids": [
+        "u0359-004",
+        "u0359-005",
+        "u0359-006"
+      ],
+      "source_pdf_pages": [
+        359
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "specialization_of",
+          "target_en": "task template"
+        }
+      ],
+      "review_reason": "PDF359の記録の蓄積、用語の領域への適合、社内利用者・新規参加者への分かりやすさ、知識管理者の責任を確認。specialization_ofは一般のタスクテンプレートを組織に合わせた利用上の特殊化を示し、領域スキーマの形式的なSUB-TYPE-OF関係を主張するものではない。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "decision": "accept",
+      "relations_checked": true
+    },
+    {
+      "en": "task-selection task",
+      "ja": "タスク選択タスク",
+      "definition_ja": "複数の手法を切り替えるために間に設けるタスク。このタスクの手法の制御構造に特別な推論や伝達関数を置き、その出力を用いて手法を選択する。手法を選ぶ仕組みだが、本文の名称task-selection taskを保持する。",
+      "source_unit_ids": [
+        "u0360-006",
+        "u0360-007",
+        "u0360-008",
+        "u0360-009"
+      ],
+      "source_pdf_pages": [
+        360
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "task method"
+        }
+      ],
+      "review_reason": "PDF360では中間タスクの手法に選択機能を置き、その出力で複数の手法のうち一つを選ぶ。選択対象が手法でも原文名称はtask-selection taskであり、method-selection taskへ改名しない定義を認める。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "decision": "accept",
+      "relations_checked": true
+    },
+    {
+      "en": "method configuration",
+      "ja": "手法の構成",
+      "definition_ja": "複数のPSMから、あるタスク型に合う手法のパッケージを組み立てる過程。タスク知識の仕様をPSMから構築する場合は、知識技術者が行う必要がある。",
+      "source_unit_ids": [
+        "u0359-010",
+        "u0360-003"
+      ],
+      "source_pdf_pages": [
+        359,
+        360
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "uses",
+          "target_en": "problem-solving method"
+        },
+        {
+          "type": "results_in",
+          "target_en": "task template"
+        }
+      ],
+      "review_reason": "PDF359末から360冒頭を接続して確認。タスクテンプレートはタスク型に合わせた手法のパッケージであり、PSMからタスク知識を構築するときには知識技術者がその構成を担う。タスク手法がPSMのタスクへの具体化であるという直前の説明とも整合する。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "decision": "accept",
+      "relations_checked": true
+    },
+    {
+      "en": "NMF",
+      "ja": "NMF",
+      "definition_ja": "数学モデルを表現するneutral model format（中立モデル形式）。モデルと、そのモデルを実行するシミュレーション環境を区別し、非専門家にもモデルを理解・表現しやすくすることを主要な目的とする。CommonKADSの知識モデリング言語では等式・式・数学モデルの記述に利用する。",
+      "source_unit_ids": [
+        "u0341-007",
+        "u0341-008",
+        "u0341-009",
+        "u0341-010"
+      ],
+      "source_pdf_pages": [
+        341
+      ],
+      "conceptual_category": "proper_language",
+      "relations": [
+        {
+          "type": "used_by",
+          "target_en": "CommonKADS"
+        }
+      ],
+      "review_reason": "PDF341でneutral model formatの原名、数学モデルを表現する言語という位置付け、等式・式・数学モデルへの利用を確認。区別する対象は単なる実行環境一般ではなくsimulation environmentであるため、定義を『シミュレーション環境』に精密化する。既存glossaryのNMF項目を拡充し、重複した新規項目にはしない。",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revise_for_source_precision",
+      "decision": "accept_with_definition_revision",
+      "relations_checked": true,
+      "definition_before": "数学モデルのためのneutral model format（中立モデル形式）。モデルと実行環境を区別し、非専門家が理解・表現しやすくすることを主要な目的とする。CommonKADSの知識モデリング言語では等式・式・数学モデルの記述に利用する。"
+    }
+  ],
+  "summary": {
+    "reviewed_terms": 9,
+    "ja_retained": 9,
+    "definitions_retained": 7,
+    "definitions_refined": 2,
+    "unresolved_count": 0
+  },
+  "unresolved": []
+}

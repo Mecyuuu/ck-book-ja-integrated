@@ -1,0 +1,189 @@
+{
+  "agent": "/root/restore_final_proof",
+  "stage": "independent_final_proofreading",
+  "status": "approved",
+  "proposal_file": "workflow/restore-glossary-corrections-proposal.json",
+  "proposal_sha256": "f3bf363df054644e75c4a1de1f86541665cee0c659a6757bc4efd524f9fe9bc4",
+  "source_review_file": "reviews/global/restore-glossary-corrections-source.json",
+  "source_review_sha256": "93ff73a697e7e6f680a7d99c41b700280503ba29c6938daa8e2a4cd28d705acb",
+  "base_glossary_file": "standards/glossary.json",
+  "base_glossary_sha256": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969",
+  "source_corpus_sha256": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "independence": {
+    "proposer": "/root/restore_concepts_flow",
+    "source_reviewer": "/root",
+    "final_reviewer": "/root/restore_final_proof",
+    "different_from_both": true
+  },
+  "approved_terms": [
+    "model suite",
+    "knowledge model",
+    "communication model",
+    "component",
+    "cardinality",
+    "knowledge refinement",
+    "interface",
+    "application domain schema",
+    "application assessment",
+    "communication type",
+    "hacker"
+  ],
+  "approved_new_entries": [
+    "Concept (model suite viewpoint)"
+  ],
+  "reviewed_source_unit_ids": [
+    "u0034-008",
+    "u0034-009",
+    "u0034-010",
+    "u0035-008",
+    "u0035-009",
+    "u0035-010",
+    "u0035-016",
+    "u0035-017",
+    "u0036-004",
+    "u0036-005",
+    "u0036-007",
+    "u0105-012",
+    "u0166-023",
+    "u0166-024",
+    "u0171-030",
+    "u0184-005",
+    "u0198-008",
+    "u0198-009",
+    "u0198-010",
+    "u0198-011",
+    "u0220-040",
+    "u0224-068",
+    "u0226-051",
+    "u0247-016",
+    "u0248-007",
+    "u0248-009",
+    "u0249-020",
+    "u0249-021",
+    "u0249-022",
+    "u0249-023",
+    "u0249-024",
+    "u0249-025",
+    "u0249-026",
+    "u0249-027",
+    "u0249-028",
+    "u0259-027",
+    "u0261-014",
+    "u0262-014",
+    "u0264-025",
+    "u0326-005",
+    "u0326-009",
+    "u0346-003",
+    "u0346-005",
+    "u0346-006",
+    "u0347-030",
+    "u0347-031",
+    "u0348-003",
+    "u0378-005",
+    "u0381-017"
+  ],
+  "reviewed_source_unit_count": 49,
+  "visual_source_pages": [
+    35,
+    171,
+    249
+  ],
+  "original_images_checked": [
+    {
+      "page": 35,
+      "file": "tmp/visual-verification/pdf/page-0035.png",
+      "sha256": "72467edba95692613cad34004af65d5e3bd89c5a3187ce5b2d2dd13f425947a6"
+    },
+    {
+      "page": 171,
+      "file": "tmp/visual-verification/pdf/page-0171.png",
+      "sha256": "a1908b6c9a7530ea1d6137b59aafe7e7049b040c0e72ebbd5eb34e7b981ea2f5"
+    },
+    {
+      "page": 249,
+      "file": "tmp/visual-verification/pdf/page-0249.png",
+      "sha256": "acd2fdc0d4a284cd72db73ae161fb611f9ca3a52f38419df00332bee1b2f0b1a"
+    }
+  ],
+  "findings": [
+    {
+      "en": "model suite",
+      "decision": "approved",
+      "reason_ja": "PDF35の図2.5でContext/Concept/Artifactが3行の観点を表し、6つのmodelが各行に配置されることを確認した。has_categoryとhas_componentを分け、型継承と解釈しない関係が適切である。"
+    },
+    {
+      "en": "knowledge model",
+      "decision": "approved",
+      "reason_ja": "図2.5でknowledge modelがConcept行にあり、u0036-004がタスクに用いる知識の実装独立な記述と定義する。領域スキーマのconceptとは別の参照先へ変更する根拠が明確である。"
+    },
+    {
+      "en": "communication model",
+      "decision": "approved",
+      "reason_ja": "図2.5でcommunication modelがConcept行にあり、u0036-005は知識モデルと同様に概念的・実装独立な記述と説明する。観点の参照先限定が正しい。"
+    },
+    {
+      "en": "component",
+      "decision": "approved",
+      "reason_ja": "u0166-023/024はassemblyの部分という関係を定義するが、u0171-030と図6.18はdesign elementをcomponentとparameterの上位型と明記する。組立体との部分全体関係と設計要素との下位型関係の両方を保持できる補正である。"
+    },
+    {
+      "en": "cardinality",
+      "decision": "approved",
+      "reason_ja": "u0378-005は0–1、ちょうど1、任意個、少なくとも1等を記し、u0381-017はスピーカーが2個または4個とする。範囲だけに限定せず個数と列挙を認める定義が原文の範囲に一致する。"
+    },
+    {
+      "en": "knowledge refinement",
+      "decision": "approved",
+      "reason_ja": "u0184-005の3段階の第3段階に対応し、u0198-008–011の妥当性確認、知識ベースへの領域インスタンス追加、妥当性確認が少なくとも部分的に成功した場合のみという条件を保っている。"
+    },
+    {
+      "en": "interface",
+      "decision": "approved",
+      "reason_ja": "u0105-012は一般的なinterfaceの例としてuser interfaceを含める。u0326-005/009のAionクラスの契約/特殊化フックの用法は注記によって限定されるため、UIと無条件に別概念とする辺の除去が妥当である。"
+    },
+    {
+      "en": "application domain schema",
+      "decision": "approved",
+      "reason_ja": "u0346-003/005/006、u0347-030/031、u0348-003を改頁越しに接続して読んだ。domain-specificとuse-specificの結合であり、task-specificだけでuse-specificの全範囲を尽くさないという注記は、選択手法固有の拡張も含む原文に合う。"
+    },
+    {
+      "en": "application assessment",
+      "decision": "approved",
+      "reason_ja": "u0259-027とu0262-014は個別申請の資格判定を行う具体的業務タスクとして説明し、適格申請からの住宅割当てを別タスクとする。instance_ofは具体的適用例という範囲に限定されており、形式的継承や実行時個体の主張を避けている。"
+    },
+    {
+      "en": "communication type",
+      "decision": "approved",
+      "reason_ja": "u0248-009からu0249-021への文を接続し、原表9.4と全意味説明を読んだ。3目的×各4タイプ=12を保持しつつ、Ask/Reply/Report/Informを同一の確約強度の4段階と誤読させない区別が妥当である。"
+    },
+    {
+      "en": "hacker",
+      "decision": "approved",
+      "reason_ja": "u0220-040の物理ページは220で、u0224-068がそのimplementing systemsに関わる個人属性をhacker軸の根拠と明記する。欠けていた220を参照ページ一覧へ追加する変更は実データに一致する。"
+    },
+    {
+      "en": "Concept (model suite viewpoint)",
+      "decision": "approved",
+      "reason_ja": "u0034-010、図2.5のConcept行、u0036-007に基づき、知識モデルと通信モデルをまとめる観点として定義する。領域スキーマのconceptと区別し、形式的な型の上位下位関係ではないという限定が適切である。"
+    }
+  ],
+  "unresolved": [],
+  "checks": {
+    "all_proposed_before_after_values_read": true,
+    "all_cited_source_units_read": true,
+    "all_cited_source_hashes_match": true,
+    "original_diagrams_independently_viewed": true,
+    "current_glossary_before_values_match": true,
+    "new_entry_name_and_id_unique": true,
+    "upper_lower_types_components_categories_and_examples_distinguished": true,
+    "conditions_counts_and_page_references_reproofed": true,
+    "glossary_not_modified_by_this_review": true
+  },
+  "summary": {
+    "approved_existing_entries": 11,
+    "approved_new_entries": 1,
+    "unresolved_issues": 0
+  },
+  "scope_note": "Approval is limited to the exact hashed proposal and source review. This independent review reread every proposed field and its source evidence. It does not apply changes to the glossary or approve generated HTML rendering.",
+  "completed_at": "2026-12-01T10:04:06.147056+00:00"
+}

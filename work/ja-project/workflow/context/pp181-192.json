@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp181-192",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0180-016",
+      "page": 180,
+      "kind": "paragraph",
+      "en": "Figure 6.23 shows the corresponding inference structure.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0180-017",
+      "page": 180,
+      "kind": "paragraph",
+      "en": "Method variations Two types of scheduling methods are well known in the literature: constructive methods and repair methods (Zweben et al. 1993). Both methods are often employed complementarily in practical situations. The constructive scheduling methods incrementally extend valid, partial schedules until a complete schedule is created or until backtracking is required. The repair methods begin with a complete, but possibly flawed, set of assignments and then iteratively modify the assignments.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0180-018",
+      "page": 180,
+      "kind": "paragraph",
+      "en": "In the specification of Figure 6.22, the method primarily realizes a constructive",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0193-012",
+      "page": 193,
+      "kind": "caption",
+      "en": "Figure 7.2 Middle-in and middle-out approaches to knowledge-model specification. The middle-out approach is preferred, but can only be used if the inference structure of the task template is already at the required level of detail. If decomposition is necessary, the process essentially becomes “middle-in”.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0193-013",
+      "page": 193,
+      "kind": "paragraph",
+      "en": "box, as far as the specification in the knowledge model is concerned. The idea is that one should be able to understand and predict the results of inference execution by just looking at its inputs (both dynamic and static) and outputs.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0193-014",
+      "page": 193,
+      "kind": "paragraph",
+      "en": "Guideline 7-13: THE INFERENCE STRUCTURE IS DETAILED ENOUGH IF IT IS EASY",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

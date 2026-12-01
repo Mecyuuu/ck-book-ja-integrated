@@ -1,0 +1,29 @@
+{
+  "agent": "/root/restore_source_global",
+  "stage": "independent_source_review",
+  "status": "approved",
+  "proposal_file": "reviews/global/root-first72-proposals.json",
+  "proposal_sha256": "41ac9db637d7f7cdc2dddf7c71bb41eabb755e554063f6a25a3dc3534c8be117",
+  "approved_ids": [
+    "u0046-022",
+    "u0048-004"
+  ],
+  "decisions": [
+    {
+      "id": "u0046-022",
+      "decision": "approve",
+      "reason": "同一英語見出しの再利用先の訳（u0069-004/u0072-004）と原文を照合。空白と見出し名の統一は意味を変えない。",
+      "before": "問題と機会のワークシート OM-1",
+      "after": "問題と機会のワークシートOM-1"
+    },
+    {
+      "id": "u0048-004",
+      "decision": "approve",
+      "reason": "同一英語見出しの再利用先の訳（u0069-004/u0072-004）と原文を照合。空白と見出し名の統一は意味を変えない。",
+      "before": "変化しうる側面のワークシート OM-2",
+      "after": "可変側面ワークシートOM-2"
+    }
+  ],
+  "source_read_evidence": "992297",
+  "canonical_packets_unchanged": true
+}

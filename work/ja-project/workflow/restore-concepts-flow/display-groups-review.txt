@@ -1,0 +1,654 @@
+
+GROUP flow-u0020-010 / paragraph
+IDS u0020-010 u0020-011
+EN Information Information is data equipped with meaning. For a human car driver, a red traffic light is not just a signal of some colored object, rather, it is interpreted as an indication to stop. In contrast, an alien being who had just landed on Earth from outer space, and happened to find itself on a discovery tour in his earth shuttle near the Paris périphérique
+JA 情報　情報とは、意味を与えられたデータである。自動車を運転する人間にとって、赤信号は単に色の付いた何かを示す信号ではなく、停止を求める指示として解釈される。これに対し、宇宙から地球に降り立ったばかりの異星人が、たまたま地上用シャトルでParis périphérique付近を探索していて、
+JOIN {"from": "u0020-010", "to": "u0020-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0020-010-u0020-011", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0033-004 / paragraph
+IDS u0033-004 u0033-005
+EN The knowledge-level principle: in knowledge modelling, first concentrate on the conceptual structure of knowledge, and leave the programming details for later. Many software developers have an understandable tendency to take the computer system as the dominant reference point in their analysis and design activities. But there are two important reference points: the computational artefact to be built, but most importantly, there is the human side: the real-world situation that knowledge engineering addresses by studying experts, users, and their behavior at the workplace, embedded in the broader organizational context of problem-solving. In the CommonKADS approach, the latter is the foremost viewpoint. The knowledge-level principle, first put forward by Alan Newell (1982), states that knowledge is to be modelled at a conceptual level, in a way independent of specific computational constructs and software implementations. The concepts used in the modelling of knowledge refer to and reflect (that is, model) the real-world domain and are expressed in a vocabulary understandable to the people involved. In the CommonKADS view, the artefact design of a knowledge system is called structure-preserving design, since it follows and preserves the analyzed conceptual structure of knowledge.
+JA 知識レベルの原則：知識モデリングでは、まず知識の概念構造に集中し、プログラミングの詳細は後回しにする。多くのソフトウェア開発者には、分析や設計の活動において、コンピュータシステムを主要な基準点とする傾向があり、それは理解できる。しかし、重要な基準点は2つある。一つは構築すべき、計算機で実現する成果物であり、もう一つの、しかも最も重要なものは人間の側である。すなわち、問題解決のより広い組織的文脈の中に位置づけられた現実の状況を、専門家、利用者、および職場での彼らの行動を調べることによって、知識工学は扱うのである。CommonKADSのアプローチでは、後者が最優先の観点である。Alan Newell（1982）が初めて提唱した知識レベルの原則は、知識を概念レベルでモデル化し、その際には特定の計算上の構成要素やソフトウェア実装から独立した形にするべきだと述べている。知識のモデリングに用いる概念は、現実世界の領域を指し示し、それを反映する、つまりモデル化するものであり、関係者が理解できる語彙で表現される。CommonKADSでは、知識システムという成果物の設計を構造保存型設計と呼ぶ。それは、分析によって明らかにした知識の概念構造に従い、その構造を保存するからである。
+JOIN {"from": "u0033-004", "to": "u0033-005", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0033-004-u0033-005", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0040-009 / paragraph
+IDS u0040-009 u0040-010 u0040-011
+EN CommonKADS is not the only knowledge-engineering methodology developed over the last decade. CommonKADS itself has grown out of KADS (Wielinga et al. 1992) and Components of Expertise (Steels 1990). CommonKADS was also influenced by approaches in the United States such as Generic Tasks (Chandrasekaran and Johnson 1993), PROTÉGÉ(Tu et al. 1995) and Role-Limiting Methods (Marcus 1988). The publications about the so-called Sisyphus studies give a good overview of the contemporary knowledge-engineering methods (Linster 1994, Schreiber and Birmingham 1996). Studer et al. (1998) provide a survey of recent developments in knowledge engineering.
+JA CommonKADSは、過去10年間に開発された唯一の知識工学方法論ではない。CommonKADS自体も、KADS（Wielinga et al. 1992）とComponents of Expertise（Steels 1990）から発展したものである。またCommonKADSは、Generic Tasks（Chandrasekaran and Johnson 1993）、PROTÉGÉ（Tu et al. 1995）、Role-Limiting Methods（Marcus 1988）などの米国のアプローチからも影響を受けている。いわゆるSisyphus研究についての出版物は、当時の知識工学手法の優れた概観を示している（Linster 1994、Schreiber and Birmingham 1996）。Studer et al.（1998）は、知識工学の最近の発展についての総説を提供している。
+JOIN {"from": "u0040-009", "to": "u0040-010", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0040-009-u0040-010", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+JOIN {"from": "u0040-010", "to": "u0040-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0040-010-u0040-011", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0044-008 / list-continuation
+IDS u0044-008 u0044-009 u0044-010
+EN a. Identifying problem/opportunity areas and potential solutions, and putting them into a wider organizational perspective. b. Deciding about economic, technical, and project feasibility, in order to select the most promising focus area and target solution.
+JA a. 問題・機会のある領域と考えられる解決策を明らかにし、それらをより広い組織の観点から位置づける。
+b. 経済的、技術的、プロジェクト上の実現可能性について判断する。その目的は、最も有望な焦点領域と対象となる解決策を選ぶことである。
+JOIN {"from": "u0044-008", "to": "u0044-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0044-008--u0044-009", "reason_ja": "putting them into の同一文であり、訳文も「それらを／より広い」と続く。"}
+JOIN {"from": "u0044-009", "to": "u0044-010", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0044-009--u0044-010", "reason_ja": "select the most promising の同一文の分断。"}
+
+GROUP flow-u0044-012 / list-continuation
+IDS u0044-012 u0044-013 u0044-014
+EN a. Gathering insights into the interrelationships between the task, agents involved, and use of knowledge for successful performance, and what improvements may be achieved here. b. Deciding about organizational measures and task changes, in order to ensure organizational acceptance and integration of a knowledge-system solution.
+JA a. タスク、それに関与するエージェント、そして遂行を成功させるための知識利用の間にある相互関係と、ここでどのような改善が可能かについて理解を深める。
+b. 組織的な施策とタスクの変更について判断する。それは、知識システムによる解決策が組織に受け入れられ、統合されることを確実にするためである。
+JOIN {"from": "u0044-012", "to": "u0044-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0044-012--u0044-013", "reason_ja": "task, agents involved, and use of knowledge の列挙の途中。"}
+JOIN {"from": "u0044-013", "to": "u0044-014", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0044-013--u0044-014", "reason_ja": "orga- / nizational は organizational の語内改行。"}
+
+GROUP flow-u0062-017 / paragraph
+IDS u0062-017 u0062-018
+EN The notion of task, although important, has different connotations. As a commonsense concept, it is a human activity to achieve some purpose. In the above organizational study it has been viewed in the (not incompatible) sense of a well-defined subpart of a business process. The notion of task has also emerged as a crucial one in the theory and methodology of knowledge systems and of knowledge sharing and reuse. Later we will see that it is a core technical concept in the modelling of expertise.
+JA タスクという概念は重要だが、さまざまな意味合いを持つ。常識的な概念としては、ある目的を達成するための人間の活動である。上記の組織調査では、業務プロセスの明確に定義された部分という（これと両立する）意味で捉えた。タスクという概念は、知識システムおよび知識の共有・再利用の理論と方法論においても、重要なものとして登場している。後に見るように、専門知識のモデリングにおいて中核となる技術的概念である。
+JOIN {"from": "u0062-017", "to": "u0062-018", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0062-017--u0062-018", "reason_ja": "methodol- / ogy は methodology の語内改行。訳も方法／論と語内で続く。"}
+
+GROUP flow-u0080-008 / list-continuation
+IDS u0080-008 u0080-009 u0080-010
+EN a. identifying problem/opportunity areas and potential solutions, and putting them into a wider organizational perspective; b. deciding about economic, technical, and project feasibility, in order to select the most promising focus area and target solution.
+JA a. 問題や機会のある領域と、考えられる解決策を特定し、それらを、より広い組織的な観点から位置付ける。
+b. 経済面、技術面、プロジェクト面の実現可能性について判断し、最も有望な重点領域と目標とする解決策を選択する。
+JOIN {"from": "u0080-008", "to": "u0080-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0080-008--u0080-009", "reason_ja": "into a wider organizational perspective の途中。"}
+JOIN {"from": "u0080-009", "to": "u0080-010", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0080-009--u0080-010", "reason_ja": "the most promising の途中。"}
+
+GROUP flow-u0080-012 / list-continuation
+IDS u0080-012 u0080-013 u0080-014
+EN a. gathering insights into the interrelationships between the task, agents involved, and use of knowledge for successful performance, and what improvements may be achieved here; b. deciding about organizational measures and task changes, to ensure organizational acceptance and integration of a knowledge-system solution.
+JA a. タスク、関与するエージェント、およびタスクを首尾よく遂行するための知識利用の相互関係と、ここで達成できる改善について理解を深める。
+b. 組織上の措置とタスクの変更について判断し、知識システムによる解決策が組織に受け入れられ、統合されることを確実にする。
+JOIN {"from": "u0080-012", "to": "u0080-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0080-012--u0080-013", "reason_ja": "use of knowledge の途中。"}
+JOIN {"from": "u0080-013", "to": "u0080-014", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0080-013--u0080-014", "reason_ja": "ac- / ceptance は acceptance の語内改行。"}
+
+GROUP flow-u0090-011 / paragraph
+IDS u0090-011 u0090-012
+EN the importance of creating multifunctional and cross-disciplinary teams to build a richer knowledge base for innovative product design. In some cases, knowledge is concentrated within special expertise centers in order to achieve a sufficient critical mass, e.g., in emerging advanced technology areas. In other cases, knowledge is spread out, by reallocating specialist knowledge from headquarters to small local offices by means of decision support systems: this has been done, for example, by banking and insurance companies in Europe, in order to better and more quickly serve the local customer with financial services such as loans and mortgages. Research organizations rethink and redesign their “knowledge logistics,” seeking new ways of transferring their knowledge to target groups and taking advantage of the new opportunities for attractive visualization of information on the Internet and its World Wide Web. Here, information gathering is supported by intelligent software agents that assist us as a kind of knowledge broker. US-based internationally operating enterprises have installed knowledge repositories, for example, in the form of a distributed database of projects carried out and lessons learned, in order to strengthen worldwide management consulting.
+JA 革新的な製品設計のために、より豊かな知識ベースを築くうえで、複数の職能や専門分野を横断するチームを作ることが重要である。例えば新たに生まれつつある先端技術分野では、十分な規模の知識集積を確保するため、特別な専門知識センターに知識を集中させる場合もある。別の場合には、専門知識を再配置することによって、知識を分散させる。その移転元は、本社であり、移転先は小規模な地域拠点である。この再配置には、意思決定支援システムを用いる。例えば、欧州の銀行や保険会社は、融資や住宅ローンなどの金融サービスを地域の顧客により良く、より迅速に提供するため、これを実施してきた。研究機関は、「知識の物流」を再考し再設計している。自らの知識を対象集団へ移転する新しい方法を模索するとともに、インターネットとそのWorld Wide Web上で情報を魅力的に可視化できる新たな機会を活用している。ここでは、一種の知識仲介者としてわれわれを支援する知的なソフトウェアエージェントが、情報収集を支援する。米国を拠点として国際的に活動する企業は、世界規模の経営コンサルティングを強化するため、例えば、実施したプロジェクトとそこから得た教訓の分散データベースという形で、知識リポジトリを設置している。
+JOIN {"from": "u0090-011", "to": "u0090-012", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0090-011--u0090-012", "reason_ja": "from headquarters と移転元が次単位に続く。図外本文であることをPDF90で確認済み。"}
+
+GROUP flow-u0097-004 / guideline
+IDS u0097-004 u0097-005
+EN Guideline 4-4: NEVER RELY ON A SINGLE SOURCE WHEN TRYING TO LINK KNOWLEDGE TO AGENTS
+JA 指針4-4：知識をエージェントと結び付ける際には、決して単一の情報源だけに頼らない
+JOIN {"from": "u0097-004", "to": "u0097-005", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0097-004--u0097-005", "reason_ja": "指針4-4の KNOWL- / EDGE は KNOWLEDGE の語内改行。"}
+
+GROUP flow-u0097-008 / guideline
+IDS u0097-008 u0097-009
+EN Guideline 4-6: SOME QUANTIFICATION IS BETTER THAN NO QUANTIFICATION AT ALL
+JA 指針4-6：まったく定量化しないよりは、ある程度でも定量化するほうがよい
+JOIN {"from": "u0097-008", "to": "u0097-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0097-008-u0097-009", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0097-014 / guideline
+IDS u0097-014 u0097-015
+EN Guideline 4-8: AVOID THE TRAPDOORS OF “SOLVING THE WRONG PROBLEM” AND “SELECTING THE WRONG SOLUTION”
+JA 指針4-8：「問題を取り違えて解く」という落とし穴と「解決策を選び間違える」という落とし穴を避ける
+JOIN {"from": "u0097-014", "to": "u0097-015", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0097-014-u0097-015", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0122-009 / paragraph
+IDS u0122-009 u0122-010
+EN We distinguish two types of knowledge roles, namely dynamic roles and static roles. Dynamic roles are the run-time inputs and outputs of inferences. Each invocation of the inference typically has different instantiations of the dynamic roles. Let’s take an example inference. Assume we have a cover inference that uses a causal model to find explanations that could explain (“cover”) a complaint about the behavior of the car. Such an inference would have have two dynamic knowledge roles: (1) an input role complaint, denoting a domain object representing a complaint about the behavior of the system, and (2) an output role hypothesis, representing a single candidate solution.
+JA 知識ロールは、動的ロールと静的ロールの2種類に区別する。動的ロールは、推論の実行時の入力と出力である。通常、推論を呼び出すたびに、動的ロールに当てはまる具体的な値は異なる。推論の例を一つ取り上げよう。因果モデルを用いて、自動車の振る舞いに関する不具合情報の説明となりうるものを見いだす（不具合情報を「被覆する」）、被覆推論（cover）があるとする。このような推論には、二つの動的知識ロールがある。（1）入力ロールである不具合情報（complaint）は、システムの振る舞いに関する不具合情報を表す領域オブジェクトを示し、（2）出力ロールである仮説（hypothesis）は、一つの候補解を表す。
+JOIN {"from": "u0122-009", "to": "u0122-010", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0122-009--u0122-010", "reason_ja": "denoting a domain object の目的語説明が続く。"}
+
+GROUP flow-u0123-008 / paragraph
+IDS u0123-008 u0123-009 u0123-010 u0123-011
+EN state can play the role of complaint. In our miniexample, this means that only instances of engine-behavior can be complaints (see Figure 5.11). The role hypothesis can be played by all invisible-states. The static role causal-model maps to the state dependencies in the knowledge base car-network.
+JA のオブジェクトは、不具合情報のロールを担うことができる。この小さな例では、engine-behaviorのインスタンスだけが不具合情報になれることを意味する（図5.11を参照）。仮説のロールを担えるのは、すべてのinvisible-statesである。静的ロールcausal-modelは、知識ベース内の状態依存関係に対応付けられる。その知識ベースはcar-networkである。
+JOIN {"from": "u0123-008", "to": "u0123-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0123-008--u0123-009", "reason_ja": "can be played by の同一文の分断。"}
+JOIN {"from": "u0123-009", "to": "u0123-010", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0123-009--u0123-010", "reason_ja": "The static role causal-model maps の主語と述語が続く。下線語の図扱いによる分割。"}
+JOIN {"from": "u0123-010", "to": "u0123-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0123-010--u0123-011", "reason_ja": "in the knowledge base car-network の途中。"}
+
+GROUP flow-u0125-004 / paragraph
+IDS u0125-004 u0125-009 u0125-007 u0125-008 u0125-005 u0125-006 u0125-010 u0125-011
+EN The notion of “knowledge role” gives us a separate vocabulary for talking about the behavior of domain objects in the reasoning process. Each reasoning task has its own role vocabulary, independent of the domain the task is performed in. For example, in diagnostic tasks we encounter knowledge roles such as hypothesis, complaint, differential (= the active set of hypotheses), finding, and evidence.
+JA 「知識ロール」という概念は、推論過程における領域オブジェクトの振る舞いを論じるための、独立した語彙を与える。推論タスクごとに、そのタスクを遂行する領域とは独立した固有のロール語彙がある。例えば、診断タスクでは、仮説、不具合情報、鑑別候補群（＝現在有効な仮説の集合）、所見、証拠といった知識ロールが現れる.
+JOIN {"from": "u0125-004", "to": "u0125-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0125-004--u0125-009", "reason_ja": "in diagnostic tasks の途中であり、通常本文と図扱いされた下線語句をつなぐ。"}
+JOIN {"from": "u0125-009", "to": "u0125-007", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0125-009--u0125-007", "reason_ja": "仮説に続く列挙のコンマ。英語もコンマの直前には空白を入れない。"}
+JOIN {"from": "u0125-007", "to": "u0125-008", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0125-007--u0125-008", "reason_ja": "不具合情報に続く列挙のコンマ。"}
+JOIN {"from": "u0125-008", "to": "u0125-005", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0125-008--u0125-005", "reason_ja": "differential に続く括弧内の定義。"}
+JOIN {"from": "u0125-005", "to": "u0125-006", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0125-005--u0125-006", "reason_ja": "the active set of hypotheses の途中。"}
+JOIN {"from": "u0125-006", "to": "u0125-010", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0125-006--u0125-010", "reason_ja": "finding に続くコンマ付き列挙。"}
+JOIN {"from": "u0125-010", "to": "u0125-011", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0125-010--u0125-011", "reason_ja": "文末のピリオドが独立抽出されたもの。内容を足さず直接連結する。"}
+
+GROUP flow-u0127-019 / paragraph
+IDS u0127-019 u0127-023 u0127-020 u0127-021 u0127-022
+EN Figure 5.19 shows examples of the graphical conventions. It depicts an inference structure for the car-diagnosis example. The cover inference takes as input the dynamic role complaint and produces a hypothesis as output. The causal-model is used as a static role
+JA 図5.19に、図式表記の規約の例を示す。この図は、自動車診断の例の推論構造を表している。被覆推論は、動的ロールである不具合情報を入力として受け取り、仮説を出力する。因果モデルは静的ロールとして
+JOIN {"from": "u0127-019", "to": "u0127-023", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0127-019--u0127-023", "reason_ja": "dynamic role complaint の名称が下線太字として別抽出されたもの。"}
+JOIN {"from": "u0127-023", "to": "u0127-020", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0127-023--u0127-020", "reason_ja": "complaint and produces a hypothesis の同一文。"}
+JOIN {"from": "u0127-020", "to": "u0127-021", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0127-020--u0127-021", "reason_ja": "hypothesis as output の同一文。"}
+JOIN {"from": "u0127-021", "to": "u0127-022", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0127-021--u0127-022", "reason_ja": "The causal-model is used の主語と述語。"}
+
+GROUP flow-u0129-010 / paragraph
+IDS u0129-010 u0129-011
+EN Figure 5.21 shows a graphical representation of the hierarchical structure of task knowledge. In this case, a top-level task DIAGNOSIS is decomposed by a task method DIAGNOSIS-THROUGH-GENERATE-AND-TEST. This leads to the four subfunctions we already encountered in the previous section: three inferences and one transfer function. In most real-life models, one level of decomposition is insufficient. In that case, a top-level task is decomposed in several new tasks, which again are decomposed through other methods, and so on. At the lowest level of decomposition, the inferences and transfer functions appear. Tasks that are not decomposed further into other tasks are called primitive tasks; the other tasks are called composite tasks.
+JA 図5.21に、タスク知識の階層構造を図示する。この場合、最上位タスクDIAGNOSISは、タスク手法DIAGNOSIS-THROUGH-GENERATE-AND-TESTによって分解される。その結果、前節ですでに見た四つのサブ機能、すなわち、三つの推論と一つの伝達関数が得られる。実際のモデルの多くでは、1段階の分解では不十分である。その場合、最上位タスクをいくつかの新たなタスクに分解し、それらを別の手法によってさらに分解する、ということを繰り返す。分解の最下位レベルで、推論と伝達関数が現れる。それ以上ほかのタスクに分解しないタスクを基本タスクと呼び、それ以外のタスクを複合タスクと呼ぶ。
+JOIN {"from": "u0129-010", "to": "u0129-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0129-010--u0129-011", "reason_ja": "a task method に続く固有の手法名。"}
+
+GROUP flow-u0130-015 / paragraph
+IDS u0130-015 u0130-016
+EN Figure 5.22 shows a simple specification of the DIAGNOSE task. The GOAL and SPECIFICATION slots give an informal textual description of, respectively, the goal of the task and the relation between task input and output. Note that there is no domain-dependent term to be found in the definition. The specification talks about a “system” about which we have received a “complaint.” As we shall see, this type of definition may sometimes be a bit harder to read because of its generic character, but it enables us to employ powerful forms of reuse.
+JA 図5.22に、DIAGNOSEタスクの単純な仕様を示す。GOALスロットとSPECIFICATIONスロットには、それぞれ、タスクの目標、およびタスクの入力と出力の関係を、非形式的なテキストで記述する。定義の中に、領域に依存した用語が一つもないことに注意されたい。仕様では、「不具合情報」が寄せられた対象である「システム」について述べている。後で見るように、この種の定義は汎用的な性格をもつため、ときには少し読みにくいこともあるが、強力な形態の再利用を可能にする。
+JOIN {"from": "u0130-015", "to": "u0130-016", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0130-015--u0130-016", "reason_ja": "GOAL and SPECIFICATION の列挙が続く。"}
+
+GROUP flow-u0131-008 / paragraph
+IDS u0131-008 u0131-009
+EN A task method may define additional task roles, which are used to store temporary reasoning results. A typical example of such an additional task role is a hypothesis in which the candidate solution that is currently being pursued is stored. In Figure 5.23 a sample task method for the task DIAGNOSE is given. The method decomposes the task into four subfunctions: three inferences and one transfer function. The control specifies a generate-and-test strategy:
+JA タスク手法では、一時的な推論結果を格納するための追加のタスクロールを定義してもよい。このような追加のタスクロールの典型例が仮説であり、現在検討中の候補解を格納する。図5.23に、DIAGNOSEタスクのタスク手法の例を示す。この手法は、タスクを四つのサブ機能、すなわち、三つの推論と一つの伝達関数へ分解する。制御は、生成検査法の方略を次のように規定する。
+JOIN {"from": "u0131-008", "to": "u0131-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0131-008--u0131-009", "reason_ja": "in which の関係節が途中で分かれたもの。"}
+
+GROUP flow-u0132-009 / list-continuation
+IDS u0132-009 u0132-010 u0132-011
+EN 3. The observations made by obtain are added to the knowledge role evidence, the second output of diagnosis which collects all additional data gathered.
+JA 3. 取得によって得られた観測は、知識ロールである証拠に追加する。証拠は、診断の第2の出力であり、収集したすべての追加データをまとめる。
+JOIN {"from": "u0132-009", "to": "u0132-010", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0132-009--u0132-010", "reason_ja": "evidence, the second の同一説明であり、英語コンマ前の空白は不要。"}
+JOIN {"from": "u0132-010", "to": "u0132-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0132-010--u0132-011", "reason_ja": "the second output of diagnosis の途中。"}
+
+GROUP flow-u0138-004 / paragraph
+IDS u0138-004 u0138-005 u0138-006
+EN The CommonKADS knowledge model is one of a series of modelling frameworks proposed in the knowledge engineering literature. Some other well-known approaches are PROTÉGÉ (Tu et al. 1995), Generic Tasks (Chandrasekaran 1988), Role-Limiting Methods (Marcus 1988), Components of Expertise (Steels 1993), DIDS (Runkel et al. 1996), MIKE (Angele et al. 1998), and DESIRE (Brazier et al. 1996). Examples of the use of these approaches using the same data set can be found in two special issues of the International Journal of Human-Computer Studies (Linster 1994, Schreiber and Birmingham 1996).
+JA CommonKADSの知識モデルは、知識工学の文献で提案されてきた一連のモデリングの枠組みの一つである。ほかのよく知られたアプローチには、PROTÉGÉ（Tu et al. 1995）、Generic Tasks（Chandrasekaran 1988）、Role-Limiting Methods（Marcus 1988）、Components of Expertise（Steels 1993）、DIDS（Runkel et al. 1996）、MIKE（Angele et al. 1998）、DESIRE（Brazier et al. 1996）がある。同じデータ集合を用いて、これらのアプローチを適用した例は、International Journal of Human-Computer Studiesの二つの特集号（Linster 1994、Schreiber and Birmingham 1996）に見られる。
+JOIN {"from": "u0138-004", "to": "u0138-005", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0138-004-u0138-005", "reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。", "joined_token": "approaches"}
+JOIN {"from": "u0138-005", "to": "u0138-006", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0138-005-u0138-006", "reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。", "joined_token": "Role-Limiting"}
+
+GROUP flow-u0146-009 / task-characterization
+IDS u0146-009 u0146-010
+EN Goal Classification is concerned with establishing the correct class (or category) for an object. The object should be available for inspection. The classification is based on characteristics of the object. Typical example Classification of an apple. Classification of the minerals in a rock.
+JA 目標　分類は、対象の正しいクラス（またはカテゴリ）を確定することを扱う。対象は調べられる状態にあるべきである。分類は対象の特性に基づいて行われる。典型例　リンゴの分類。岩石に含まれる鉱物の分類。
+JOIN {"from": "u0146-009", "to": "u0146-010", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0146-009--u0146-010", "reason_ja": "class (or category) の括弧内が続く。"}
+
+GROUP flow-u0146-011 / task-characterization
+IDS u0146-011 u0146-012
+EN Terminology Object: the object of which one wants to find the class or category, e.g., a certain apple. Class: a group of objects that share similar characteristics, e.g., a Granny Smith apple. Attribute: a characteristic that can either be observed or inferred, e.g., the color of an apple. Feature: an attribute-value pair that holds for a certain object, e.g., “color = green.”
+JA 用語　対象：クラスまたはカテゴリを求めたい対象。例えば、あるリンゴ。クラス：類似した特性を共有する対象の集合。例えば、Granny Smith種のリンゴ。属性：観測または推論できる特性。例えば、リンゴの色。特徴：ある対象について成り立つ属性と値の組。例えば、「色 = 緑」。
+JOIN {"from": "u0146-011", "to": "u0146-012", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0146-011--u0146-012", "reason_ja": "cate- / gory は category の語内改行。"}
+
+GROUP flow-u0146-013 / task-characterization
+IDS u0146-013 u0146-014
+EN Input The object of which the class needs to be established. Output The class(es) found. Features Classification is one of the simplest analytic tasks, for which many methods exist. Other analytic tasks can sometimes be reduced to a classification problem. Especially for diagnosis is this
+JA 入力　クラスを確定する必要がある対象。出力　見いだされた一つ以上のクラス。特徴　分類は最も単純な分析型タスクの一つであり、多くの手法が存在する。ほかの分析型タスクも、分類問題に帰着できる場合がある。特に診断では、
+JOIN {"from": "u0146-013", "to": "u0146-014", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0146-013--u0146-014", "reason_ja": "for which many methods exist の関係節の途中。"}
+
+GROUP flow-u0150-010 / task-characterization
+IDS u0150-010 u0150-011
+EN Goal Find a decision category for a case based on a set of domain-specific norms. Typical example Decide whether a person gets a loan she applied for.
+JA 目標　領域固有の規準の集合に基づいて、ケースの決定カテゴリを求める。典型例　ある人が申請した融資を受けられるかどうかを決める。
+JOIN {"from": "u0150-010", "to": "u0150-011", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0150-010--u0150-011", "reason_ja": "domain-specific は複合語のハイフンを保持し、domain- と specific を空白なしで結合する。"}
+
+GROUP flow-u0150-012 / task-characterization
+IDS u0150-012 u0150-013
+EN Terminology Case: the case to be assessed, e.g., data about the lender and the requested loan. Decision category: e.g., eligible-for-loan yes or no. Norms: domain knowledge that is used in making the decision, e.g., rules relating income to the amount requested. Input Data about the case (always), case-specific norms (sometimes). Output A decision category. Features The structure of assessment can look very much like monitoring.
+JA 用語　ケース：評価対象のケース。例えば、貸し手と申請された融資に関するデータ。決定カテゴリ：例えば、融資適格性が「あり」か「なし」か。規準：決定に用いる領域知識。例えば、収入と申請額を関連付けるルール。入力　ケースに関するデータ（常に）、ケース固有の規準（場合による）。出力　決定カテゴリ。特徴　評価の構造は、監視と非常によく似ている場合がある。
+JOIN {"from": "u0150-012", "to": "u0150-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0150-012--u0150-013", "reason_ja": "the lender and the requested loan の列挙の途中。"}
+
+GROUP flow-u0155-012 / task-characterization
+IDS u0155-012 u0155-013
+EN Hypothesis: a potential solution (thus a fault) Differential: the set of active hypotheses Finding(s)/evidence: additional data about the system being diagnosed Fault: the solution found by the diagnostic reasoning process. The nature of the fault representation varies, e.g., an internal system state, a component, a causal chain, or a heuristic label. Input Symptoms and/or complaints Output Fault(s) plus the evidence gathered for the fault(s) Features In principle, a diagnosis task should always have some model of the behavior of the system being diagnosed. Sometimes however, a diagnosis task is reduced to a classification task by replacing the behavioral model with direct associations between symptoms and faults. In the default method we assume that the underlying domain knowledge contains an (albeit quite simple) causal model of system behavior.
+JA 仮説：候補解（したがって、故障）。鑑別候補群：現在有効な仮説の集合。所見／証拠：診断対象のシステムに関する追加データ。故障：診断の推論過程で見いだされた解。故障の表現はさまざまであり、例えば、システムの内部状態、構成要素、因果連鎖、ヒューリスティックなラベルなどがある。入力　症状および／または不具合情報。出力　一つ以上の故障と、その故障について収集した証拠。特徴　原則として、診断タスクでは常に、診断対象のシステムの振る舞いに関する何らかのモデルを備えているべきである。しかし、振る舞いのモデルを症状と故障との直接的な関連に置き換えることで、診断タスクを分類タスクへ帰着させる場合もある。標準手法では、基盤となる領域知識に、（かなり単純ではあっても）システムの振る舞いに関する因果モデルが含まれると仮定する。
+JOIN {"from": "u0155-012", "to": "u0155-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0155-012--u0155-013", "reason_ja": "some model of the behavior の途中。"}
+
+GROUP flow-u0160-006 / task-characterization
+IDS u0160-006 u0160-007 u0160-008 u0160-009 u0160-010 u0160-011
+EN Goal Analyze an ongoing process to find out whether it behaves according to expectations. Typical example Monitoring progress in a software project. Monitoring an industrial plant. Terminology Parameter: an entity for which the current value can be relevant to the purpose of detecting abnormal behavior. Norm: the expected value or value range of a parameter in the case of normal behavior. Discrepancy: this indicates abnormal behavior of the system being monitored; sometimes there is an ordered list of the potential discrepancies, e.g., small-deviation, medium-deviation, and so on. Input Historical data about the system being monitored, usually gathered during prior monitoring cycles. Output The discrepancy found (if any). Features The crucial distinction between monitoring and diagnosis lies in the nature of the output. Monitoring “just” observes a discrepancy, without any exploration of the cause or fault underlying the deviant system behavior. However, in many domains monitoring and diagnosis are tightly coupled tasks: when monitoring leads to a discrepancy, a diagnosis task is started, using the monitoring information as input. A main feature of monitoring is the dynamic nature of the system being analyzed. This is the main distinguishing feature when compared to assessment.
+JA 目標　進行中のプロセスを分析し、予想どおりに振る舞っているかどうかを調べる。典型例　ソフトウェアプロジェクトの進捗の監視。産業プラントの監視。用語　パラメータ：現在の値が、異常な振る舞いを検出する目的に関わりうる実体。規準：正常な振る舞いの場合に予期される、パラメータの値または値域。逸脱：監視対象のシステムの異常な振る舞いを示すもの。場合によっては、小さい偏差、中程度の偏差など、起こりうる逸脱を順序付けたリストが存在する。入力　監視対象のシステムに関する過去のデータ。通常は、以前の監視サイクル中に収集される。出力　見つかった逸脱（あれば）。特徴　監視と診断の決定的な違いは、出力の性質にある。監視は、システムの逸脱した振る舞いの背後にある原因や故障を一切調べず、逸脱を観測する「だけ」である。しかし、多くの領域では、監視と診断は密接に結び付いたタスクである。監視によって逸脱が見つかると、監視情報を入力として診断タスクが開始される。監視の主な特徴は、分析対象のシステムが動的であることである。これが、評価と比較した場合の主な違いとなる。
+JOIN {"from": "u0160-006", "to": "u0160-007", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0160-006--u0160-007", "reason_ja": "ac- / cording は according の語内改行。"}
+JOIN {"from": "u0160-007", "to": "u0160-008", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0160-007--u0160-008", "reason_ja": "indus- / trial は industrial の語内改行。"}
+JOIN {"from": "u0160-008", "to": "u0160-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0160-008--u0160-009", "reason_ja": "relevant to the purpose の途中。"}
+JOIN {"from": "u0160-009", "to": "u0160-010", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0160-009--u0160-010", "reason_ja": "gath- / ered は gathered の語内改行。"}
+JOIN {"from": "u0160-010", "to": "u0160-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0160-010--u0160-011", "reason_ja": "lies in the nature of the output の途中。"}
+
+GROUP flow-u0163-017 / task-characterization
+IDS u0163-017 u0163-018
+EN Goal Given a set of requirements construct a system structure that fulfills these requirements
+JA 目標　要求の集合が与えられたとき、それらの要求を満たすシステム構造を構築する。
+JOIN {"from": "u0163-017", "to": "u0163-018", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0163-017--u0163-018", "reason_ja": "ful- / fills は fulfills の語内改行。"}
+
+GROUP flow-u0163-019 / task-characterization
+IDS u0163-019 u0163-020
+EN Terminology System structure: the system being synthesized, e.g., a physical artifact, a plan, a schedule, or a set of assignments. Constraint, preference, requirement These three terms appear in most synthesis domains. In the literature, different definitions are given of these terms. We propose to use the terminology depicted in Figure 6.13. The main property of requirements in general is that they are external to the system. When the requirements are “operationalized” for use in an application it usually turns out that there are two types of requirements: “hard” requirements and “soft” requirements. Typically, hard requirements have the same role and representation as the “constraints” which dictate inherent limitations in system structure and are part of the domain knowledge. Therefore, hard requirements are sometimes called “exter-
+JA 用語　システム構造：合成されるシステム。例えば、物理的な人工物、計画、スケジュール、割当ての集合などである。制約、選好、要求：これら三つの用語は、合成を扱う大半の領域に現れる。文献では、これらの用語にさまざまな定義が与えられている。著者らは、図6.13に示す用語法を提案する。一般に、要求の主な特徴は、システムの外部から与えられることである。アプリケーションで利用するために要求を「操作化」すると、通常、「ハード」要求と「ソフト」要求という二種類の要求があることが分かる。ハード要求は、通常、システム構造に内在する限界を定め、領域知識の一部である「制約」と、同じ役割と表現をもつ。そのため、ハード要求は「外部
+JOIN {"from": "u0163-019", "to": "u0163-020", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0163-019--u0163-020", "reason_ja": "a physical artifact の途中。"}
+
+GROUP flow-u0164-003 / task-characterization
+IDS u0164-003 u0164-004
+EN nal constraints,” but this terminology easily leads to confusion. For soft requirements and preferences the same story holds: soft requirements and preferences share many features. This type of knowledge also has an associated preference category (indicating the relative importance of the preference), the representation of which differs per application domain. Input A set of requirements. Output A (list of) system-structure description(s). Features This synthesis method can be used in synthetic application tasks in which the amount of possible system structures is limited. For example, in some therapy-planning tasks the design space is limited. This method therefore actually works well for this class of planning tasks. The system structure is in this case equivalent to a plan.
+JA 制約」と呼ばれることもあるが、この用語法は混乱を招きやすい。ソフト要求と選好についても同じことがいえる。ソフト要求と選好は、多くの特徴を共有している。この種の知識には、関連する選好カテゴリ（選好の相対的な重要性を示すもの）もある。その表現は応用領域ごとに異なる。入力　要求の集合。出力　システム構造の記述（またはそのリスト）。特徴　この合成手法は、可能なシステム構造の数が限られる合成型アプリケーションタスクに利用できる。例えば、ある種の治療計画立案タスクでは、設計空間が限られている。そのため、この手法は、実際にこの種の計画立案タスクでよく機能する。この場合、システム構造は計画に相当する。
+JOIN {"from": "u0164-003", "to": "u0164-004", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0164-003--u0164-004", "reason_ja": "application tasks in which の関係節が続く。"}
+
+GROUP flow-u0164-010 / list-continuation
+IDS u0164-010 u0164-011
+EN a. The actual preferences, e.g., that the system should be as cheap as possible. In our society this is often an important, if not the only preference criterion.
+JA a. 実際の選好。例えば、システムは可能な限り安価であるべきだというものである。私たちの社会では、これが唯一の選好基準でないとしても、重要な基準であることが多い。
+JOIN {"from": "u0164-010", "to": "u0164-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0164-010--u0164-011", "reason_ja": "In our society の途中。"}
+
+GROUP flow-u0165-006 / list-continuation
+IDS u0165-006 u0165-007
+EN b. The relative importance of the preferences. Preferences are often rated according to some preference scale.
+JA b. 選好の相対的な重要性。選好は、何らかの選好尺度に従って格付けされることが多い。
+JOIN {"from": "u0165-006", "to": "u0165-007", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0165-006--u0165-007", "reason_ja": "according to の途中。"}
+
+GROUP flow-u0166-020 / task-characterization
+IDS u0166-020 u0166-021
+EN Goal Given a set of predefined components, find an assembly of components that satisfies the requirements and obeys the constraints.
+JA 目標　あらかじめ定義された構成要素の集合が与えられたとき、要求を満たし、制約に従う構成要素の組立体を求める。
+JOIN {"from": "u0166-020", "to": "u0166-021", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0166-020--u0166-021", "reason_ja": "com- / ponents は components の語内改行。"}
+
+GROUP flow-u0166-023 / task-characterization
+IDS u0166-023 u0166-024
+EN Terminology Component: a part of the assembly, e.g., the car of an elevator, the hard disk of a computer.
+JA 用語　構成要素：組立体の一部。例えば、エレベータのかご、コンピュータのハードディスクなどである。
+JOIN {"from": "u0166-023", "to": "u0166-024", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0166-023--u0166-024", "reason_ja": "構成要素の例を示す列挙で、エレベータのかごに続きハードディスクを挙げる。"}
+
+GROUP flow-u0167-005 / task-characterization
+IDS u0167-005 u0167-006
+EN Output An assembly consisting of components and instantiated parameter values.
+JA 出力　構成要素と、具体化されたパラメータ値から成る組立体。
+JOIN {"from": "u0167-005", "to": "u0167-006", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0167-005--u0167-006", "reason_ja": "parame- / ter は parameter の語内改行。"}
+
+GROUP flow-u0167-007 / task-characterization
+IDS u0167-007 u0167-008
+EN Features Configuration design is a form of design that is well suited to automation. However, computationally the task is usually much more demanding than analysis tasks.
+JA 特徴　構成設計は、自動化に適した設計の一形態である。ただし、通常、このタスクは計算の面で分析型タスクよりはるかに多くの処理を要求する。
+JOIN {"from": "u0167-007", "to": "u0167-008", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0167-007--u0167-008", "reason_ja": "well suited to automation の途中。"}
+
+GROUP flow-u0172-009 / task-characterization
+IDS u0172-009 u0172-010 u0172-011 u0172-012 u0172-013
+EN Goal Create a relation between two groups of objects, subjects and resources, that meets the requirements and obeys the constraints. Typical example Assignment of offices to employees. Assignment of airplanes to gates. Terminology Subject: An object (employee, airplane) that needs to get a certain resource. Resource: An object (office, gate) that can used for a certain purpose by a subject. Subject-group: A group of subject objects, usually constructed for the purpose of joint subject assignment to a resource. Allocation: A relation between a subject and a resource. Input Two object sets, one set consisting of subjects and the other set consisting of resources available for assignment. Possible additional inputs: existing assignments, component-specific requirements. Output A set of allocations of subject-resource allocations.
+JA 目標　二つの対象群、すなわち主体と資源の間に、要求を満たし制約に従う関係を作る。典型例　従業員へのオフィスの割当て。飛行機のゲートへの割当て。用語　主体：対象（従業員、飛行機）であり、特定の資源を得る必要があるもの。資源：主体が特定の目的のために使える対象（オフィス、ゲート）。主体グループ：通常、主体をまとめて一つの資源に割り当てる目的で作られる、主体となる対象のグループ。配分：主体と資源の間の関係。入力　二つの対象集合。一方は主体からなり、もう一方は割当てに利用できる資源からなる。追加の入力となりうるもの：既存の割当て、構成要素に固有の要求。出力　主体と資源の配分の集合。
+JOIN {"from": "u0172-009", "to": "u0172-010", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0172-009--u0172-010", "reason_ja": "re- / sources は resources の語内改行。"}
+JOIN {"from": "u0172-010", "to": "u0172-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0172-010--u0172-011", "reason_ja": "Assignment of airplanes to gates の途中。"}
+JOIN {"from": "u0172-011", "to": "u0172-012", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0172-011--u0172-012", "reason_ja": "cer- / tain は certain の語内改行。"}
+JOIN {"from": "u0172-012", "to": "u0172-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0172-012--u0172-013", "reason_ja": "the other set consisting of resources の途中。"}
+
+GROUP flow-u0173-003 / task-characterization
+IDS u0173-003 u0173-004
+EN Features Assignment is a relatively simple synthetic task. One can see it as a variation of configuration design, the main difference being the underlying system structure which in assignment is not a physical artifact.
+JA 特徴　割当ては比較的単純な合成型タスクであり、構成設計の一変種とみなせる。主な違いは、基礎となるシステム構造であり、割当てでは、これは物理的な人工物ではない。
+JOIN {"from": "u0173-003", "to": "u0173-004", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0173-003--u0173-004", "reason_ja": "see it as a variation の途中。"}
+
+GROUP flow-u0173-008 / list-continuation
+IDS u0173-008 u0173-009
+EN a. First, generate all the possible groupings. b. Then apply successive “select-subset” steps in which constraints and preferences are used in a specific order to filter out unwanted or less-preferred groupings.
+JA a. まず、可能なグループ分けをすべて生成する。b. 次に、「部分集合の選択」のステップを順に適用し、制約と選好を所定の順序で用いて、望ましくないグループ分けや選好の低いグループ分けを除外する。
+JOIN {"from": "u0173-008", "to": "u0173-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0173-008--u0173-009", "reason_ja": "constraints and preferences are used の主語と述語が続く。"}
+
+GROUP flow-u0176-005 / task-characterization
+IDS u0176-005 u0176-006
+EN Goal Given some goal description, generate a plan consisting of a (partially) ordered set of actions or activities that meet the goal. Typical example Planning of therapeutic actions for treating a disease.
+JA 目標　与えられた目標の記述から、（部分的に）順序付けられた、その目標を満たす行動または活動の集合からなる計画を生成する。典型例　疾患を治療するための治療行動の計画立案。
+JOIN {"from": "u0176-005", "to": "u0176-006", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0176-005--u0176-006", "reason_ja": "par- / tially は partially の語内改行。括弧も保持する。"}
+
+GROUP flow-u0176-007 / task-characterization
+IDS u0176-007 u0176-008 u0176-009
+EN Terminology Goal: the goal that one intends to achieve through carrying out the plan, e.g., cure an acute bacterial infection. Action: a basic plan element, e.g., “give antibiotic type A three times per day for a period of one week in a dosage of 500 mg.” Plan: a partially ordered collection of actions, e.g., the administration of two antibiotics in parallel. Input The goal to be achieved by the plan plus additional requirements. Output The action plan aimed at achieving the goal. Features Be aware that in many domains the term “planning” is used in a different sense. The term “planning” may map to “scheduling” in the terminology of this chapter: allocation of activities to time slots. In other domains the term “planning” has a wider meaning and covers both the task types “planning” and “scheduling.” These two types are seen frequently in combination, as scheduling takes the output of planning as input.
+JA 用語　目標：計画を実行することによって達成しようとする目標。例えば、急性細菌感染症の治癒。行動：計画の基本要素。例えば、「A型の抗生物質を、1週間にわたり、500 mgの用量で1日3回投与する」。計画：部分的に順序付けられた行動の集まり。例えば、二つの抗生物質の並行投与。入力　計画によって達成すべき目標と追加の要求。出力　目標の達成を目的とする行動計画。特徴　多くの領域で「計画立案」という用語が、異なる意味で使われていることに注意する必要がある。「計画立案」という用語が、本章の用語法では、活動を時間枠に配分する「スケジューリング」に対応する場合もある。他の領域では、「計画立案」という用語はより広い意味をもち、「計画立案」と「スケジューリング」という二つのタスク型の両方を含む。スケジューリングは計画立案の出力を入力とするため、この二つの型は、しばしば組み合わせて現れる。
+JOIN {"from": "u0176-007", "to": "u0176-008", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0176-007--u0176-008", "reason_ja": "carrying out the plan の目的語が続く。"}
+JOIN {"from": "u0176-008", "to": "u0176-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0176-008--u0176-009", "reason_ja": "in a different sense の途中。"}
+
+GROUP flow-u0176-011 / list-continuation
+IDS u0176-011 u0176-012
+EN • If the space of possible plans is not too large, use the synthesis template. The design space is determined by the set of basic plan actions plus the ways in which these elements can be combined. In some therapy-planning domains both the action set and the combinations are limited, so that the synthesis template can be used. The advantage of the synthesis template is that it will always find the “best” plan. For applying the template to planning you have to add a few simple refinements to the template. First, you have to separate the goal role from the other requirements, and use it as input for the generate step. Also, the role terminology can be made specific for planning. Figure 6.21 shows the inference structure instantiated for the planning task.
+JA • 可能な計画の空間が大きすぎない場合は、合成テンプレートを用いる。設計空間は、計画の基本行動の集合と、これらの要素を組み合わせる方法によって決まる。治療計画立案の領域によっては、行動の集合もその組合せも限られているため、合成テンプレートを使える。合成テンプレートの利点は、常に「最良」の計画を見つけることである。このテンプレートを計画立案に適用するには、簡単な改良をいくつか加える必要がある。まず、目標ロールを他の要求から分離し、生成ステップへの入力として用いなければならない。また、ロールの用語を、計画立案に固有のものにしてもよい。図6.21に、計画立案タスク向けに具体化した推論構造を示す。
+JOIN {"from": "u0176-011", "to": "u0176-012", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0176-011--u0176-012", "reason_ja": "use it as input for the generate step の途中。"}
+
+GROUP flow-u0177-022 / task-characterization
+IDS u0177-022 u0177-023
+EN Goal Given a set of predefined jobs, each of which consists of temporally sequenced activities called units, assign all the units to resources, while satisfying constraints.
+JA 目標　作業単位と呼ばれる活動を時間順に並べて構成した、あらかじめ定義されたジョブの集合が与えられたとき、制約を満たしながら、すべての作業単位を資源に割り当てる。
+JOIN {"from": "u0177-022", "to": "u0177-023", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0177-022--u0177-023", "reason_ja": "tem- / porally は temporally の語内改行。"}
+
+GROUP flow-u0178-005 / task-characterization
+IDS u0178-005 u0178-006 u0178-007 u0178-008
+EN Unit: an activity to be performed at a resource. Resource: an agent that may satisfy a demand of a unit. Constraint: a restrictive condition on the mapping of units on resources. Input A set of jobs consisting of units. Output Mapping of units on resources, in which all start and end times of units are determined. Features Scheduling problems take activities whose temporal sequences are predefined as input, while the creation of such temporal sequences of activities is a goal of planning problems. Furthermore, a resource in scheduling problems provides a time range, in which units can be occupied to satisfy their demands. It is a typical feature of scheduling problems that units are allocated on a time axis of a resource. In assignment problems, two parties of entities are considered to establish mappings between members of each party. However, the assignments are not necessarily established on a time axis as in scheduling problems, but may be done on a spatial region as in a room assignment problem. Reference This description of the scheduling template is, with permission, taken from Hori (1998) .
+JA 作業単位：ある資源で実行される活動。資源：作業単位の需要を満たしうるエージェント。制約：作業単位から資源への対応付けに対する制限条件。入力　作業単位からなるジョブの集合。出力　すべての作業単位の開始時刻と終了時刻が定められた、作業単位から資源への対応付け。特徴　スケジューリング問題は、活動の時間的な順序があらかじめ定義されているものを入力とする。一方、活動のこうした時間的な系列を作り出すことは、計画立案問題の目標である。また、スケジューリング問題における資源は、作業単位が需要を満たすために利用できる時間範囲を提供する。作業単位が資源の時間軸上に配分されることは、スケジューリング問題の典型的な特徴である。割当て問題では、二つの実体群を考え、両群の要素間に対応付けを作る。しかし、この割当ては、スケジューリング問題のように時間軸上で行われるとは限らず、部屋の割当て問題のように空間的な領域に対して行われることもある。出典　このスケジューリングテンプレートの記述は、許可を得て、Hori (1998)から転載した。
+JOIN {"from": "u0178-005", "to": "u0178-006", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0178-005--u0178-006", "reason_ja": "start and end times of units の途中。"}
+JOIN {"from": "u0178-006", "to": "u0178-007", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0178-006--u0178-007", "reason_ja": "whose temporal sequences are predefined の関係節が続く。"}
+JOIN {"from": "u0178-007", "to": "u0178-008", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0178-007--u0178-008", "reason_ja": "is, with permission, taken from Hori (1998) の出典文の途中。"}
+
+GROUP flow-u0188-004 / guideline
+IDS u0188-004 u0188-005
+EN Guideline 7-1: TALK TO PEOPLE IN THE ORGANIZATION WHO HAVE TO TALK TO EXPERTS BUT ARE NOT EXPERTS THEMSELVES
+JA 指針7-1：組織内で、専門家と話す必要があるが、自分自身は専門家ではない人に話を聞く
+JOIN {"from": "u0188-004", "to": "u0188-005", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0188-004-u0188-005", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0188-007 / guideline
+IDS u0188-007 u0188-008
+EN Guideline 7-2: AVOID DIVING INTO DETAILED, COMPLICATED THEORIES UNLESS THEIR USEFULNESS IS PROVEN
+JA 指針7-2：詳細で複雑な理論には、その有用性が実証されていない限り、深入りしない
+JOIN {"from": "u0188-007", "to": "u0188-008", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0188-007--u0188-008", "reason_ja": "指針7-2のunless条件節が続く。"}
+
+GROUP flow-u0188-010 / guideline
+IDS u0188-010 u0188-011
+EN Guideline 7-3: CONSTRUCT A FEW TYPICAL SCENARIOS WHICH YOU UNDERSTAND AT A GLOBAL LEVEL
+JA 指針7-3：全体的な水準で理解できる典型的なシナリオをいくつか作成する
+JOIN {"from": "u0188-010", "to": "u0188-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0188-010-u0188-011", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0189-009 / guideline
+IDS u0189-009 u0189-010
+EN Guideline 7-5: NAMES GIVEN TO APPLICATION TASKS DO NOT NECESSARILY MAP TO GENERIC TASK-TYPE NAMES
+JA 指針7-5：アプリケーションのタスクに付けられた名称は、必ずしも汎用的なタスク型の名称に対応するとは限らない
+JOIN {"from": "u0189-009", "to": "u0189-010", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0189-009--u0189-010", "reason_ja": "指針7-5のmap to の途中。"}
+
+GROUP flow-u0190-018 / guideline
+IDS u0190-018 u0190-019
+EN Guideline 7-7: IF YOU THINK YOU HAVE FOUND A SUITABLE TEMPLATE, CONSTRUCT AN “ANNOTATED” INFERENCE STRUCTURE
+JA 指針7-7：適切なテンプレートが見つかったと思ったら、「注釈付き」の推論構造を作成する
+JOIN {"from": "u0190-018", "to": "u0190-019", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0190-018-u0190-019", "reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。", "joined_token": "CONSTRUCT"}
+
+GROUP flow-u0191-003 / guideline
+IDS u0191-003 u0191-004
+EN Guideline 7-8: IF NO TEMPLATE SEEMS TO FIT WITH THE APPLICATION TASK, QUESTION THE KNOWLEDGE-INTENSIVE CHARACTER OF THE TASK
+JA 指針7-8：アプリケーションのタスクに適合するテンプレートが見当たらない場合は、そのタスクが知識集約型であるかどうかを問い直す
+JOIN {"from": "u0191-003", "to": "u0191-004", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0191-003--u0191-004", "reason_ja": "指針7-8の条件節に対する命令文が続く。"}
+
+GROUP flow-u0191-012 / guideline
+IDS u0191-012 u0191-013
+EN Guideline 7-10: BASE DOMAIN-SPECIFIC CONCEPTUALIZATIONS ON EXISTING DATA MODELS AS MUCH AS POSSIBLE
+JA 指針7-10：領域固有の概念化は、できる限り既存のデータモデルに基づいて行う
+JOIN {"from": "u0191-012", "to": "u0191-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0191-012--u0191-013", "reason_ja": "指針7-10のexisting data models の途中。"}
+
+GROUP flow-u0191-015 / guideline
+IDS u0191-015 u0191-016
+EN Guideline 7-11: LIMIT USE OF THE COMMONKADS KNOWLEDGE-MODELLING LANGUAGE TO CONCEPTS, SUBTYPES AND RELATIONS
+JA 指針7-11：CommonKADSの知識モデリング言語の利用は、概念、下位型、関係に限定する
+JOIN {"from": "u0191-015", "to": "u0191-016", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0191-015--u0191-016", "reason_ja": "指針7-11のknowledge-modelling language の途中。"}
+
+GROUP flow-u0192-010 / guideline
+IDS u0192-010 u0192-011
+EN Guideline 7-12: THE INFERENCE STRUCTURE IS DETAILED ENOUGH IF AND ONLY IF THE EXPLANATION IT PROVIDES US OF THE REASONING PROCESS IS SUFFICIENTLY DETAILED
+JA 指針7-12：推論構造が十分に詳細であるのは、それが与える推論過程の説明が十分に詳細である場合、かつその場合に限る
+JOIN {"from": "u0192-010", "to": "u0192-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0192-010--u0192-011", "reason_ja": "指針7-12のif and only if の途中。"}
+
+GROUP flow-u0193-014 / guideline
+IDS u0193-014 u0193-015
+EN Guideline 7-13: THE INFERENCE STRUCTURE IS DETAILED ENOUGH IF IT IS EASY TO FIND FOR EACH INFERENCE A SINGLE TYPE OF DOMAIN KNOWLEDGE THAT CAN ACT AS A STATIC ROLE FOR THIS INFERENCE
+JA 指針7-13：推論構造は、次のことが容易であれば十分に詳細である。各推論について、その推論の静的ロールとなりうる領域知識の型を一つ見つけること。
+JOIN {"from": "u0193-014", "to": "u0193-015", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0193-014--u0193-015", "reason_ja": "指針7-13のeasy to find の途中。日本語も提示された条件内容が続く。"}
+
+GROUP flow-u0195-005 / guideline
+IDS u0195-005 u0195-006
+EN Guideline 7-14: WHEN STARTING TO SPECIFY A TASK METHOD, BEGIN WITH THE CONTROL STRUCTURE
+JA 指針7-14：タスク手法の仕様を作成し始めるときは、まず制御構造から始める
+JOIN {"from": "u0195-005", "to": "u0195-006", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0195-005-u0195-006", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0195-008 / guideline
+IDS u0195-008 u0195-009
+EN Guideline 7-15: WHEN WRITING DOWN THE CONTROL STRUCTURE, DO NOT CONCERN YOURSELF TOO MUCH WITH DETAILS OF WORKING MEMORY REPRESENTATION
+JA 指針7-15：制御構造を書き記す際には、作業記憶の表現の細部にこだわりすぎない
+JOIN {"from": "u0195-008", "to": "u0195-009", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0195-008--u0195-009", "reason_ja": "指針7-15の CON- / CERN は CONCERN の語内改行。"}
+
+GROUP flow-u0195-011 / guideline
+IDS u0195-011 u0195-012
+EN Guideline 7-16: CHOOSE ROLE NAMES THAT CLEARLY INDICATE HOW THIS DATA ITEM IS USED WITHIN THE TASK
+JA 指針7-16：ロール名は、そのデータ項目がタスク内でどのように使われるかを明確に示すものを選ぶ
+JOIN {"from": "u0195-011", "to": "u0195-012", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0195-011--u0195-012", "reason_ja": "指針7-16のdata item の途中。"}
+
+GROUP flow-u0195-014 / guideline
+IDS u0195-014 u0195-015
+EN Guideline 7-17: DO NOT INCLUDE STATIC KNOWLEDGE ROLES AS PART OF TASK INPUT/OUTPUT
+JA 指針7-17：静的知識ロールをタスクの入出力の一部に含めない
+JOIN {"from": "u0195-014", "to": "u0195-015", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0195-014--u0195-015", "reason_ja": "指針7-17のtask input/output の途中。"}
+
+GROUP flow-u0195-017 / guideline
+IDS u0195-017 u0195-018
+EN Guideline 7-18: FOR REAL-TIME APPLICATIONS, CONSIDER USING A DIFFERENT REPRESENTATION THAN PSEUDOCODE FOR THE CONTROL STRUCTURE OF A TASK METHOD
+JA 指針7-18：リアルタイム・アプリケーションでは、タスク手法の制御構造に、擬似コードとは異なる表現を使うことを検討する
+JOIN {"from": "u0195-017", "to": "u0195-018", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0195-017--u0195-018", "reason_ja": "指針7-18のa different representation の途中。"}
+
+GROUP flow-u0196-005 / guideline
+IDS u0196-005 u0196-006
+EN Guideline 7-19: START WITH DEVELOPING THE GRAPHICAL REPRESENTATION OF THE INFERENCE STRUCTURE
+JA 指針7-19：まず、推論構造の図式表現を作成する
+JOIN {"from": "u0196-005", "to": "u0196-006", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0196-005-u0196-006", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0196-010 / guideline
+IDS u0196-010 u0196-011
+EN Guideline 7-22: INFERENCES THAT HAVE NO INPUT OR THAT HAVE MANY OUTPUTS ARE SUSPECT
+JA 指針7-22：入力を持たない推論や、多数の出力を持つ推論は疑ってみるべきである
+JOIN {"from": "u0196-010", "to": "u0196-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0196-010-u0196-011", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0197-004 / guideline
+IDS u0197-004 u0197-005
+EN Guideline 7-25: DO NOT BOTHER TOO MUCH ABOUT THE DYNAMICS OF ROLE OBJECTS IN THE INFERENCE STRUCTURE
+JA 指針7-25：推論構造におけるロールのオブジェクトの動的な振る舞いを、あまり気にしすぎない
+JOIN {"from": "u0197-004", "to": "u0197-005", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0197-004--u0197-005", "reason_ja": "指針7-25の OB- / JECTS は OBJECTS の語内改行。"}
+
+GROUP flow-u0197-007 / guideline
+IDS u0197-007 u0197-008
+EN Guideline 7-26: USE THE SPECIFICATION SLOT FOR A CLEAR SPECIFICATION OF WHAT THE INFERENCE IS SUPPOSED TO DO, AND POSSIBLY WHAT METHODS CAN BE CONSIDERED IN THE DESIGN PHASE
+JA 指針7-26：仕様欄を使って、推論が何をするものなのかを明確に定め、必要に応じて、設計段階でどのような手法を検討できるかも示す
+JOIN {"from": "u0197-007", "to": "u0197-008", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0197-007-u0197-008", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0197-012 / guideline
+IDS u0197-012 u0197-013
+EN Guideline 7-27: A DOMAIN-KNOWLEDGE TYPE THAT IS USED AS A STATIC ROLE BY AN INFERENCE IS NOT REQUIRED TO HAVE EXACTLY THE “RIGHT” REPRESENTATION NEEDED FOR THIS INFERENCE
+JA 指針7-27：ある推論が静的ロールとして用いる領域知識の型は、その推論が必要とする厳密に「正しい」表現になっている必要はない
+JOIN {"from": "u0197-012", "to": "u0197-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0197-012-u0197-013", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0198-003 / guideline
+IDS u0198-003 u0198-004
+EN Guideline 7-28: THE SCOPE OF THE DOMAIN KNOWLEDGE IS TYPICALLY BROADER THAN WHAT IS BEING COVERED BY THE INFERENCES
+JA 指針7-28：領域知識の範囲は、通常、推論が扱う範囲より広い
+JOIN {"from": "u0198-003", "to": "u0198-004", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0198-003--u0198-004", "reason_ja": "指針7-28のbroader than の比較節が続く。"}
+
+GROUP flow-u0200-011 / guideline
+IDS u0200-011 u0200-012
+EN Guideline 7-29: IF IT TURNS OUT TO BE DIFFICULT TO FIND INSTANCES OF CERTAIN KNOWLEDGE TYPES, RECONSIDER THIS PART OF THE SCHEMA
+JA 指針7-29：特定の知識型のインスタンスを見つけるのが難しいと分かった場合、そのスキーマの部分を再検討する
+JOIN {"from": "u0200-011", "to": "u0200-012", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0200-011--u0200-012", "reason_ja": "指針7-29のcertain knowledge types の途中。"}
+
+GROUP flow-u0201-003 / guideline
+IDS u0201-003 u0201-004
+EN Guideline 7-30: LOOK ALSO FOR EXISTING KNOWLEDGE BASES IN THE SAME DOMAIN
+JA 指針7-30：同じ領域の既存の知識ベースも探す
+JOIN {"from": "u0201-003", "to": "u0201-004", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0201-003--u0201-004", "reason_ja": "指針7-30の DO- / MAIN は DOMAIN の語内改行。"}
+
+GROUP flow-u0210-029 / list-continuation
+IDS u0210-029 u0210-030
+EN a. An outline of the task, including a description of the possible solutions or outcomes of the task; b. A description of the variables which affect the choice of solutions or outcomes; c. A list of major rules which connect the variables to the solutions or outcomes.
+JA a. 考えられる解や成果の説明を含む、タスクの概要。
+b. 解や成果の選択に影響する変数の説明。
+c. 変数を解や成果に結び付ける主要なルールの一覧。
+JOIN {"from": "u0210-029", "to": "u0210-030", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0210-029--u0210-030", "reason_ja": "solutions or outcomes of the task の途中。"}
+
+GROUP flow-u0215-005 / guideline
+IDS u0215-005 u0215-006
+EN Guideline 8-4: IN GENERAL, THE PRESENCE OF THE KNOWLEDGE ENGINEER IS REQUIRED IN A PA SESSION
+JA 指針8-4：一般に、PAの実施には知識技術者の同席が必要である
+JOIN {"from": "u0215-005", "to": "u0215-006", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0215-005--u0215-006", "reason_ja": "指針8-4の RE- / QUIRED は REQUIRED の語内改行。"}
+
+GROUP flow-u0239-006 / paragraph
+IDS u0239-006 u0239-007
+EN This provides the supplying utility with new opportunities for power load management and demand saving in the distribution grid. Better load management and demand saving have a significant impact on reducing and postponing investments by utility industries. At the same time, they serve the customer’s interest, since they allow for cost reduction by taking advantage of tailored and more flexible tariffs and client contracts.
+JA これにより、供給側の電力事業者に、配電網の電力負荷管理と需要削減の新しい機会が生まれる。負荷管理と需要削減の改善は、電力事業の投資の削減と先送りに大きな効果をもつ。同時に、顧客の利益にもなる。というのも、個々に合わせた、より柔軟な料金体系や顧客契約を活用することで、費用を削減できるからである。
+JOIN {"from": "u0239-006", "to": "u0239-007", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0239-006--u0239-007", "reason_ja": "cost reduction by taking advantage の途中。PDF239で図外本文と確認済み。"}
+
+GROUP flow-u0240-013 / paragraph
+IDS u0240-013 u0240-014
+EN microprocessors together with smart software running on top of them, as depicted in Figure 9.4. In everyday language, it is now technologically possible for software-equipped communicating devices to “talk to,” “negotiate,” “make decisions,” and “cooperate” with each other over the low-voltage grid and other media. This enables radically new approaches to utility applications. We use this concept to achieve distributed load management in a novel fashion: by a cooperating “society of intelligent devices.” Knowledge plus communication are the ingredients of intelligence in systems.
+JA マイクロプロセッサと、その上で動作する知的ソフトウェアを、図9.4のように機器に備える。日常的な言葉で言えば、ソフトウェアを備えた通信可能な機器同士が、低圧の電力網やその他の媒体を通じて「話し合い」「交渉し」「意思決定し」「協力する」ことが、技術的に可能になったのである。これによって、電力事業のアプリケーションに根本的に新しい手法を導入できる。われわれはこの考え方を用いて、協力する「知的機器の社会」による、新しい形の分散型負荷管理を実現する。知識と通信の組合せが、システムの知能の構成要素となる。
+JOIN {"from": "u0240-013", "to": "u0240-014", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0240-013--u0240-014", "reason_ja": "software-equipped communicating devices の修飾語と名詞句が続く。語中の既存ハイフンはそのまま。"}
+
+GROUP flow-u0255-005 / paragraph
+IDS u0255-005 u0255-006
+EN The relation of the communication model to the other models has been explained in the introduction to this Chapter, and is also shown in Figure 9.1. On this basis, we have defined a number of rules and guidelines for what the boundaries and connections should be of the communication model vis-à-vis the other models. These rules and guidelines are:
+JA 通信モデルと他のモデルとの関係は、本章の導入で説明し、図9.1にも示した。これに基づき、他のモデルに対して通信モデルがもつべき境界とつながりについて、いくつかの規則と指針を定めた。これらの規則と指針は、次のとおりである。
+JOIN {"from": "u0255-005", "to": "u0255-006", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0255-005-u0255-006", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0262-015 / guideline
+IDS u0262-015 u0262-016
+EN Guideline 10-1: CONSIDER SPLITTING THE BUSINESS PROCESS INTO AT LEAST TWO SUBPROCESSES: A PRIMARY PROCESS AND A SECONDARY PROCESS
+JA 指針10-1：業務プロセスを少なくとも主プロセスと副次プロセスの2つのサブプロセスに分けることを検討する
+JOIN {"from": "u0262-015", "to": "u0262-016", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0262-015-u0262-016", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0276-020 / paragraph
+IDS u0276-020 u0276-021 u0276-022
+EN scribed in a domain-independentvocabulary. We use a term such as case-description instead of residence-application. The task method for the top-level assessment task structures the reasoning process into two steps:
+JA 領域から独立した語彙で記述される点に注意されたい。例えば、case-descriptionという語を、residence-applicationの代わりに用いる。最上位の評価タスクのタスク手法は、推論過程を次の二つの段階に構造化する。
+JOIN {"from": "u0276-020", "to": "u0276-021", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0276-020--u0276-021", "reason_ja": "instead of residence-application の途中。"}
+JOIN {"from": "u0276-021", "to": "u0276-022", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0276-021--u0276-022", "reason_ja": "structures the reasoning process の目的語が続く。"}
+
+GROUP flow-u0277-006 / paragraph
+IDS u0277-006 u0277-007 u0277-008 u0277-009
+EN The task control within the ASSESS-CASE task is a simple sequence of the two subtasks. The task method introduces one additional role, namely abstracted-case. This is an example of an intermediate reasoning result, introduced by the decomposition.
+JA ASSESS-CASEタスク内の制御は、二つのサブタスクを順に実行するだけである。タスク手法では、abstracted-caseという追加のロールを一つ導入する。これは、分解によって導入された、中間的な推論結果の例である。
+JOIN {"from": "u0277-006", "to": "u0277-007", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0277-006--u0277-007", "reason_ja": "sub- / tasks は subtasks の語内改行。同書にsubtasksの非分断表記15例、sub-tasksは0例。"}
+JOIN {"from": "u0277-007", "to": "u0277-008", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0277-007--u0277-008", "reason_ja": "abstracted-caseに続く句点が別抽出されたため、句点前の空白を入れない。"}
+JOIN {"from": "u0277-008", "to": "u0277-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0277-008--u0277-009", "reason_ja": "This is an example の途中。"}
+
+GROUP flow-u0279-005 / paragraph
+IDS u0279-005 u0279-006
+EN For the rule expressions we assume that a standard set of expression operators is available, depending on the value type of the operand. For example, if the expression concerns a numeric attribute, the standard operator set is =, ≠, >, ≥, <, ≤.
+JA ルールの式には、被演算子の値型に応じた標準的な式演算子の集合が用意されていると仮定する。例えば、その式が数値属性に関するものであれば、標準的な演算子の集合は =、≠、>、≥、<、≤ である。
+JOIN {"from": "u0279-005", "to": "u0279-006", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0279-005-u0279-006", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0282-012 / paragraph
+IDS u0282-012 u0282-013
+EN Take, for example, the specification of abstract. In this inference three knowledge roles are used. The knowledge-role specifications show the domain mappings of inference roles to domain-knowledge constructs. The input role case-description is mapped onto the domain-knowledge relation residence-application. This means that all objects of residence-application can play the role of case description. Remember that residence-application is in fact a relation between an applicant and a residence. One can see a residence-application object as a conglomerate of attribute values about a certain residence and a certain applicant. This is indeed precisely what constitutes a case description in this domain. The static role abstraction-knowledge is mapped onto the domain-knowledge
+JA 例えば、abstractの仕様を見てみよう。この推論では三つの知識ロールを使う。知識ロールの仕様は、推論ロールから領域知識の構成要素への対応付けを示している。入力ロールcase-descriptionは、領域知識の関係residence-applicationに対応付けられる。これは、residence-applicationのすべてのオブジェクトが、ケース記述のロールを担えることを意味する。residence-applicationは、実際には申請者と住宅の間の関係であることを思い出されたい。residence-applicationオブジェクトは、ある住宅とある申請者に関する属性値の集まりとみなせる。これこそが、この領域のケース記述を構成するものである。静的ロールabstraction-knowledgeは、領域知識の
+JOIN {"from": "u0282-012", "to": "u0282-013", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0282-012--u0282-013", "reason_ja": "is mapped onto の途中。"}
+
+GROUP flow-u0283-007 / paragraph
+IDS u0283-007 u0283-010 u0283-008 u0283-009 u0283-011
+EN The second inference evaluate is defined in a similar manner. Note the use of SET-OF to indicate that the role consists of a set of domain objects. The use of SET-OF is not necessary for static roles, where by default we assume that it concerns a set. Noteworthy is also that the roles norm and norm-value both map onto the same domain type residence-criterion. The difference between the two roles is that the value for the truth-value attribute is filled in, but this difference is something that we cannot express in our notation. However, the difference in meaning should be clear intuitively.
+JA 第2の推論evaluateも、同様の方法で定義する。ロールが領域オブジェクトの集合から成ることを示すために、SET-OFを使っている点に注意されたい。静的ロールでは、既定で集合を扱うと仮定するため、SET-OFは不要である。また、ロールnormとnorm-valueがともに同じ領域型であるresidence-criterionに対応付けられる点も注目に値する。二つのロールの違いは、truth-value属性の値が埋められているかどうかであるが、この違いはここでの記法では表現できない。ただし、その意味の違いは直感的に明らかなはずである。
+JOIN {"from": "u0283-007", "to": "u0283-010", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0283-007--u0283-010", "reason_ja": "Note- / worthy は Noteworthy の語内改行。"}
+JOIN {"from": "u0283-010", "to": "u0283-008", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0283-010--u0283-008", "reason_ja": "roles norm and norm-value の列挙の途中。"}
+JOIN {"from": "u0283-008", "to": "u0283-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0283-008--u0283-009", "reason_ja": "norm and norm-value both map の主語と述語が続く。"}
+JOIN {"from": "u0283-009", "to": "u0283-011", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0283-009--u0283-011", "reason_ja": "the same domain type residence-criterion の型名が続く。"}
+
+GROUP flow-u0291-011 / list-continuation
+IDS u0291-011 u0291-012
+EN – One can construct editors for entering domain knowledge directly into the system which interact with the user in the vocabulary of the model.
+JA – 領域知識をシステムへ直接入力するためのエディタを構築できる。そのエディタは、モデルの語彙を用いてユーザーと対話する。
+JOIN {"from": "u0291-011", "to": "u0291-012", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0291-011--u0291-012", "reason_ja": "エディタを修飾するwhich節が同じ箇条書き項目内で続く。"}
+
+GROUP flow-u0292-003 / list-continuation
+IDS u0292-003 u0292-004 u0292-005
+EN – One can build debugging and refinement tools which spot errors and/or gaps in particular parts of a knowledge base by examining its intended usage during problem-solving. – It is possible to focus the use of machine-learning techniques to generate a particular type of knowledge, e.g., abstraction and specification knowledge.
+JA – デバッグと精緻化のためのツールを構築し、知識ベースの特定の部分が問題解決でどのように使われることを意図されているかを調べることによって、その部分の誤りや欠落を発見できる。 – 機械学習技法の利用を、特定の種類の知識、例えば抽象化知識や指定知識の生成に絞ることが可能である。
+JOIN {"from": "u0292-003", "to": "u0292-004", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0292-003--u0292-004", "reason_ja": "par- / ticular は particular の語内改行。"}
+JOIN {"from": "u0292-004", "to": "u0292-005", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0292-004--u0292-005", "reason_ja": "partic- / ular は particular の語内改行。"}
+
+GROUP flow-u0296-006 / list-continuation
+IDS u0296-006 u0296-007 u0296-008 u0296-009
+EN a. Although some of the analysis components have a functional character (e.g., task, inference), their description during analysis is that of an information object. Tasks and inferences are described in a declarative way, which easily maps onto an object specification. b. Integration and/or coordination with other systems becomes more important in the design stage. As O-O is the prevailing paradigm in contemporary software engineering, an O-O-based design of a knowledge-intensive system will make an integration easier. c. Also, because many implementation environments use an object-oriented approach, the mapping onto such an environment will be easier.
+JA a. 分析の構成要素の一部には機能的な性格があるが（例えば、タスクや推論）、分析中には情報オブジェクトとして記述される。タスクと推論は宣言的に記述されるので、オブジェクトの仕様へ容易に対応付けられる。 b. ほかのシステムとの統合や連携は、設計段階では、より重要になる。現代のソフトウェア工学ではオブジェクト指向が主流のパラダイムであるため、知識集約型システムをオブジェクト指向に基づいて設計すれば、統合が容易になる。 c. また、多くの実装環境がオブジェクト指向のアプローチを用いているため、そのような環境への対応付けも容易になる。
+JOIN {"from": "u0296-006", "to": "u0296-007", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0296-006--u0296-007", "reason_ja": "括弧内のtask, inferenceの列挙が続く。"}
+JOIN {"from": "u0296-007", "to": "u0296-008", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0296-007--u0296-008", "reason_ja": "in the design stage の途中。"}
+JOIN {"from": "u0296-008", "to": "u0296-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0296-008--u0296-009", "reason_ja": "because節の後に同じ項目cの主節が続く。"}
+
+GROUP flow-u0298-025 / guideline
+IDS u0298-025 u0298-026
+EN Guideline 11-1: IF THERE ARE NO EXTERNAL CONSTRAINTS FOR THIS STEP, DEFER IT TO AFTER STEP 3
+JA 指針11-1：この段階に外部からの制約がない場合は、実施を段階3の後へ延期する。
+JOIN {"from": "u0298-025", "to": "u0298-026", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0298-025-u0298-026", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0300-029 / guideline
+IDS u0300-029 u0300-030
+EN Guideline 11-2: BE CAREFUL WITH ALLOWING INTERRUPTS AND/OR CONCURRENCY
+JA 指針11-2：割込みや並行処理を認める際には、慎重にする。
+JOIN {"from": "u0300-029", "to": "u0300-030", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0300-029--u0300-030", "reason_ja": "指針11-2の CONCUR- / RENCY は CONCURRENCY の語内改行。"}
+
+GROUP flow-u0318-012 / list-continuation
+IDS u0318-012 u0318-011
+EN 3. Finally, the result is placed in the output role norm-value.
+JA 3. 最後に、結果を出力ロールnorm-valueに格納する.
+JOIN {"from": "u0318-012", "to": "u0318-011", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0318-012--u0318-011", "reason_ja": "出力ロールnorm-valueの後の独立抽出されたピリオド。前に空白を入れない。"}
+
+GROUP flow-u0321-056 / paragraph
+IDS u0321-056 u0321-057
+EN In the second figure (Figure 12.6) the task ABSTRACT-CASE is being carried out. As we see in the lower-left box, the abstraction inference has succeeded two times and produced two new case attributes: the age category and the household type (see the last two lines of the role abstracted-case-description. Once the inference fails, the abstraction task will be terminated.
+JA 2番目の図（図12.6）では、タスクABSTRACT-CASEが実行されている。左下の枠に示すように、抽象化推論は2回成功し、年齢カテゴリと世帯型という、ケースの二つの新しい属性を生成している（ロールabstracted-case-descriptionの最後の2行を参照）。推論が失敗すると、抽象化タスクは終了する。
+JOIN {"from": "u0321-056", "to": "u0321-057", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0321-056--u0321-057", "reason_ja": "the abstraction task の途中。"}
+
+GROUP flow-u0321-059 / paragraph
+IDS u0321-059 u0321-061 u0321-060
+EN Finally, in Figure 12.8 we see the termination of the assessment process for the sample case. All norms have been evaluated and have been found to be true for this case (see the role evaluation-results). This leads to the decision that the applicant is eligible for the
+JA 最後に、図12.8では、例示したケースの評価過程の終了がわかる。すべての規準が評価され、このケースではすべて真であることがわかっている（参照：ロールevaluation-results）。これにより、申請者には、その
+JOIN {"from": "u0321-059", "to": "u0321-061", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0321-059--u0321-061", "reason_ja": "括弧内のsee the role evaluation-results の途中。"}
+JOIN {"from": "u0321-061", "to": "u0321-060", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0321-061--u0321-060", "reason_ja": "下線付きロール名に続く閉じ括弧と句点。前に空白を入れない。"}
+
+GROUP flow-u0349-012 / list-continuation
+IDS u0349-012 u0349-013
+EN 2. Can the inference produce multiple solutions, given the same input? If the answer is yes, the inference can be used in a loop, using the control primitive NEW-SOLUTION.
+JA 2. 同じ入力から、推論が複数の解を生成できるか。できる場合は、ループ内でその推論を使用し、制御基本要素NEW-SOLUTIONを使える。
+JOIN {"from": "u0349-012", "to": "u0349-013", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0349-012-u0349-013", "reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。", "joined_token": "NEW-SOLUTION"}
+
+GROUP flow-u0383-014 / paragraph
+IDS u0383-014 u0383-016 u0383-015 u0383-017
+EN Objects of a certain class are sometimes useful to include in class diagrams2. The notation used is shown in Figure 14.21. The object name is bold underlined and followed by a colon and the name of the class it belongs to. One can also define an anonymous object by just writing :class-name in the object box. The object notation is also used in other diagrams, such as the activity diagram.
+JA クラス図に、特定のクラスのオブジェクトを含めると有用な場合がある2。使用する表記法を図14.21に示す。オブジェクト名は太字と下線で示し、その後にコロンと、そのオブジェクトが属するクラス名を続ける。また、単に:class-nameと書くだけで、オブジェクトの枠内に匿名オブジェクトを定義することもできる。オブジェクトの表記法は、ほかの図、例えばアクティビティ図でも使われる。
+JOIN {"from": "u0383-014", "to": "u0383-016", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0383-014--u0383-016", "reason_ja": "by just writing の途中。下線を図扱いした単位を通常本文に戻す。"}
+JOIN {"from": "u0383-016", "to": "u0383-015", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0383-016--u0383-015", "reason_ja": "writing :class-name in the object box の途中。"}
+JOIN {"from": "u0383-015", "to": "u0383-017", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0383-015--u0383-017", "reason_ja": "other diagrams, such as の同一文が続く。"}
+
+GROUP flow-u0410-023 / paragraph
+IDS u0410-023 u0410-024
+EN through the core to a steam generator that drives a turbine. This creates forces on the core as a result of which it will vibrate within the reactor vessel. This generates noise that can be measured with the help of the neutron detectors located around the vessel. An example of a measured noise spectrum is displayed in Figure 15.8. It shows the energy fluctuations measured by the neutron detectors as a function of the frequency. It is the specialist’s task to interpret the meaning and importance of these fluctuations.
+JA 炉心を通り、タービンを駆動する蒸気発生器へとポンプで送られる。これによって炉心に力が加わり、原子炉容器の中で振動する。その結果、雑音が発生し、容器の周囲に置いた中性子検出器で測定できる。測定した雑音スペクトルの例を図15.8に示す。中性子検出器で測定したエネルギーの変動を、周波数の関数として示したものである。この変動の意味と重要性を解釈することが、専門家のタスクである。
+JOIN {"from": "u0410-023", "to": "u0410-024", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0410-023--u0410-024", "reason_ja": "noise that can be measured の途中。PDF410で図外本文と確認済み。"}
+
+GROUP flow-u0412-018 / list-continuation
+IDS u0412-018 u0412-019
+EN KM-a As a preliminary part of the domain layer of the knowledge model, make a glossary of important domain concepts and a first-cut domain-specific ontology (cf. Chapter 7).
+JA KM-a　知識モデルの領域層の予備的な作業として、重要な領域概念の用語集と、領域固有のオントロジーの初案を作る（第7章を参照）。
+JOIN {"from": "u0412-018", "to": "u0412-019", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0412-018--u0412-019", "reason_ja": "make a glossary の途中。KM-aという同じ作業項目である。"}
+
+GROUP flow-u0412-021 / list-continuation
+IDS u0412-021 u0412-022
+EN OM-b Develop the organization model for the envisaged new situation, with knowledge system introduced.
+JA OM-b　知識システムを導入した、想定する新しい状況について組織モデルを作成する。
+JOIN {"from": "u0412-021", "to": "u0412-022", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0412-021--u0412-022", "reason_ja": "knowledge system introduced の途中。OM-bという同じ作業項目である。"}
+
+GROUP flow-u0412-023 / list-continuation
+IDS u0412-023 u0412-024
+EN TM-a Make a first version of the task model for the existing mathematical signal-processing software system.
+JA TM-a　既存の数学的信号処理ソフトウェアシステムについて、タスクモデルの初版を作る。
+JOIN {"from": "u0412-023", "to": "u0412-024", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0412-023--u0412-024", "reason_ja": "signal-processing は複合語のハイフンを保持し、空白なしで結合する。TM-aという同じ作業項目である。"}
+
+GROUP flow-u0412-025 / list-continuation
+IDS u0412-025 u0412-026
+EN TM-b Make a first version of the task model for the noise interpretation tasks of the expert.
+JA TM-b　専門家が行う雑音解釈タスクについて、タスクモデルの初版を作る。
+JOIN {"from": "u0412-025", "to": "u0412-026", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-concepts-flow/samepage-additions-proposal.json", "source_decision_id": "u0412-025--u0412-026", "reason_ja": "tasks of the expert の途中。TM-bという同じ作業項目である。"}
+
+GROUP flow-u0458-004 / bibliography
+IDS u0458-004 u0458-005
+EN Akkermans, J. M., Ygge, F., and Gustavsson, R. (1996). Homebots: Intelligent decentralized services for energy management. In Schreinemakers, J., editor, Knowledge Management – Organization, Competence and Methodology, pp. 128–142. Würzburg, Germany, Ergon Verlag.
+JA Akkermans, J. M., Ygge, F., and Gustavsson, R. (1996). Homebots: Intelligent decentralized services for energy management. In Schreinemakers, J., editor, Knowledge Management – Organization, Competence and Methodology, pp. 128–142. Würzburg, Germany, Ergon Verlag. ［訳題：Homebots：エネルギー管理のための知的な分散サービス］ ［訳題：収録書『Knowledge Management – Organization, Competence and Methodology』：知識管理―組織、能力、方法論］
+JOIN {"from": "u0458-004", "to": "u0458-005", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": true}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0458-004-u0458-005", "reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。", "joined_token": "Methodology"}
+
+GROUP flow-u0459-029 / bibliography
+IDS u0459-029 u0460-003
+EN Hori, M. (1998). Scheduling knowledge model in CommonKADS. Technical Report Research Report RT0233, Tokyo Research Laboratory, IBM Japan.
+JA Hori, M. (1998). Scheduling knowledge model in CommonKADS. Technical Report Research Report RT0233, Tokyo Research Laboratory, IBM Japan. ［訳題：CommonKADSにおけるスケジューリング知識モデル］
+JOIN {"from": "u0459-029", "to": "u0460-003", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": " ", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0459-029-u0460-003", "reason_ja": "全471物理ページ境界の端点実読で検出し、前後の日英を対照。図表・コードの挿入後へ続く、同一の文または段落であることを確認。原ページ属性を保持した継続リンクとして表示する。"}
+
+GROUP flow-u0460-028 / bibliography
+IDS u0460-028 u0461-003
+EN Post, W., Koster, R. W., Sramek, M., Schreiber, A. Th., Zocca, V., and de Vries, B. (1996). FreeCall: A system for emergency-call handling support. Methods of Information in Medicine, 35(3):242–255.
+JA Post, W., Koster, R. W., Sramek, M., Schreiber, A. Th., Zocca, V., and de Vries, B. (1996). FreeCall: A system for emergency-call handling support. Methods of Information in Medicine, 35(3):242–255. ［訳題：FreeCall：緊急通報対応を支援するシステム］
+JOIN {"from": "u0460-028", "to": "u0461-003", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": " ", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0460-028-u0461-003", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0461-005 / bibliography
+IDS u0461-005 u0461-006
+EN Puppe, F. (1990). Problemlösungsmethoden in Expertensystemen. Studienreihe Informatik. Berlin, Springer-Verlag.
+JA Puppe, F. (1990). Problemlösungsmethoden in Expertensystemen. Studienreihe Informatik. Berlin, Springer-Verlag. ［訳題：エキスパートシステムにおける問題解決手法／シリーズ名：情報学研究叢書］
+JOIN {"from": "u0461-005", "to": "u0461-006", "en": {"joiner": "", "remove_trailing_hyphen": false}, "ja": {"joiner": "", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0461-005-u0461-006", "reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。", "joined_token": "Springer-Verlag"}
+
+GROUP flow-u0461-029 / bibliography
+IDS u0461-029 u0461-030 u0462-003
+EN Tu, S. W., Eriksson, H., Gennari, J. H., Shahar, Y., and Musen, M. A. (1995). Ontology-based configuration of problem-solving methods and generation of knowledge acquisition tools: The application of PROTÉGÉ-II to protocol-based decision support. Artificial Intelligence in Medicine, 7(5).
+JA Tu, S. W., Eriksson, H., Gennari, J. H., Shahar, Y., and Musen, M. A. (1995). Ontology-based configuration of problem-solving methods and generation of knowledge acquisition tools: The application of PROTÉGÉ-II to protocol-based decision support. Artificial Intelligence in Medicine, 7(5). ［訳題：オントロジーに基づく問題解決手法の構成と知識獲得ツールの生成：プロトコルに基づく意思決定支援へのPROTÉGÉ-IIの適用］
+JOIN {"from": "u0461-029", "to": "u0461-030", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": " ", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0461-029-u0461-030", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+JOIN {"from": "u0461-030", "to": "u0462-003", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": " ", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0461-030-u0462-003", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0462-007 / bibliography
+IDS u0462-007 u0462-008 u0462-009
+EN van Harmelen, F., Wielinga, B. J., Bredeweg, B., Schreiber, A. Th., Karbach, W., Reinders, M., Voss, A., Akkermans, J. M., Bartsch-Spörl, B., and Vinkhuyzen, E. (1992). Knowledge-level reflection. In Pape, B. L. and Steels, L., editors, Enhancing the Knowledge Engineering Process – Contributions from ESPRIT, pp. 175–204. Amsterdam, Elsevier Science.
+JA van Harmelen, F., Wielinga, B. J., Bredeweg, B., Schreiber, A. Th., Karbach, W., Reinders, M., Voss, A., Akkermans, J. M., Bartsch-Spörl, B., and Vinkhuyzen, E. (1992). Knowledge-level reflection. In Pape, B. L. and Steels, L., editors, Enhancing the Knowledge Engineering Process – Contributions from ESPRIT, pp. 175–204. Amsterdam, Elsevier Science. ［訳題：知識レベルの省察］ ［訳題：収録書：知識工学プロセスの改善―ESPRITからの貢献］
+JOIN {"from": "u0462-007", "to": "u0462-008", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": true}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0462-007-u0462-008", "reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。", "joined_token": "Akkermans"}
+JOIN {"from": "u0462-008", "to": "u0462-009", "en": {"joiner": " ", "remove_trailing_hyphen": false}, "ja": {"joiner": " ", "remove_trailing_hyphen": false}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0462-008-u0462-009", "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。"}
+
+GROUP flow-u0462-012 / bibliography
+IDS u0462-012 u0462-013
+EN Waern, A., Höök, K., Gustavsson, R., and Holm, P. (1993). The CommonKADS Communication Model. Esprit Project P5248 Deliverable KADS-II/M3/SICS/TR/003, Swedish Institute of Computer Science, Stockholm. Available from the CommonKADS Website.
+JA Waern, A., Höök, K., Gustavsson, R., and Holm, P. (1993). The CommonKADS Communication Model. Esprit Project P5248 Deliverable KADS-II/M3/SICS/TR/003, Swedish Institute of Computer Science, Stockholm. Available from the CommonKADS Website. ［訳題：CommonKADS通信モデル］ ［CommonKADSのウェブサイトから入手可能。］
+JOIN {"from": "u0462-012", "to": "u0462-013", "en": {"joiner": "", "remove_trailing_hyphen": true}, "ja": {"joiner": "", "remove_trailing_hyphen": true}, "source_proposal": "workflow/restore-boundary-flow-proposal.json", "source_decision_id": "cont-u0462-012-u0462-013", "reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。", "joined_token": "Esprit"}

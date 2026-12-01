@@ -1,0 +1,31 @@
+{
+  "packet_id": "pp469-472",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0462-028",
+      "page": 462,
+      "kind": "paragraph",
+      "en": "Zuboff, S. (1987). In the Age of the Smart Machine. New York, Free Press.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0463-003",
+      "page": 463,
+      "kind": "paragraph",
+      "en": "Zweben, M., Davis, E., Daun, B., and Deale, M. J. (1993). Scheduling and rescheduling with iterative repair. IEEE Transactions on Systems, Man, and Cybernetics, 23(6):1588–1596.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0463-004",
+      "page": 463,
+      "kind": "paragraph",
+      "en": "Zweben, M. and Fox, M. S. (1994). Intelligent Scheduling. San Mateo, CA, Morgan Kaufmann Publishers.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": []
+}

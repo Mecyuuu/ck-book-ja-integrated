@@ -1,0 +1,832 @@
+id	pdf_page	kind	protected	source_text	ja
+u0204-001	204	heading	True	8	
+u0204-002	204	heading	False	Knowledge-Elicitation Techniques	
+u0204-003	204	figure_label	False	Key points of this chapter:	
+u0204-004	204	figure_label	False	• Knowledge elicitation is the process of getting the data needed for knowledge modelling.	
+u0204-005	204	figure_label	False	• A number of elicitation techniques exist.In this chapter we discuss a small set of frequently used techniques, namely interviews, protocol analysis, laddering, concept sorting, and repertory grids.	
+u0204-006	204	figure_label	False	• Different techniques are useful for different types of expertise data.	
+u0204-007	204	figure_label	False	• In a scenario we show how these techniques can be applied to the knowledge-modelling activities described in Chapter 7.	
+u0204-008	204	heading	False	8.1 Introduction	
+u0204-009	204	paragraph	False	This chapter discusses the problem of knowledge elicitation. Knowledge elicitation comprises a set of techniques and methods that attempt to elicit knowledge of a domain specialist through some form of direct interaction with that expert. The domain specialist, usually called the “expert,” is a person that possesses knowledge about solving the application task we are interested in (cf. the “knowledge provider” role in Figure 2.6).	
+u0204-010	204	paragraph	False	We begin by reviewing the nature and characteristics of the elicitation activity. Next, we consider the different types of expert who may be encountered. We then look at a range of methods and techniques for elicitation. We illustrate the use of these techniques with an example of an elicitation scenario. In this example it will become clear how elicitation techniques can be used to support the knowledge-modelling activities described in Chapter 7. The example concerns an application in which offices are assigned to employees. In the example we make use of an knowledge-elicitation tool set named PC-PACK, which	
+u0205-001	205	running_header	False	Chapter 8	
+u0205-002	205	page_number	True	188	
+u0205-003	205	paragraph	False	supports the use of the techniques. This scenario and a demo version of the PC-PACK tools can be downloaded from the CommonKADS website.	
+u0205-004	205	paragraph	False	Throughout, the emphasis is on practical ways and means of performing elicitation. The use of an example will show how different techniques and tools can be used together synergistically, within the context of a knowledge-modelling methodology such as CommonKADS.	
+u0205-005	205	heading	False	8.2 Characteristics of Knowledge Elicitation	
+u0205-006	205	paragraph	False	Elicitation can be seen as providing the material for knowledge modelling. The material is not completely “raw”: the result of applying an elicitation technique is usually some structured form of data, e.g., markups, diagrams, lists of terms, formulas, informal rules, and so on. It is important to realize that one should not try to get real formal descriptions out of an elicitation technique. Imposing formal representations on elicitation typically leads to strong biases in the elicitation process and often results in bad data. Elicitation should be focused and structured, but also as open as possible. It is the task of knowledge modelling to convert the elicited material into a more formal description of the problem-solving process.	
+u0205-007	205	paragraph	False	The people who carry out knowledge elicitation and analysis, the knowledge engineers (also called “knowledge analysts”), are typically not people with a deep knowledge of the application domain. In the simplest case, the knowledge engineer may be able to gather information from a variety of nonhuman resources: textbooks, technical manuals, case studies, and so on. However, in most cases one needs actually to consult a practicing expert. This may be because there isn’t the documentation available, or because real expertise derives from practical experience in the domain, rather than from a reading of standard texts. Few knowledge models are ever built without recourse to experts at some stage. Those models not informed by actual expert understanding and practice are often the poorer for it. Two questions dominate in knowledge elicitation:	
+u0205-008	205	paragraph	False	1. How do we get experts to tell us, or else show us, what they do?	
+u0205-009	205	paragraph	False	2. How do we determine what constitutes their problem-solving competence?	
+u0205-010	205	paragraph	False	The task is enormous, particularly in the context of large applications. There are a variety of circumstances which contrive to make the problem even harder. Much of the power of human expertise lies in laid-down experience, gathered over a number of years, and represented as heuristics. A heuristic is defined as a rule of thumb or generally proven method to obtain a result given particular information. Often the expertise has become so routinized that experts no longer know what they do or why.	
+u0205-011	205	paragraph	False	There are obviously clear commercial reasons to try to make knowledge elicitation an effective process. We would like to be able to use techniques that will minimize the effort spent in gathering, transcribing, and analyzing an expert’s knowledge. We would like to	
+u0206-001	206	running_header	False	Knowledge-Elicitation Techniques	
+u0206-002	206	page_number	True	189	
+u0206-003	206	paragraph	False	minimize the time spent with expensive and scarce domain specialists. And, of course, we would like to maximize the yield of usable knowledge.	
+u0206-004	206	paragraph	False	There are also sound engineering reasons why we would like to make knowledge elicitation a systematic process. We would like the procedures of knowledge elicitation to become common practice and conform to clear standards. This will help ensure that the results are robust, that they can be used on various experts in a wide range of contexts by any competent knowledge engineer. We also hope to make our techniques reliable. This will mean that they can be applied with the same expected utility by different knowledge engineers. But however systematic we want to be, our analysis must of necessity begin with the expert.	
+u0206-005	206	heading	False	8.3 On Experts	
+u0206-006	206	paragraph	False	Experts come in all shapes and sizes. Ignoring the nature of your expert is a potential pitfall in knowledge elicitation. A coarse guide to a typology of experts might make the issues clearer. Let us take three categories we shall refer to as “academics,” “practitioners,” and “samurai.” In practice experts may embody elements of all three types. Each of these types of expert differs along a number of dimensions. These include the outcome of their expert deliberations, the problem-solving environment they work in, the state of the knowledge they possess (both its internal structure and its external manifestation), their status and responsibilities, their source of information, and the nature of their training.	
+u0206-007	206	heading	False	8.3.1 Three Types of Expert	
+u0206-008	206	paragraph	False	On the basis of these dimensions we can distinguish three different types of expert:	
+u0206-009	206	paragraph	False	1. The academic type regards his domain as having a logically organized structure. Generalizations over the laws and behavior of the domain are important to the academic type. Theoretical understanding is prized. Part of the function of such experts may be to explicate, clarify, and teach others. Thus they talk a lot about their domains. They may feel an obligation to present a consistent story both for pedagogic and professional reasons. Their knowledge is likely to be well structured and accessible. These experts may suppose that the outcome of their deliberations should be the correct solution of a problem. They believe that the problem can be solved by the appropriate application of theory. They may, however, be remote from everyday problem-solving.	
+u0206-010	206	paragraph	False	2. The practitioner class on the other hand is engaged in constant day- to-day problem-solving in the domain. For them specific problems and events are the reality. Their practice may often be implicit and what they desire as an outcome is a decision that works within the constraints and resource limitations in which they are working. It may be that the generalized theory of the academic is poorly articulated in the practitioner. For the practitioner heuristics dominate and theory is sometimes thin on the ground.	
+u0207-001	207	running_header	False	Chapter 8	
+u0207-002	207	page_number	True	190	
+u0207-003	207	paragraph	False	3. The samurai is a pure performance expert — the only reality is the performance of action to secure an optimal performance. Practice is often the only training and responses are often automatic. Samurai usually explicate their knowledge verbally.	
+u0207-004	207	paragraph	False	One can see this sort of division in any complex domain. Consider, for example, medical domains where we have professors of the subject, busy house staff working the wards, and medical ancillary staff performing many important but repetitive clinical activities.	
+u0207-005	207	paragraph	False	The knowledge engineer must be alert to these differences because the various types of expert will perform very differently in knowledge-elicitation situations. The academics will be concerned about demonstrating mastery of the theory. They will devote much effort to characterizing the scope and limitations of the domain theory. Practitioners, on the other hand, are driven by the cases they are solving from day to day. They have often compiled or routinized any declarative descriptions of the theory that supposedly underlie their problem-solving. The performance samurai will more often than not turn any knowledge-elicitation interaction into a concrete performance of the task — simply exhibiting their skill.	
+u0207-006	207	heading	False	8.3.2 Human Limitations and Biases	
+u0207-007	207	paragraph	False	But there is more to say about the nature of experts and this is rooted in general principles of human information processing. Psychology has demonstrated the limitations, biases, and prejudices that pervade all human decision-making — expert or novice. To illustrate, consider the following facts, all potentially crucial to the enterprise of knowledge elicitation.	
+u0207-008	207	paragraph	False	It has been shown repeatedly that the context in which one encodes information is the best one for recall. It is possible, then, that experts may not have access to the same information when in a knowledge-elicitation interview as they do when actually performing the task. So there are good psychological reasons to use techniques which involve observing the expert actually solving problems in the normal setting. In short, protocol analysis techniques may be necessary, but will not be sufficient for effective knowledge elicitation.	
+u0207-009	207	paragraph	False	Consider also the issue of biases in human cognition. One well-known problem is that humans are poor at manipulating uncertain or probabilistic evidence. This may be important in knowledge elicitation for those domains that require a representation of uncertainty. Consider the rule:	
+u0207-010	207	code	True	"IF
+the engine will not turn over AND
+the lights do not come on
+THEN
+the battery is flat with probability X"	
+u0207-011	207	paragraph	False	This seems like a reasonable rule, but what is the value of X — should it be 0.9, 0.95, 0.79? The value that is finally decided upon will have important consequences for the working of the system, but it is very difficult to decide upon it in the first place. Medical	
+u0208-001	208	running_header	False	Knowledge-Elicitation Techniques	
+u0208-002	208	page_number	True	191	
+u0208-003	208	paragraph	False	diagnosis is a domain full of such probabilistic rules, but even expert physicians cannot accurately assess the probability values.	
+u0208-004	208	paragraph	False	In fact there are a number of documented biases in human cognition which lie at the heart of this problem (Kahneman et al. 1982). People are known to undervalue prior probabilities, to use the ends and middle of the probability scale rather than the full range, and to anchor their responses around an initial guess. Cleaves (1987) lists a number of cognitive biases likely to be found in knowledge elicitation, and makes suggestions about how to avoid them. However, many knowledge engineers prefer to avoid the use of uncertainty wherever possible.	
+u0208-005	208	paragraph	False	Cognitive bias is not limited to the manipulation of probability. A series of experiments has shown that systematic patterns of error occur across a number of apparently simple logical operations. For example, modus tollens states that if “A implies B’ is true, and “not B” is true, then “not A” must be true. However, people, whether expert in a domain or not, make errors on this rule. This is in part due to an inability to reason with contrapositive statements. Also in part it depends on what A and B actually represent. In other words, they are affected by the content. This means that one cannot rely on the veracity of experts’ (or indeed anyone’s) reasoning.	
+u0208-006	208	paragraph	False	All this evidence suggests that human reasoning, memory, and knowledge representation is rather more subtle than might be thought at first sight. The knowledge engineer should be alert to some of the basic findings emanating from cognitive psychology. While no text is perfect as a review of bias in problem-solving, the book by Meyer and Booker (1991) is reasonably comprehensive.	
+u0208-007	208	heading	False	8.4 Elicitation Techniques	
+u0208-008	208	paragraph	False	The techniques we will describe are methods that we have found in our work to be both useful and complementary. We can subdivide them into natural and contrived methods. The distinction is a simple one. A method is described as natural if it is one an expert might informally adopt when expressing or displaying expertise. Such techniques include interviews or observing actual problem-solving. There are other methods we will describe in which the expert undertakes a contrived task. The task elicits expertise in ways that are not usually familiar to an expert.	
+u0208-009	208	paragraph	False	It is worth noting that Schweikert et al. (1987) found an expert’s own opinion of the worth of a technique no guide to its real value. In methods such as sorting we have a situation in which the expert is trying to demonstrate expertise in a nonnatural or contrived manner. He might be quite used to chatting about his field of expertise, but sorting is different and experts are suspicious of it. Experts may in fact feel they are performing badly with such methods. However, on analysis one finds that the yield of knowledge is as good and sometimes even better than for noncontrived elicitation techniques (Shadbolt and Burton 1989).	
+u0209-001	209	running_header	False	Chapter 8	
+u0209-002	209	page_number	True	192	
+u0209-003	209	paragraph	False	In this chapter we discuss five types of techniques:	
+u0209-004	209	paragraph	False	1. Interviewing	
+u0209-005	209	paragraph	False	2. Protocol analysis	
+u0209-006	209	paragraph	False	3. Laddering	
+u0209-007	209	paragraph	False	4. Concept sorting	
+u0209-008	209	paragraph	False	5. Repertory grids	
+u0209-009	209	paragraph	False	The first two elicitation methods are both natural under the definition above. The other three techniques — laddering, concept sorting, and repertory grids — are more contrived. In the rest of this section we discuss the individual techniques. In the following section the use of these techniques is demonstrated in a practical example.	
+u0209-010	209	heading	False	8.4.1 Interviewing	
+u0209-011	209	paragraph	False	Almost everyone starts knowledge elicitation with one or more interviews. The interview is the most commonly used knowledge-elicitation technique and takes many forms, from the completely unstructured interview to the formally planned, structured interview.	
+u0209-012	209	paragraph	False	Unstructured interview Unstructured interviews have no agenda (or, at least, no detailed agenda) set either by the knowledge engineer or by the expert. Of course, this does not mean that the knowledge engineer has no goals for the interview, but it does mean that she has considerable scope for proceeding: there are few constraints. The advantages of this approach stem from this lack of constraints. First, the approach can be used whenever one of the goals of the interview is that the expert and the knowledge engineer establish a good relationship. There are no formal barriers to the discussion, ranging as either participant sees fit. Second, the engineer can get a broad view of the topic easily; she can “fill in the gaps” in her own perceived knowledge of the domain, thereby making herself more comfortable with her mental model. Third, the expert can describe the domain in a way with which he is familiar, discussing topics that he considers important and ignoring those he considers uninteresting.	
+u0209-013	209	paragraph	False	The disadvantages are clear enough. The lack of structure can lead to inefficiency. The expert may be unnecessarily verbose. He may concentrate on topics whose importance he exaggerates. The coverage of the domain may be too patchy. The data acquired may be difficult to integrate, either because the data do not form a unity, or because there are inconsistencies. This last will be an even more likely occurrence if the information provided by several experts is to be collated.	
+u0209-014	209	paragraph	False	Structured interview The structured interview is a formal version of the interview in which the knowledge engineer plans and directs the session. The structured interview has the advantage that it provides structured transcripts that are easier to analyze than unstructured chat.	
+u0210-001	210	running_header	False	Knowledge-Elicitation Techniques	
+u0210-002	210	page_number	True	193	
+u0210-003	210	figure_label	False	Probe code	
+u0210-004	210	figure_label	False	Question template	
+u0210-005	210	figure_label	False	Effect	
+u0210-006	210	figure_label	False	P1	
+u0210-007	210	figure_label	False	Converts an assertion into a rule	
+u0210-008	210	figure_label	False	Why would you do that?	
+u0210-009	210	figure_label	False	P2	
+u0210-010	210	figure_label	False	Generates lower-order rules	
+u0210-011	210	figure_label	False	How would you do that?	
+u0210-012	210	figure_label	False	P3	
+u0210-013	210	figure_label	False	Reveals the generality of the rule and may generate other rules	
+u0210-014	210	figure_label	False	When would you do that? Is <the rule> always the case?	
+u0210-015	210	figure_label	False	P4	
+u0210-016	210	figure_label	False	Generates more rules	
+u0210-017	210	figure_label	False	What alternatives to <the prescribed action/decision> are there?	
+u0210-018	210	figure_label	False	P5	
+u0210-019	210	figure_label	False	Generates rules for when current condition does not apply	
+u0210-020	210	figure_label	False	What if it were not the case that	
+u0210-021	210	figure_label	False	<currently true condition>?	
+u0210-022	210	figure_label	False	P6	
+u0210-023	210	figure_label	False	Used to generate further dialogue if expert dries up	
+u0210-024	210	figure_label	False	Can you tell me more about	
+u0210-025	210	figure_label	False	<any subject already mentioned>?	
+u0210-026	210	caption	False	Table 8.1 Probes to elicit further information in structured interviews.	
+u0210-027	210	paragraph	False	The formal interview we have specified here constrains the provider-elicitor dialogue to the general principles of the domain. Experts do not work through a particular scenario extracted from the domain by the elicitor; rather the experts generate their own scenarios as the interview progresses. The structure of the interview is as follows.	
+u0210-028	210	paragraph	False	1. Ask the expert to give a brief (10-minute) outline of the target task, including the following information:	
+u0210-029	210	paragraph	False	a. An outline of the task, including a description of the possible solutions or outcomes	
+u0210-030	210	paragraph	False	of the task; b. A description of the variables which affect the choice of solutions or outcomes; c. A list of major rules which connect the variables to the solutions or outcomes.	
+u0210-031	210	paragraph	False	2. Take each rule elicited in stage 1; ask when it is appropriate and when it is not. The aim is to reveal the scope (generality and specificity) of each existing rule, and hopefully generate some new rules.	
+u0210-032	210	paragraph	False	3. Repeat stage 2 until it is clear that the expert will not produce any new information.	
+u0210-033	210	paragraph	False	The task selection is important. The scope of the task should be relatively small and should typically be guided by an initial model selection (e.g., a task template). It is also important in this technique to be specific about how to perform stage 2. We have found that it is helpful to constrain the elicitor’s interventions to a specific set of probes, each with a specific function. Table 8.1 contains a list of probes which will help in stage 2.	
+u0211-001	211	running_header	False	Chapter 8	
+u0211-002	211	page_number	True	194	
+u0211-003	211	paragraph	False	The idea here is that the elicitor engages in a type of slot/filler dialogue. Listening out for relevant concepts and relations imposes a large cognitive load on the elicitor. The provision of fixed linguistic forms within which to ask questions about concepts, relations, attributes,and values makes the elicitor’s job very much easier. It also provides sharply focused transcripts which facilitate the process of extracting usable knowledge. Of course, there will be instances when none of the above probes are appropriate (such as the case when the elicitor wants the expert to clarify something). However, you should try to keep these interjections to a minimum. The point of specifying such a fixed set of linguistic probes is to constrain the expert into giving you all, and only, the information you want.	
+u0211-004	211	paragraph	False	The sample of dialogue below is taken from a real interview of this kind. It is the transcript of an interview by a knowledge engineer (KE) with an expert (EX) on fault diagnosis of a visual display unit (VDU). Also, the type of probe by the knowledge engineer is indicated. In the transcripts we use the symbol + to represent a pause in the dialogue.	
+u0211-005	211	code	True	"EX
+I actually checked the port of the computer
+KE [P1]
+Why did you check the port?
+EX
+If it’s been lightning recently then it’s a good idea to
+check the port + because lightning tends to dam-
+age the ports
+KE [P4]
+Are there any alternatives to that problem?
+EX
+Yes, that ought to be prefaced by saying do that if it was
+several keys with odd effects + not necessar-
+ily all of them,
+but more than two
+KE [P1]
+Why does it have to be more than two?
+EX
+Well if it was only one or two keys doing funny things then
+the thing to do is check they’re closing properly + speed
+would affect all keys, parity would
+af-
+fect about half the keys"	
+u0211-006	211	paragraph	False	This is quite a rich piece of dialogue. From this section of the interview alone we can extract the following rules.	
+u0211-007	211	code	True	"IF
+there has been recent lightning
+THEN
+check port for damage"	
+u0211-008	211	code	True	"IF
+there are two or fewer malfunctioning keys
+THEN
+check the key contacts"	
+u0211-009	211	code	True	"IF
+about half the keyboard is malfunctioning
+THEN
+check the parity"	
+u0211-010	211	code	True	"IF
+the whole keyboard is malfunctioning
+THEN
+check the speed"	
+u0211-011	211	paragraph	False	Of course, these rules may need refining in later elicitation sessions, but the text of the dialogue shows how the use of the specific probes has revealed a well-structured response	
+u0212-001	212	running_header	False	Knowledge-Elicitation Techniques	
+u0212-002	212	page_number	True	195	
+u0212-003	212	paragraph	False	from the expert. A possible second-phase elicitation technique would be to present these rules back to the expert and ask about their truthfulness, scope and so forth. One can also apply the teach-back technique of Johnson & Johnson (1987). This involves creating an intermediate representation of the knowledge acquired, which is then ”taught back” to the expert, who can then check or, if necessary, amend the information.	
+u0212-004	212	paragraph	False	Potential pitfalls In all interview techniques (and in some of the other generic techniques as well) there exist a number of dangers that have become familiar to knowledge engineers.	
+u0212-005	212	paragraph	False	One problem is that experts will only produce what they can verbalize. If there are nonverbalizable aspects to the domain, the interview will not recover them. This can arise from two causes. It may be that the knowledge was never explicitly represented or articulated in terms of language (consider, for example, pattern recognition expertise). Then there is the situation where the knowledge was originally learned explicitly in a propositional or language-like form. However, in the course of experience it has become routinized or automized. We often use computing analogy to refer to this situation and speak of the expert as having compiled the knowledge.	
+u0212-006	212	paragraph	False	This can happen to such an extent that experts may regard the complex decisions they make as based on hunches or intuitions . Nevertheless, these decisions are based upon large amounts of remembered data and experience, and the continual application of strategies. In this situation they tend to give black box replies: ”I don’t know how I do that....”, ”It is obviously the right thing to do.... .”	
+u0212-007	212	paragraph	False	Another problem arises from the observation that people (and experts in particular) often seek to justify their decisions in any way they can. It is a common experience of the knowledge engineer to get a perfectly valid decision from an expert, and then to be given a spurious justification.	
+u0212-008	212	paragraph	False	For these and other reasons we have to supplement interviews with additional methods of elicitation. Elicitation should always consist of a program of techniques and methods. We discuss a set of techniques in the remainder of this section.	
+u0212-009	212	paragraph	False	When to use Unstructured interviews are usually only carried out in the early stages of the modelling process, e.g., during organizational analysis or at the start of the knowledge identification phase. The structured interview is particularly useful in the knowledge refinement stage, in which the knowledge bases need to be “filled.” The probes direct the search for missing knowledge pieces. The structured interview also provides useful information in the later phases of knowledge identification and during initial knowledge specification, e.g., to get information about key concepts and relations.	
+u0212-010	212	paragraph	False	A good guideline is to tape every structured interview and to create a transcript from it. During unstructured interviews one can just take notes, although a transcript can have an added value, e.g., for creating a glossary. The transcript can be used in knowledge-analysis tools such as PC-PACK to create markups in order to identify potential concepts, properties, and relations.	
+u0213-001	213	running_header	False	Chapter 8	
+u0213-002	213	page_number	True	196	
+u0213-003	213	heading	False	8.4.2 Protocol Analysis	
+u0213-004	213	paragraph	False	Protocol analysis (PA) is a generic term for a number of different ways of performing some form of analysis of the expert(s) actually solving problems in the domain. In all cases the engineer takes a record of what the expert does — preferably by video- or audiotape — or at least by written notes. Protocols are then made from these records and the knowledge engineer tries to extract meaningful structure and rules from the protocols.	
+u0213-005	213	paragraph	False	Getting data for protocol analysis We can distinguish two general types of PA, namely online and offline. In on-line PA the expert is being recorded solving a problem, and concurrently a commentary is made. The nature of this commentary specifies two subtypes of the online method. The expert performing the task may be describing what he or she is doing as problem-solving proceeds. This is called self-report (or “thinking aloud”). A variant on this is to have another expert provide a running commentary on what the expert performing the task is doing. This is called shadowing.	
+u0213-006	213	paragraph	False	Offline PA allows the expert(s) to comment retrospectively on the problem solving session — usually by being shown an audiovisual record of it. This may take the form of retrospective self-report by the expert who actually solved the problem, it could be a critical retrospective report by other experts, or there could be group discussion of the protocol by a number of experts, including its originator. In the case in which only a behavioral protocol is obtained, then obviously some form of retrospective verbalization of the problem-solving episode is required.	
+u0213-007	213	paragraph	False	Requirements for a session Before PA sessions can be held, a number of preconditions should be satisfied. The first of these is that the knowledge engineer is sufficiently acquainted with the domain to understand the expert’s tasks. Without this the elicitor may completely fail to record or take note of important parts of the expert’s behavior.	
+u0213-008	213	paragraph	False	A second requirement is the careful selection of problems for PA. The sampling of problems is crucial. PA sessions may take a relatively long time, only a few problems can be addressed (Shadbolt and Burton 1989)). Therefore, the selection of problems should be guided by how representative they are. Asking experts to sort problems into some form of order (Chi et al. 1981) may give an insight into the classification of types of problems and help in the selection of suitable problems for PA (see also the next two sections on concept sorts and laddering).	
+u0213-009	213	paragraph	False	A further condition for effective PA is that the expert(s) should not feel embarrassed about describing their expertise in detail. It is preferable for them to have experience in thinking aloud. Uninhibited thinking aloud has to be learned in the same way as talking to an audience. One or two short training sessions may be useful, in which a simple task is used as an example. This puts the expert at ease and familiarizes them with the task of talking about their problem solving.	
+u0214-001	214	running_header	False	Knowledge-Elicitation Techniques	
+u0214-002	214	page_number	True	197	
+u0214-003	214	paragraph	False	Analyzing the transcript Where a verbal or behavioral transcript has been obtained we next have to contemplate its analysis. Analysis might include the encoding of the transcript into “chunks” of knowledge (which might be actions, assertions, propositions, key words, etc.), and should result in a rich domain representation with many elicited domain features together with a number of specified links between those features.	
+u0214-004	214	paragraph	False	There are a number of principles that can guide the protocol analysis. For example, analysis of the verbalization resulting in the protocol can distinguish between information that is attended to during problem-solving, and that which is used implicitly. A distinction can be made between information brought out of memory (such as a recollection of a similar problem solved in the past), and information that is produced on the spot by inference. The knowledge chunks referred to above can be analyzed by using the expert’s syntax, or the pauses he takes, or other linguistic cues. Syntactical categories (e.g., use of nouns, verbs) can help distinguish between domain features and problem-solving actions and so on.	
+u0214-005	214	paragraph	False	In trying to decide when it is appropriate to use PA, bear in mind that it is alleged that different knowledge-engineering techniques differentially elicit certain kinds of information. With PA it is claimed that the sorts of knowledge elicited include the ”when” and ”how” of using specific knowledge. It can reveal the problem-solving and reasoning strategies, evaluation procedures,and evaluation criteria used by the expert, and procedural knowledge about how tasks and subtasks are decomposed. A PA gives you a complete episode of problem solving. It can be useful as a verification method to check that what people say is what they do. It can take you deep into a particular problem. However, it is intrinsically a narrow method since usually one can only run a relatively small number of problems from the domain.	
+u0214-006	214	paragraph	False	Finally, when performing PA it is useful to have a set of conventions for the actual interpretation and analysis of the resultant data. Ericsson & Simon (1993) provide the classic exposition of protocol analysis although it is oriented toward cognitive psychology.	
+u0214-007	214	paragraph	False	Coding scheme Traditionally, psychologists analyze think-aloud protocols with the use of a coding scheme. The coding scheme consists of a predefined set of actions and/or concepts that one should use to classify text fragments of the protocol. In knowledge modelling, the selected task template can fulfill the role of a coding scheme. The analyst marks where a certain inference is made, a certain task is started, or a knowledge role is used. Because task templates are useful as a coding scheme for expertise data, these templates have also been called “interpretation models.”	
+u0214-008	214	paragraph	False	Guidelines for PA sessions When eliciting data for protocol analysis through a self-report or other means, the following are a useful tips to help enhance its effectiveness:	
+u0214-009	214	paragraph	False	Guideline 8-1: PRESENT PROBLEMS AND DATA IN A REALISTIC WAY Rationale: The way problems and data are presented should be as close as possible to a real situation.	
+u0215-001	215	running_header	False	Chapter 8	
+u0215-002	215	page_number	True	198	
+u0215-003	215	paragraph	False	Guideline 8-2: TRANSCRIBE THE PROTOCOLS AS SOON AS POSSIBLE Rationale: The meaning of many expressions is soon lost, particularly if the protocols are not recorded. In almost all cases an audio recording is sufficient, but video recordings have the advantage of containing additional and disambiguating information.	
+u0215-004	215	paragraph	False	Guideline 8-3: AVOID LONG SELF-REPORT SESSIONS Rationale: Because of the need to perform a double task the process of thinking aloud is significantly more tiring for the expert than being interviewed. This is one reason why shadowing is sometimes preferred.	
+u0215-005	215	paragraph	False	Guideline 8-4: IN GENERAL, THE PRESENCE OF THE KNOWLEDGE ENGINEER IS RE-	
+u0215-006	215	text_fragment	False	QUIRED IN A PA SESSION	
+u0215-007	215	paragraph	False	Rationale: Although the knowledge engineer adopts a background role, her very presence suggests a listener to the interviewee, and lends meaning to the thinkaloud process. Therefore, comments on audibility, or even silence,by the knowledge engineer are quite acceptable.	
+u0215-008	215	paragraph	False	Potential pitfalls Protocol analyses share with the unstructured interview the problem that they may deliver unstructured transcripts which are hard to analyze. Moreover, they focus on particular problem cases and so the scope of the knowledge produced may be very restricted. It is difficult to derive general domain principles from a limited number of protocols. These are practical disadvantages of protocol analysis, but there are more subtle problems.	
+u0215-009	215	paragraph	False	Two actions, which look exactly the same to the knowledge engineer, may be the result of two quite different sets of considerations. This is a problem of impoverished interpretation by the knowledge engineer. The knowledge engineer simply does not know enough to discriminate the actions. The obverse to this problem can arise in shadowing and the retrospective analyses of protocols by experts. Here the expert(s) may simply wrongly attribute a set of considerations to an action after the event. This is analogous to the problems of misattribution in interviewing.	
+u0215-010	215	paragraph	False	A particular problem with self-report, apart from being tiring, is the possibility that verbalization may interfere with performance. The classic demonstration of this is for a driver to attend to all the actions involved in driving a car. If one consciously monitors such parameters as engine revs, current gear, speed, visibility, steering wheel position and so forth, the driving invariably gets worse. Such skill is shown to its best effect when performed automatically. This is also the case with certain types of expertise. By asking the expert to verbalize, one is in some sense destroying the point of doing protocol analysis — to access procedural, real-world knowledge.	
+u0215-011	215	paragraph	False	Having pointed to these disadvantages, it is also worth remembering that context is sometimes important for memory — and hence for problem solving. For most nonverbalizable knowledge, and even for some verbalizable knowledge, it may be essential to	
+u0216-001	216	running_header	False	Knowledge-Elicitation Techniques	
+u0216-002	216	page_number	True	199	
+u0216-003	216	paragraph	False	observe the expert performing the task. For it may be that this is the only situation in which the expert is actually able to perform it.	
+u0216-004	216	paragraph	False	When to use As mentioned above, PA is particularly useful in analyzing dynamic reasoning behavior. This means that PA is most helpful in the specification of task and inference knowledge. PA is often used for template selection, e.g., by using protocols to generate an annotated inference structure. Also, it can provide information for the specification of task-method control. If no template is suitable, PA can be used to construct a task/inference description more or less from scratch. This will typically increase the number of elicitation sessions needed. In addition, protocol analysis is used for knowledge-model validation, either by finding out whether a fully specified model fits the data, or as an information source for validation scenarios.	
+u0216-005	216	paragraph	False	An example of using protocol analysis for template selection is described in the scenario further on.	
+u0216-006	216	heading	False	8.4.3 Laddering	
+u0216-007	216	paragraph	False	Laddering is a somewhat contrived technique, and you will need to explain it fully to the expert before starting. The expert and the knowledge engineer construct a graphical representation of the domain in terms of the relations between domain and problem-solving elements. The result is a qualitative, two-dimensional graph where nodes are connected by labeled arcs. The graph takes the form of a hierarchy of trees. No extra elicitation method is used here, but expert and elicitor construct the graph together by negotiation.	
+u0216-008	216	paragraph	False	The key point is that, having acquired some of the key terms in the domain, organizing them into some sort of structure is a natural thing to do. Laddering is a very straightforward means.	
+u0216-009	216	paragraph	False	The laddering technique is typically used to construct some initial, informal hierarchies. One can see a laddering tool as a scruffy tool for hierarchical ordering without imposing too many semantic restrictions. The objects in the ladders can be of many different types. The terms “concept” and “attribute” should be interpreted loosely in the context of laddering. For example, no strict distinction needs to be made yet between “concepts” and “instances” (something that is difficult in the early phases of knowledge modelling). We will see that the tool used in the scenario supports laddering of any type of object. Object types can be defined by the user and are available as text markers.	
+u0216-010	216	paragraph	False	When to use Laddering is used mostly in the early phases of domain exploration. It is the groundwork for the more formal representation in the knowledge model.	
+u0216-011	216	heading	False	8.4.4 Concept Sorting	
+u0216-012	216	paragraph	False	Concept sorting is a technique that is useful when we wish to uncover the different ways an expert sees relationships between a fixed set of concepts. In the simplest version an expert	
+u0217-001	217	running_header	False	Chapter 8	
+u0217-002	217	page_number	True	200	
+u0217-003	217	paragraph	False	is presented with a number of cards on each of which a concept word is printed. The cards are shuffled and the expert is asked to sort the cards into either a fixed number of piles or into any number of piles the expert finds appropriate. This process is repeated many times.	
+u0217-004	217	paragraph	False	Using this task one attempts to get multiple views of the structural organization of knowledge by asking the expert to do the same task over and over again. Each time the expert sorts the cards he should create at least one pile that differs in some way from previous sorts. The expert should also provide a name or category label for each pile of each different sort.	
+u0217-005	217	paragraph	False	Variants of the simple sort are different forms of hierarchical sort. One such version is to ask the expert to proceed by producing first two piles; on the second sort, three; then four, and so on. Finally we ask if any two piles have anything in common. If so you have isolated a higher-order concept that can be used as a basis for future elicitation.	
+u0217-006	217	paragraph	False	The advantages of concept sorting can be characterized as follows. It is fast to apply and easy to analyze. It forces into an explicit format the constructs which underlie an expert’s understanding. In fact it is often instructive to the expert. A sort can lead the expert to see structure in his view of the domain which he himself has not consciously articulated before. Finally, in domains where the concepts are perceptual in nature (e.g., x-rays, layouts, and pictures of various kinds), then the cards can be used as a means of presenting these images and attempting to elicit names for the categories and relationships that might link them.	
+u0217-007	217	paragraph	False	There are, of course, features to be wary of with this sort of technique. Experts can often confound dimensions by not consistently applying the same semantic distinctions throughout an elicitation session. Alternatively, they may oversimplify the categorization of elements, missing out on important caveats.	
+u0217-008	217	paragraph	False	An important tip with all of the techniques we are reviewing is always to audiotape these sessions. An expert makes many asides, comments, and qualifications in the case of sorting ranking and so on. In fact one may choose to use the contrived methods as a means to carry out auxiliary structured interviews. The structure this time is centered around the activity of the technique.	
+u0217-009	217	paragraph	False	When to use Concept sorting can discover new concepts and attributes, and is therefore particularly helpful in constructing a domain schema in unfamiliar domains. The technique is able to uncover many different viewpoints from which one can look at an application domain. Concept sorting requires some prestructuring of the data, e.g., thorough markups of interview transcripts. The technique is complementary to repertory grids.	
+u0217-010	217	heading	False	8.4.5 Repertory Grids	
+u0217-011	217	paragraph	False	The final technique we will consider is the repertory grid. This technique has its roots in the psychology of personality (Kelly 1955) and is designed to reveal a conceptual map of a domain in a fashion similar to the card sort, as discussed above (see Shaw and Gaines (1987)	
+u0218-001	218	running_header	False	Knowledge-Elicitation Techniques	
+u0218-002	218	page_number	True	201	
+u0218-003	218	paragraph	False	for a full discussion). The technique as developed in the 1950s was very time-consuming to administer and analyze by hand. This naturally suggested that an implemented version would be useful.	
+u0218-004	218	paragraph	False	Briefly, subjects are presented with a range of domain elements and asked to choose three, such that two are similar and different from the third. Suppose we were trying to uncover an astronomer’s understanding of the planets. We might present him with a set of planets, and he might choose Mercury and Venus as the two similar elements, and Jupiter as different from the other two. The subject is then asked the reason for differentiating these elements, and this dimension is known as a construct. In our example ”size” would be a suitable construct. The remaining domain elements are then rated on this construct.	
+u0218-005	218	paragraph	False	This process continues with different triads of elements until the expert can think of no further discriminating constructs. The result is a matrix of similarity ratings, relating elements, and constructs. This is analyzed using a statistical technique called cluster analysis. In knowledge engineering, as in clinical psychology, the technique can reveal clusters of concepts and elements which the expert may not have articulated in an interview. The repertory grid is built up interactively, and the expert is shown the resultant knowledge. Experts have the opportunity to refine this knowledge during the elicitation process.	
+u0218-006	218	paragraph	False	When to use This technique can be seen as the statistical counterpart of concept sorting. Like the latter, the repertory grids is particularly useful when trying to uncover the structure of an unfamiliar domain. It is used mainly to support the specification of the domain schema, both in its initial and in its more advanced stages.	
+u0218-007	218	heading	False	8.4.6 Other Techniques	
+u0218-008	218	paragraph	False	Table 8.2 summarizes the main features of the techniques discussed above. The five categories of techniques are just a selection from the available elicitation techniques. For example, rule-induction techniques (Michalski et al. 1983, Carbonell 1989) can be used to derive domain rules automatically. Such a tool can also used to discover rule patterns, leading to specification of rule types in the knowledge model.	
+u0218-009	218	heading	False	8.5 An Elicitation Scenario	
+u0218-010	218	paragraph	False	In this scenario we show how the elicitation techniques described above can be applied to a sample problem. The problem domain concerns the assignment of offices to employees of a department of a research institute. In this scenario we make use of the PC-PACK system. PC-PACK is a tool set that supports the use of elicitation techniques. A demo version of this tool set plus this scenario can be downloaded from the CommonKADS website. Tool sets such as PC-PACK are helpful aids for knowledge analysts. In the near future we will see integrated elicitation and modelling tools. At the moment such tools are not yet on the market.	
+u0219-001	219	running_header	False	Chapter 8	
+u0219-002	219	page_number	True	202	
+u0219-003	219	figure_label	False	Used for	
+u0219-004	219	figure_label	False	Tool support	
+u0219-005	219	figure_label	False	Technique	
+u0219-006	219	figure_label	False	Familiarization with organization and application domain	
+u0219-007	219	figure_label	False	Markup tools; text analysis	
+u0219-008	219	figure_label	False	Unstructured interview	
+u0219-009	219	figure_label	False	Knowledge-identification activities; initial knowledge specification; completing the knowledge bases	
+u0219-010	219	figure_label	False	Markup tools; rule editor (when used for completing the knowledge base)	
+u0219-011	219	figure_label	False	Structured interview	
+u0219-012	219	figure_label	False	Checking a task template Generating an inference/task specification (in case of unfamiliar application domains, for which no models exist yet)	
+u0219-013	219	figure_label	False	Marking up a transcript with inference and/or task markers	
+u0219-014	219	figure_label	False	Protocol analysis	
+u0219-015	219	figure_label	False	Preparatory work for domain-schema specification with respect to useful hierarchies and concept attributes	
+u0219-016	219	figure_label	False	Graphical support for constructing multiple hierarchies	
+u0219-017	219	figure_label	False	Laddering	
+u0219-018	219	figure_label	False	Domain-schema specification in unfamiliar domains	
+u0219-019	219	figure_label	False	Graphical support tool for creating piles and new features	
+u0219-020	219	figure_label	False	Concept sorting	
+u0219-021	219	figure_label	False	Domain-schema specification in unfamiliar domains	
+u0219-022	219	figure_label	False	Graphical grid presentation/editing plus cluster analysis software	
+u0219-023	219	figure_label	False	Repertory grid	
+u0219-024	219	caption	False	Table 8.2 Summary of the elicitation techniques discussed.	
+u0219-025	219	paragraph	False	The scenario shows how elicitation techniques can be used to get the data required by the knowledge-modelling activities described in Chapter 7. In this scenario we assume that an initial knowledge-identification phase has been conducted. The results of this phase are described in the next subsection. In the scenario we go through the initial activities in the knowledge-specification phase (see Figure 7.1).	
+u0219-026	219	heading	False	8.5.1 The Sample Problem: Office Assignment	
+u0219-027	219	paragraph	False	Problem context The members of a research group of a computer science laboratory are moved to a new floor of their building. Due to funding cuts, they get a limited number of rooms. The problem is to build a system which can allocate the members to a suitable office. There is a constraint, however. It is important that the system also provides a cognitive model of the expert. In other words, the resulting system must be able to replicate the expert’s problem-solving and solve new problems as the expert would have solved them.	
+u0219-028	219	paragraph	False	Available information Within the group, there are a number of different types of workers. Thomas is head of the research group. Eva does the administrative management of the group. Monika and Ulrike are the secretaries. Hans, Katharina, and Joachim are heads of research projects. The other people are employed as researchers.	
+u0220-001	220	running_header	False	Knowledge-Elicitation Techniques	
+u0220-002	220	page_number	True	203	
+u0220-003	220	figure_label	False	Action by the expert	
+u0220-004	220	figure_label	False	Self-report transcript (stylized)	
+u0220-005	220	figure_label	True	1	
+u0220-006	220	figure_label	False	Put Thomas D. into office C5-117	
+u0220-007	220	figure_label	False	1a	
+u0220-008	220	figure_label	False	The head of group needs a central office so that s/he is as close as possible.to all the members of the group . This should be a large office.	
+u0220-009	220	figure_label	False	1b	
+u0220-010	220	figure_label	False	This assignment is defined first, as the location of the office of the head of group restricts the possibilities of the subsequent assignments.	
+u0220-011	220	figure_label	True	2	
+u0220-012	220	figure_label	False	Monika X. and Ulrike U. into office C5-119.	
+u0220-013	220	figure_label	False	2a	
+u0220-014	220	figure_label	False	The secretaries’ office should be located close to the head of group. Both secretaries should work together in one large office. This assignment is executed as soon as possible, as its possible choices are extremely constrained.	
+u0220-015	220	figure_label	True	3	
+u0220-016	220	figure_label	False	Eva I. into C5-116	
+u0220-017	220	figure_label	False	3a	
+u0220-018	220	figure_label	False	The manager must have maximum access to the head of group and to the secretariat. At the same time he/she should have a centrally located office. A small office will do.	
+u0220-019	220	figure_label	False	3b	
+u0220-020	220	figure_label	False	This is the earliest point at which this decision can be taken.	
+u0220-021	220	figure_label	True	4	
+u0220-022	220	figure_label	False	Joachim I. into C5-115.	
+u0220-023	220	figure_label	False	4a	
+u0220-024	220	figure_label	False	The heads of large projects should be close to the head of group and the secretariat. There really is no reason for the sequence of assignments of Joachim, Hans, and Katharina.	
+u0220-025	220	figure_label	True	5	
+u0220-026	220	figure_label	False	Hans W. into C5-114.	
+u0220-027	220	figure_label	False	5a	
+u0220-028	220	figure_label	False	The heads of large projects should be close to the head of group and the secretariat.	
+u0220-029	220	figure_label	True	6	
+u0220-030	220	figure_label	False	Katharina N. into C5-113.	
+u0220-031	220	figure_label	False	6a	
+u0220-032	220	figure_label	False	The heads of large projects should be close to the head of group and the secretariat.	
+u0220-033	220	figure_label	True	7	
+u0220-034	220	figure_label	False	Andy and Uwe T. into C5-120.	
+u0220-035	220	figure_label	False	7a	
+u0220-036	220	figure_label	False	Both smoke. To avoid conflicts with nonsmokers they share an office. Neither of them is eligible for a single office. This is the first twin-room assignment as the smoker/nonsmoker conflict is a severe one.	
+u0220-037	220	figure_label	True	8	
+u0220-038	220	figure_label	False	Werner L. and Jürgen L. into office C5-123.	
+u0220-039	220	figure_label	False	8a	
+u0220-040	220	figure_label	False	They are both implementing systems, both nonsmokers. They do not work on the same project, but they work on related subjects. Members of the same projects should not share offices. Sharing with members of other projects enhances synergy effects within the research group.	
+u0220-041	220	figure_label	False	8b	
+u0220-042	220	figure_label	False	There are really no criteria for the sequence of twin-room assignments.	
+u0220-043	220	figure_label	True	9	
+u0220-044	220	figure_label	False	Marc M. and Angi W. into office C5122.	
+u0220-045	220	figure_label	False	9a	
+u0220-046	220	figure_label	False	Marc is implementing systems; Angi isn’t. This should not be a problem. Putting them together would ensure good cooperation between the RESPECT and the KRITON projects.	
+u0220-047	220	figure_label	True	10	
+u0220-048	220	figure_label	False	Harry C. and Michael T. into office C5-121.	
+u0220-049	220	figure_label	False	10a	
+u0220-050	220	figure_label	False	They are both implementing systems. Harry develops object systems. Michael uses them. This should create synergy.	
+u0220-051	220	caption	False	Table 8.3 Stylized transcript of a self-report protocol.	
+u0221-001	221	running_header	False	Chapter 8	
+u0221-002	221	page_number	True	204	
+u0221-003	221	figure_label	False	C5-124	
+u0221-004	221	figure_label	False	C5-123	
+u0221-005	221	figure_label	False	C5-122	
+u0221-006	221	figure_label	False	C5-121	
+u0221-007	221	figure_label	False	C5-120	
+u0221-008	221	figure_label	False	printer/ copier	
+u0221-009	221	figure_label	False	service area	
+u0221-010	221	figure_label	False	C5-119	
+u0221-011	221	figure_label	False	C5-118	
+u0221-012	221	figure_label	False	C5-117	
+u0221-013	221	figure_label	False	C5-116	
+u0221-014	221	figure_label	False	C5-115	
+u0221-015	221	figure_label	False	C5-114	
+u0221-016	221	figure_label	False	C5-113	
+u0221-017	221	figure_label	False	seminar room	
+u0221-018	221	caption	False	Figure 8.1 Floor plan of the sample problem.	
+u0221-019	221	paragraph	False	The floor of the building where the group moves to is depicted in Figure 8.1. The shaded rooms are not available as office space. C5-117 and C5-119 to C5-123 are large rooms which can hold two people. The others are rooms for single-person use.	
+u0221-020	221	paragraph	False	In Table 8.3 we have listed part of a transcript in which the expert solves the allocation problem in a self-report setting. This protocol constitutes the main “raw material” we use in this elicitation scenario.	
+u0221-021	221	heading	False	8.5.2 Creating the Initial Domain Schema	
+u0221-022	221	paragraph	False	Several elicitation techniques are useful when building an initial domain schema, particularly when the knowledge engineer does not have some data model or domain schema she can reuse. In this subsection we show the use of the following techniques:	
+u0221-023	221	paragraph	False	• Protocol analysis A simple mark-up tool can be used to find the relevant domain terms in a transcript and in other information sources.	
+u0221-024	221	paragraph	False	• Laddering Laddering is used to create some initial domain hierarchies.	
+u0221-025	221	paragraph	False	• Concept sorting and repertory grid Both these tools can be used to discover domain features that were not directly apparent from the domain material, such as a new concept or attribute.	
+u0222-001	222	running_header	False	Knowledge-Elicitation Techniques	
+u0222-002	222	page_number	True	205	
+u0222-003	222	image_label	False	Protocol Editor - C:\PCPACK\PROJ91\VER17\PROTOCO4.RTF	
+u0222-004	222	image_label	False	File	
+u0222-005	222	image_label	False	Edit	
+u0222-006	222	image_label	False	Mark	
+u0222-007	222	image_label	False	Options	
+u0222-008	222	image_label	False	KBase	
+u0222-009	222	image_label	False	Tool	
+u0222-010	222	image_label	False	Help	
+u0222-011	222	image_label	False	Markers	
+u0222-012	222	image_label	False	concept	
+u0222-013	222	image_label	False	attribute	
+u0222-014	222	image_label	False	value	
+u0222-015	222	image_label	False	process	
+u0222-016	222	image_label	False	relation	
+u0222-017	222	image_label	False	rule	
+u0222-018	222	image_label	False	eraser	
+u0222-019	222	image_label	False	user pens	
+u0222-020	222	image_label	False	tools	
+u0222-021	222	image_label	False	Attributes	
+u0222-022	222	image_label	False	Processes	
+u0222-023	222	image_label	False	Rules	
+u0222-024	222	image_label	False	Requires	
+u0222-025	222	image_label	False	Positions	
+u0222-026	222	image_label	False	Assumes	
+u0222-027	222	image_label	False	Concepts	
+u0222-028	222	image_label	False	Values	
+u0222-029	222	image_label	False	Relations	
+u0222-030	222	image_label	False	Instances	
+u0222-031	222	image_label	False	Issues	
+u0222-032	222	image_label	False	Arguments	
+u0222-033	222	image_label	False	Notes	
+u0222-034	222	image_label	False	2.1. Data on People and Offices	
+u0222-035	222	image_label	False	2.1.1. Description of the Members of YQT:	
+u0222-036	222	image_label	False	Not all members of YQT can profit from this new office space in the	
+u0222-037	222	image_label	False	chateau, about half of the group stay in their old offices. Those that are	
+u0222-038	222	image_label	False	concerned by the new assignment are:	
+u0222-039	222	image_label	False	Werner L. Role = Researcher Project = RESPECT Smoker = No Hacker =	
+u0222-040	222	image_label	False	True Works-with= Angi W., Marc M.	
+u0222-041	222	image_label	False	Marc M. Role = Researcher Project = KRITON Smoker = No Hacker =	
+u0222-042	222	image_label	False	True Works-with= Angi W., Werner L.	
+u0222-043	222	image_label	False	Andy L. Role = Researcher Project = TUTOR2000 Smoker = Yes Hacker =	
+u0222-044	222	image_label	False	No Works-with =	
+u0222-045	222	image_label	False	Harry C. Role = Researcher Project = BABYLON Product Smoker = No	
+u0222-046	222	image_label	False	Hacker = Yes Works-with = Jurgen L., Thomas D.	
+u0222-047	222	image_label	False	Thomas D. Role = Researcher Project = EULISP Smoker = No Hacker =	
+u0222-048	222	image_label	False	No Works-with = Jurgen L., Harry B.	
+u0222-049	222	image_label	False	Ulrike U. Role = secretary Smoker = No Hacker = No Works-with =	
+u0222-050	222	image_label	False	[para 42] ASERTI	
+u0222-051	222	image_label	False	[para 36] Autonomous Systems	
+u0222-052	222	image_label	False	[para 20] BABYLON	
+u0222-053	222	image_label	False	[para 22] EULISP	
+u0222-054	222	image_label	False	[para 16] KRITON	
+u0222-055	222	image_label	False	[para 26] Manager	
+u0222-056	222	image_label	False	[para 28] MLT	
+u0222-057	222	caption	False	Figure 8.2 Marking up domain terms in the office-assignment material.	
+u0222-058	222	paragraph	False	Marking up the protocol In using PC-PACK on the example, we need to use a so-called protocol editor to mark-up appropriate words. There are various color-coded markers available. In Figure 8.2 a snapshot of the protocol editor is shown. For the moment, only the concept, attribute, and value markers are used.	
+u0222-059	222	paragraph	False	In the introductory material we can markup terms such as “office” and the terms related to the type of work: head-of-group, head-of-project, manager, secretary, and researcher. These terms are marked as concepts. In addition, individual people and offices are marked as concepts. At this stage we are not yet making a distinction between concepts and instances. The term “concept” is used here in a sloppy way.	
+u0223-001	223	running_header	False	Chapter 8	
+u0223-002	223	page_number	True	206	
+u0223-003	223	paragraph	False	Other terms can be marked as potential “attributes,” such as the project a person is working on, whether someone is a smoker, and the size and location of a room. Within this tool, the attributes are just identified and not connected to concepts yet. In fact, this should really be seen as a first structuring of raw material. An attribute could easily become a relation in the final domain schema (e.g., the “project” attribute).	
+u0223-004	223	paragraph	False	Finally, some terms can be marked as attribute values. In this scenario example values are large, single, and does-not-smoke, Again, these values might well become full concepts in the final schema.	
+u0223-005	223	paragraph	False	Sometimes when marking up a protocol there is a need to add small annotations, perhaps to clarify why a particular marking-up choice was made or to elaborate on a topic. PC-PACK’s protocol editor supports this by providing Post-it-type annotations for terms.	
+u0223-006	223	paragraph	False	Laddering tool PC-PACK contains a tool for performing laddering. The first task in the example will be to create a concept tree to form a useful knowledge structure from the concepts identified. The resulting diagram is shown in Figure 8.3. First, a hierarchy of people, with the management structure and people’s roles, has been created by dragging and dropping the appropriate lower-level concepts marked up in the protocol. A similar method is followed to place all of the room names under the superclass ”Offices.”	
+u0223-007	223	paragraph	False	The next task is to use the laddering tool to structure the attributes elicited from the protocol. For this purpose the laddering tool has an “attribute” mode (see Figure 8.4). The attributes are represented through a parent node, with possible attribute values as children. Not all values may be present as markups in the domain material, but the knowledge analyst is free to add additional attributes and values.	
+u0223-008	223	paragraph	False	In Figure 8.4 we see five attributes that have been identified: role, smoker, gender, size, and location. “Gender” was entered directly by the knowledge engineer. The same holds for the attribute “role,” which was added to model information also represented in the management hierarchy,	
+u0223-009	223	paragraph	False	The other attributes stem from markups in the material. For some attributes only one value is mentioned in the transcript, e.g., central for the “location” attribute. It is usually easy to come up with alternative values through common sense (e.g., non-central). This can also be noted as a specific question for the next structured interview (“can you tell me what kind of locations you distinguish for rooms?”). This is typical of elicitation: the (provisional) knowledge structures the analysts build are subsequently used to focus the elicitation of expertise data.	
+u0223-010	223	paragraph	False	The newly defined attributes can now be used in the previously defined concept ladder. Three attributes (smoker, gender, and role) can be attached to the person concept; the other two attributes (size, location) contain information related to offices.	
+u0223-011	223	paragraph	False	Card-sort tool The card sort tool supports the concept sorting technique. A snapshot of this tool is shown in Figure 8.5. The card sort tool is most effective when sorting an entire set of concepts along a new dimension. As an example, we can add a new dimension to the	
+u0224-001	224	running_header	False	Knowledge-Elicitation Techniques	
+u0224-002	224	page_number	True	207	
+u0224-003	224	image_label	False	PC PACK Laddering Tool - Ladder Concepts	
+u0224-004	224	image_label	False	Laddering	
+u0224-005	224	image_label	False	Elicit	
+u0224-006	224	image_label	False	View	
+u0224-007	224	image_label	False	Tool	
+u0224-008	224	image_label	False	Help	
+u0224-009	224	image_label	False	Attributes	
+u0224-010	224	image_label	False	Concepts	
+u0224-011	224	image_label	False	Role	
+u0224-012	224	image_label	False	secretary	
+u0224-013	224	image_label	False	Manager	
+u0224-014	224	image_label	False	Researcher	
+u0224-015	224	image_label	False	Project	
+u0224-016	224	image_label	False	RESPECT	
+u0224-017	224	image_label	False	KRITON	
+u0224-018	224	image_label	False	TUTOR2000	
+u0224-019	224	image_label	False	BABYLON	
+u0224-020	224	image_label	False	EULISP	
+u0224-021	224	image_label	False	MLT	
+u0224-022	224	image_label	False	Autonomous Sy	
+u0224-023	224	image_label	False	ASERTI	
+u0224-024	224	image_label	False	Smoker	
+u0224-025	224	image_label	False	does smoke	
+u0224-026	224	image_label	False	does not smoke	
+u0224-027	224	image_label	False	Hacker	
+u0224-028	224	image_label	False	does hack	
+u0224-029	224	image_label	False	does not hack	
+u0224-030	224	image_label	False	Room size	
+u0224-031	224	image_label	False	single	
+u0224-032	224	image_label	False	Large	
+u0224-033	224	image_label	False	(object)	
+u0224-034	224	image_label	False	People	
+u0224-035	224	image_label	False	Offices	
+u0224-036	224	image_label	False	head of group	
+u0224-037	224	image_label	False	managers	
+u0224-038	224	image_label	False	secretaries	
+u0224-039	224	image_label	False	head of project	
+u0224-040	224	image_label	False	staff	
+u0224-041	224	image_label	False	Thomas D.	
+u0224-042	224	image_label	False	Eva I.	
+u0224-043	224	image_label	False	Monika X.	
+u0224-044	224	image_label	False	Ulrike U.	
+u0224-045	224	image_label	False	Katharina N.	
+u0224-046	224	image_label	False	Joachim I.	
+u0224-047	224	image_label	False	Hans W.	
+u0224-048	224	image_label	False	Werner L.	
+u0224-049	224	image_label	False	Marc M.	
+u0224-050	224	image_label	False	Andy L.	
+u0224-051	224	image_label	False	Harry C.	
+u0224-052	224	image_label	False	Jurgen L.	
+u0224-053	224	image_label	False	Angi W.	
+u0224-054	224	image_label	False	Michael T.	
+u0224-055	224	image_label	False	Uwe T.	
+u0224-056	224	image_label	False	C5-123	
+u0224-057	224	image_label	False	C5-122	
+u0224-058	224	image_label	False	C5-121	
+u0224-059	224	image_label	False	C5-120	
+u0224-060	224	image_label	False	C5-119	
+u0224-061	224	image_label	False	C5-117	
+u0224-062	224	image_label	False	C5-113	
+u0224-063	224	image_label	False	C5-114	
+u0224-064	224	image_label	False	C5-115	
+u0224-065	224	image_label	False	C5-116	
+u0224-066	224	image_label	False	PC PACK Sisyphus I Demonstration - Version 3 (Mon Jul 29 04:48:32 1996); PC PACK Laddering Tool vR2.11	
+u0224-067	224	caption	False	Figure 8.3 A ladder of objects involved in the office-assignment problem.	
+u0224-068	224	paragraph	False	knowledge base: hacker. This dimension is suggested by protocol fragment 8a, in which the expert considers personal features related to implementing systems. New sorting piles must now be elicited for the values of “hacker.” These values are does-hack and does-not-hack. The result is shown in Figure 8.5. The new dimension is added as an attribute to the existing set of attributes.	
+u0225-001	225	running_header	False	Chapter 8	
+u0225-002	225	page_number	True	208	
+u0225-003	225	image_label	False	PC PACK Laddering Tool - Ladder Attributes	
+u0225-004	225	image_label	False	Laddering	
+u0225-005	225	image_label	False	Elicit	
+u0225-006	225	image_label	False	View	
+u0225-007	225	image_label	False	Tool	
+u0225-008	225	image_label	False	Help	
+u0225-009	225	image_label	False	Attributes	
+u0225-010	225	image_label	False	(object)	
+u0225-011	225	image_label	False	role	
+u0225-012	225	image_label	False	smoker	
+u0225-013	225	image_label	False	gender	
+u0225-014	225	image_label	False	size	
+u0225-015	225	image_label	False	location	
+u0225-016	225	image_label	False	secretary	
+u0225-017	225	image_label	False	manager	
+u0225-018	225	image_label	False	researcher	
+u0225-019	225	image_label	False	yes	
+u0225-020	225	image_label	False	no	
+u0225-021	225	image_label	False	M	
+u0225-022	225	image_label	False	F	
+u0225-023	225	image_label	False	single	
+u0225-024	225	image_label	False	large	
+u0225-025	225	image_label	False	central	
+u0225-026	225	image_label	False	non-central	
+u0225-027	225	image_label	False	PC PACK Sisyphus I Demonstration - Version 3 (Mon Jul 29 04:48:32 1996); PC PACK Laddering	
+u0225-028	225	caption	False	Figure 8.4 A ladder of objects involved in the office-assignment problem.	
+u0225-029	225	paragraph	False	Repertory-grid tool In Figure 8.6 we see a sample grid for the office-assignment task. Along the horizontal axis we see a set of concepts within which we want to find some new distinguishing features. Along the vertical axis we see a selection of attributes that are thought to be relevant to this group of concepts. Not all attributes identified in the laddering tool will necessarily be relevant to the grid being constructed. For this example we can use smoker, hacker, gender, and role.	
+u0225-030	225	paragraph	False	With all the constructs added, you are now ready to begin rating the elements. The process of rating each construct is as simple as clicking in the box at the desired point along the scale. Using the information from the protocol text, go through the constructs rating the values. For binary constructs, such as smoker/nonsmoker, it is usual to give a score at one of the poles. However, it can be seen that under certain circumstances, for example, if more knowledge were available, binary constructs like smoking can become more continuous, for instance, a rating of number of cigarettes smoked per day. For the ”role” construct a way to rate secretary, manager, head of group, head of project, and researcher must be	
+u0226-001	226	running_header	False	Knowledge-Elicitation Techniques	
+u0226-002	226	page_number	True	209	
+u0226-003	226	image_label	False	PC PACK Card Sort Tool - All Concepts	
+u0226-004	226	image_label	False	Cards	
+u0226-005	226	image_label	False	View	
+u0226-006	226	image_label	False	Tool	
+u0226-007	226	image_label	False	Help	
+u0226-008	226	image_label	False	role	
+u0226-009	226	image_label	False	Project	
+u0226-010	226	image_label	False	smoker	
+u0226-011	226	image_label	False	Hacker	
+u0226-012	226	image_label	False	size	
+u0226-013	226	image_label	False	Hacker	
+u0226-014	226	image_label	False	does hack	
+u0226-015	226	image_label	False	does not hack	
+u0226-016	226	image_label	False	Werner L.	
+u0226-017	226	image_label	False	Marc M.	
+u0226-018	226	image_label	False	Harry C.	
+u0226-019	226	image_label	False	Katharina N.	
+u0226-020	226	image_label	False	Jurgen L.	
+u0226-021	226	image_label	False	Michael T.	
+u0226-022	226	image_label	False	Uwe T.	
+u0226-023	226	image_label	False	Ulrike U.	
+u0226-024	226	image_label	False	Eva I.	
+u0226-025	226	image_label	False	Monika X.	
+u0226-026	226	image_label	False	Andy L.	
+u0226-027	226	image_label	False	Thomas D.	
+u0226-028	226	image_label	False	Angi W.	
+u0226-029	226	image_label	False	Hans W.	
+u0226-030	226	image_label	False	Joachim I.	
+u0226-031	226	image_label	False	Unsorted	
+u0226-032	226	image_label	False	People	
+u0226-033	226	image_label	False	staff	
+u0226-034	226	image_label	False	head of group	
+u0226-035	226	image_label	False	managers	
+u0226-036	226	image_label	False	secretaries	
+u0226-037	226	image_label	False	head of project	
+u0226-038	226	image_label	False	Undefined	
+u0226-039	226	image_label	False	Offices	
+u0226-040	226	image_label	False	C5-123	
+u0226-041	226	image_label	False	C5-122	
+u0226-042	226	image_label	False	C5-121	
+u0226-043	226	image_label	False	C5-120	
+u0226-044	226	image_label	False	C5-119	
+u0226-045	226	image_label	False	C5-117	
+u0226-046	226	image_label	False	C5-113	
+u0226-047	226	image_label	False	C5-114	
+u0226-048	226	image_label	False	C5-115	
+u0226-049	226	image_label	False	C5-116	
+u0226-050	226	image_label	False	PC PACK Sisyphus I Demonstration - Version 5 (Mon Jul 29 07:48:04 1996); PC PACK Card Sort Tool vR2.11	
+u0226-051	226	caption	False	Figure 8.5 Using the card-sort tool. The piles suggest a new attribute named “hacker” to be added to the ladder.	
+u0226-052	226	paragraph	False	found. In this case the construct is chosen to rate the amount of involvement in research, from secretary (no research) through to researcher (only research).	
+u0226-053	226	paragraph	False	When all elements have been rated for all four constructs, the repertory grid can be displayed, see Figure 8.6. The constructs are plotted against the elements and the score given is displayed in the grid. The real power of the repertory grid, however, comes from the dendrogram. This part of the diagram, so named because of its resemblance to a tree-like structure, shows at a glance the similarity hierarchy of both elements and constructs. Figure 8.6 for example, shows that Katharina and Uwe are very similar (both females, smokers, and hackers), as are Ulrike and Monika (the two secretaries). Eva is also very similar to this group, which is not surprising since she is the manager and has a lot in common with the secretaries. In a dendrogram, the nearer to that diagram that the branches join, the more similar the elements (or constructs). Thus we can see that broader groupings also exist; for example, the male smokers Andy and Hans form a close subgroup, yet still ultimately join up with the largest group of nonsmoking, male, hacker researchers.	
+u0226-054	226	paragraph	False	The repertory grid tool appears to elicit similar knowledge to the other tools, the dendrogram resembling the structure of the personnel hierarchy. However, it is only on the	
+u0227-001	227	running_header	False	Chapter 8	
+u0227-002	227	page_number	True	210	
+u0227-003	227	image_label	False	PC PACK Rep Grid - Sisyphus Personnel	
+u0227-004	227	image_label	False	Grid	
+u0227-005	227	image_label	False	View	
+u0227-006	227	image_label	False	Tool	
+u0227-007	227	image_label	False	Help	
+u0227-008	227	image_label	False	Werner L.	
+u0227-009	227	image_label	False	Marc M.	
+u0227-010	227	image_label	False	Andy L.	
+u0227-011	227	image_label	False	Harry C.	
+u0227-012	227	image_label	False	Thomas D.	
+u0227-013	227	image_label	False	Ulrike	
+u0227-014	227	image_label	False	Katharina N.	
+u0227-015	227	image_label	False	Uwe T.	
+u0227-016	227	image_label	False	Harry C.	
+u0227-017	227	image_label	False	Jurgen L.	
+u0227-018	227	image_label	False	Michael T.	
+u0227-019	227	image_label	False	Werner L.	
+u0227-020	227	image_label	False	Marc M.	
+u0227-021	227	image_label	False	Andy L.	
+u0227-022	227	image_label	False	Hans W.	
+u0227-023	227	image_label	False	Thomas D.	
+u0227-024	227	image_label	False	Joachim I.	
+u0227-025	227	image_label	False	Angi W.	
+u0227-026	227	image_label	False	Eva I.	
+u0227-027	227	image_label	False	Ulrike U.	
+u0227-028	227	image_label	False	Monika X.	
+u0227-029	227	image_label	False	Hacker	
+u0227-030	227	image_label	False	gender	
+u0227-031	227	image_label	False	smoker	
+u0227-032	227	image_label	False	role	
+u0227-033	227	image_label	True	1	
+u0227-034	227	image_label	True	1	
+u0227-035	227	image_label	True	1	
+u0227-036	227	image_label	True	1	
+u0227-037	227	image_label	True	1	
+u0227-038	227	image_label	True	1	
+u0227-039	227	image_label	True	1	
+u0227-040	227	image_label	True	9	
+u0227-041	227	image_label	True	9	
+u0227-042	227	image_label	True	9	
+u0227-043	227	image_label	True	9	
+u0227-044	227	image_label	True	9	
+u0227-045	227	image_label	True	9	
+u0227-046	227	image_label	True	9	
+u0227-047	227	image_label	True	9	
+u0227-048	227	image_label	True	9	
+u0227-049	227	image_label	True	9	
+u0227-050	227	image_label	True	1	
+u0227-051	227	image_label	True	1	
+u0227-052	227	image_label	True	1	
+u0227-053	227	image_label	True	1	
+u0227-054	227	image_label	True	1	
+u0227-055	227	image_label	True	1	
+u0227-056	227	image_label	True	1	
+u0227-057	227	image_label	True	1	
+u0227-058	227	image_label	True	1	
+u0227-059	227	image_label	True	9	
+u0227-060	227	image_label	True	9	
+u0227-061	227	image_label	True	9	
+u0227-062	227	image_label	True	9	
+u0227-063	227	image_label	True	1	
+u0227-064	227	image_label	True	1	
+u0227-065	227	image_label	True	9	
+u0227-066	227	image_label	True	9	
+u0227-067	227	image_label	True	9	
+u0227-068	227	image_label	True	9	
+u0227-069	227	image_label	True	9	
+u0227-070	227	image_label	True	1	
+u0227-071	227	image_label	True	1	
+u0227-072	227	image_label	True	9	
+u0227-073	227	image_label	True	9	
+u0227-074	227	image_label	True	9	
+u0227-075	227	image_label	True	9	
+u0227-076	227	image_label	True	9	
+u0227-077	227	image_label	True	9	
+u0227-078	227	image_label	True	7	
+u0227-079	227	image_label	True	9	
+u0227-080	227	image_label	True	9	
+u0227-081	227	image_label	True	9	
+u0227-082	227	image_label	True	9	
+u0227-083	227	image_label	True	9	
+u0227-084	227	image_label	True	9	
+u0227-085	227	image_label	True	9	
+u0227-086	227	image_label	True	7	
+u0227-087	227	image_label	True	5	
+u0227-088	227	image_label	True	7	
+u0227-089	227	image_label	True	9	
+u0227-090	227	image_label	True	2	
+u0227-091	227	image_label	True	1	
+u0227-092	227	image_label	True	1	
+u0227-093	227	image_label	False	Other elements	
+u0227-094	227	image_label	False	People	
+u0227-095	227	image_label	False	Offices	
+u0227-096	227	image_label	False	Werner	
+u0227-097	227	image_label	False	Marc	
+u0227-098	227	image_label	False	Andy	
+u0227-099	227	image_label	False	Harry	
+u0227-100	227	image_label	False	Thomas	
+u0227-101	227	image_label	False	Ulrike	
+u0227-102	227	image_label	False	Eva	
+u0227-103	227	image_label	False	Katharina	
+u0227-104	227	image_label	False	Jurgen	
+u0227-105	227	image_label	False	Angi	
+u0227-106	227	image_label	False	Michael	
+u0227-107	227	image_label	False	Uwe	
+u0227-108	227	image_label	False	Monika	
+u0227-109	227	image_label	False	Hans	
+u0227-110	227	image_label	False	Other constructs	
+u0227-111	227	image_label	False	Project	
+u0227-112	227	image_label	False	size	
+u0227-113	227	image_label	False	location	
+u0227-114	227	image_label	False	Siggi-assign	
+u0227-115	227	image_label	False	required room size	
+u0227-116	227	image_label	False	required room locati	
+u0227-117	227	image_label	False	Focus	
+u0227-118	227	image_label	False	Element	
+u0227-119	227	image_label	False	Construct	
+u0227-120	227	image_label	False	PC PACK Sisyphus I Demonstration - Version 17 (Sun Aug 11 08:46:54 1996); PC PACK Rep Grid Tool vR2.11	
+u0227-121	227	caption	False	Figure 8.6 Focused repertory grid.	
+u0227-122	227	paragraph	False	constructs and entities that are chosen. The grid updates automatically as these are added or removed from the analysis, and this provides a very powerful way to see the effect of different attributes on the knowledge model.	
+u0227-123	227	heading	False	8.5.3 Choosing the Task Template	
+u0227-124	227	paragraph	False	We have seen that the most appropriate technique for eliciting knowledge about the reasoning process is protocol analysis of a transcript resulting from a think-aloud session, such as a self-report. In this scenario we show how we can analyze the self-report of the allocation expert to find an appropriate task template. We have classified the task as an assignment task. The fact that the task is called “office assignment” already suggests this, but in practice this is not a guarantee. However, if we look at the definition of assignment (two groups of objects, etc.),it is clear that it matches our current application task. Therefore, we can	
+u0228-001	228	running_header	False	Knowledge-Elicitation Techniques	
+u0228-002	228	page_number	True	211	
+u0228-003	228	image_label	False	PC PACK Laddering Tool - Ladder Processes	
+u0228-004	228	image_label	False	Laddering	
+u0228-005	228	image_label	False	Elicit	
+u0228-006	228	image_label	False	View	
+u0228-007	228	image_label	False	Tool	
+u0228-008	228	image_label	False	Help	
+u0228-009	228	image_label	False	Processes	
+u0228-010	228	image_label	False	(object)	
+u0228-011	228	image_label	False	select-subset	
+u0228-012	228	image_label	False	group	
+u0228-013	228	image_label	False	assign	
+u0228-014	228	image_label	False	PC PACK Sisyphus I Demonstration - Version 5 (Mon Jul 29 07:48:04 1996); PC PACK Laddering Tool vR2.11	
+u0228-015	228	caption	False	Figure 8.7 Process ladder. The three inferences of the assignment template (select, group, assign) are defined as PC-PACK processes, and can subsequently be used for markups.	
+u0228-016	228	paragraph	False	propose the assignment template described in Chapter 6 (cf. Figure 6.20)) as a candidate specification of the task and inference knowledge.	
+u0228-017	228	paragraph	False	We can now use this template as a coding scheme for the protocol, to find out whether the model indeed fits with this application. For this purpose, we have defined the three inferences as PC-PACK “processes,” which we subsequently can use to mark up the transcript. The three process are shown as a process ladder in Figure 8.7.	
+u0228-018	228	paragraph	False	In Figure 8.8 we see again a snapshot of the PC-PACK protocol editor. At the right-hand side of the figure you can see that we now have three “process” markers, respectively, for the inferences select-subset, group, and assign. The text fragments marked in this figure are all related to the select-subset inference. We can look at a listing of the “select” fragments at the bottom. The text fragments marked all concern the order in which the assignment process is performed.	
+u0228-019	228	paragraph	False	Figure 8.9 shows some additional markups, in this case for the group inference. We can see that the text fragments are all concerned with the way researchers are grouped together in double rooms.	
+u0228-020	228	paragraph	False	It is clear that the protocol provides a good “fit” with the task template. This is sufficient to incorporate the task template for assignment with some confidence into the knowledge model for the office-assignment application. In Figure 8.10 we have included an annotated inference structure that can be constructed on the basis of the results of protocol analysis. We now have an already quite detailed initial knowledge model and can safely continue with completing the knowledge-model specification.	
+u0228-021	228	heading	False	8.5.4 Further Knowledge Modelling	
+u0228-022	228	paragraph	False	Several techniques are useful for detailed knowledge specification. There is a group of techniques that can be used to derive rules automatically or manually from domain data.	
+u0229-001	229	running_header	False	Chapter 8	
+u0229-002	229	page_number	True	212	
+u0229-003	229	image_label	False	Protocol Editor - C:\PCPACK\PROJ91\VER17\PROTOCO5.RTF	
+u0229-004	229	image_label	False	File	
+u0229-005	229	image_label	False	Edit	
+u0229-006	229	image_label	False	Mark	
+u0229-007	229	image_label	False	Options	
+u0229-008	229	image_label	False	KBase	
+u0229-009	229	image_label	False	Tool	
+u0229-010	229	image_label	False	Help	
+u0229-011	229	image_label	False	Markers	
+u0229-012	229	image_label	False	concept	
+u0229-013	229	image_label	False	attribute	
+u0229-014	229	image_label	False	value	
+u0229-015	229	image_label	False	process	
+u0229-016	229	image_label	False	relation	
+u0229-017	229	image_label	False	rule	
+u0229-018	229	image_label	False	eraser	
+u0229-019	229	image_label	False	user pens	
+u0229-020	229	image_label	False	tools	
+u0229-021	229	image_label	False	Attributes	
+u0229-022	229	image_label	False	Processes	
+u0229-023	229	image_label	False	Rules	
+u0229-024	229	image_label	False	Requires	
+u0229-025	229	image_label	False	Positions	
+u0229-026	229	image_label	False	Assumes	
+u0229-027	229	image_label	False	Concepts	
+u0229-028	229	image_label	False	Val	
+u0229-029	229	image_label	False	tions	
+u0229-030	229	image_label	False	Instances	
+u0229-031	229	image_label	False	Issues	
+u0229-032	229	image_label	False	Arguments	
+u0229-033	229	image_label	False	Notes	
+u0229-034	229	image_label	False	1 Put Thomas D.into office C5-117	
+u0229-035	229	image_label	False	1 a The head of group needs a central office to be as close to all the	
+u0229-036	229	image_label	False	members of the group as possible.It should be large.	
+u0229-037	229	image_label	False	1 b This assignment is defined first, as the location of the office of the head	
+u0229-038	229	image_label	False	of group restricts the possibilities of the subsequent assignments.	
+u0229-039	229	image_label	False	2 Monika X. and Ulrike U. into office C5-119	
+u0229-040	229	image_label	False	2a The secretaries' office should be located close to the office of the head	
+u0229-041	229	image_label	False	of group. Both secretaries should work together in one large office. This	
+u0229-042	229	image_label	False	assignment is executed as soon as possible, as its possible choices are	
+u0229-043	229	image_label	False	extremely constrained.	
+u0229-044	229	image_label	False	3 Eva I. into C5-116	
+u0229-045	229	image_label	False	3a The manager must have maximum access to the head of group and to	
+u0229-046	229	image_label	False	the secretariat. At the same time he/she should have a centrally located	
+u0229-047	229	image_label	False	office. A small office will do.	
+u0229-048	229	image_label	False	3b This is the earliest point where this decision can be taken.	
+u0229-049	229	image_label	False	4 Joachim I. into C5-15	
+u0229-050	229	image_label	False	[para 76] no reason for the sequence of the assignments of Joachim, Hans and Katharina	
+u0229-051	229	image_label	False	[para 62] defined first, as the location of the office of the head of group restricts the possibilities of the subs	
+u0229-052	229	image_label	False	[para 94] There really are no criteria of the sequence of these twin room assignments.	
+u0229-053	229	image_label	False	[para 66] This assignment is executed as soon as possible, as its possible choices are extremely constraine	
+u0229-054	229	image_label	False	[para 72] This is the earliest point where this decision can be taken.	
+u0229-055	229	image_label	False	[para 88] This is the first twin-room assignment, as the smoker/non-smoker conflict is a severe one.	
+u0229-056	229	caption	False	Figure 8.8 Markups in the transcript, indicating inference steps of the assignment template. The inferences act as a coding scheme for the transcript. The markups in this figure are related to the “select” process.	
+u0229-057	229	paragraph	False	This technique is known as rule induction. Rule-induction techniques are useful for generating sample rules for the knowledge bases. and are often applied in an exploratory fashion to discover patterns that can be represented with rule types. In addition, these rule-discovery techniques can be applied in the knowledge refinement phase, when the contents of the domain models (= knowledge bases) needs to be completed.	
+u0229-058	229	paragraph	False	The subject of rule induction and discovery lies outside the scope of the present work. The reader is referred to other sources, such as the PC-PACK documentation, for more details on these issues. An alternative method of acquiring rules is to mark them up with a tool such as the PC-PACK protocol editor tool. The process of marking up rules is identical	
+u0230-001	230	running_header	False	Knowledge-Elicitation Techniques	
+u0230-002	230	page_number	True	213	
+u0230-003	230	image_label	False	Protocol Editor - C:\PCPACK\PROJ91\VER17\PROTOCO5.RTF	
+u0230-004	230	image_label	False	File	
+u0230-005	230	image_label	False	Edit	
+u0230-006	230	image_label	False	Mark	
+u0230-007	230	image_label	False	Options	
+u0230-008	230	image_label	False	KBase	
+u0230-009	230	image_label	False	Tool	
+u0230-010	230	image_label	False	Help	
+u0230-011	230	image_label	False	Markers	
+u0230-012	230	image_label	False	concept	
+u0230-013	230	image_label	False	attribute	
+u0230-014	230	image_label	False	value	
+u0230-015	230	image_label	False	process	
+u0230-016	230	image_label	False	relation	
+u0230-017	230	image_label	False	rule	
+u0230-018	230	image_label	False	eraser	
+u0230-019	230	image_label	False	user pens	
+u0230-020	230	image_label	False	tools	
+u0230-021	230	image_label	False	Attributes	
+u0230-022	230	image_label	False	Processes	
+u0230-023	230	image_label	False	Rules	
+u0230-024	230	image_label	False	Requires	
+u0230-025	230	image_label	False	Positions	
+u0230-026	230	image_label	False	Assumes	
+u0230-027	230	image_label	False	Concepts	
+u0230-028	230	image_label	False	Val	
+u0230-029	230	image_label	False	tions	
+u0230-030	230	image_label	False	Instances	
+u0230-031	230	image_label	False	Issues	
+u0230-032	230	image_label	False	Arguments	
+u0230-033	230	image_label	False	Notes	
+u0230-034	230	image_label	False	7 Andy K. and Uwe T. into C5-120	
+u0230-035	230	image_label	False	7a Both smoke. To avoid conflicts with non-smokers they share an office.	
+u0230-036	230	image_label	False	Neither of them is eligible for a single office. This is the first twin-room	
+u0230-037	230	image_label	False	assignment, as the smoker/non-smoker conflict is a severe one.	
+u0230-038	230	image_label	False	8 Werner L. and Jurgen L. into C5-123	
+u0230-039	230	image_label	False	8a They are both implementing systems, both non- smokers. They do not	
+u0230-040	230	image_label	False	work in the same project, but they work on related subjects. Members of	
+u0230-041	230	image_label	False	the same project should not share offices. Sharing with members of other	
+u0230-042	230	image_label	False	projects enhances synergy effects within the research group.	
+u0230-043	230	image_label	False	8b There really are no criteria of the sequence of these twin room	
+u0230-044	230	image_label	False	assignments.	
+u0230-045	230	image_label	False	9 Marc M. and Angi W. into C5-122	
+u0230-046	230	image_label	False	9a Marc is implementing systems, Angi isn't. This should not be a problem.	
+u0230-047	230	image_label	False	Putting them together would ensure good cooperation between the	
+u0230-048	230	image_label	False	RESPECT and the KRITON projects.	
+u0230-049	230	image_label	False	10 Harry C. and Michael T. into C5-121	
+u0230-050	230	image_label	False	10a They are both implementing systems. Harry develops object systems.	
+u0230-051	230	image_label	False	[para 76] no reason for the sequence of the assignments of Joachim, Hans and Katharina	
+u0230-052	230	image_label	False	[para 62] defined first, as the location of the office of the head of group restricts the possibilities of the subs	
+u0230-053	230	image_label	False	[para 94] There really are no criteria of the sequence of these twin room assignments.	
+u0230-054	230	image_label	False	[para 66] This assignment is executed as soon as possible, as its possible choices are extremely constraine	
+u0230-055	230	image_label	False	[para 72] This is the earliest point where this decision can be taken.	
+u0230-056	230	image_label	False	[para 88] This is the first twin-room assignment, as the smoker/non-smoker conflict is a severe one.	
+u0230-057	230	caption	False	Figure 8.9 Markups in the transcript for the “group” process.	
+u0230-058	230	paragraph	False	to marking up concepts, Attributes, and values. In fact, a user can define her own set of custom markers.	
+u0230-059	230	heading	False	8.6 Some Final Remarks	
+u0230-060	230	paragraph	False	The problem of knowledge elicitation is a subtle and complex one. This chapter has described some of the techniques that are used in this enterprise and indicated where software support for the process is becoming available. But we have also sought to provide an indication of the difficulties inherent in doing this kind of work. At present, knowledge	
+u0231-001	231	running_header	False	Chapter 8	
+u0231-002	231	page_number	True	214	
+u0231-003	231	figure_label	False	the people that still need to get an office	
+u0231-004	231	figure_label	False	e.g. all researchers	
+u0231-005	231	figure_label	False	subjects	
+u0231-006	231	figure_label	False	subject set	
+u0231-007	231	figure_label	False	select subset	
+u0231-008	231	figure_label	False	subject group	
+u0231-009	231	figure_label	False	Andy and Uwe, because they smoke	
+u0231-010	231	figure_label	False	group	
+u0231-011	231	figure_label	False	resource	
+u0231-012	231	figure_label	False	resources	
+u0231-013	231	figure_label	False	assign	
+u0231-014	231	figure_label	False	the offices left	
+u0231-015	231	figure_label	False	any of the remaining double rooms, e.g. C5-120	
+u0231-016	231	figure_label	False	current allocations	
+u0231-017	231	figure_label	False	allocations of offices already made to people	
+u0231-018	231	caption	False	Figure 8.10 Inference structure for assignment together with domain-specific annotations for the office-assignment problem.	
+u0231-019	231	paragraph	False	elicitation is itself a form of expertise. Experienced knowledge engineers come to recognize the subtleties of expert thinking. They develop skills that allow them to capture an expert’s knowledge despite the many obstacles they face. Methodologies such as CommonKADS, and suites of knowledge-acquisition software such as PC-PACK, are essential means to codify and organize such knowledge-elicitation expertise.	
+u0231-020	231	heading	False	8.7 Bibliographical Notes and Further Reading	
+u0231-021	231	paragraph	False	An excellent review of the psychology of expertise is Chi et al. (1988). Several texts provide an overview of elicitation techniques, e.g., Meyer and Booker (1991) and McGraw and Harrison-Briggs (1989). The book by Van Someren, Barnard and Sandberg (1993) provides a good and practical introduction to the self-report technique.	
+u0231-022	231	paragraph	False	The data about the office-assignment problem were provided by Marc Linster (1994).	

@@ -1,0 +1,3064 @@
+{
+  "packet_id": "pp325-336",
+  "page_start": 325,
+  "page_end": 336,
+  "source_words": 3196,
+  "target_ids": [
+    "u0325-001",
+    "u0325-002",
+    "u0325-003",
+    "u0325-004",
+    "u0325-005",
+    "u0325-006",
+    "u0325-007",
+    "u0325-008",
+    "u0325-009",
+    "u0325-010",
+    "u0325-011",
+    "u0325-012",
+    "u0325-013",
+    "u0325-014",
+    "u0325-015",
+    "u0325-016",
+    "u0325-017",
+    "u0325-018",
+    "u0325-019",
+    "u0325-020",
+    "u0325-021",
+    "u0325-022",
+    "u0325-023",
+    "u0325-024",
+    "u0325-025",
+    "u0325-026",
+    "u0325-027",
+    "u0325-028",
+    "u0325-029",
+    "u0325-030",
+    "u0325-031",
+    "u0325-032",
+    "u0325-033",
+    "u0325-034",
+    "u0325-035",
+    "u0325-036",
+    "u0325-037",
+    "u0325-038",
+    "u0325-039",
+    "u0325-040",
+    "u0325-041",
+    "u0325-042",
+    "u0326-001",
+    "u0326-002",
+    "u0326-003",
+    "u0326-004",
+    "u0326-005",
+    "u0326-006",
+    "u0326-007",
+    "u0326-008",
+    "u0326-009",
+    "u0327-001",
+    "u0327-002",
+    "u0327-003",
+    "u0327-004",
+    "u0327-005",
+    "u0327-006",
+    "u0327-007",
+    "u0327-008",
+    "u0327-009",
+    "u0327-010",
+    "u0327-011",
+    "u0327-012",
+    "u0327-013",
+    "u0327-014",
+    "u0327-015",
+    "u0327-016",
+    "u0327-017",
+    "u0327-018",
+    "u0327-019",
+    "u0327-020",
+    "u0327-021",
+    "u0327-022",
+    "u0327-023",
+    "u0327-024",
+    "u0327-025",
+    "u0327-026",
+    "u0327-027",
+    "u0327-028",
+    "u0327-029",
+    "u0327-030",
+    "u0327-031",
+    "u0327-032",
+    "u0327-033",
+    "u0327-034",
+    "u0327-035",
+    "u0327-036",
+    "u0327-037",
+    "u0327-038",
+    "u0327-039",
+    "u0327-040",
+    "u0327-041",
+    "u0328-001",
+    "u0328-002",
+    "u0328-003",
+    "u0328-004",
+    "u0328-005",
+    "u0328-006",
+    "u0328-007",
+    "u0328-008",
+    "u0328-009",
+    "u0328-010",
+    "u0328-011",
+    "u0328-012",
+    "u0328-013",
+    "u0328-014",
+    "u0328-015",
+    "u0328-016",
+    "u0328-017",
+    "u0328-018",
+    "u0328-019",
+    "u0328-020",
+    "u0328-021",
+    "u0328-022",
+    "u0328-023",
+    "u0328-024",
+    "u0328-025",
+    "u0328-026",
+    "u0328-027",
+    "u0328-028",
+    "u0328-029",
+    "u0328-030",
+    "u0328-031",
+    "u0328-032",
+    "u0328-033",
+    "u0328-034",
+    "u0328-035",
+    "u0328-036",
+    "u0328-037",
+    "u0328-038",
+    "u0328-039",
+    "u0328-040",
+    "u0328-041",
+    "u0328-042",
+    "u0328-043",
+    "u0328-044",
+    "u0328-045",
+    "u0328-046",
+    "u0328-047",
+    "u0328-048",
+    "u0328-049",
+    "u0329-001",
+    "u0329-002",
+    "u0329-003",
+    "u0329-004",
+    "u0329-005",
+    "u0329-006",
+    "u0329-007",
+    "u0329-008",
+    "u0329-009",
+    "u0329-010",
+    "u0329-011",
+    "u0329-012",
+    "u0329-013",
+    "u0329-014",
+    "u0329-015",
+    "u0329-016",
+    "u0329-017",
+    "u0329-018",
+    "u0329-019",
+    "u0329-020",
+    "u0329-021",
+    "u0329-022",
+    "u0329-023",
+    "u0329-024",
+    "u0329-025",
+    "u0329-026",
+    "u0329-027",
+    "u0329-028",
+    "u0329-029",
+    "u0329-030",
+    "u0329-031",
+    "u0329-032",
+    "u0329-033",
+    "u0329-034",
+    "u0329-035",
+    "u0329-036",
+    "u0329-037",
+    "u0329-038",
+    "u0329-039",
+    "u0329-040",
+    "u0329-041",
+    "u0329-042",
+    "u0329-043",
+    "u0329-044",
+    "u0329-045",
+    "u0329-046",
+    "u0329-047",
+    "u0329-048",
+    "u0329-049",
+    "u0329-050",
+    "u0329-051",
+    "u0329-052",
+    "u0329-053",
+    "u0329-054",
+    "u0329-055",
+    "u0329-056",
+    "u0329-057",
+    "u0329-058",
+    "u0329-059",
+    "u0329-060",
+    "u0329-061",
+    "u0329-062",
+    "u0329-063",
+    "u0329-064",
+    "u0329-065",
+    "u0329-066",
+    "u0329-067",
+    "u0329-068",
+    "u0329-069",
+    "u0330-001",
+    "u0330-002",
+    "u0330-003",
+    "u0330-004",
+    "u0330-005",
+    "u0330-006",
+    "u0330-007",
+    "u0330-008",
+    "u0330-009",
+    "u0330-010",
+    "u0330-011",
+    "u0331-001",
+    "u0331-002",
+    "u0331-003",
+    "u0331-004",
+    "u0331-005",
+    "u0331-006",
+    "u0331-007",
+    "u0331-008",
+    "u0331-009",
+    "u0331-010",
+    "u0331-011",
+    "u0331-012",
+    "u0331-013",
+    "u0331-014",
+    "u0331-015",
+    "u0331-016",
+    "u0331-017",
+    "u0331-018",
+    "u0331-019",
+    "u0331-020",
+    "u0331-021",
+    "u0331-022",
+    "u0331-023",
+    "u0331-024",
+    "u0331-025",
+    "u0331-026",
+    "u0331-027",
+    "u0331-028",
+    "u0331-029",
+    "u0331-030",
+    "u0331-031",
+    "u0331-032",
+    "u0331-033",
+    "u0331-034",
+    "u0331-035",
+    "u0331-036",
+    "u0332-001",
+    "u0332-002",
+    "u0332-003",
+    "u0332-004",
+    "u0332-005",
+    "u0332-006",
+    "u0332-007",
+    "u0332-008",
+    "u0332-009",
+    "u0332-010",
+    "u0332-011",
+    "u0332-012",
+    "u0332-013",
+    "u0332-014",
+    "u0332-015",
+    "u0332-016",
+    "u0332-017",
+    "u0332-018",
+    "u0332-019",
+    "u0332-020",
+    "u0332-021",
+    "u0332-022",
+    "u0332-023",
+    "u0332-024",
+    "u0332-025",
+    "u0332-026",
+    "u0332-027",
+    "u0332-028",
+    "u0332-029",
+    "u0332-030",
+    "u0332-031",
+    "u0332-032",
+    "u0332-033",
+    "u0332-034",
+    "u0332-035",
+    "u0332-036",
+    "u0332-037",
+    "u0332-038",
+    "u0332-039",
+    "u0332-040",
+    "u0332-041",
+    "u0332-042",
+    "u0332-043",
+    "u0334-001",
+    "u0334-002",
+    "u0334-003",
+    "u0334-004",
+    "u0334-005",
+    "u0334-006",
+    "u0334-007",
+    "u0334-008",
+    "u0334-009",
+    "u0334-010",
+    "u0334-011",
+    "u0334-012",
+    "u0334-013",
+    "u0335-001",
+    "u0335-002",
+    "u0335-003",
+    "u0335-004",
+    "u0335-005",
+    "u0335-006",
+    "u0335-007",
+    "u0335-008",
+    "u0335-009",
+    "u0335-010",
+    "u0335-011",
+    "u0335-012",
+    "u0336-001",
+    "u0336-002",
+    "u0336-003",
+    "u0336-004",
+    "u0336-005",
+    "u0336-006",
+    "u0336-007",
+    "u0336-008",
+    "u0336-009",
+    "u0336-010",
+    "u0336-011"
+  ],
+  "context_before": [
+    {
+      "id": "u0324-016",
+      "page": 324,
+      "en": "4. Application layer The uppermost layer contains the actual application-specific code for the system. Each application is implemented as a separate Aion library. Because the need for class specialization is avoided (see further), task templates can be connected to empty applications. The source code at the website contains the library file for the housing application (the housinglib).",
+      "context_only": true
+    },
+    {
+      "id": "u0324-017",
+      "page": 324,
+      "en": "Compared with the Prolog implementation, the Aion implementation has one additional layer: the “task-template” layer. The Aion system is in this respect more sophisticated, as it supports more refined forms of reuse. The Aion implementation splits the “model” subsystem of the MVC architecture into two subparts: a domain-independent, task-specific part (i.e., the implemented task template) and a part containing the model elements that represent knowledge specific to the application domain. This makes it easier",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0325-001",
+      "page": 325,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0325-002",
+      "page": 325,
+      "kind": "page_number",
+      "en": "308",
+      "en_sha256": "48a1706eca5ee6148f748ca91a0f7db6ebcf59943532044a7bf60bbe44e5b1d2",
+      "protected": true
+    },
+    {
+      "id": "u0325-003",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Housing - Aion - [Explorer]",
+      "en_sha256": "9c9e0a1c1e8cfd6f080438418d765cbb462c611d4cae2105df68212bc1575c9f",
+      "protected": false
+    },
+    {
+      "id": "u0325-004",
+      "page": 325,
+      "kind": "image_label",
+      "en": "File  Edit  View  Data  Screen  Logic  Tools  Window  Help",
+      "en_sha256": "9ef2fdf048927af4c7f2876b413df4ed6224425b6352d47b90dd5da918acdb0a",
+      "protected": false
+    },
+    {
+      "id": "u0325-005",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Invalids",
+      "en_sha256": "173cc36c8405987c55b449ef6d21ba76acb288bb594fe1e5f49701586848e92a",
+      "protected": false
+    },
+    {
+      "id": "u0325-006",
+      "page": 325,
+      "kind": "image_label",
+      "en": "History",
+      "en_sha256": "0e769600933790607b2a13b33ddfade0fa17810eb62c3b28ee23e59516516491",
+      "protected": false
+    },
+    {
+      "id": "u0325-007",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Results",
+      "en_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "protected": false
+    },
+    {
+      "id": "u0325-008",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Build",
+      "en_sha256": "bdd254b65baac169f6ac50e8175ce6d930c1fcb086dec59808d3e0170ae2291d",
+      "protected": false
+    },
+    {
+      "id": "u0325-009",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Ready",
+      "en_sha256": "5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f",
+      "protected": false
+    },
+    {
+      "id": "u0325-010",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Components",
+      "en_sha256": "a150ce22160259313c47bc66940b905a9c2196924fd447f802cff12dbb1e9702",
+      "protected": false
+    },
+    {
+      "id": "u0325-011",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Type",
+      "en_sha256": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "protected": false
+    },
+    {
+      "id": "u0325-012",
+      "page": 325,
+      "kind": "image_label",
+      "en": "syslib",
+      "en_sha256": "5d8243d65195bb383b50abc6366debfc69ead50f82443fa70ad34740c06c7e4f",
+      "protected": false
+    },
+    {
+      "id": "u0325-013",
+      "page": 325,
+      "kind": "image_label",
+      "en": "datalib",
+      "en_sha256": "4546dae9390d61ecf15026f972142cd4c82b8a8f38b2fcabbcc4e1f0ccaff844",
+      "protected": false
+    },
+    {
+      "id": "u0325-014",
+      "page": 325,
+      "kind": "image_label",
+      "en": "winlib",
+      "en_sha256": "b9f012345645ff751ce13800af5d8b15876e790c9bc98e13ead95bdc9204a512",
+      "protected": false
+    },
+    {
+      "id": "u0325-015",
+      "page": 325,
+      "kind": "image_label",
+      "en": "EVER_SYSLIB",
+      "en_sha256": "0927769b80955ac8c3d17b70d6ccdf7a7a019f491720e7f1f67af6ce81a02def",
+      "protected": false
+    },
+    {
+      "id": "u0325-016",
+      "page": 325,
+      "kind": "image_label",
+      "en": "observer_lib",
+      "en_sha256": "ad492a115e0e3bf7eb61339f5dda520dc742f3fcd8105b72e34c4a2fc25e1bd9",
+      "protected": false
+    },
+    {
+      "id": "u0325-017",
+      "page": 325,
+      "kind": "image_label",
+      "en": "FrameLIB",
+      "en_sha256": "41bf4e2dda4e72ea3b0f1ecbe895669c03548963de55add446ad047c8200cb3b",
+      "protected": false
+    },
+    {
+      "id": "u0325-018",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Frame  [_Object]",
+      "en_sha256": "2160eb6e17e4125a728a8cce7005c2bff878a84773ff10b207a6c97ec62c45d6",
+      "protected": false
+    },
+    {
+      "id": "u0325-019",
+      "page": 325,
+      "kind": "image_label",
+      "en": "FrameAgent  [_Object]",
+      "en_sha256": "5c76d6bf3b9b5e12eba31202d1290b38e91f0a12ef2d58d0adc1862903cd1e08",
+      "protected": false
+    },
+    {
+      "id": "u0325-020",
+      "page": 325,
+      "kind": "image_label",
+      "en": "TaskObject  [FrameAgent]",
+      "en_sha256": "8e238c25939956c26c24b1cc68b3b7b31cb0b800bed240403760520033271843",
+      "protected": false
+    },
+    {
+      "id": "u0325-021",
+      "page": 325,
+      "kind": "image_label",
+      "en": "IFrameAgent  [_Interface]",
+      "en_sha256": "86d2a997703d54714c5b10a7e0ad7913ea5156d558f1f251d7c4b987b6210817",
+      "protected": false
+    },
+    {
+      "id": "u0325-022",
+      "page": 325,
+      "kind": "image_label",
+      "en": "ITaskObject  [IFrameAgent]",
+      "en_sha256": "49b4063fac73b81b7a1172c52bd04b75f1b3afc38b7634f4db22995ca8c84d81",
+      "protected": false
+    },
+    {
+      "id": "u0325-023",
+      "page": 325,
+      "kind": "image_label",
+      "en": "CommonKADSLIB",
+      "en_sha256": "595c8ac54d94fd3abb1f851a19658dfb96da1826813caa07cd1c79c709ee8c6f",
+      "protected": false
+    },
+    {
+      "id": "u0325-024",
+      "page": 325,
+      "kind": "image_label",
+      "en": "AssessmentLIB",
+      "en_sha256": "9d47317e5cdcda362c4e8a5c28eb3dd27a26a6197b0135cd85ccdb058a9cdfa4",
+      "protected": false
+    },
+    {
+      "id": "u0325-025",
+      "page": 325,
+      "kind": "image_label",
+      "en": "CK_Viewer",
+      "en_sha256": "4ad8d234be8c40d27a0edac0f3df3278aa4f69c6d024f6318f46ee2b4d763fd0",
+      "protected": false
+    },
+    {
+      "id": "u0325-026",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Housing",
+      "en_sha256": "76f5ad6722c4fc7918d522028ab55f403aff0caf7122fdb228c1537a7531f4d8",
+      "protected": false
+    },
+    {
+      "id": "u0325-027",
+      "page": 325,
+      "kind": "image_label",
+      "en": "TaskObject  [FrameAge...",
+      "en_sha256": "c8c4ed7b6f4b812f2b85bea64b4b9c74ce6e9550bec2e8723828a914c090c6c3",
+      "protected": false
+    },
+    {
+      "id": "u0325-028",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Execute  [TaskObject]",
+      "en_sha256": "8fdba6a2db106297a14c8fb128ddc387bab97859228a712818a1e3300f52057f",
+      "protected": false
+    },
+    {
+      "id": "u0325-029",
+      "page": 325,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0325-030",
+      "page": 325,
+      "kind": "image_label",
+      "en": "GetType  [TaskObject]",
+      "en_sha256": "59a4cbf949cc5cfff040b4eef93190147f0d633668a0ac13410e46098796440e",
+      "protected": false
+    },
+    {
+      "id": "u0325-031",
+      "page": 325,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0325-032",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Initialize  [TaskObject]",
+      "en_sha256": "9fbd23866b5af1797d1346f53f09a55f64b63baf7f4c4199fa067a00c973a46d",
+      "protected": false
+    },
+    {
+      "id": "u0325-033",
+      "page": 325,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0325-034",
+      "page": 325,
+      "kind": "image_label",
+      "en": "Terminate  [TaskObject]",
+      "en_sha256": "864202f5283332eadfc68613f3171bbb0eeffd7149a868674d6a0c6eaebf9d95",
+      "protected": false
+    },
+    {
+      "id": "u0325-035",
+      "page": 325,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0325-036",
+      "page": 325,
+      "kind": "image_label",
+      "en": "pDelegate  [TaskObject]",
+      "en_sha256": "6a58622bc7802afa86d2c13332a19003e153a43b6b4e80cffaf4ac4b416892fb",
+      "protected": false
+    },
+    {
+      "id": "u0325-037",
+      "page": 325,
+      "kind": "image_label",
+      "en": "pointer to ITaskObject",
+      "en_sha256": "5e87ebd13f9cc6312f6949916de7ad4ab148374d8ad56fd4421e16b84e4e91ac",
+      "protected": false
+    },
+    {
+      "id": "u0325-038",
+      "page": 325,
+      "kind": "caption",
+      "en": "Figure 12.10 Aion screen showing classes and interfaces of the framework library.",
+      "en_sha256": "52f79e8e4ad35fb22836090ef20c04af10f281fe86c052d6ea81d6c4cd08e013",
+      "protected": false
+    },
+    {
+      "id": "u0325-039",
+      "page": 325,
+      "kind": "paragraph",
+      "en": "to use part of the “model” for other applications that incorporate the same template. In the following each of the respective layers is described in more detail. The final subsection shows traces of the running system.",
+      "en_sha256": "cadff6937ded1388fb57a56a1dd651cafb15701ee913a4229a6e83eb7c941888",
+      "protected": false
+    },
+    {
+      "id": "u0325-040",
+      "page": 325,
+      "kind": "heading",
+      "en": "12.2.2 Framework Layer",
+      "en_sha256": "87bef1b049e7fc0ce29304fb59a28ed5415461e66e1e9c583d27ffc47d8f3483",
+      "protected": false
+    },
+    {
+      "id": "u0325-041",
+      "page": 325,
+      "kind": "paragraph",
+      "en": "Frameworks in general The implementation is realized in the form of a framework. An object-oriented framework is defined as an extendible subsystem for a set of related services (D’Souza and Wills 1998). A framework consist of a cohesive set of classes that collaborate to provide services. A framework typically uses a control regimen based on the so-called Hollywood principle: “don’t call us, we’ll call you.” This call-back mechanism enables the system developer to construct an application in the framework by supplying application-specific code for the hooks provided by the framework. The framework provides, wherever possible, default implementations for the hooks (see further).",
+      "en_sha256": "1d66db419dcd85781b59fade5d76b98169d3fb2b10fcb094e8f47cfa473ce128",
+      "protected": false
+    },
+    {
+      "id": "u0325-042",
+      "page": 325,
+      "kind": "paragraph",
+      "en": "Two types of frameworks are being distinguished: (1) domain-oriented frameworks that are aimed at the information structure in a domain and, (2) agent-oriented frameworks",
+      "en_sha256": "8f180eab4dd0afd0579afcbec1bde2a25ab73bde6a77bb609082b65fae5f1236",
+      "protected": false,
+      "continuation_to": "u0326-003"
+    },
+    {
+      "id": "u0326-001",
+      "page": 326,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0326-002",
+      "page": 326,
+      "kind": "page_number",
+      "en": "309",
+      "en_sha256": "43c727ee4fc7250574d2ef90cfa16626388a10e1b30d36ece1c272953ad2ed9e",
+      "protected": true
+    },
+    {
+      "id": "u0326-003",
+      "page": 326,
+      "kind": "paragraph",
+      "en": "that are applicable if the work of an actor or a task needs to be implemented. Implementing CommonKADS requires an agent-oriented framework. The knowledge model and the communicationmodel are in fact descriptions of the possible behaviors of an agent carrying out a knowledge-intensive task.",
+      "en_sha256": "f45bb7358d3276909c835c058f2e68281cdce707c0164d6cf67d6b608c030af3",
+      "protected": false,
+      "continuation_from": "u0325-042"
+    },
+    {
+      "id": "u0326-004",
+      "page": 326,
+      "kind": "paragraph",
+      "en": "Framework for the housing application The Aion housing application is implemented as an agent-oriented framework. The framework layer provides the basic facilities for realizing an application framework. It defines a general notion of frame-agent representing an active actor-like object class. The frame agent is subsequently specialized within the class task. A notion of task does not exist in Aion, and therefore had to be added. To the class TaskObject methods are attached for starting and terminating tasks,",
+      "en_sha256": "4a149d746e8891e1f7a084d3b460f2378ceb35ac374612bbd3bf6a88c7f84d47",
+      "protected": false
+    },
+    {
+      "id": "u0326-005",
+      "page": 326,
+      "kind": "paragraph",
+      "en": "The implementation of the framework makes heavy use of the concept of “interface.” An interface in Aion is similar to an interface in the programming language Java. It is best viewed as a class definition without definitions of internals of the class. Interfaces are effectively used to overcome the limitations of single inheritance, allowing class and behavior patterns to be added to existing classes. The interfaces specify the roles that need or can be played by application objects. In the following sections we show some examples of how interfaces can be used to define CommonKADS classes. Figure 12.10 shows classes and interfaces defined in the framework library.",
+      "en_sha256": "a3a5091e55438e137e0283eca3cfcf2fb71be938aaecd2a90d697fd38f0ab919",
+      "protected": false
+    },
+    {
+      "id": "u0326-006",
+      "page": 326,
+      "kind": "paragraph",
+      "en": "The framework layer includes one small other library, namely a coded form of the “observer” pattern. This design pattern (Gamma et al. 1995) defines a generic way to monitor the state changes in classes. The observer pattern has been used as basis for a CommonKADS-specific trace facility.",
+      "en_sha256": "1ea12c6727cc08d314822ec60a3e320167f5fc1b4b645971c339ae3b18ec4d22",
+      "protected": false
+    },
+    {
+      "id": "u0326-007",
+      "page": 326,
+      "kind": "heading",
+      "en": "12.2.3 CommonKADS Layer",
+      "en_sha256": "8d068bef5d24cecc2a2c7666ef64fa9207536a0c9ff2964e226bcd336fbe0033",
+      "protected": false
+    },
+    {
+      "id": "u0326-008",
+      "page": 326,
+      "kind": "paragraph",
+      "en": "Similar to the Prolog implementation, the CommonKADS layer of the Aion system defines a number of classes for CommonKADS objects. Inferences and tasks are defined as subclasses of the frame-agent class hierarchy in the framework library. Inferences and tasks are thus the “active” objects that can have a status such as “activated” or “terminated” (cf. the status attribute for the same objects in the Prolog system). Dynamic roles are introduced as interfaces, i.e., IDynamicRole (the “I” character at the beginning is the convention used here to denote interfaces), as these require a binding to an application object.",
+      "en_sha256": "7a402f0009160ccab4179794d5bae46fdccb0a478a1f184e141a8a298f02a859",
+      "protected": false
+    },
+    {
+      "id": "u0326-009",
+      "page": 326,
+      "kind": "paragraph",
+      "en": "Figure 12.11 shows a part of the Aion classes defined in the CommonKADS layer. The interface mechanism described in the previous section is used to provide for each class definition a specialization hook such that the application can refine or override the generic code provided by this layer. For example, for the class inference an interface is defined, in this case IInference. The purpose of this interface is to allow the application developer to write an object class definition that implements the role defined by the interface, and in this way extend or overwrite the generic implementation of an inference.",
+      "en_sha256": "3db4b405a0cd2726253d74971920f12678acbbab7301eab8eb96c4630ee1b127",
+      "protected": false
+    },
+    {
+      "id": "u0327-001",
+      "page": 327,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0327-002",
+      "page": 327,
+      "kind": "page_number",
+      "en": "310",
+      "en_sha256": "226f76b55acb49701e06ded1d95165d179458f6fc37f5c6fc760ae30dec1c378",
+      "protected": true
+    },
+    {
+      "id": "u0327-003",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Housing - Aion - [Explorer]",
+      "en_sha256": "9c9e0a1c1e8cfd6f080438418d765cbb462c611d4cae2105df68212bc1575c9f",
+      "protected": false
+    },
+    {
+      "id": "u0327-004",
+      "page": 327,
+      "kind": "image_label",
+      "en": "File  Edit  View  Data  Screen  Logic  Tools  Window  Help",
+      "en_sha256": "9ef2fdf048927af4c7f2876b413df4ed6224425b6352d47b90dd5da918acdb0a",
+      "protected": false
+    },
+    {
+      "id": "u0327-005",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Invalids",
+      "en_sha256": "173cc36c8405987c55b449ef6d21ba76acb288bb594fe1e5f49701586848e92a",
+      "protected": false
+    },
+    {
+      "id": "u0327-006",
+      "page": 327,
+      "kind": "image_label",
+      "en": "History",
+      "en_sha256": "0e769600933790607b2a13b33ddfade0fa17810eb62c3b28ee23e59516516491",
+      "protected": false
+    },
+    {
+      "id": "u0327-007",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Results",
+      "en_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "protected": false
+    },
+    {
+      "id": "u0327-008",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Build",
+      "en_sha256": "bdd254b65baac169f6ac50e8175ce6d930c1fcb086dec59808d3e0170ae2291d",
+      "protected": false
+    },
+    {
+      "id": "u0327-009",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Ready",
+      "en_sha256": "5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f",
+      "protected": false
+    },
+    {
+      "id": "u0327-010",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Components",
+      "en_sha256": "a150ce22160259313c47bc66940b905a9c2196924fd447f802cff12dbb1e9702",
+      "protected": false
+    },
+    {
+      "id": "u0327-011",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Type",
+      "en_sha256": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "protected": false
+    },
+    {
+      "id": "u0327-012",
+      "page": 327,
+      "kind": "image_label",
+      "en": "EVER_SYSLIB",
+      "en_sha256": "0927769b80955ac8c3d17b70d6ccdf7a7a019f491720e7f1f67af6ce81a02def",
+      "protected": false
+    },
+    {
+      "id": "u0327-013",
+      "page": 327,
+      "kind": "image_label",
+      "en": "observer_lib",
+      "en_sha256": "ad492a115e0e3bf7eb61339f5dda520dc742f3fcd8105b72e34c4a2fc25e1bd9",
+      "protected": false
+    },
+    {
+      "id": "u0327-014",
+      "page": 327,
+      "kind": "image_label",
+      "en": "FrameLIB",
+      "en_sha256": "41bf4e2dda4e72ea3b0f1ecbe895669c03548963de55add446ad047c8200cb3b",
+      "protected": false
+    },
+    {
+      "id": "u0327-015",
+      "page": 327,
+      "kind": "image_label",
+      "en": "CommonKADSLIB",
+      "en_sha256": "595c8ac54d94fd3abb1f851a19658dfb96da1826813caa07cd1c79c709ee8c6f",
+      "protected": false
+    },
+    {
+      "id": "u0327-016",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Blackboard  [_Object]",
+      "en_sha256": "6c6749f4244042586f0593603b78a69586219015c821cd44d62114d71a74af71",
+      "protected": false
+    },
+    {
+      "id": "u0327-017",
+      "page": 327,
+      "kind": "image_label",
+      "en": "CommonKADSFrame  [Frame]",
+      "en_sha256": "ba2b533ccb0dee30e1073e90ad13b543f3436dbc1ae1e55590aa6e822e04ba41",
+      "protected": false
+    },
+    {
+      "id": "u0327-018",
+      "page": 327,
+      "kind": "image_label",
+      "en": "IDynamicRole  [EVER_Interface]",
+      "en_sha256": "b461169e79ddb4523eb260c73a2795047247cfc850a10d5dc262e2ebd0dc2fe1",
+      "protected": false
+    },
+    {
+      "id": "u0327-019",
+      "page": 327,
+      "kind": "image_label",
+      "en": "IInference  [IFrameAgent]",
+      "en_sha256": "09d19cdb06bfeaceadf08a643b272dbc0db1cba21175fb7b875ce438e8477406",
+      "protected": false
+    },
+    {
+      "id": "u0327-020",
+      "page": 327,
+      "kind": "image_label",
+      "en": "IInferenceable  [_Interface]",
+      "en_sha256": "22f94d2ca326f8ff1305907d3ad60903e28825f6133b32336ec04e68c08869da",
+      "protected": false
+    },
+    {
+      "id": "u0327-021",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Inference  [FrameAgent]",
+      "en_sha256": "c751c5523afdae59795170a51fbbf309b9aa4ce59ee062e6368282048efaf3b3",
+      "protected": false
+    },
+    {
+      "id": "u0327-022",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Abstract  [Inference]",
+      "en_sha256": "04f21cfbed65534d45919a45fd0d63ee5b528929a29a6072e045b50de79ed70e",
+      "protected": false
+    },
+    {
+      "id": "u0327-023",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Evaluate  [Inference]",
+      "en_sha256": "536aa189d968b235f67ba64281748de6bdf0e77c3a62ec20f2d4c7dee9be84ae",
+      "protected": false
+    },
+    {
+      "id": "u0327-024",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Match  [Inference]",
+      "en_sha256": "a04a1668ce512fe6ce258be380fc9eecd99191e345a888dd8e896801402f3b36",
+      "protected": false
+    },
+    {
+      "id": "u0327-025",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Select_  [Inference]",
+      "en_sha256": "f4d4e112c17a1b3515cc5474a54d990d7a226dd9c48065f7a0ead2aa940cf5e3",
+      "protected": false
+    },
+    {
+      "id": "u0327-026",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Specify  [Inference]",
+      "en_sha256": "69804d43bf41cccf6dd2837b9c9360e60a8dc11943a448c16247bbc91c7284b1",
+      "protected": false
+    },
+    {
+      "id": "u0327-027",
+      "page": 327,
+      "kind": "image_label",
+      "en": "ITask  [ITaskObject]",
+      "en_sha256": "81db865208c28e3b0359f451ffbaef4b4531a6a4466da4e4da64ad7b0597bde7",
+      "protected": false
+    },
+    {
+      "id": "u0327-028",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Task  [TaskObject]",
+      "en_sha256": "6a49730ab5753290f3ac464117baebf3f7d61fd209bfe7f31974167a124f6e1a",
+      "protected": false
+    },
+    {
+      "id": "u0327-029",
+      "page": 327,
+      "kind": "image_label",
+      "en": "AssessmentLIB",
+      "en_sha256": "9d47317e5cdcda362c4e8a5c28eb3dd27a26a6197b0135cd85ccdb058a9cdfa4",
+      "protected": false
+    },
+    {
+      "id": "u0327-030",
+      "page": 327,
+      "kind": "image_label",
+      "en": "CK_Viewer",
+      "en_sha256": "4ad8d234be8c40d27a0edac0f3df3278aa4f69c6d024f6318f46ee2b4d763fd0",
+      "protected": false
+    },
+    {
+      "id": "u0327-031",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Housing",
+      "en_sha256": "76f5ad6722c4fc7918d522028ab55f403aff0caf7122fdb228c1537a7531f4d8",
+      "protected": false
+    },
+    {
+      "id": "u0327-032",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Abstract  [Inference]",
+      "en_sha256": "04f21cfbed65534d45919a45fd0d63ee5b528929a29a6072e045b50de79ed70e",
+      "protected": false
+    },
+    {
+      "id": "u0327-033",
+      "page": 327,
+      "kind": "image_label",
+      "en": "BackwardAbstract  [Abstract]",
+      "en_sha256": "5d2cb00cd8b4b91ed6be7b89b1528096f629e10c3bb8b5049896a186a2cf1ccc",
+      "protected": false
+    },
+    {
+      "id": "u0327-034",
+      "page": 327,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0327-035",
+      "page": 327,
+      "kind": "image_label",
+      "en": "Execute  [Abstract]",
+      "en_sha256": "439cca76732232150c8f20d1a20f2d20f6a54ca1e7e3011252952bc7f761cad1",
+      "protected": false
+    },
+    {
+      "id": "u0327-036",
+      "page": 327,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0327-037",
+      "page": 327,
+      "kind": "image_label",
+      "en": "ForwardAbstract  [Abstract]",
+      "en_sha256": "332753f1997ec2be6f209cd100fb29c792b1d54a7c56183626007e6f00e0aa0c",
+      "protected": false
+    },
+    {
+      "id": "u0327-038",
+      "page": 327,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0327-039",
+      "page": 327,
+      "kind": "caption",
+      "en": "Figure 12.11 Aion classes and interfaces defined for the CommonKADS layer.",
+      "en_sha256": "7e0a40fa87cb723d706417ff97b81dcd83b5e80c9e41a25508a34912a14c961c",
+      "protected": false
+    },
+    {
+      "id": "u0327-040",
+      "page": 327,
+      "kind": "paragraph",
+      "en": "The CommonKADS layer also contains a number of predefined inferences. So far, only the inferences that are used in the assessment template are included, but more inferences could easily be added. Typically, one would want to supply default implementations for all inferences that occur in the inference catalog of this book (cf. Chapter 13). These default inference implementations are a example of the principle of maximizing both support as well as flexibility. One could argue that these generic inference implementations should be part of the task-template layer, but the developers quite understandably decided that most are applicable in a wider context than just a single task. The interfaces of type IInferenceable specify the roles for the generic inference implementations.",
+      "en_sha256": "c2f735f81759560b309a5d26fc5264f855f56f75057906487187ff88ca2fad6b",
+      "protected": false
+    },
+    {
+      "id": "u0327-041",
+      "page": 327,
+      "kind": "paragraph",
+      "en": "In addition to the CommonKADS model classes (as said before, the communication model was outside the scope of this system) the CommonKADS layer also provides the generic facilities for tracing the behavior of the active objects (i.e., task, inferences, and dynamic roles) in the implementation. This CommonKADS tracer uses a generic implementation of the observer pattern (see above). The CommonKADS tracer displays in a",
+      "en_sha256": "b18863a216816aa65dbc4643001db9a9bb72583be265198700ac8b163c7fd238",
+      "protected": false
+    },
+    {
+      "id": "u0328-001",
+      "page": 328,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0328-002",
+      "page": 328,
+      "kind": "page_number",
+      "en": "311",
+      "en_sha256": "20e9c64c05a54d199610fb7e38135361324b5ed5dcf39c23afe9b48926c07376",
+      "protected": true
+    },
+    {
+      "id": "u0328-003",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Housing - Aion - [Explorer]",
+      "en_sha256": "9c9e0a1c1e8cfd6f080438418d765cbb462c611d4cae2105df68212bc1575c9f",
+      "protected": false
+    },
+    {
+      "id": "u0328-004",
+      "page": 328,
+      "kind": "image_label",
+      "en": "File  Edit  View  Data  Screen  Logic  Tools  Window  Help",
+      "en_sha256": "9ef2fdf048927af4c7f2876b413df4ed6224425b6352d47b90dd5da918acdb0a",
+      "protected": false
+    },
+    {
+      "id": "u0328-005",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Invalids",
+      "en_sha256": "173cc36c8405987c55b449ef6d21ba76acb288bb594fe1e5f49701586848e92a",
+      "protected": false
+    },
+    {
+      "id": "u0328-006",
+      "page": 328,
+      "kind": "image_label",
+      "en": "History",
+      "en_sha256": "0e769600933790607b2a13b33ddfade0fa17810eb62c3b28ee23e59516516491",
+      "protected": false
+    },
+    {
+      "id": "u0328-007",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Results",
+      "en_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "protected": false
+    },
+    {
+      "id": "u0328-008",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Build",
+      "en_sha256": "bdd254b65baac169f6ac50e8175ce6d930c1fcb086dec59808d3e0170ae2291d",
+      "protected": false
+    },
+    {
+      "id": "u0328-009",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Ready",
+      "en_sha256": "5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f",
+      "protected": false
+    },
+    {
+      "id": "u0328-010",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Components",
+      "en_sha256": "a150ce22160259313c47bc66940b905a9c2196924fd447f802cff12dbb1e9702",
+      "protected": false
+    },
+    {
+      "id": "u0328-011",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Type",
+      "en_sha256": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "protected": false
+    },
+    {
+      "id": "u0328-012",
+      "page": 328,
+      "kind": "image_label",
+      "en": "CommonKADSLIB",
+      "en_sha256": "595c8ac54d94fd3abb1f851a19658dfb96da1826813caa07cd1c79c709ee8c6f",
+      "protected": false
+    },
+    {
+      "id": "u0328-013",
+      "page": 328,
+      "kind": "image_label",
+      "en": "AssessmentLIB",
+      "en_sha256": "9d47317e5cdcda362c4e8a5c28eb3dd27a26a6197b0135cd85ccdb058a9cdfa4",
+      "protected": false
+    },
+    {
+      "id": "u0328-014",
+      "page": 328,
+      "kind": "image_label",
+      "en": "AssessmentFrame  [CommonKADSFrame]",
+      "en_sha256": "12f878cde0ae61b701d5cc4abcf6db033a0725341cd4f3fa9f743861d56d9909",
+      "protected": false
+    },
+    {
+      "id": "u0328-015",
+      "page": 328,
+      "kind": "image_label",
+      "en": "AssessmentTask  [Task]",
+      "en_sha256": "f1e6a6fc3d68bd1a547893eb8783c8e4b3d44f33b9d9e3a72b061f643812cf91",
+      "protected": false
+    },
+    {
+      "id": "u0328-016",
+      "page": 328,
+      "kind": "image_label",
+      "en": "AbstractCaseTask  [AssessmentTask]",
+      "en_sha256": "e542c3e3a6cfc4321885e45870e559a323c7a87144b6be81cb58fec55127eeeb",
+      "protected": false
+    },
+    {
+      "id": "u0328-017",
+      "page": 328,
+      "kind": "image_label",
+      "en": "AssessCaseTask  [AssessmentTask]",
+      "en_sha256": "13829791b35bae64e67b7642a21ad07c4441635ed5e9506a5ff7594cb331a128",
+      "protected": false
+    },
+    {
+      "id": "u0328-018",
+      "page": 328,
+      "kind": "image_label",
+      "en": "MatchCaseTask  [AssessmentTask]",
+      "en_sha256": "bc65b64458061515b2337f12d212d0e5b6c03f6a5e2434c2d1ce2e81932444f0",
+      "protected": false
+    },
+    {
+      "id": "u0328-019",
+      "page": 328,
+      "kind": "image_label",
+      "en": "BB_DynamicRoles  [Blackboard]",
+      "en_sha256": "25735a86ed7c00779afc8eb7b9ab53b741148718731e75cd192ae97837049291",
+      "protected": false
+    },
+    {
+      "id": "u0328-020",
+      "page": 328,
+      "kind": "image_label",
+      "en": "BB_Inferences  [Blackboard]",
+      "en_sha256": "5969cafe52723064a41722c2cae3a331eedcf66103d3e8e3931d4c352941ca56",
+      "protected": false
+    },
+    {
+      "id": "u0328-021",
+      "page": 328,
+      "kind": "image_label",
+      "en": "BB_StaticRoles  [Blackboard]",
+      "en_sha256": "e23b883efea509a04cc5b5fe8596c943371f134cec5f3f57f68bcbbe0b851aa1",
+      "protected": false
+    },
+    {
+      "id": "u0328-022",
+      "page": 328,
+      "kind": "image_label",
+      "en": "BB_Tasks  [Blackboard]",
+      "en_sha256": "5a5cf99e2cb436df0eaf6a80a40e601ef514f4ca6e28ea93d9ef6a4690578ff3",
+      "protected": false
+    },
+    {
+      "id": "u0328-023",
+      "page": 328,
+      "kind": "image_label",
+      "en": "IAssessmentRole  [IDynamicRole]",
+      "en_sha256": "a8c2758ad7c9f3c7b498e52ca5138f0cb7c6208bcba4e1b48e099ce2e6399a38",
+      "protected": false
+    },
+    {
+      "id": "u0328-024",
+      "page": 328,
+      "kind": "image_label",
+      "en": "IAbstractedCase  [IAssessmentRole]",
+      "en_sha256": "98a6ad75ccd39890a99a2fbd73990adb5cde1cd30a519eaeb1f2d079639b32f9",
+      "protected": false
+    },
+    {
+      "id": "u0328-025",
+      "page": 328,
+      "kind": "image_label",
+      "en": "ICaseDescription  [IAssessmentRole]",
+      "en_sha256": "ddbb54e7dafc6f400e81d746601f97d6003101c8209b0bcba0d54422cf0470ef",
+      "protected": false
+    },
+    {
+      "id": "u0328-026",
+      "page": 328,
+      "kind": "image_label",
+      "en": "IDecision  [IAssessmentRole]",
+      "en_sha256": "c750233167ccdb1eb5ca512bd7c67ef6c176dd6044d34d70f7963534d75fe018",
+      "protected": false
+    },
+    {
+      "id": "u0328-027",
+      "page": 328,
+      "kind": "image_label",
+      "en": "INorm  [IAssessmentRole]",
+      "en_sha256": "fb732248ad62ad4d17703060f7750ffee8f3b620400995d8a520622aa1f080d5",
+      "protected": false
+    },
+    {
+      "id": "u0328-028",
+      "page": 328,
+      "kind": "image_label",
+      "en": "IAssessmentTask  [ITask]",
+      "en_sha256": "d528f97cc06a9ea984ed47256985f24daa04dd15a53d019b625d89ef927f00df",
+      "protected": false
+    },
+    {
+      "id": "u0328-029",
+      "page": 328,
+      "kind": "image_label",
+      "en": "IINF_AbstractCase  [IAbstract]",
+      "en_sha256": "89d6d7c2cc4027525769768200642230e534a993b209ab38f51d8484b959aeb6",
+      "protected": false
+    },
+    {
+      "id": "u0328-030",
+      "page": 328,
+      "kind": "image_label",
+      "en": "IINF_EvaluateNorm  [IEvaluate]",
+      "en_sha256": "e847f5f743dfec4a7e16e72ba9c2ef7d1d58533b700a419aead8a2e31f94f4b6",
+      "protected": false
+    },
+    {
+      "id": "u0328-031",
+      "page": 328,
+      "kind": "image_label",
+      "en": "IINF_MatchNorm  [IMatch]",
+      "en_sha256": "26d92762d3ee498ab6b7a3c591fd5df01134f0d109a0f6849a995c0022e993d4",
+      "protected": false
+    },
+    {
+      "id": "u0328-032",
+      "page": 328,
+      "kind": "image_label",
+      "en": "MatchCaseTask  [Assessme...",
+      "en_sha256": "ccdd352ce7dc1be149c287731236993bd200bc5482ec72d49dd5204e4817311c",
+      "protected": false
+    },
+    {
+      "id": "u0328-033",
+      "page": 328,
+      "kind": "image_label",
+      "en": "Execute  [MatchCaseTask]",
+      "en_sha256": "e953d97c0dfdb3ef987d9bd7bc4de1fcca39d81e18fe5dfba50000b23f48937f",
+      "protected": false
+    },
+    {
+      "id": "u0328-034",
+      "page": 328,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0328-035",
+      "page": 328,
+      "kind": "image_label",
+      "en": "ExecuteEvaluate  [MatchCa...",
+      "en_sha256": "7f5e18f851341c4ad3599d81fb07cdfa9845877f96dfd75e1ab0432fa6d70b0b",
+      "protected": false
+    },
+    {
+      "id": "u0328-036",
+      "page": 328,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0328-037",
+      "page": 328,
+      "kind": "image_label",
+      "en": "ExecuteMatch  [MatchCase...",
+      "en_sha256": "2ff65d05f337cd2f267b60ee159d35b591ce7a53426017ca562208841ea4cd6b",
+      "protected": false
+    },
+    {
+      "id": "u0328-038",
+      "page": 328,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0328-039",
+      "page": 328,
+      "kind": "image_label",
+      "en": "ExecuteSelect  [MatchCase...",
+      "en_sha256": "2633a9b4d4ddfa98fc9c407905422ebd4376372a158b0fbc9ae783ea7e3222eb",
+      "protected": false
+    },
+    {
+      "id": "u0328-040",
+      "page": 328,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0328-041",
+      "page": 328,
+      "kind": "image_label",
+      "en": "ExecuteSpecify  [MatchCas...",
+      "en_sha256": "36f969414f34abd5f733ed908b8c04949cd0964750eeaf7a940ff1915afd09ce",
+      "protected": false
+    },
+    {
+      "id": "u0328-042",
+      "page": 328,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0328-043",
+      "page": 328,
+      "kind": "image_label",
+      "en": "pDelegate  [MatchCaseTask]",
+      "en_sha256": "b401b2fa72d4614bf3e2160a906c7a95f4260f3524de2557cd687922d4fedcd5",
+      "protected": false
+    },
+    {
+      "id": "u0328-044",
+      "page": 328,
+      "kind": "image_label",
+      "en": "pointer to IMatchCaseTask",
+      "en_sha256": "5bb8a058b51e5038b5225c1273c137d2f236d1262f4bbd411da2a3709dff929d",
+      "protected": false
+    },
+    {
+      "id": "u0328-045",
+      "page": 328,
+      "kind": "caption",
+      "en": "Figure 12.12 A number of sample classes in the assessment library. This library is part of the task-template layer of the Aion framework for implementing CommonKADS systems. Each library in this layer should provide a default implementation of a certain task type.",
+      "en_sha256": "9ef65296009707413712d77e3111dbd0793e45e323bbe3fe4cbd3d122d8503f9",
+      "protected": false
+    },
+    {
+      "id": "u0328-046",
+      "page": 328,
+      "kind": "paragraph",
+      "en": "similar manner to the Prolog tracer an account of the reasoning process in terms of the behavior of tasks and inferences, as well as the state changes of dynamic roles. In the examples of the running Aion system you will see this CommonKADS tracer in action.",
+      "en_sha256": "54cb5532b39d09409a2c770f01b2c9e9bd76984f1f49e1ce69cbc8c2f680c6a1",
+      "protected": false
+    },
+    {
+      "id": "u0328-047",
+      "page": 328,
+      "kind": "heading",
+      "en": "12.2.4 Task-Template Layer",
+      "en_sha256": "0cfe7428dd023f04d927963d230381984b7df71e5270ee9dcc3038e265a034a4",
+      "protected": false
+    },
+    {
+      "id": "u0328-048",
+      "page": 328,
+      "kind": "paragraph",
+      "en": "This layer, which is not present as a separate entity in the Prolog system, makes use of the notion of template knowledge model in CommonKADS. Here one can see clearly the parallel with design patterns in O-O. The task templates are precisely what one would expect from a pattern for a knowledge-intensive task.",
+      "en_sha256": "36b0ccf32c52a6ce6a64b940ffa4200d066c7cfa21e204e636e8237c645bf9c6",
+      "protected": false
+    },
+    {
+      "id": "u0328-049",
+      "page": 328,
+      "kind": "paragraph",
+      "en": "The task-template layer offers an implementation for a certain task type. At the moment, only a library has been built for the assessment template, but it would be only a matter of putting in more work to add other templates. Figure 12.12 shows a number of classes defined in the assessment library. This layer defines concrete tasks, such as the top-level task ASSESSMENT, as subclasses of the general task class. The same is true",
+      "en_sha256": "f6d2cf2c4d667eb1852f20da09e6cbe78ad86df9b848b06b194debf600671e79",
+      "protected": false
+    },
+    {
+      "id": "u0329-001",
+      "page": 329,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0329-002",
+      "page": 329,
+      "kind": "page_number",
+      "en": "312",
+      "en_sha256": "865736a1c30a82dc67aba820360a01b1d9d0da5643234cd07c4d60b06eb530c5",
+      "protected": true
+    },
+    {
+      "id": "u0329-003",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Housing - Aion - [Explorer]",
+      "en_sha256": "9c9e0a1c1e8cfd6f080438418d765cbb462c611d4cae2105df68212bc1575c9f",
+      "protected": false
+    },
+    {
+      "id": "u0329-004",
+      "page": 329,
+      "kind": "image_label",
+      "en": "File  Edit  View  Data  Screen  Logic  Tools  Window  Help",
+      "en_sha256": "9ef2fdf048927af4c7f2876b413df4ed6224425b6352d47b90dd5da918acdb0a",
+      "protected": false
+    },
+    {
+      "id": "u0329-005",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Invalids",
+      "en_sha256": "173cc36c8405987c55b449ef6d21ba76acb288bb594fe1e5f49701586848e92a",
+      "protected": false
+    },
+    {
+      "id": "u0329-006",
+      "page": 329,
+      "kind": "image_label",
+      "en": "History",
+      "en_sha256": "0e769600933790607b2a13b33ddfade0fa17810eb62c3b28ee23e59516516491",
+      "protected": false
+    },
+    {
+      "id": "u0329-007",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Results",
+      "en_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "protected": false
+    },
+    {
+      "id": "u0329-008",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Build",
+      "en_sha256": "bdd254b65baac169f6ac50e8175ce6d930c1fcb086dec59808d3e0170ae2291d",
+      "protected": false
+    },
+    {
+      "id": "u0329-009",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Ready",
+      "en_sha256": "5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f",
+      "protected": false
+    },
+    {
+      "id": "u0329-010",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Components",
+      "en_sha256": "a150ce22160259313c47bc66940b905a9c2196924fd447f802cff12dbb1e9702",
+      "protected": false
+    },
+    {
+      "id": "u0329-011",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Type",
+      "en_sha256": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "protected": false
+    },
+    {
+      "id": "u0329-012",
+      "page": 329,
+      "kind": "image_label",
+      "en": "datalib",
+      "en_sha256": "4546dae9390d61ecf15026f972142cd4c82b8a8f38b2fcabbcc4e1f0ccaff844",
+      "protected": false
+    },
+    {
+      "id": "u0329-013",
+      "page": 329,
+      "kind": "image_label",
+      "en": "winlib",
+      "en_sha256": "b9f012345645ff751ce13800af5d8b15876e790c9bc98e13ead95bdc9204a512",
+      "protected": false
+    },
+    {
+      "id": "u0329-014",
+      "page": 329,
+      "kind": "image_label",
+      "en": "EVER_SYSLIB",
+      "en_sha256": "0927769b80955ac8c3d17b70d6ccdf7a7a019f491720e7f1f67af6ce81a02def",
+      "protected": false
+    },
+    {
+      "id": "u0329-015",
+      "page": 329,
+      "kind": "image_label",
+      "en": "observer_lib",
+      "en_sha256": "ad492a115e0e3bf7eb61339f5dda520dc742f3fcd8105b72e34c4a2fc25e1bd9",
+      "protected": false
+    },
+    {
+      "id": "u0329-016",
+      "page": 329,
+      "kind": "image_label",
+      "en": "FrameLIB",
+      "en_sha256": "41bf4e2dda4e72ea3b0f1ecbe895669c03548963de55add446ad047c8200cb3b",
+      "protected": false
+    },
+    {
+      "id": "u0329-017",
+      "page": 329,
+      "kind": "image_label",
+      "en": "CommonKADSLIB",
+      "en_sha256": "595c8ac54d94fd3abb1f851a19658dfb96da1826813caa07cd1c79c709ee8c6f",
+      "protected": false
+    },
+    {
+      "id": "u0329-018",
+      "page": 329,
+      "kind": "image_label",
+      "en": "AssessmentLIB",
+      "en_sha256": "9d47317e5cdcda362c4e8a5c28eb3dd27a26a6197b0135cd85ccdb058a9cdfa4",
+      "protected": false
+    },
+    {
+      "id": "u0329-019",
+      "page": 329,
+      "kind": "image_label",
+      "en": "CK_Viewer",
+      "en_sha256": "4ad8d234be8c40d27a0edac0f3df3278aa4f69c6d024f6318f46ee2b4d763fd0",
+      "protected": false
+    },
+    {
+      "id": "u0329-020",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Housing",
+      "en_sha256": "76f5ad6722c4fc7918d522028ab55f403aff0caf7122fdb228c1537a7531f4d8",
+      "protected": false
+    },
+    {
+      "id": "u0329-021",
+      "page": 329,
+      "kind": "image_label",
+      "en": "AppWindow  [StandardWindow]",
+      "en_sha256": "3773b5760989c6c8a81ea4b88847f7c698930042ef4d478faf69e14e32d16b45",
+      "protected": false
+    },
+    {
+      "id": "u0329-022",
+      "page": 329,
+      "kind": "image_label",
+      "en": "CaseObject  [_Object]",
+      "en_sha256": "a0ad300b2cefb97900d890620ccaced2867cfe015e42111a22e45ddca9ec0f70",
+      "protected": false
+    },
+    {
+      "id": "u0329-023",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Applicant  [CaseObject]",
+      "en_sha256": "8eb18da31b00a710bf92bfe81b69292fb0319554fb162b02b21e78e82870be25",
+      "protected": false
+    },
+    {
+      "id": "u0329-024",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Residence  [CaseObject]",
+      "en_sha256": "bba2e78e008d9502103c7618b4023f09aa12d7fbeb9d090645214a0779cfbade",
+      "protected": false
+    },
+    {
+      "id": "u0329-025",
+      "page": 329,
+      "kind": "image_label",
+      "en": "HousingFrame  [AssessmentFrame]",
+      "en_sha256": "a0746685edd42ce0b71f21ad88115a69b29a13148d8cba048c31899d62ec6780",
+      "protected": false
+    },
+    {
+      "id": "u0329-026",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Main  [_System]",
+      "en_sha256": "b18e9ef48c84bafb6ea2e80a71b260b9c53575947a12348bf32bba604789c129",
+      "protected": false
+    },
+    {
+      "id": "u0329-027",
+      "page": 329,
+      "kind": "image_label",
+      "en": "SystemObject  [_Object]",
+      "en_sha256": "e66e6b37fee1455c236f209375cd785a00a27251d8f33f16e3374c29310f5987",
+      "protected": false
+    },
+    {
+      "id": "u0329-028",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Criterion  [SystemObject]",
+      "en_sha256": "0a3bbb38a5ba0210bba1e1b790aa806590ebdc4eeafd621cf32865667c3c1b95",
+      "protected": false
+    },
+    {
+      "id": "u0329-029",
+      "page": 329,
+      "kind": "image_label",
+      "en": "CorrectHouseholdSize  [Criterion]",
+      "en_sha256": "b645eb1d326d8f4fa40f2d2089a4236b4da9df4c3ae9ab3be5f30242906544eb",
+      "protected": false
+    },
+    {
+      "id": "u0329-030",
+      "page": 329,
+      "kind": "image_label",
+      "en": "CorrectResidenceCategory  [Criterion]",
+      "en_sha256": "8f66da6a157f13767f8a6e582da7cad922782e70eb78e57501e5d302353318dd",
+      "protected": false
+    },
+    {
+      "id": "u0329-031",
+      "page": 329,
+      "kind": "image_label",
+      "en": "RentFitsIncome  [Criterion]",
+      "en_sha256": "70a7e1d66c8a9c952251d9092ffc842c67148f95ee135ad6346e23dd9d1575d5",
+      "protected": false
+    },
+    {
+      "id": "u0329-032",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Decision  [SystemObject]",
+      "en_sha256": "fc21be61df61a2ac9b00b399e9910f3916d74dbee843677dca704d53ea74f722",
+      "protected": false
+    },
+    {
+      "id": "u0329-033",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Applicant  [CaseObject]",
+      "en_sha256": "8eb18da31b00a710bf92bfe81b69292fb0319554fb162b02b21e78e82870be25",
+      "protected": false
+    },
+    {
+      "id": "u0329-034",
+      "page": 329,
+      "kind": "image_label",
+      "en": "AbstractionRules  [Applicant]",
+      "en_sha256": "20ff43f38bb2998ffdbdc89de5965184c7a08ae8f573d79bc08328def987254f",
+      "protected": false
+    },
+    {
+      "id": "u0329-035",
+      "page": 329,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0329-036",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Age  [Applicant]",
+      "en_sha256": "be5aff9f0ac864e7bf2d36c6fe183407dff242ad17643729bd6320cf3e91b37e",
+      "protected": false
+    },
+    {
+      "id": "u0329-037",
+      "page": 329,
+      "kind": "image_label",
+      "en": "integer",
+      "en_sha256": "2dba2454d80024acf67141fe5efe7a6772a3f0c92273ea2f26f0ae742bcafc25",
+      "protected": false
+    },
+    {
+      "id": "u0329-038",
+      "page": 329,
+      "kind": "image_label",
+      "en": "Create  [Applicant]",
+      "en_sha256": "4512e3d5a5fbb13ba14964209f60f890e7dffa4f29d5afdb0dc5d502d063307d",
+      "protected": false
+    },
+    {
+      "id": "u0329-039",
+      "page": 329,
+      "kind": "image_label",
+      "en": "pointer to _system",
+      "en_sha256": "9b10310cfb34646c6475c9023132ecb6b1bd9b2710171adf64b923296fa97da8",
+      "protected": false
+    },
+    {
+      "id": "u0329-040",
+      "page": 329,
+      "kind": "image_label",
+      "en": "RetrieveStaticRoleGoals  [A...",
+      "en_sha256": "94de844b7894ff7b30996454145cec35a3ac906218ceef166346ee006b3d075e",
+      "protected": false
+    },
+    {
+      "id": "u0329-041",
+      "page": 329,
+      "kind": "image_label",
+      "en": "RetrieveStaticRoleRules  [A...",
+      "en_sha256": "27187f4062531686ff2fce859ffc9b665f4170376b14d580509fd56a5da29f14",
+      "protected": false
+    },
+    {
+      "id": "u0329-042",
+      "page": 329,
+      "kind": "image_label",
+      "en": "boolean",
+      "en_sha256": "bf84d3d60e93cc959793d5c9d8308fbcf868f673cb032f461c9676f0480cc29e",
+      "protected": false
+    },
+    {
+      "id": "u0329-043",
+      "page": 329,
+      "kind": "image_label",
+      "en": "WhenModified  [Applicant]",
+      "en_sha256": "e191e0cea94e326a5d88416a0b798a2eb962d33ecb41f075dd95d320a093b412",
+      "protected": false
+    },
+    {
+      "id": "u0329-044",
+      "page": 329,
+      "kind": "image_label",
+      "en": "age_category  [Applicant]",
+      "en_sha256": "5f45673939885efe453b7f31e0324ab0b689d81641b5355448a4fdf84e4c86bd",
+      "protected": false
+    },
+    {
+      "id": "u0329-045",
+      "page": 329,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0329-046",
+      "page": 329,
+      "kind": "image_label",
+      "en": "AGE_CATEGORY_23_64  [...",
+      "en_sha256": "9ea485a149a5902dfa0f19f11fd97cdeb013a6f4dc1e9cf72be61ff3014a1a09",
+      "protected": false
+    },
+    {
+      "id": "u0329-047",
+      "page": 329,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0329-048",
+      "page": 329,
+      "kind": "image_label",
+      "en": "AGE_CATEGORY_65plus  [...",
+      "en_sha256": "935bd0a8d4c718143740d308463e223dce3bba86970a8d781d940769ad733cdf",
+      "protected": false
+    },
+    {
+      "id": "u0329-049",
+      "page": 329,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0329-050",
+      "page": 329,
+      "kind": "image_label",
+      "en": "AGE_CATEGORY_UPTO22 ...",
+      "en_sha256": "8a186f254ad5334e21f2fcdb14f96f1a5a5ba395a9026cd31a79b1822b9ea67d",
+      "protected": false
+    },
+    {
+      "id": "u0329-051",
+      "page": 329,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0329-052",
+      "page": 329,
+      "kind": "image_label",
+      "en": "applicant_type  [Applicant]",
+      "en_sha256": "ee1d414b2f3b75bf7da23cf0889d90c0a2919b044869325727b96503802d1d66",
+      "protected": false
+    },
+    {
+      "id": "u0329-053",
+      "page": 329,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0329-054",
+      "page": 329,
+      "kind": "image_label",
+      "en": "birth_date  [Applicant]",
+      "en_sha256": "b25ae28fb3246fc36bc475b2b53d2d8915aca70170258f54a644b3ca0ca8655a",
+      "protected": false
+    },
+    {
+      "id": "u0329-055",
+      "page": 329,
+      "kind": "image_label",
+      "en": "date",
+      "en_sha256": "0e87632cd46bd4907c516317eb6d81fe0f921a23c7643018f21292894b470681",
+      "protected": false
+    },
+    {
+      "id": "u0329-056",
+      "page": 329,
+      "kind": "image_label",
+      "en": "city  [Applicant]",
+      "en_sha256": "e52f07154b59c179e484d123ecf992e1cc255f3b569b90d444ea6e9f9974267c",
+      "protected": false
+    },
+    {
+      "id": "u0329-057",
+      "page": 329,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0329-058",
+      "page": 329,
+      "kind": "image_label",
+      "en": "EXISTING_RESIDENT  [Ap...",
+      "en_sha256": "fb3daf416788ef9708c04bdcb3731f5e00c7e71da00ee1ad3cc9754988802b75",
+      "protected": false
+    },
+    {
+      "id": "u0329-059",
+      "page": 329,
+      "kind": "image_label",
+      "en": "string",
+      "en_sha256": "473287f8298dba7163a897908958f7c0eae733e25d2e027992ea2edc9bed2fa8",
+      "protected": false
+    },
+    {
+      "id": "u0329-060",
+      "page": 329,
+      "kind": "image_label",
+      "en": "family_members  [Applicant]",
+      "en_sha256": "11dc665ff9d00a6963178d2a8cf5cc1d7d1c14e275b4d641253eb605a43c745f",
+      "protected": false
+    },
+    {
+      "id": "u0329-061",
+      "page": 329,
+      "kind": "image_label",
+      "en": "integer",
+      "en_sha256": "2dba2454d80024acf67141fe5efe7a6772a3f0c92273ea2f26f0ae742bcafc25",
+      "protected": false
+    },
+    {
+      "id": "u0329-062",
+      "page": 329,
+      "kind": "image_label",
+      "en": "gross_yearly_income  [Appli...",
+      "en_sha256": "169c7d2990b36732b39a06175c1d2e16ebd3c4311075f4f92c82756b55d4669f",
+      "protected": false
+    },
+    {
+      "id": "u0329-063",
+      "page": 329,
+      "kind": "image_label",
+      "en": "real",
+      "en_sha256": "aa33996d60e89311b4d1a920dae03c6d7fa3ae1956c52662e273aad4683e577f",
+      "protected": false
+    },
+    {
+      "id": "u0329-064",
+      "page": 329,
+      "kind": "image_label",
+      "en": "household_size  [Applicant]",
+      "en_sha256": "bc3fabb0551673a81cc3eb071ee3cfe6ec4c31d86bc660acdcd7d290d1926863",
+      "protected": false
+    },
+    {
+      "id": "u0329-065",
+      "page": 329,
+      "kind": "image_label",
+      "en": "integer",
+      "en_sha256": "2dba2454d80024acf67141fe5efe7a6772a3f0c92273ea2f26f0ae742bcafc25",
+      "protected": false
+    },
+    {
+      "id": "u0329-066",
+      "page": 329,
+      "kind": "caption",
+      "en": "Figure 12.13 Classes for the application library of the housing system.",
+      "en_sha256": "1e836973216b3e4b541dc7850b4d50e494075cbaac1333b617489a4baf9e51fa",
+      "protected": false
+    },
+    {
+      "id": "u0329-067",
+      "page": 329,
+      "kind": "paragraph",
+      "en": "for knowledge roles and inferences. Again, interface definitions are used to provide application developers with a hook to provide different behavior of the assessment library (for inferences as well as tasks).",
+      "en_sha256": "811c7f03727d5be7d975938985a18307efb16456421575f2fee5d406b6283be0",
+      "protected": false
+    },
+    {
+      "id": "u0329-068",
+      "page": 329,
+      "kind": "heading",
+      "en": "12.2.5 Application Layer",
+      "en_sha256": "26f581735d7dee968c043677894a4f832a07652eaeaac2bc64c7311d6d0ccaf3",
+      "protected": false
+    },
+    {
+      "id": "u0329-069",
+      "page": 329,
+      "kind": "paragraph",
+      "en": "The application layer is the focus point for an application developer. For each application the developer should define a separate library, and indicate how classes and interfaces from the lower layers are used in the implementation. Each application typically includes the framework library as well as the CommonKADS library. In addition, a task-template module needs to be included. An application may actually include several task templates. In that case, the application has to indicate how these templates are used together to reach the overall goal. In other words, the application should have strategic knowledge (cf. Chapter 13) about how to combine tasks to reach a certain goal. The application developer will have to code the following parts:",
+      "en_sha256": "c94c1824f6d4a351180c12f0f47e1100f83ff68bcb7942d06700861bb6284290",
+      "protected": false
+    },
+    {
+      "id": "u0330-001",
+      "page": 330,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0330-002",
+      "page": 330,
+      "kind": "page_number",
+      "en": "313",
+      "en_sha256": "8efbbe9bc19ad2e043c6cdb187c0a0fedde70b6458443ce0b5648ec04ccf4cdf",
+      "protected": true
+    },
+    {
+      "id": "u0330-003",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "• Domain-knowledge representation The concepts and relations in the knowledge model will need to be represented as, respectively, classes and associations in Aion. Instances of concepts and relations can be represented with static instances in Aion. For rule types no Aion construct is available. The rule instances can be represented through the Aion rule formalism.",
+      "en_sha256": "63801dcacd06ce0df1ae9ad4d1d3bc75c9fde4e8f3ab22c79021f5cfb29b883b",
+      "protected": false
+    },
+    {
+      "id": "u0330-004",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "• Template extensions The template needs to be mapped to the application. An example is to connect knowledge roles to domain concepts. The framework distinguishes two types of template extensions:",
+      "en_sha256": "2bc5e93fbdb03003c33bc47817de853033f4c06c3d17e233e8c054440bc60f32",
+      "protected": false
+    },
+    {
+      "id": "u0330-005",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "1. Obligatory extensions: these are minimally required to get a running application.",
+      "en_sha256": "6c69e3e422d2c2a478cdaa9b0931ae37f9785bfe45f75176e985237a31e8e66c",
+      "protected": false
+    },
+    {
+      "id": "u0330-006",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "2. Optional extensions: these can be used to refine the application, or to override default implementations.",
+      "en_sha256": "d48fd9a2312e4cbc51a2801b9f7a50e6575733925ab8116a2615041d6078012e",
+      "protected": false
+    },
+    {
+      "id": "u0330-007",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "The extensions mainly concern mappings of domain classes to roles in the template. In addition, the implementation of the inference methods may need to be coded. For the latter, the framework provides a number of standard method implementations (typically rule-based), as well as default implementation of concrete inferences (abstract, select, etc.).",
+      "en_sha256": "1d6b7fd189b861c35094e6922ba0a56a8d31a96580fca88e222c967583d8a48c",
+      "protected": false
+    },
+    {
+      "id": "u0330-008",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "A number of sample classes coded for the housing application are shown in Figure 12.13. The extensions that need to be coded are similar to those required for the Prolog system. As in the latter system, ideally a large part of this coding should be supported by a CASE tool that performs (semiautomatically) the mapping from a knowledge-model specification to Aion code. Also, one could think of a wizard guiding a application developer through the process of attaching a task template to an application.",
+      "en_sha256": "9e4e6dc944c62104fbc4cd7dcaa08442cc76f629ff916579a92c8760ed1a04ce",
+      "protected": false
+    },
+    {
+      "id": "u0330-009",
+      "page": 330,
+      "kind": "heading",
+      "en": "12.2.6 Running the Aion Application",
+      "en_sha256": "06bf07ca65e8826b3517e9abd2e85b0b3711702c8414e3f0b657674d40f51e8e",
+      "protected": false
+    },
+    {
+      "id": "u0330-010",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "The CommonKADS tracer, specified in the CK-viewer library (connected to the CommonKADS layer) can be used to generate a trace of the reasoning process. This trace is similar to the tracer developed for the Prolog system; only the window organization is slightly different. Such a tracer turns the running system into a white box, providing the developer with a debugging tool. The tracer is also useful if one wants to demonstrate the reasoning part to a domain expert.",
+      "en_sha256": "da1475c344744e5d62c1275ab72ae513fd847145c14ce87f2feb15d0dc419e15",
+      "protected": false
+    },
+    {
+      "id": "u0330-011",
+      "page": 330,
+      "kind": "paragraph",
+      "en": "The Aion tracer puts its information on three sheets: one for status information about tasks, one for status information about inferences, and one for changes in dynamic roles (the “blackboard”). Figures 12.14 and 12.15 show the housing application in action. The state of the reasoning process in Figure 12.14 corresponds to the state shown in Figure 12.6, i.e., at the point when the abstraction task is finished. Similarly, Figure 12.15 corresponds to the system state in Figure 12.7 (one norm has been evaluated).",
+      "en_sha256": "44d9bef9515fe207cee8d0e5f17258e79ea0cea3616e4dc87e5084150fc3b068",
+      "protected": false
+    },
+    {
+      "id": "u0331-001",
+      "page": 331,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0331-002",
+      "page": 331,
+      "kind": "page_number",
+      "en": "314",
+      "en_sha256": "748064be03a08df81e31bd6f9e7e7c4cc9f84b4401b9a3c6e85b7ff816d3ba68",
+      "protected": true
+    },
+    {
+      "id": "u0331-003",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Viewer",
+      "en_sha256": "678bfa6af48b17cde7e32964ff2a268394373b68af81109ce7c42fc1dff25a02",
+      "protected": false
+    },
+    {
+      "id": "u0331-004",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0331-005",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0331-006",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Dynamic roles",
+      "en_sha256": "658dd30d9e404b14c9c94e09e3374f8556264b0f51d45e1d5df3803faa854441",
+      "protected": false
+    },
+    {
+      "id": "u0331-007",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Task AssessCaseTask has been activated",
+      "en_sha256": "9088e6b52673336775d412843d26d0eefb799cd17e7de32117e1d88db12d0126",
+      "protected": false
+    },
+    {
+      "id": "u0331-008",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Task AbstractCaseTask has been activated",
+      "en_sha256": "12101d493c332250618790436e863addb0da03e791c9cc873bc0d7c853ab2dd2",
+      "protected": false
+    },
+    {
+      "id": "u0331-009",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Task AbstractCaseTask has succeeded",
+      "en_sha256": "bf7b9df048bb85be8317c99d03e91b5ba1ced3e613639c6c2231d7da4f0f63aa",
+      "protected": false
+    },
+    {
+      "id": "u0331-010",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0331-011",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0331-012",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Dynamic roles",
+      "en_sha256": "658dd30d9e404b14c9c94e09e3374f8556264b0f51d45e1d5df3803faa854441",
+      "protected": false
+    },
+    {
+      "id": "u0331-013",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Dynamic role Decision :",
+      "en_sha256": "61d03931d7ef3cbdf115284cdf867ff690b481ae1a310ae5076f0ad7ecccd8e0",
+      "protected": false
+    },
+    {
+      "id": "u0331-014",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Decision (SystemObject)",
+      "en_sha256": "e3a634837a585ecc0e7c2e4bcaed0ce406293c6340e50a2f09688375a7b4905b",
+      "protected": false
+    },
+    {
+      "id": "u0331-015",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Decision_00001 (Decision)",
+      "en_sha256": "72664c87c625b54c7c7f089c624897077d5f2bd12701f1201bf4cd4cb2171838",
+      "protected": false
+    },
+    {
+      "id": "u0331-016",
+      "page": 331,
+      "kind": "image_label",
+      "en": "eligibility = no",
+      "en_sha256": "6d3541ffa5230b0a94e0ed7c208fcef4e40f9b8b1cec1b2981f3bdbaa388b995",
+      "protected": false
+    },
+    {
+      "id": "u0331-017",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Dynamic role AbstractedCase :",
+      "en_sha256": "6365c2b4bb077dfb57a893d53e8b32119ff19d5207139d77d3050d1ae47cff00",
+      "protected": false
+    },
+    {
+      "id": "u0331-018",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Applicant (CaseObject)",
+      "en_sha256": "63e8d30348c086e45d53554b9dd9cc922fe72dc9d9e6429fbfdb275dd6ca6633",
+      "protected": false
+    },
+    {
+      "id": "u0331-019",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Applicant_00001 (Applicant)",
+      "en_sha256": "df981425df9392dc0061fb713c98f88132c730733afe91f4fdd0942ec8817c4d",
+      "protected": false
+    },
+    {
+      "id": "u0331-020",
+      "page": 331,
+      "kind": "image_label",
+      "en": "birth_date = 1-1-77",
+      "en_sha256": "aa79ad36aaaa2011fd243e1579fc61779ae3f6bb687b10d77c5155437feaec31",
+      "protected": false
+    },
+    {
+      "id": "u0331-021",
+      "page": 331,
+      "kind": "image_label",
+      "en": "household_type = multi person",
+      "en_sha256": "2962db56b14a05d50102271da58b0f6f8b7d63ec5498c0d4be5921b0ea8e958e",
+      "protected": false
+    },
+    {
+      "id": "u0331-022",
+      "page": 331,
+      "kind": "image_label",
+      "en": "family_members = null",
+      "en_sha256": "e00ee0364eea654ac964616aba2f8b9ec817ef7150096786975c94bd17cf40b6",
+      "protected": false
+    },
+    {
+      "id": "u0331-023",
+      "page": 331,
+      "kind": "image_label",
+      "en": "age_category = upto22",
+      "en_sha256": "b23ad212b067fc530c9e058781c19c81aa545107e46efbe39adc64a1712e5afe",
+      "protected": false
+    },
+    {
+      "id": "u0331-024",
+      "page": 331,
+      "kind": "image_label",
+      "en": "gross_yearly_income = 36.000,00",
+      "en_sha256": "73534d2e32f05ce87302955436bb8eb0b073ea4cb1ff8e9f6dc4858cdc701d22",
+      "protected": false
+    },
+    {
+      "id": "u0331-025",
+      "page": 331,
+      "kind": "image_label",
+      "en": "household_size = 2",
+      "en_sha256": "393beb899ee57b2ab8e4997eeafa68f27890113bc1efebf6c825fc692e822094",
+      "protected": false
+    },
+    {
+      "id": "u0331-026",
+      "page": 331,
+      "kind": "image_label",
+      "en": "registration_num = xyza-240690",
+      "en_sha256": "9fa1af40c554722b7fd6e0e0dadeacd4ba49dbf2515a64337b08eb0cb9d9d749",
+      "protected": false
+    },
+    {
+      "id": "u0331-027",
+      "page": 331,
+      "kind": "image_label",
+      "en": "applicant_type = starter",
+      "en_sha256": "854db49d04a1d2c803067f47039a7cd44eb329a60c03d79b8db241b408d728c0",
+      "protected": false
+    },
+    {
+      "id": "u0331-028",
+      "page": 331,
+      "kind": "image_label",
+      "en": "name = N.N.",
+      "en_sha256": "7182bef3ff78c9a5bcebc84896a1432695a8cec133a62120ca5ef8a2e1e56c20",
+      "protected": false
+    },
+    {
+      "id": "u0331-029",
+      "page": 331,
+      "kind": "image_label",
+      "en": "street_address = Ijzerlaan 10",
+      "en_sha256": "52ed16b8a0d5587a08648c82c3aea8f19de69e202354b2deb846c29849befbbd",
+      "protected": false
+    },
+    {
+      "id": "u0331-030",
+      "page": 331,
+      "kind": "image_label",
+      "en": "city = Utrecht",
+      "en_sha256": "c7b128e9a95851e7a577b7fd476af1ac6bf9531b4f6c93567a3b30ef055bcb98",
+      "protected": false
+    },
+    {
+      "id": "u0331-031",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Next",
+      "en_sha256": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858",
+      "protected": false
+    },
+    {
+      "id": "u0331-032",
+      "page": 331,
+      "kind": "image_label",
+      "en": "Go",
+      "en_sha256": "6cc8519b91584e8bd435d63341e0838a99721948718b1c9c1e9c358c64ba992a",
+      "protected": false
+    },
+    {
+      "id": "u0331-033",
+      "page": 331,
+      "kind": "caption",
+      "en": "Figure 12.14 Trace of the running housing application in Aion. The abstraction task has just finished. The generic CommonKADS tracer puts its information on three sheets: one for status information about tasks, one for status information about inferences, and one for changes in dynamic roles (the “blackboard”), The figure shows the trace information on the task and the dynamic roles sheets.",
+      "en_sha256": "1c9f8824e11915ac06b26cfc89215dd41652da6c8053e908bb1931385d092bb8",
+      "protected": false
+    },
+    {
+      "id": "u0331-034",
+      "page": 331,
+      "kind": "heading",
+      "en": "12.3 Bibliographical Notes and Further Reading",
+      "en_sha256": "8b22bf6600a664e0f4a19c14e2a4f24cc94b9a8970f00ec49d2c12368515364c",
+      "protected": false
+    },
+    {
+      "id": "u0331-035",
+      "page": 331,
+      "kind": "paragraph",
+      "en": "There is not much literature about a structured design and implementation process for knowledge systems. Many approaches still go directly from high-level model to code. The MIKE approach (Angele et al. 1998) is one of the few exceptions. Fensel and van Harmelen (1994) give a overview of languages for implementing CommonKADS-like knowledge models.",
+      "en_sha256": "41b808c390e3d938facc59d5e15a4f7057122f48c89fd3568d64befe21fdad65",
+      "protected": false
+    },
+    {
+      "id": "u0331-036",
+      "page": 331,
+      "kind": "paragraph",
+      "en": "The implementation described in Section 12.2 was provided courtesy of Leo Hermans and Rob Proper of Everest, ’s Hertogenbosch, the Netherlands (e-mail: l.hermans@everest.nl).",
+      "en_sha256": "daab4e24545454b3343dd2bae71afb428152e9af1f8ff75a3e13d0a387b6865c",
+      "protected": false
+    },
+    {
+      "id": "u0332-001",
+      "page": 332,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0332-002",
+      "page": 332,
+      "kind": "page_number",
+      "en": "315",
+      "en_sha256": "377adeb4cd4096adc7ca64b533938cffc6294a9b3534f883b2336a26252cda9a",
+      "protected": true
+    },
+    {
+      "id": "u0332-003",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Viewer",
+      "en_sha256": "678bfa6af48b17cde7e32964ff2a268394373b68af81109ce7c42fc1dff25a02",
+      "protected": false
+    },
+    {
+      "id": "u0332-004",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0332-005",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0332-006",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Dynamic roles",
+      "en_sha256": "658dd30d9e404b14c9c94e09e3374f8556264b0f51d45e1d5df3803faa854441",
+      "protected": false
+    },
+    {
+      "id": "u0332-007",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Next",
+      "en_sha256": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858",
+      "protected": false
+    },
+    {
+      "id": "u0332-008",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Go",
+      "en_sha256": "6cc8519b91584e8bd435d63341e0838a99721948718b1c9c1e9c358c64ba992a",
+      "protected": false
+    },
+    {
+      "id": "u0332-009",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Viewer",
+      "en_sha256": "678bfa6af48b17cde7e32964ff2a268394373b68af81109ce7c42fc1dff25a02",
+      "protected": false
+    },
+    {
+      "id": "u0332-010",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0332-011",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0332-012",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Dynamic roles",
+      "en_sha256": "658dd30d9e404b14c9c94e09e3374f8556264b0f51d45e1d5df3803faa854441",
+      "protected": false
+    },
+    {
+      "id": "u0332-013",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Next",
+      "en_sha256": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858",
+      "protected": false
+    },
+    {
+      "id": "u0332-014",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Go",
+      "en_sha256": "6cc8519b91584e8bd435d63341e0838a99721948718b1c9c1e9c358c64ba992a",
+      "protected": false
+    },
+    {
+      "id": "u0332-015",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference AbstractCase has been activated",
+      "en_sha256": "64e6134c10bdacaf36d9de4ffe7e1507489d3e625d9227b144e1b7fe0ab384c8",
+      "protected": false
+    },
+    {
+      "id": "u0332-016",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference AbstractCase has succeeded",
+      "en_sha256": "542fd907f04aeb564a4f90a3088049dea843fdf1e8ca79c689f40534e43e6c95",
+      "protected": false
+    },
+    {
+      "id": "u0332-017",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference SpecifyNorms has been activated",
+      "en_sha256": "2ef38e4df06364f11e4aba777e09c2cd80ae9a302b9a73b8a183a0c7c8dd3569",
+      "protected": false
+    },
+    {
+      "id": "u0332-018",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference SpecifyNorms has succeeded",
+      "en_sha256": "8f924983d2285e6a30f10124d88ccce2471b1424a472c4630906fa54c7bf7956",
+      "protected": false
+    },
+    {
+      "id": "u0332-019",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference SelectNorm has been activated",
+      "en_sha256": "831bfd36f134966dc4a2d23fd719e22a7bf3370aa735d10dd458abdc634e5469",
+      "protected": false
+    },
+    {
+      "id": "u0332-020",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference SelectNorm has succeeded",
+      "en_sha256": "490607ff4b06d8dd5cf319360ae8667ab90064d32074bc84d03cf2618773646e",
+      "protected": false
+    },
+    {
+      "id": "u0332-021",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference EvaluateNorm has been activated",
+      "en_sha256": "830e1a5c77f1b08e3e311270e8655d2a3f13e57e8a061324244d278eeecf05fc",
+      "protected": false
+    },
+    {
+      "id": "u0332-022",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference EvaluateNorm has succeeded",
+      "en_sha256": "d8062496006e58a9c49e048606dca7da264a6d4c3d1fa0f3a40fa08456e7ab56",
+      "protected": false
+    },
+    {
+      "id": "u0332-023",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference MatchNorm has been activated",
+      "en_sha256": "44503e2ac209afb42d80303ce96b57c1fba58bc32526e8bcfb377317369641a0",
+      "protected": false
+    },
+    {
+      "id": "u0332-024",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Inference MatchNorm has failed",
+      "en_sha256": "4a1f7ecccb26fb46c08238a5e82070e3a42097419cca0229f7c9689a7b7f6f60",
+      "protected": false
+    },
+    {
+      "id": "u0332-025",
+      "page": 332,
+      "kind": "image_label",
+      "en": "pSpecifyNorms = null",
+      "en_sha256": "8003ad7ae210db8a0471d3b656c1ca17961dbeeec795ce733fabee22e4a16bf1",
+      "protected": false
+    },
+    {
+      "id": "u0332-026",
+      "page": 332,
+      "kind": "image_label",
+      "en": "RentFitsIncome (Criterion)",
+      "en_sha256": "cbe289b94efd889fd16cf2c09e80b148a59272d55bfa92c723a1b37f304b8892",
+      "protected": false
+    },
+    {
+      "id": "u0332-027",
+      "page": 332,
+      "kind": "image_label",
+      "en": "rent_fits_income (RentFitsIncome)",
+      "en_sha256": "8acf2d90b4b28c5dc5721a676396fab3a3efc4ea064a3b82f5e060c6bd4e0d37",
+      "protected": false
+    },
+    {
+      "id": "u0332-028",
+      "page": 332,
+      "kind": "image_label",
+      "en": "truth_value = null",
+      "en_sha256": "4e03856cb4d0add9a6fa82ab8ad387f931ca986cc7f8a17263c6532a4bfe56c6",
+      "protected": false
+    },
+    {
+      "id": "u0332-029",
+      "page": 332,
+      "kind": "image_label",
+      "en": "selected = no",
+      "en_sha256": "a35b5882e69bae4141af64c3ab7e3c7eb451b21af22586279c24ba76e4273581",
+      "protected": false
+    },
+    {
+      "id": "u0332-030",
+      "page": 332,
+      "kind": "image_label",
+      "en": "pSpecifyNorms = null",
+      "en_sha256": "8003ad7ae210db8a0471d3b656c1ca17961dbeeec795ce733fabee22e4a16bf1",
+      "protected": false
+    },
+    {
+      "id": "u0332-031",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Dynamic role Norm :",
+      "en_sha256": "53a0908875f625b987f27c8667f816bfbc90bd41e99d47488662c49353312469",
+      "protected": false
+    },
+    {
+      "id": "u0332-032",
+      "page": 332,
+      "kind": "image_label",
+      "en": "CorrectHouseholdSize (Criterion)",
+      "en_sha256": "94ace89becfb3a78e6bb05924fd9ecfecf3765f69d42559d6940f58d2f706c2a",
+      "protected": false
+    },
+    {
+      "id": "u0332-033",
+      "page": 332,
+      "kind": "image_label",
+      "en": "correct_household_size (CorrectHouseholdSize)",
+      "en_sha256": "0270a0ec52231ba52f5f87d950feda3d224f25120e334faa0f7553694cd40ddf",
+      "protected": false
+    },
+    {
+      "id": "u0332-034",
+      "page": 332,
+      "kind": "image_label",
+      "en": "truth_value = null",
+      "en_sha256": "4e03856cb4d0add9a6fa82ab8ad387f931ca986cc7f8a17263c6532a4bfe56c6",
+      "protected": false
+    },
+    {
+      "id": "u0332-035",
+      "page": 332,
+      "kind": "image_label",
+      "en": "selected = yes",
+      "en_sha256": "8cb8e816acb3747833a86d7a4908f415258160d756b9ef9ae32e47f40943e779",
+      "protected": false
+    },
+    {
+      "id": "u0332-036",
+      "page": 332,
+      "kind": "image_label",
+      "en": "pSpecifyNorms = null",
+      "en_sha256": "8003ad7ae210db8a0471d3b656c1ca17961dbeeec795ce733fabee22e4a16bf1",
+      "protected": false
+    },
+    {
+      "id": "u0332-037",
+      "page": 332,
+      "kind": "image_label",
+      "en": "Dynamic role EvaluatedNorms :",
+      "en_sha256": "9c79f5ba83a44cd1ed134cf2fb8b32e56d6643a278691b68b01062611f1e4502",
+      "protected": false
+    },
+    {
+      "id": "u0332-038",
+      "page": 332,
+      "kind": "image_label",
+      "en": "CorrectHouseholdSize (Criterion)",
+      "en_sha256": "94ace89becfb3a78e6bb05924fd9ecfecf3765f69d42559d6940f58d2f706c2a",
+      "protected": false
+    },
+    {
+      "id": "u0332-039",
+      "page": 332,
+      "kind": "image_label",
+      "en": "correct_household_size (CorrectHouseholdSize)",
+      "en_sha256": "0270a0ec52231ba52f5f87d950feda3d224f25120e334faa0f7553694cd40ddf",
+      "protected": false
+    },
+    {
+      "id": "u0332-040",
+      "page": 332,
+      "kind": "image_label",
+      "en": "truth_value = yes",
+      "en_sha256": "6bbf5fac9e7b04d47e4043747f27471937b0bfcf1e634b7c799e2a887ed702b9",
+      "protected": false
+    },
+    {
+      "id": "u0332-041",
+      "page": 332,
+      "kind": "image_label",
+      "en": "selected = yes",
+      "en_sha256": "8cb8e816acb3747833a86d7a4908f415258160d756b9ef9ae32e47f40943e779",
+      "protected": false
+    },
+    {
+      "id": "u0332-042",
+      "page": 332,
+      "kind": "image_label",
+      "en": "pSpecifyNorms = null",
+      "en_sha256": "8003ad7ae210db8a0471d3b656c1ca17961dbeeec795ce733fabee22e4a16bf1",
+      "protected": false
+    },
+    {
+      "id": "u0332-043",
+      "page": 332,
+      "kind": "caption",
+      "en": "Figure 12.15 This trace of the running housing application shows the situation where a norm has been selected and is now being evaluated. In this figure the inference and the dynamic roles sheets are shown.",
+      "en_sha256": "27cf2ff4e70db41f4212a639844332df811af201db0498b42d99f3a795856b29",
+      "protected": false
+    },
+    {
+      "id": "u0334-001",
+      "page": 334,
+      "kind": "heading",
+      "en": "13",
+      "en_sha256": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+      "protected": true
+    },
+    {
+      "id": "u0334-002",
+      "page": 334,
+      "kind": "heading",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0334-003",
+      "page": 334,
+      "kind": "figure_label",
+      "en": "Key points of this chapter:",
+      "en_sha256": "90ca6ab8ed946a7275ae91192b50b234c1172195040ed8b806471c8137b2eda7",
+      "protected": false
+    },
+    {
+      "id": "u0334-004",
+      "page": 334,
+      "kind": "figure_label",
+      "en": "• Knowledge modelling of complex applications often requires more sophisticated tools and techniques than those presented in Chapter 5. We offer here a number of advanced modelling techniques.",
+      "en_sha256": "ed537f371b7378d5b23f4dad5220dcb795f416f606008a6ed6a59020c7291e5e",
+      "protected": false
+    },
+    {
+      "id": "u0334-005",
+      "page": 334,
+      "kind": "figure_label",
+      "en": "• Advanced domain-modelling constructs comprise multiple subtype hierarchies, aggregates, formulas, and schema modularization.",
+      "en_sha256": "ab15ff9a319b96f796e5f4f4da47b29bd6f030ffcdd202e04b1a7658c9a867e6",
+      "protected": false
+    },
+    {
+      "id": "u0334-006",
+      "page": 334,
+      "kind": "figure_label",
+      "en": "• Inference standardization is not feasible, but we can provide you with a catalog of structured descriptions of inferences.",
+      "en_sha256": "fa994fe2c01a269e4b15bacae3e3a0dc4be47b77a5cf1118cf55cb9af6725616",
+      "protected": false
+    },
+    {
+      "id": "u0334-007",
+      "page": 334,
+      "kind": "figure_label",
+      "en": "• Several ways exist to introduce more flexibility in the task knowledge, such as multiple methods for the same task and supporting strategic reasoning about task combinations.",
+      "en_sha256": "d208414ae1eed7743e834c3d98cf39883b331469704110df42f2f8ad81a2a430",
+      "protected": false
+    },
+    {
+      "id": "u0334-008",
+      "page": 334,
+      "kind": "heading",
+      "en": "13.1 Introduction",
+      "en_sha256": "8618dc1505bac9669149249ace2651c775a898a4dbacbadff2a2ecb3a98051bc",
+      "protected": false
+    },
+    {
+      "id": "u0334-009",
+      "page": 334,
+      "kind": "paragraph",
+      "en": "In Chapter 5 we introduced a basic set of knowledge-modelling techniques. However, in complex applications the knowledge engineer will be in need of a larger set of modelling tools. Here, we provide some of those techniques.",
+      "en_sha256": "f3461e23380482734a4f438f5ca2a833e700b96893f6b668d7ed321eeb8b476a",
+      "protected": false
+    },
+    {
+      "id": "u0334-010",
+      "page": 334,
+      "kind": "paragraph",
+      "en": "We dive deeper into the modelling of domain, inference, and task knowledge. In the first section we discuss some advanced domain-modelling constructs that you might find useful. Most of these constructs are not unique to knowledge modelling: they are also used in advanced data modelling. Examples of advanced constructs are:",
+      "en_sha256": "d4f76adbf3f08a6a3d45199f72d33dfff4c232ebdfe745d10455d0aed6e2b11b",
+      "protected": false
+    },
+    {
+      "id": "u0334-011",
+      "page": 334,
+      "kind": "paragraph",
+      "en": "1. specification of the precise meaning of subtype relations;",
+      "en_sha256": "34996a3431bade3aeae26dbdbd935c9e5b398e7cd77781a0412fccb695ef5db4",
+      "protected": false
+    },
+    {
+      "id": "u0334-012",
+      "page": 334,
+      "kind": "paragraph",
+      "en": "2. the possibility of defining for a single concept multiple subtype hierarchies along several dimensions, which are termed “viewpoints”;",
+      "en_sha256": "27d50de74b2dabef4d08f3688aab5f0baf3d3c8e42f4a616044f49c51f3cd0b2",
+      "protected": false
+    },
+    {
+      "id": "u0334-013",
+      "page": 334,
+      "kind": "paragraph",
+      "en": "3. a built-in part-of construct that can be used to model “natural” part-whole relations;",
+      "en_sha256": "062fb92af6383c5f6705e7ddf18edf461ea5b908c428aef5c981cb2088aeb557",
+      "protected": false
+    },
+    {
+      "id": "u0335-001",
+      "page": 335,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0335-002",
+      "page": 335,
+      "kind": "page_number",
+      "en": "318",
+      "en_sha256": "aae02129362d611717b6c00ad8d73bf820a0f6d88fca8e515cafe78d3a335965",
+      "protected": true
+    },
+    {
+      "id": "u0335-003",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "4. inclusion of a mathematical-modelling language to specify logical and mathematical constraints and formulas;",
+      "en_sha256": "f6a6c4e757f500c8d50d078ac3b69d20c99501f2b0ab1cf7756e5278dd7f8a1d",
+      "protected": false
+    },
+    {
+      "id": "u0335-004",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "5. schema modularization through an “import” mechanism, thus enabling grouping of similar constructs in a single schema.",
+      "en_sha256": "fc742f12ecc02df3dfae6b8ce1c3a07ee804b9e9978e0db32eb47d8829c34ef0",
+      "protected": false
+    },
+    {
+      "id": "u0335-005",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "For the inference knowledge we present a small catalog of inference descriptions. This is not meant as a formal theory, but provides a guideline which novice CommonKADS users can consult. In the section on task knowledge we discuss techniques for introducing more flexibility in task activation. We also discuss other reusable components, such as problem-solving methods.",
+      "en_sha256": "3d4b8096c1c3b27acdfd24adcecd14d37556d4a671774f2e196eac6eeeeeb117",
+      "protected": false
+    },
+    {
+      "id": "u0335-006",
+      "page": 335,
+      "kind": "heading",
+      "en": "13.2 Domain Knowledge",
+      "en_sha256": "f40a16a2e55b0314c9b9573b920ccc94aee599af01d083462bc30a8a8a1c35b2",
+      "protected": false
+    },
+    {
+      "id": "u0335-007",
+      "page": 335,
+      "kind": "heading",
+      "en": "13.2.1 Semantics of the Subtype Relation",
+      "en_sha256": "b6b8b6f9bff40ec264e386f55fd528cc52dedccf1a60c2df81b02b66c88d752f",
+      "protected": false
+    },
+    {
+      "id": "u0335-008",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "Subtype relations are often-used constructs in modelling a domain. The generalizations captured in a subtype hierarchy are attractive to analysts who are always looking for ways of grasping the main concepts of a domain in a parsimonious way.",
+      "en_sha256": "e6ed4fea6c4878d9c288e1c42f74237653b63c0ebab074aee1d102bd2cc36db8",
+      "protected": false
+    },
+    {
+      "id": "u0335-009",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "Two features of subtype relations deserve special attention, because they provide us with useful additional information about the meaning (or “semantics”) of a subtype relation. These two features are:",
+      "en_sha256": "55cd294db58320c7fb44fbd222f91c168b141dafae0d7c6411ef619864b978de",
+      "protected": false
+    },
+    {
+      "id": "u0335-010",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "1. Disjointedness. A subtype relation is “disjoint” if each instance of the supertype belongs to at most one subtype. If multiple participation in subtypes by a single instance is possible, we call this subtype relation “overlapping.”",
+      "en_sha256": "8a8564ce80a72c45a4c6db32d84a01ea180e5804335b805c6f7a8438401fd25b",
+      "protected": false
+    },
+    {
+      "id": "u0335-011",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "2. Completeness. A subtype relation is “complete” if each instance of a supertype participates in at least one subtype. If participation in the subtype is optional, the subtype relation is called “partial.”",
+      "en_sha256": "646765d41502ebe16a2333567fe009a13cddbb00f2cf6c50e9f8f6aafb996841",
+      "protected": false
+    },
+    {
+      "id": "u0335-012",
+      "page": 335,
+      "kind": "paragraph",
+      "en": "The default way of introducing a subtype is to include a SUBTYPE-OF statement in the subtype. However, when one wants to define these two semantic properties for the subtype relation, one needs to add also a SUPERTYPE-OF definition in the supertype. A typical example is shown in Figure 13.1. The figure shows the definition of the type employee. The intended meaning of the definition is that instances of employee can optionally also be instances of one or more of the subtypes. Thus an employee can be both a system analyst and a project manager, but also neither of those. The specification of completeness and disjointedness is restricted to the textual definition. The graphical format is freed on purpose from this type of detail, in order to preserve an easy and intuitive understanding of the diagrams.",
+      "en_sha256": "98194ca555904d688ab361e89b24f0a45dcb4bc2f543f343163ddc3eb2c6f9f9",
+      "protected": false
+    },
+    {
+      "id": "u0336-001",
+      "page": 336,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0336-002",
+      "page": 336,
+      "kind": "page_number",
+      "en": "319",
+      "en_sha256": "156091ee0884f36de9836d58b6f05f357ec6ef0620c571577ac61f7beac35f8e",
+      "protected": true
+    },
+    {
+      "id": "u0336-003",
+      "page": 336,
+      "kind": "figure_label",
+      "en": "employee",
+      "en_sha256": "2fdc0177057d3a5c6c2c0821e01f4fa8d90f9a3bb7afd82b0db526af98d68de8",
+      "protected": false
+    },
+    {
+      "id": "u0336-004",
+      "page": 336,
+      "kind": "figure_label",
+      "en": "system designer",
+      "en_sha256": "777e76dd646a0c2077844ed5e003890c26645206533725f1bdbd01b3212ecfb6",
+      "protected": false
+    },
+    {
+      "id": "u0336-005",
+      "page": 336,
+      "kind": "figure_label",
+      "en": "project manager",
+      "en_sha256": "f0a184ef9691553a7ea4faa748d846f8ed45fc6909afdda462511e94a96e6af7",
+      "protected": false
+    },
+    {
+      "id": "u0336-006",
+      "page": 336,
+      "kind": "figure_label",
+      "en": "system analyst",
+      "en_sha256": "7df66ade08f8a6292990850cc5166e52faad51f17399d46ad2f2f1f9d0ac65ee",
+      "protected": false
+    },
+    {
+      "id": "u0336-007",
+      "page": 336,
+      "kind": "code",
+      "en": "CONCEPT employee;\nSUPER-TYPE-OF:\nsystem-analyst,\nsystem-designer,\nproject-manager;\nSEMANTICS:\nDISJOINT: NO;\nCOMPLETE: NO;\n......\nEND CONCEPT employee;",
+      "en_sha256": "e702144b77fe72d7cfba4f0a137b8202cd3d03c97673afa8a3b90eec35f2428e",
+      "protected": true
+    },
+    {
+      "id": "u0336-008",
+      "page": 336,
+      "kind": "caption",
+      "en": "Figure 13.1 Disjointedness and completeness are specified at the level of the supertype. This requires an explicit supertype-of declaration in the textual specification, followed by the definition of the semantics properties (see above). No graphical format is provided. The example shows the supertype “employee.” The intended meaning of the definition is that instances of this concept can optionally also be instances of one or more of the subtypes.",
+      "en_sha256": "66501f72e876155d92cff6a8d5462df775f9999d6b4dd77159ba7073d87b998f",
+      "protected": false
+    },
+    {
+      "id": "u0336-009",
+      "page": 336,
+      "kind": "heading",
+      "en": "13.2.2 Multiple Subtype Hierarchies",
+      "en_sha256": "b2efbbd97d3f23fe6199994849d421313097b3c0507e9359131bd4dae83ee5ca",
+      "protected": false
+    },
+    {
+      "id": "u0336-010",
+      "page": 336,
+      "kind": "paragraph",
+      "en": "Constructing subtype hierarchies is usually seen as an important activity in data modelling in general, and thus also in domain-knowledge modelling. Subtypes provide the analyst with a powerful abstraction mechanism, and have the well-known advantages of parsimony (through attribute inheritance) and reuse (through domain generalization). In some domains such as classification of a flora species, the knowledge engineer will find large predefined hierarchies. However, in most domains, these hierarchies need to be constructed by the knowledge engineer.",
+      "en_sha256": "7cd4bd1a2cf29667de91ad0db9b67b06e110e72d62df2a556f7d58573b7612b1",
+      "protected": false
+    },
+    {
+      "id": "u0336-011",
+      "page": 336,
+      "kind": "paragraph",
+      "en": "There are usually several possible ways to organize a subtype hierarchy. Figure 13.2 shows a typical example of a problem frequently encountered in hierarchy organization. The figure shows a small fragment of a hierarchy of infections organized in two different ways. In the left tree, pneumonia has viral pneumonia and bacterial pneumonia as its immediate subtypes. One level lower, the distinction between acute and chronic is made. In the tree fragment at the right, these two levels are inverted. The problem is often",
+      "en_sha256": "de5cb86516f610e7530660d63e572711aac6000d950875d69189d2bf5da8e527",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0337-003",
+      "page": 337,
+      "en": "infection",
+      "context_only": true
+    },
+    {
+      "id": "u0337-004",
+      "page": 337,
+      "en": "infection",
+      "context_only": true
+    }
+  ]
+}

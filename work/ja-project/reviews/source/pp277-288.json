@@ -1,0 +1,781 @@
+{
+  "packet_id": "pp277-288",
+  "stage": "source_review",
+  "status": "complete",
+  "agent": "/root/review_023_024",
+  "source_hash": "0cffeab3b978e3479dd857038b9dfc8fac04200939ff43a1dcfc086776f402fa",
+  "draft_hash": "553ba7ac5966872a5b7c488dbcc0a7808ddffa76e5a82480eb568782b553cfbe",
+  "revised_hash": "7b14f0dd4314f77e77398c452932cd028ef8c5ab57cc42a9ce8f594122bd25dc",
+  "reviewed_ids": [
+    "u0277-001",
+    "u0277-002",
+    "u0277-003",
+    "u0277-004",
+    "u0277-005",
+    "u0277-006",
+    "u0277-007",
+    "u0277-008",
+    "u0277-009",
+    "u0277-010",
+    "u0277-011",
+    "u0277-012",
+    "u0277-013",
+    "u0278-001",
+    "u0278-002",
+    "u0278-003",
+    "u0278-004",
+    "u0278-005",
+    "u0278-006",
+    "u0278-007",
+    "u0278-008",
+    "u0278-009",
+    "u0278-010",
+    "u0278-011",
+    "u0278-012",
+    "u0278-013",
+    "u0278-014",
+    "u0279-001",
+    "u0279-002",
+    "u0279-003",
+    "u0279-004",
+    "u0279-005",
+    "u0279-006",
+    "u0279-007",
+    "u0279-008",
+    "u0279-009",
+    "u0279-010",
+    "u0279-011",
+    "u0279-012",
+    "u0280-001",
+    "u0280-002",
+    "u0280-003",
+    "u0280-004",
+    "u0280-005",
+    "u0280-006",
+    "u0280-007",
+    "u0280-008",
+    "u0280-009",
+    "u0280-010",
+    "u0280-011",
+    "u0280-012",
+    "u0280-013",
+    "u0280-014",
+    "u0280-015",
+    "u0280-016",
+    "u0280-017",
+    "u0280-018",
+    "u0280-019",
+    "u0280-020",
+    "u0281-001",
+    "u0281-002",
+    "u0281-003",
+    "u0281-004",
+    "u0281-005",
+    "u0281-006",
+    "u0281-007",
+    "u0281-008",
+    "u0281-009",
+    "u0281-010",
+    "u0281-011",
+    "u0282-001",
+    "u0282-002",
+    "u0282-003",
+    "u0282-004",
+    "u0282-005",
+    "u0282-006",
+    "u0282-007",
+    "u0282-008",
+    "u0282-009",
+    "u0282-010",
+    "u0282-011",
+    "u0282-012",
+    "u0282-013",
+    "u0283-001",
+    "u0283-002",
+    "u0283-003",
+    "u0283-004",
+    "u0283-005",
+    "u0283-006",
+    "u0283-007",
+    "u0283-008",
+    "u0283-009",
+    "u0283-010",
+    "u0283-011",
+    "u0284-001",
+    "u0284-002",
+    "u0284-003",
+    "u0284-004",
+    "u0284-005",
+    "u0284-006",
+    "u0284-007",
+    "u0284-008",
+    "u0284-009",
+    "u0284-010",
+    "u0285-001",
+    "u0285-002",
+    "u0285-003",
+    "u0285-004",
+    "u0285-005",
+    "u0285-006",
+    "u0285-007",
+    "u0285-008",
+    "u0285-009",
+    "u0285-010",
+    "u0285-011",
+    "u0285-012",
+    "u0285-013",
+    "u0285-014",
+    "u0285-015",
+    "u0285-016",
+    "u0286-001",
+    "u0286-002",
+    "u0286-003",
+    "u0286-004",
+    "u0286-005",
+    "u0286-006",
+    "u0286-007",
+    "u0286-008",
+    "u0286-009",
+    "u0286-010",
+    "u0286-011",
+    "u0286-012",
+    "u0286-013",
+    "u0286-014",
+    "u0286-015",
+    "u0286-016",
+    "u0286-017",
+    "u0286-018",
+    "u0286-019",
+    "u0286-020",
+    "u0286-021",
+    "u0286-022",
+    "u0286-023",
+    "u0286-024",
+    "u0286-025",
+    "u0286-026",
+    "u0286-027",
+    "u0286-028",
+    "u0286-029",
+    "u0286-030",
+    "u0286-031",
+    "u0286-032",
+    "u0286-033",
+    "u0286-034",
+    "u0286-035",
+    "u0286-036",
+    "u0286-037",
+    "u0286-038",
+    "u0287-001",
+    "u0287-002",
+    "u0287-003",
+    "u0288-001",
+    "u0288-002",
+    "u0288-003",
+    "u0288-004",
+    "u0288-005",
+    "u0288-006",
+    "u0288-007",
+    "u0288-008",
+    "u0288-009"
+  ],
+  "reviewed_unit_count": 170,
+  "read_evidence": [
+    {
+      "pdf_pages": [
+        277,
+        280
+      ],
+      "tool_chunk_id": "beda3e",
+      "ids": [
+        "u0277-001",
+        "u0277-002",
+        "u0277-003",
+        "u0277-004",
+        "u0277-005",
+        "u0277-006",
+        "u0277-007",
+        "u0277-008",
+        "u0277-009",
+        "u0277-010",
+        "u0277-011",
+        "u0277-012",
+        "u0277-013",
+        "u0278-001",
+        "u0278-002",
+        "u0278-003",
+        "u0278-004",
+        "u0278-005",
+        "u0278-006",
+        "u0278-007",
+        "u0278-008",
+        "u0278-009",
+        "u0278-010",
+        "u0278-011",
+        "u0278-012",
+        "u0278-013",
+        "u0278-014",
+        "u0279-001",
+        "u0279-002",
+        "u0279-003",
+        "u0279-004",
+        "u0279-005",
+        "u0279-006",
+        "u0279-007",
+        "u0279-008",
+        "u0279-009",
+        "u0279-010",
+        "u0279-011",
+        "u0279-012",
+        "u0280-001",
+        "u0280-002",
+        "u0280-003",
+        "u0280-004",
+        "u0280-005",
+        "u0280-006",
+        "u0280-007",
+        "u0280-008",
+        "u0280-009",
+        "u0280-010",
+        "u0280-011",
+        "u0280-012",
+        "u0280-013",
+        "u0280-014",
+        "u0280-015",
+        "u0280-016",
+        "u0280-017",
+        "u0280-018",
+        "u0280-019",
+        "u0280-020"
+      ],
+      "method": "英語原文とdraftの日本語全文・保持理由・notesを同時に表示し、各単位を個別に実読対照した。"
+    },
+    {
+      "pdf_pages": [
+        281,
+        284
+      ],
+      "tool_chunk_id": "8b7458",
+      "ids": [
+        "u0281-001",
+        "u0281-002",
+        "u0281-003",
+        "u0281-004",
+        "u0281-005",
+        "u0281-006",
+        "u0281-007",
+        "u0281-008",
+        "u0281-009",
+        "u0281-010",
+        "u0281-011",
+        "u0282-001",
+        "u0282-002",
+        "u0282-003",
+        "u0282-004",
+        "u0282-005",
+        "u0282-006",
+        "u0282-007",
+        "u0282-008",
+        "u0282-009",
+        "u0282-010",
+        "u0282-011",
+        "u0282-012",
+        "u0282-013",
+        "u0283-001",
+        "u0283-002",
+        "u0283-003",
+        "u0283-004",
+        "u0283-005",
+        "u0283-006",
+        "u0283-007",
+        "u0283-008",
+        "u0283-009",
+        "u0283-010",
+        "u0283-011",
+        "u0284-001",
+        "u0284-002",
+        "u0284-003",
+        "u0284-004",
+        "u0284-005",
+        "u0284-006",
+        "u0284-007",
+        "u0284-008",
+        "u0284-009",
+        "u0284-010"
+      ],
+      "method": "英語原文とdraftの日本語全文・保持理由・notesを同時に表示し、各単位を個別に実読対照した。"
+    },
+    {
+      "pdf_pages": [
+        285,
+        288
+      ],
+      "tool_chunk_id": "463dc5",
+      "ids": [
+        "u0285-001",
+        "u0285-002",
+        "u0285-003",
+        "u0285-004",
+        "u0285-005",
+        "u0285-006",
+        "u0285-007",
+        "u0285-008",
+        "u0285-009",
+        "u0285-010",
+        "u0285-011",
+        "u0285-012",
+        "u0285-013",
+        "u0285-014",
+        "u0285-015",
+        "u0285-016",
+        "u0286-001",
+        "u0286-002",
+        "u0286-003",
+        "u0286-004",
+        "u0286-005",
+        "u0286-006",
+        "u0286-007",
+        "u0286-008",
+        "u0286-009",
+        "u0286-010",
+        "u0286-011",
+        "u0286-012",
+        "u0286-013",
+        "u0286-014",
+        "u0286-015",
+        "u0286-016",
+        "u0286-017",
+        "u0286-018",
+        "u0286-019",
+        "u0286-020",
+        "u0286-021",
+        "u0286-022",
+        "u0286-023",
+        "u0286-024",
+        "u0286-025",
+        "u0286-026",
+        "u0286-027",
+        "u0286-028",
+        "u0286-029",
+        "u0286-030",
+        "u0286-031",
+        "u0286-032",
+        "u0286-033",
+        "u0286-034",
+        "u0286-035",
+        "u0286-036",
+        "u0286-037",
+        "u0286-038",
+        "u0287-001",
+        "u0287-002",
+        "u0287-003",
+        "u0288-001",
+        "u0288-002",
+        "u0288-003",
+        "u0288-004",
+        "u0288-005",
+        "u0288-006",
+        "u0288-007",
+        "u0288-008",
+        "u0288-009"
+      ],
+      "method": "英語原文とdraftの日本語全文・保持理由・notesを同時に表示し、各単位を個別に実読対照した。"
+    }
+  ],
+  "changes": [
+    {
+      "id": "u0277-004",
+      "field": "notes",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": [
+        "タスク手法assess-through-abstract-and-matchはassess-caseを実現し、abstract-caseとmatch-caseへ分解する。中間ロールabstracted-caseの説明は「元のケースに抽象化した情報を加えたもの」。制御は、ケースを抽象化し、その結果とケース固有の要件を照合して決定を得る順序である。"
+      ],
+      "after": [
+        "タスク手法assess-through-abstract-and-matchはassess-caseを実現し、abstract-caseとmatch-caseへ分解する。中間ロールabstracted-caseの説明は「元のケースに抽象化した情報を加えたもの」。制御は、ケースを抽象化し、その結果とケース固有の要求を照合して決定を得る順序である。"
+      ]
+    },
+    {
+      "id": "u0277-013",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "• 三つのルール型、すなわち抽象化ルール、基準の要件、決定ルールについては、住宅の領域に存在するかどうか、またどのような形で存在するかを、以下の段落で論じる。",
+      "after": "• 三つのルール型、すなわち抽象化ルール、基準の要求、決定ルールについては、住宅の領域に存在するかどうか、またどのような形で存在するかを、以下の段落で論じる。"
+    },
+    {
+      "id": "u0279-007",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "基準の要件　領域知識の大部分は、ある基準がいつ真または偽になるかを規定する論理ルールに関わる。これらのルールは、ある基準について満たす必要がある要件を定める。ルール型residence-requirement（図10.11を参照）は、この要件の知識をスキーマとして定義する。これも、図6.7で定義したルール型を領域固有にしたものである。この型のインスタンスは、前件が住宅への申請に関する式から成るルールである。その式は、住宅にも申請者にも関わりうる。後件は、ある基準の真理値についての式である。",
+      "after": "基準の要求　領域知識の大部分は、ある基準がいつ真または偽になるかを規定する論理ルールに関わる。これらのルールは、ある基準について満たす必要がある要求を定める。ルール型residence-requirement（図10.11を参照）は、この要求の知識をスキーマとして定義する。これも、図6.7で定義したルール型を領域固有にしたものである。この型のインスタンスは、前件が住宅への申請に関する式から成るルールである。その式は、住宅にも申請者にも関わりうる。後件は、ある基準の真理値についての式である。"
+    },
+    {
+      "id": "u0279-010",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "他の基準の要件も、同様の方法で表現できる。",
+      "after": "他の基準の要求も、同様の方法で表現できる。"
+    },
+    {
+      "id": "u0280-004",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "住宅の要件",
+      "after": "住宅の要求"
+    },
+    {
+      "id": "u0280-020",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "2. 知識ベースmeasurement-systemは、規準の要件と決定ルールという、二つの異なる領域知識の型のインスタンスを含むことができる。",
+      "after": "2. 知識ベースmeasurement-systemは、規準の要求と決定ルールという、二つの異なる領域知識の型のインスタンスを含むことができる。"
+    },
+    {
+      "id": "u0281-005",
+      "field": "notes",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": [
+        "知識ベースmeasurement-systemはassessment-schemaのresidence-requirementとresidence-decision-ruleを用いる。コメントの訳：「規準『家賃が収入に見合う』に対する要件の例」。"
+      ],
+      "after": [
+        "知識ベースmeasurement-systemはassessment-schemaのresidence-requirementとresidence-decision-ruleを用いる。コメントの訳：「規準『家賃が収入に見合う』に対する要求の例」。"
+      ]
+    },
+    {
+      "id": "u0281-009",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "図10.12 住宅評価アプリケーションの知識ベース。第1の知識ベース「system-description」は、抽象化ルールを含む。第2の知識ベース「measurement-system」は、住宅の静的な要件と、最終的な決定ルールの両方を含む。ここでは、いくつかのルールの例だけを示している。",
+      "after": "図10.12 住宅評価アプリケーションの知識ベース。第1の知識ベース「system-description」は、抽象化ルールを含む。第2の知識ベース「measurement-system」は、住宅の静的な要求と、最終的な決定ルールの両方を含む。ここでは、いくつかのルールの例だけを示している。"
+    },
+    {
+      "id": "u0282-005",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "2. 指定（specify）：この推論は、あるケースについて評価できる規準の一覧を生成する。住宅の領域では、適切な住宅カテゴリ、適切な世帯型、収入に見合う家賃、および必要に応じた追加の住宅固有要件、という四つの規準がある。",
+      "after": "2. 指定（specify）：この推論は、あるケースについて評価できる規準の一覧を生成する。住宅の領域では、適切な住宅カテゴリ、適切な世帯型、収入に見合う家賃、および必要に応じた追加の住宅固有要求、という四つの規準がある。"
+    },
+    {
+      "id": "u0283-004",
+      "field": "notes",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": [
+        "SPECIFICATIONの訳：与えられたケース記述について、入力規準の真理値を確定する。基礎となる領域知識は、知識ベース中の要件と、タスク入力の一部である追加のケース固有要件から成る。"
+      ],
+      "after": [
+        "SPECIFICATIONの訳：与えられたケース記述について、入力規準の真理値を確定する。基礎となる領域知識は、知識ベース中の要求と、タスク入力の一部である追加のケース固有要求から成る。"
+      ]
+    },
+    {
+      "id": "u0284-004",
+      "field": "notes",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": [
+        "case-specific-requirements（ケース固有の要件）は動的ロールで、residence-requirementの集合に対応付けられる。"
+      ],
+      "after": [
+        "case-specific-requirements（ケース固有の要求）は動的ロールで、residence-requirementの集合に対応付けられる。"
+      ]
+    },
+    {
+      "id": "u0284-009",
+      "field": "notes",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": [
+        "requirements（要件）は静的ロールで、知識ベースmeasurement-system内のresidence-requirementに対応付けられる。"
+      ],
+      "after": [
+        "requirements（要求）は静的ロールで、知識ベースmeasurement-system内のresidence-requirementに対応付けられる。"
+      ]
+    },
+    {
+      "id": "u0285-011",
+      "field": "ja",
+      "issue": "第6章の同一テンプレートの領域型requirement（図6.7、u0154-012）の確定訳「要求」と用語集requirement=要求に統一。本文がresidence-requirementをその領域固有版と明記しているため、同じ概念を「要件」へ訳し分けない。形式仕様と識別子は変更しない。",
+      "before": "住宅の事例では、知識ベースの内容を埋めるのは難しくなかった。抽象化、要件、決定ルールに関するすべての情報が、隔週刊の情報誌に含まれていた。知識ベースに格納する領域知識の完全な一覧は、付録にある。これらのルールは、通常、定期的な更新が必要となる。例えば、家賃・収入の表は、毎年程度の間隔で変更される可能性が高い。",
+      "after": "住宅の事例では、知識ベースの内容を埋めるのは難しくなかった。抽象化、要求、決定ルールに関するすべての情報が、隔週刊の情報誌に含まれていた。知識ベースに格納する領域知識の完全な一覧は、付録にある。これらのルールは、通常、定期的な更新が必要となる。例えば、家賃・収入の表は、毎年程度の間隔で変更される可能性が高い。"
+    },
+    {
+      "id": "u0277-011",
+      "field": "ja",
+      "issue": "case-datumは汎用領域スキーマの個々のデータ項目を表す概念。参照先の図6.7（u0154-005・006）の確定訳「ケースデータ項目」に統一した。",
+      "before": "• case-datum（ケースデータ）は、実際にはresidence（住宅）またはapplicant（申請者）の属性である（図10.6を参照）。ケース全体は、実際にはresidence-application関係の一つのインスタンスである。",
+      "after": "• case-datum（ケースデータ項目）は、実際にはresidence（住宅）またはapplicant（申請者）の属性である（図10.6を参照）。ケース全体は、実際にはresidence-application関係の一つのインスタンスである。"
+    },
+    {
+      "id": "u0277-011",
+      "field": "preserved_reason",
+      "issue": "この単位のcase-datumは知識ロールではなくスキーマの概念であるため、保持理由の対象カテゴリを明確にした。",
+      "before": "ロール名・概念名・関係名の形式識別子を保持し、日本語の意味を併記。",
+      "after": "汎用スキーマの概念case-datum、領域概念residence・applicant、関係residence-applicationの識別子を保持し、日本語の意味を併記。"
+    },
+    {
+      "id": "u0282-004",
+      "field": "ja",
+      "issue": "原文のa new abstracted case datumは一つの新しいデータ項目を指す。入力のcase dataと区別し、case-datumの採用語にも合わせた。",
+      "before": "1. 抽象化（abstract）：この推論は、ケースデータ、すなわち申請者と住宅についてのデータを入力として受け取り、その結果として新しい抽象化済みのケースデータを生成できる。",
+      "after": "1. 抽象化（abstract）：この推論は、ケースデータ、すなわち申請者と住宅についてのデータを入力として受け取り、その結果として新しい抽象化済みのケースデータ項目を生成できる。"
+    },
+    {
+      "id": "u0282-012",
+      "field": "ja",
+      "issue": "domain-knowledge constructsは、直後に例示される関係residence-applicationやルール型などを含む。概念という一構成要素に限定される印象を避けて「構成要素」とした。",
+      "before": "例えば、abstractの仕様を見てみよう。この推論では三つの知識ロールを使う。知識ロールの仕様は、推論ロールから領域知識の構成概念への対応付けを示している。入力ロールcase-descriptionは、",
+      "after": "例えば、abstractの仕様を見てみよう。この推論では三つの知識ロールを使う。知識ロールの仕様は、推論ロールから領域知識の構成要素への対応付けを示している。入力ロールcase-descriptionは、"
+    },
+    {
+      "id": "u0286-004",
+      "field": "preserved_reason",
+      "issue": "原綴りを保持したワークシート識別子の保持理由が未記録だったため、共通規則5に従って補った。訳文は変更していない。",
+      "before": null,
+      "after": "CM-1はワークシートの識別子として原綴りを保持。"
+    },
+    {
+      "id": "u0286-017",
+      "field": "preserved_reason",
+      "issue": "原綴りを保持したワークシート識別子の保持理由が未記録だったため、共通規則5に従って補った。訳文は変更していない。",
+      "before": null,
+      "after": "CM-1はワークシートの識別子として原綴りを保持。"
+    },
+    {
+      "id": "u0286-019",
+      "field": "preserved_reason",
+      "issue": "原綴りを保持したワークシート識別子の保持理由が未記録だったため、共通規則5に従って補った。訳文は変更していない。",
+      "before": null,
+      "after": "CM-1はワークシートの識別子として原綴りを保持。"
+    },
+    {
+      "id": "u0286-032",
+      "field": "preserved_reason",
+      "issue": "原綴りを保持したワークシート識別子の保持理由が未記録だったため、共通規則5に従って補った。訳文は変更していない。",
+      "before": null,
+      "after": "CM-1はワークシートの識別子として原綴りを保持。"
+    },
+    {
+      "id": "u0286-038",
+      "field": "preserved_reason",
+      "issue": "原綴りを保持したワークシート識別子の保持理由が未記録だったため、共通規則5に従って補った。訳文は変更していない。",
+      "before": null,
+      "after": "CM-1はワークシートの識別子として原綴りを保持。"
+    }
+  ],
+  "boundary_checks": [
+    {
+      "from": "u0276-024",
+      "to": "u0277-003",
+      "finding": "前頁の抽象化・照合の二段階を、図10.9で二つのサブタスクとして形式化する。本文の途中で切れた文はない。",
+      "adjacent_translation_path": "translations/draft/pp265-276.json",
+      "adjacent_translation_hash": "f7b692a60ba068ab7388ebc91baba6539c3ebd4d40aded04e56677c3fb9158bc"
+    },
+    {
+      "from": "u0277-006",
+      "to": "u0277-009",
+      "via": [
+        "u0277-007",
+        "u0277-008"
+      ],
+      "finding": "sub-＋tasksの復元と、下線付きabstracted-caseにより分かれた断片を006→007→008→009で読む。二サブタスクの順次実行と、中間ロールの導入という二文を維持。"
+    },
+    {
+      "from": "u0278-014",
+      "to": "u0279-004",
+      "via": [
+        "u0279-003"
+      ],
+      "finding": "追加の改頁接続を確認。末尾The statementは次頁冒頭のANTECEDENT／CARDINALITYコードを指し、続く本文がその意味を説明する。日本語の「次の記述は、」→仕様→「抽象化のルール型において…意味する」が接続。"
+    },
+    {
+      "from": "u0279-005",
+      "to": "u0279-006",
+      "finding": "元のcontinuation metadataどおり、数値属性の場合の標準比較演算子6種へ接続。"
+    },
+    {
+      "from": "u0279-012",
+      "to": "u0280-016",
+      "finding": "default assessment domain＋schema shown in Figure 6.7を一文として接続。図6.7参照は原文どおりPDF280の訳に保持。"
+    },
+    {
+      "from": "u0282-012",
+      "to": "u0282-013",
+      "finding": "下線付きcase-description周辺で分かれた文を接続し、そのロールの対応先が領域知識の関係residence-applicationであることを保持。"
+    },
+    {
+      "from": "u0282-013",
+      "to": "u0283-006",
+      "finding": "静的ロールabstraction-knowledgeの領域対応付けがresidence-abstractionであるという一文を接続。格納知識ベースの原書内不一致は既注記で保持。"
+    },
+    {
+      "from": "u0283-007",
+      "to": "u0283-011",
+      "via": [
+        "u0283-010",
+        "u0283-008",
+        "u0283-009"
+      ],
+      "finding": "Note-＋worthyを復元し、下線装飾の行を原画像の010→008→009で接続する。二ロールが同じ領域型へ対応する一文となる。表示用読順提案の独立承認は別レポートに記録。"
+    },
+    {
+      "from": "u0285-016",
+      "to": "u0286-033",
+      "finding": "the residence she is＋applying forを接続。申請者と申請対象住宅の情報が必要という目的を保持し、その取得が第2のトランザクションを生む。"
+    },
+    {
+      "from": "u0286-038",
+      "to": "u0287-003",
+      "finding": "二つのCM-1ワークシートを参照する完結文の後に、章全体のまとめが続く。"
+    },
+    {
+      "from": "u0287-003",
+      "to": "u0288-001",
+      "finding": "第10章のまとめは完結。PDF288から第11章の設計の説明へ移り、連続文として結合しない。"
+    },
+    {
+      "from": "u0288-009",
+      "to": "u0289-025",
+      "finding": "導入段落は完結しており、次頁ではソフトウェアの世界へ視点を移す説明が始まる。設計への要求、ソフトウェアの内部構成、知識・通信モデルの位置付けが隣接訳と整合。",
+      "adjacent_translation_path": "translations/draft/pp289-300.json",
+      "adjacent_translation_hash": "31ca72f7975acb225579eaf3848d821134b2b72cbe71d4ae69591549e0397810"
+    }
+  ],
+  "visual_source_checks": [
+    {
+      "pdf_page": 277,
+      "figure": "図10.9",
+      "path": "tmp/visual-verification/pdf/page-0277.png",
+      "finding": "TASKとTASK-METHODの全仕様、asses-residence-applicationの原綴り、abstract-caseからmatch-caseへの順次制御を確認。下部本文の006→007→008→009の順を確認。"
+    },
+    {
+      "pdf_page": 278,
+      "figure": "図10.10",
+      "path": "tmp/visual-verification/pdf/page-0278.png",
+      "finding": "前件から後件への矢印、前件1+・後件1、has-abstraction、図内の形式仕様を確認。末尾The statementは次頁の形式仕様を指す。"
+    },
+    {
+      "pdf_page": 279,
+      "figure": "本文・ルール例",
+      "path": "tmp/visual-verification/pdf/page-0279.png",
+      "finding": "前件の式数1+、比較演算子6種、28000未満・545未満のルールを確認。incomeという属性パスは原書どおり。領域スキーマの文は次頁へ続く。"
+    },
+    {
+      "pdf_page": 280,
+      "figure": "図10.11",
+      "path": "tmp/visual-verification/pdf/page-0280.png",
+      "finding": "住宅への申請→基準→決定のルール型と、抽象化の自己対応、3か所の1+を確認。図6.7の参照はこのページの本文に存在する。"
+    },
+    {
+      "pdf_page": 281,
+      "figure": "図10.12",
+      "path": "tmp/visual-verification/pdf/page-0281.png",
+      "finding": "二知識ベースの全コードとサンプルコメントを確認。applicant-abstraction、multi-person、residence.description.rentは原書由来であり、そのまま保持する。"
+    },
+    {
+      "pdf_page": 282,
+      "figure": "推論知識本文",
+      "path": "tmp/visual-verification/pdf/page-0282.png",
+      "finding": "abstract／specify／select／evaluate／matchの5推論を確認。correct household typeは原書の表記である。全規準真の場合のみeligible、一つでも偽ならnot-eligibleという条件を確認。"
+    },
+    {
+      "pdf_page": 283,
+      "figure": "図10.13・下線部本文",
+      "path": "tmp/visual-verification/pdf/page-0283.png",
+      "finding": "抽象化と評価の二推論の全形式仕様を確認。下部本文のmeasurement-systemは原書の表記であり、図10.14と不一致。下線を含む行の視覚的順序は010→008→009。"
+    },
+    {
+      "pdf_page": 284,
+      "figure": "図10.14",
+      "path": "tmp/visual-verification/pdf/page-0284.png",
+      "finding": "動的ロール5件・静的ロール2件の対応付けを確認。normとnorm-valueは同一のresidence-criterionへ対応し、抽象化知識はsystem-descriptionを参照する。"
+    },
+    {
+      "pdf_page": 285,
+      "figure": "図10.15",
+      "path": "tmp/visual-verification/pdf/page-0285.png",
+      "finding": "開始→申請評価→ケースデータ待ち→申請評価の往復と、評価終了後の決定報告を確認。通信計画と推論構造を区別する。"
+    },
+    {
+      "pdf_page": 286,
+      "figure": "表10.11・10.12",
+      "path": "tmp/visual-verification/pdf/page-0286.png",
+      "finding": "命令型の申請評価と質問・回答型のデータ取得、担当エージェントと制約を確認。表の後の本文はPDF285末のapplying forへ接続する。"
+    },
+    {
+      "pdf_page": 288,
+      "figure": "第11章の要点・導入",
+      "path": "tmp/visual-verification/pdf/page-0288.png",
+      "finding": "設計の四段階、構造保存型設計、知識・通信モデルが与える要求を確認。budget, software. and hardware constraintsの原ピリオドを確認。"
+    }
+  ],
+  "confirmed_source_notes": [
+    {
+      "id": "u0277-003",
+      "status": "source_variant_preserved",
+      "finding": "DOMAIN-NAMEのasses-residence-applicationは原画像で確認。本文のASSESS-RESIDENCE-APPLICATIONに統一しない。"
+    },
+    {
+      "id": "u0279-009",
+      "status": "source_variant_preserved",
+      "finding": "incomeという属性名を原画像で確認。図10.6のgross-yearly-incomeへ変更しない。"
+    },
+    {
+      "ids": [
+        "u0281-003",
+        "u0281-004",
+        "u0281-006"
+      ],
+      "status": "source_variant_preserved",
+      "finding": "applicant-abstraction、multi-person、residence.description.rentは原画像で確認。residence-abstraction、multiple-persons、residence.rentへ正規化しない。"
+    },
+    {
+      "id": "u0282-005",
+      "status": "source_variant_preserved",
+      "finding": "correct household typeは原画像で確認。図10.7のcorrect household sizeと異なるという注記を維持。"
+    },
+    {
+      "id": "u0283-006",
+      "status": "source_discrepancy_preserved",
+      "finding": "本文はmeasurement-systemと記載し、図10.12・10.14のsystem-descriptionと不一致。原文を補正せず、既注記を維持。"
+    },
+    {
+      "id": "u0288-009",
+      "status": "source_typography_confirmed",
+      "finding": "列挙中のsoftware.のピリオドを原画像で確認。日本語では列挙として訳し、既注記を維持。"
+    }
+  ],
+  "unresolved": [],
+  "context_checks": {
+    "file": "workflow/context/pp277-288.json",
+    "hash": "45e49ff4e36c2c9dfebd4d1484a46cd7bc46ccc68803c83377ff33b054998a47",
+    "before_and_after_read": true,
+    "prior_template_translation": "translations/final/pp145-156.json",
+    "prior_template_translation_hash": "5fa5b1d7541fdeae481e6833eba0b4a79ef1c21ff4de8e3a172f38435451be2f"
+  },
+  "checks": {
+    "every_source_and_draft_unit_read": true,
+    "meaning_conditions_negation_modality_checked": true,
+    "numbers_units_references_checked": true,
+    "type_hierarchy_and_functional_decomposition_distinguished": true,
+    "glossary_and_plain_style_checked": true,
+    "figures_tables_and_code_notes_checked": true,
+    "all_target_ids_once_no_empty_translation": true,
+    "all_protected_and_code_source_exact": true,
+    "changes_reread_against_source": true,
+    "all_latin_retention_has_reason": true,
+    "change_log_matches_actual_diff": true
+  },
+  "verification_note": "reviewed_idsは全対象の原文とdraftを実読した記録。ID、空訳、hash、保護コード一致の機械検査を意味の正しさの保証として扱わない。原書由来の不一致は補正せず、注記付きで保持。 PDF283の読順は別レポートで独立承認済み。凍結コーパスは変更せず、表示側で承認順を使う必要がある。",
+  "display_order_review": "reviews/source/reading-order-p0283-flow-005.json",
+  "changes_reread_evidence": {
+    "source_and_changed_text_chunk": "c1fdf1",
+    "latest_saved_changes_chunk": "b96810",
+    "finding": "本文・notesの全変更を原文と再対照し、識別子保持理由の追加26件も原文の識別子と照合。意味・数値・形式構文を損なわないことを確認。"
+  },
+  "summary": {
+    "reviewed_units": 170,
+    "changed_units": 21,
+    "changed_fields": 22,
+    "ja_fields_changed": 11,
+    "notes_fields_changed": 5,
+    "preserved_reason_fields_changed": 6,
+    "source_exact_units_checked": 38,
+    "unresolved_count": 0
+  },
+  "completed_at": "2026-11-30T10:33:36.272526+00:00"
+}

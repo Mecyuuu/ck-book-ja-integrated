@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "file": "ck-book.html",
+  "sha256": "a8aa41c816fc3dd68fe8327e5aa1a3a76efaef21f5c7b2ed200ac11435871ead",
+  "size_bytes": 48477611,
+  "pages_verified": 472,
+  "inline_svg_exact_matches": 472,
+  "native_glyphs": 788977,
+  "translation_segments": 25210,
+  "editable_native_segments": 23697,
+  "special_symbol_segments": 592,
+  "ocr_segments": 921,
+  "editor_source_matches": 25210,
+  "duplicate_ids": [],
+  "embedded_fonts": [
+    {
+      "family": "CKF0",
+      "sha256": "a2558d7b9bf246b2ee26e12aeb9839b78fe2ca7792671dce01e5beb7f09a36cb",
+      "pass": true
+    },
+    {
+      "family": "CKF1",
+      "sha256": "13991f0f23af6b4a85530865b3e908bb61c5847416ab074acb26b87b85fa2fd5",
+      "pass": true
+    },
+    {
+      "family": "CKF2",
+      "sha256": "9813648ccbff0b4ccca76077933240aa45da0b9395c9a1970e6ab62e004f2624",
+      "pass": true
+    },
+    {
+      "family": "CKF3",
+      "sha256": "21fb35daa5aef11ad336dafe00b456842a294a2437132d2c99425603c0dd9102",
+      "pass": true
+    },
+    {
+      "family": "CKF4",
+      "sha256": "3347f5a3eacf70e2177ac1c8c52a9c52ff9869ad2f3241e6b854ca064fbb4e7d",
+      "pass": true
+    },
+    {
+      "family": "CKF5",
+      "sha256": "f3f823d813f2ea7a7e225e0793e1160c1bb7251fb92e5a1765ce8f99bc43585e",
+      "pass": true
+    },
+    {
+      "family": "CKF6",
+      "sha256": "b2e193dbfafcb830fb8a6752b4ead8131b2480305e48bb1662c68da62ed09e68",
+      "pass": true
+    },
+    {
+      "family": "CKF7",
+      "sha256": "65d967725e0b802d25e7312a392a7a69812c835aa7322fb1e26651070aeea29f",
+      "pass": true
+    },
+    {
+      "family": "CKF8",
+      "sha256": "88856bceae4d17c753b579dd0a84abdb3ad3411f85a456bc2040e729a1e2a15b",
+      "pass": true
+    },
+    {
+      "family": "CKF9",
+      "sha256": "777687f39350212fcd8f9ea4cf71f29057f3e260879b42ed46bc34456e4e4eef",
+      "pass": true
+    }
+  ],
+  "no_external_resource_dependencies": true,
+  "browser_live_test": false,
+  "reading_figure_crops": 457,
+  "reading_inline_symbols": 268,
+  "reading_source_spans": 13824,
+  "source_svg_comparison": "Byte-for-byte original SVG equality after removing only the new root reference id.",
+  "limitation": "Static HTML/asset validation and separate SVG rendering, not an executed browser test."
+}

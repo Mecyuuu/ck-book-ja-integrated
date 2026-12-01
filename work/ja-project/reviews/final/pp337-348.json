@@ -1,0 +1,1050 @@
+{
+  "packet_id": "pp337-348",
+  "stage": "final_proofreading",
+  "status": "complete",
+  "agent": "/root/proof_029_030",
+  "source_path": "corpus/packets/pages-337-348-compact.json",
+  "source_hash": "70c6e83b98f46288005c7006fbe16bd311a954e15c7195e5db45c41c740baabf",
+  "source_full_path": "corpus/packets/pages-337-348.json",
+  "source_full_hash": "48f13b5c408acf4bfc308334f0c44a8681cc43dcdb058066a41ab854d0266421",
+  "source_corpus_hash": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "revised_hash": "0d3c7f52e505a1dd9b5f2f5f82a1ff985cd46f485a2720f248934f5f864bba68",
+  "final_hash": "16eddb537d0b783ab4a1573d44e7ed8fe2d48be477816479f3f2c1b76a5dce96",
+  "source_review_path": "reviews/source/pp337-348.json",
+  "source_review_hash": "762534cfe29396de46c8a825256e815faa059fe8f31a7953668f57c2426c5202",
+  "reviewed_ids": [
+    "u0337-001",
+    "u0337-002",
+    "u0337-003",
+    "u0337-004",
+    "u0337-005",
+    "u0337-006",
+    "u0337-007",
+    "u0337-008",
+    "u0337-009",
+    "u0337-010",
+    "u0337-011",
+    "u0337-012",
+    "u0337-013",
+    "u0337-014",
+    "u0337-015",
+    "u0337-016",
+    "u0337-017",
+    "u0337-018",
+    "u0337-019",
+    "u0337-020",
+    "u0337-021",
+    "u0337-022",
+    "u0338-001",
+    "u0338-002",
+    "u0338-003",
+    "u0338-004",
+    "u0338-005",
+    "u0338-006",
+    "u0338-007",
+    "u0338-008",
+    "u0338-009",
+    "u0338-010",
+    "u0338-011",
+    "u0339-001",
+    "u0339-002",
+    "u0339-003",
+    "u0339-004",
+    "u0339-005",
+    "u0339-006",
+    "u0339-007",
+    "u0339-008",
+    "u0339-009",
+    "u0339-010",
+    "u0339-011",
+    "u0339-012",
+    "u0339-013",
+    "u0339-014",
+    "u0339-015",
+    "u0339-016",
+    "u0339-017",
+    "u0339-018",
+    "u0339-019",
+    "u0339-020",
+    "u0339-021",
+    "u0339-022",
+    "u0340-001",
+    "u0340-002",
+    "u0340-003",
+    "u0340-004",
+    "u0340-005",
+    "u0340-006",
+    "u0340-007",
+    "u0340-008",
+    "u0340-009",
+    "u0340-010",
+    "u0340-011",
+    "u0340-012",
+    "u0340-013",
+    "u0340-014",
+    "u0340-015",
+    "u0340-016",
+    "u0340-017",
+    "u0340-018",
+    "u0340-019",
+    "u0340-020",
+    "u0341-001",
+    "u0341-002",
+    "u0341-003",
+    "u0341-004",
+    "u0341-005",
+    "u0341-006",
+    "u0341-007",
+    "u0341-008",
+    "u0341-009",
+    "u0341-010",
+    "u0341-011",
+    "u0341-012",
+    "u0341-013",
+    "u0341-014",
+    "u0342-001",
+    "u0342-002",
+    "u0342-003",
+    "u0342-004",
+    "u0342-005",
+    "u0342-006",
+    "u0342-007",
+    "u0342-008",
+    "u0342-009",
+    "u0342-010",
+    "u0342-011",
+    "u0342-012",
+    "u0342-013",
+    "u0343-001",
+    "u0343-002",
+    "u0343-003",
+    "u0343-004",
+    "u0343-005",
+    "u0343-006",
+    "u0343-007",
+    "u0343-008",
+    "u0343-009",
+    "u0343-010",
+    "u0343-011",
+    "u0343-012",
+    "u0343-013",
+    "u0343-014",
+    "u0343-015",
+    "u0344-001",
+    "u0344-002",
+    "u0344-003",
+    "u0344-004",
+    "u0344-005",
+    "u0344-006",
+    "u0344-007",
+    "u0344-008",
+    "u0344-009",
+    "u0344-010",
+    "u0344-011",
+    "u0344-012",
+    "u0345-001",
+    "u0345-002",
+    "u0345-003",
+    "u0345-004",
+    "u0345-005",
+    "u0345-006",
+    "u0345-007",
+    "u0345-008",
+    "u0345-009",
+    "u0345-010",
+    "u0345-011",
+    "u0345-012",
+    "u0345-013",
+    "u0345-014",
+    "u0345-015",
+    "u0346-001",
+    "u0346-002",
+    "u0346-003",
+    "u0346-004",
+    "u0346-005",
+    "u0346-006",
+    "u0347-001",
+    "u0347-002",
+    "u0347-003",
+    "u0347-004",
+    "u0347-005",
+    "u0347-006",
+    "u0347-007",
+    "u0347-008",
+    "u0347-009",
+    "u0347-010",
+    "u0347-011",
+    "u0347-012",
+    "u0347-013",
+    "u0347-014",
+    "u0347-015",
+    "u0347-016",
+    "u0347-017",
+    "u0347-018",
+    "u0347-019",
+    "u0347-020",
+    "u0347-021",
+    "u0347-022",
+    "u0347-023",
+    "u0347-024",
+    "u0347-025",
+    "u0347-026",
+    "u0347-027",
+    "u0347-028",
+    "u0347-029",
+    "u0347-030",
+    "u0347-031",
+    "u0348-001",
+    "u0348-002",
+    "u0348-003",
+    "u0348-004",
+    "u0348-005",
+    "u0348-006",
+    "u0348-007",
+    "u0348-008",
+    "u0348-009",
+    "u0348-010"
+  ],
+  "reviewed_unit_count": 191,
+  "read_evidence": [
+    {
+      "pdf_pages": [
+        337,
+        340
+      ],
+      "ids": [
+        "u0337-001",
+        "u0337-002",
+        "u0337-003",
+        "u0337-004",
+        "u0337-005",
+        "u0337-006",
+        "u0337-007",
+        "u0337-008",
+        "u0337-009",
+        "u0337-010",
+        "u0337-011",
+        "u0337-012",
+        "u0337-013",
+        "u0337-014",
+        "u0337-015",
+        "u0337-016",
+        "u0337-017",
+        "u0337-018",
+        "u0337-019",
+        "u0337-020",
+        "u0337-021",
+        "u0337-022",
+        "u0338-001",
+        "u0338-002",
+        "u0338-003",
+        "u0338-004",
+        "u0338-005",
+        "u0338-006",
+        "u0338-007",
+        "u0338-008",
+        "u0338-009",
+        "u0338-010",
+        "u0338-011",
+        "u0339-001",
+        "u0339-002",
+        "u0339-003",
+        "u0339-004",
+        "u0339-005",
+        "u0339-006",
+        "u0339-007",
+        "u0339-008",
+        "u0339-009",
+        "u0339-010",
+        "u0339-011",
+        "u0339-012",
+        "u0339-013",
+        "u0339-014",
+        "u0339-015",
+        "u0339-016",
+        "u0339-017",
+        "u0339-018",
+        "u0339-019",
+        "u0339-020",
+        "u0339-021",
+        "u0339-022",
+        "u0340-001",
+        "u0340-002",
+        "u0340-003",
+        "u0340-004",
+        "u0340-005",
+        "u0340-006",
+        "u0340-007",
+        "u0340-008",
+        "u0340-009",
+        "u0340-010",
+        "u0340-011",
+        "u0340-012",
+        "u0340-013",
+        "u0340-014",
+        "u0340-015",
+        "u0340-016",
+        "u0340-017",
+        "u0340-018",
+        "u0340-019",
+        "u0340-020"
+      ],
+      "unit_count": 75,
+      "source_path": "corpus/packets/pages-337-348-compact.json",
+      "revised_path": "translations/revised/pp337-348.json",
+      "method": "英語原文とrevisedのja全文・notes・保持理由を同時に表示し、一単位ずつ独立実読対照。全件実読をID検査や文字列検査で代用していない。"
+    },
+    {
+      "pdf_pages": [
+        341,
+        344
+      ],
+      "ids": [
+        "u0341-001",
+        "u0341-002",
+        "u0341-003",
+        "u0341-004",
+        "u0341-005",
+        "u0341-006",
+        "u0341-007",
+        "u0341-008",
+        "u0341-009",
+        "u0341-010",
+        "u0341-011",
+        "u0341-012",
+        "u0341-013",
+        "u0341-014",
+        "u0342-001",
+        "u0342-002",
+        "u0342-003",
+        "u0342-004",
+        "u0342-005",
+        "u0342-006",
+        "u0342-007",
+        "u0342-008",
+        "u0342-009",
+        "u0342-010",
+        "u0342-011",
+        "u0342-012",
+        "u0342-013",
+        "u0343-001",
+        "u0343-002",
+        "u0343-003",
+        "u0343-004",
+        "u0343-005",
+        "u0343-006",
+        "u0343-007",
+        "u0343-008",
+        "u0343-009",
+        "u0343-010",
+        "u0343-011",
+        "u0343-012",
+        "u0343-013",
+        "u0343-014",
+        "u0343-015",
+        "u0344-001",
+        "u0344-002",
+        "u0344-003",
+        "u0344-004",
+        "u0344-005",
+        "u0344-006",
+        "u0344-007",
+        "u0344-008",
+        "u0344-009",
+        "u0344-010",
+        "u0344-011",
+        "u0344-012"
+      ],
+      "unit_count": 54,
+      "source_path": "corpus/packets/pages-337-348-compact.json",
+      "revised_path": "translations/revised/pp337-348.json",
+      "method": "英語原文とrevisedのja全文・notes・保持理由を同時に表示し、一単位ずつ独立実読対照。全件実読をID検査や文字列検査で代用していない。"
+    },
+    {
+      "pdf_pages": [
+        345,
+        348
+      ],
+      "ids": [
+        "u0345-001",
+        "u0345-002",
+        "u0345-003",
+        "u0345-004",
+        "u0345-005",
+        "u0345-006",
+        "u0345-007",
+        "u0345-008",
+        "u0345-009",
+        "u0345-010",
+        "u0345-011",
+        "u0345-012",
+        "u0345-013",
+        "u0345-014",
+        "u0345-015",
+        "u0346-001",
+        "u0346-002",
+        "u0346-003",
+        "u0346-004",
+        "u0346-005",
+        "u0346-006",
+        "u0347-001",
+        "u0347-002",
+        "u0347-003",
+        "u0347-004",
+        "u0347-005",
+        "u0347-006",
+        "u0347-007",
+        "u0347-008",
+        "u0347-009",
+        "u0347-010",
+        "u0347-011",
+        "u0347-012",
+        "u0347-013",
+        "u0347-014",
+        "u0347-015",
+        "u0347-016",
+        "u0347-017",
+        "u0347-018",
+        "u0347-019",
+        "u0347-020",
+        "u0347-021",
+        "u0347-022",
+        "u0347-023",
+        "u0347-024",
+        "u0347-025",
+        "u0347-026",
+        "u0347-027",
+        "u0347-028",
+        "u0347-029",
+        "u0347-030",
+        "u0347-031",
+        "u0348-001",
+        "u0348-002",
+        "u0348-003",
+        "u0348-004",
+        "u0348-005",
+        "u0348-006",
+        "u0348-007",
+        "u0348-008",
+        "u0348-009",
+        "u0348-010"
+      ],
+      "unit_count": 62,
+      "source_path": "corpus/packets/pages-337-348-compact.json",
+      "revised_path": "translations/revised/pp337-348.json",
+      "method": "英語原文とrevisedのja全文・notes・保持理由を同時に表示し、一単位ずつ独立実読対照。全件実読をID検査や文字列検査で代用していない。"
+    }
+  ],
+  "changes": [],
+  "prior_changes_rechecked": [
+    {
+      "id": "u0337-022",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0338-004",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0338-006",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0338-007",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0338-008",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "houseとapartmentは住宅の建物種別の別であり、apartmentを集合住宅の住戸とする修正は上位概念residenceとの関係に適合する。"
+    },
+    {
+      "id": "u0338-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0338-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0339-013",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0339-017",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "図13.5の住宅の下位型として、本文u0338-008と同じ集合住宅の住戸を採用する修正は妥当。"
+    },
+    {
+      "id": "u0339-022",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0340-004",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0340-006",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0341-003",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0341-004",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0341-007",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0341-008",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0341-009",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0341-010",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0341-012",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0342-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0343-005",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0343-009",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0343-011",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0343-012",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0343-015",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0344-009",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0345-006",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0345-012",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0345-014",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0346-005",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "利用の観点からmost specificであるという限定を、最も特殊化された、と表している。領域固有性一般との混同を解消し、手法固有スキーマの位置付けを保つ。"
+    },
+    {
+      "id": "u0347-009",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0347-025",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0347-026",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0347-030",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "知識型からなる共通の中核、構成設計のタスク固有スキーマ、手法固有の灰色領域という関係を原文・図13.9と対照した。修正は知識型自身の内部部分という誤読を避けている。"
+    },
+    {
+      "id": "u0347-030",
+      "field": "notes",
+      "verdict": "valid",
+      "finding": "図13.9（第6章を参照）の原書内参照の相違を原画像で独立確認。本文を黙って補正せず注記に残す修正は妥当。"
+    },
+    {
+      "id": "u0347-030",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0348-003",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "領域固有と用途固有の知識型を組み合わせるという内容を保持し、知識型への用語統一に問題はない。"
+    },
+    {
+      "id": "u0348-006",
+      "field": "preserved_reason",
+      "verdict": "valid",
+      "finding": "原文・訳文・注記の全件実読時に保持された名称／識別子／記号を確認し、この保持理由との対応を認める。"
+    },
+    {
+      "id": "u0348-007",
+      "field": "ja",
+      "verdict": "valid",
+      "finding": "knowledge-intensiveは検索・保存・通信の機能を修飾する。知識集約型への統一は修飾範囲も保持する。"
+    }
+  ],
+  "boundary_checks": [
+    {
+      "from": "u0336-011",
+      "to": "u0337-018",
+      "sentence_continues": true,
+      "finding": "The problem is often＋that neither tree is satisfactoryを接続。前頁draftの『問題はしばしば、』と『どちらの木も満足のいくものではないことである。』で主語・頻度・補語がつながる。",
+      "adjacent_translation_path": "translations/draft/pp325-336.json",
+      "adjacent_translation_hash": "f1526c5b7940fd2e238c37c702ce428a32684d81a7ea47fe48fd5fd18e83f804",
+      "adjacent_id": "u0336-011",
+      "adjacent_translation_snapshot": "下位型階層の構成の仕方には、通常、いくつかの可能性がある。図13.2は、階層を構成するときによく遭遇する問題の典型例を示している。この図は、感染症の階層の小さな断片を、二通りの方法で構成したものである。左の木では、肺炎の直接の下位型としてウイルス性肺炎と細菌性肺炎がある。さらに一つ下のレベルでは、急性と慢性を区別する。右の木の断片では、この二つのレベルが逆転している。問題はしばしば、",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0337-022",
+      "to": "u0338-007",
+      "sentence_continues": true,
+      "finding": "Using these three dimensions we can now＋define an infection subtypeを接続。間に図13.3のコードとcaptionがあるが、本文の三次元から多重継承による下位型の定義という論旨は保持。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0338-011",
+      "to": "u0341-003",
+      "sentence_continues": false,
+      "finding": "図13.4–13.7を挟み、部分全体関係の導入から既定の多重度とロールの説明が続く。多重継承の下位型関係へ置き換えていない。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0341-013",
+      "to": "u0341-014",
+      "sentence_continues": true,
+      "finding": "指針13-1は二断片を一つの指針として読む。ルール型そのものと接続記号の両方に適切な名前を付ける対象関係を保持。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0342-004",
+      "to": "u0342-005",
+      "sentence_continues": true,
+      "finding": "指針13-2の条件『短い名前が見つからない場合』と結論『長い名前を恐れない』を一続きにする。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0342-007",
+      "to": "u0342-008",
+      "sentence_continues": true,
+      "finding": "指針13-3の現実世界の規則／依存関係と実装構成要素との否定対比を接続。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0342-013",
+      "to": "u0343-009",
+      "sentence_continues": false,
+      "finding": "『少なくとも二つの暗黙の仮定』から、図13.8を挟んで番号1と番号2の説明へ続く。前件の全称量化と後件のクラスの値を区別。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0344-012",
+      "to": "u0345-003",
+      "sentence_continues": false,
+      "finding": "スキーマの大きさを指針とする説明から指針13-4へ続く。図を1ページに収める条件は原文どおり。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0345-003",
+      "to": "u0345-004",
+      "sentence_continues": true,
+      "finding": "指針13-4の条件とモジュール分割を検討する結論を二断片から接続。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0346-006",
+      "to": "u0347-030",
+      "sentence_continues": true,
+      "finding": "different method-＋specific domain schemas for the same task typeを復元して読む。日本語は『同じタスク型に対する異なる手法固有の』→『領域スキーマを比較すれば』となり、比較の対象を保つ。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0347-031",
+      "to": "u0348-003",
+      "sentence_continues": true,
+      "finding": "domain-＋specific termsを接続。領域固有の用語とタスク固有の用語の両方を含むアプリケーション領域スキーマの説明へ自然につながる。",
+      "independently_rechecked": true
+    },
+    {
+      "from": "u0348-010",
+      "to": "u0349-003",
+      "sentence_continues": false,
+      "finding": "推論の標準集合があればモデリングが容易になるという仮定から、現時点では存在しないという留保へ接続。文自体は両頁で完結している。",
+      "adjacent_translation_path": "translations/revised/pp349-360.json",
+      "adjacent_translation_hash": "c9e79680357b596695f6fe2ca89f3dab38d1677dbc31db737e0188945cf73fe1",
+      "adjacent_id": "u0349-003",
+      "adjacent_translation_snapshot": "残念ながら、そのような標準的な集合は、現在までのところ存在しない。いくつかの提案はなされている。関連する論点の優れた概観と議論は、Aben（1995）の研究に見いだせる。それでも、推論に名前を付ける際には、できるかぎり正確になるよう注意深く選ぶ。本書でも、一つの推論を複数の箇所で使うときには、同じ直感的な解釈を保つよう努めた。ただし、その背後に形式的な理論があるわけではない。",
+      "independently_rechecked": true
+    }
+  ],
+  "boundaries": {
+    "checked": true,
+    "detail_field": "boundary_checks",
+    "context_before_and_after_read": true,
+    "adjacent_stage_at_check": "pp325-336とpp361-372にはrevised/finalがまだなく、現存するdraftの実ファイル全文を読み、スナップショットとhashの一致を確認した。",
+    "downstream_note": "隣接packetのfinal化時には記録した接続と対照する。"
+  },
+  "visual_source_checks": [
+    {
+      "pdf_page": 337,
+      "figure_or_content": "図13.2",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0337.png",
+      "finding": "左右の木で原因因子と時間要因の階層順が逆になること、全14ラベル、急性肺炎／ウイルス性肺炎を一方の木で表せない説明を確認。"
+    },
+    {
+      "pdf_page": 338,
+      "figure_or_content": "図13.3・集約体の導入",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0338.png",
+      "finding": "三次元の概念定義と多重継承の3上位概念、本文HAS-PARTの単数表記を確認。"
+    },
+    {
+      "pdf_page": 339,
+      "figure_or_content": "図13.4・図13.5",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0339.png",
+      "finding": "急性ウイルス性髄膜炎の3方向への継承、および所有形態と建物種別という住宅の2軸を確認。apartmentは集合住宅の住戸として整合する。"
+    },
+    {
+      "pdf_page": 340,
+      "figure_or_content": "図13.6・図13.7",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0340.png",
+      "finding": "HAS-PARTS、既定1、testのみ0+、菱形の全体側、身体診察の3部分、図のdata-of-visitとコードdate-of-visitの相違を確認。"
+    },
+    {
+      "pdf_page": 341,
+      "figure_or_content": "指針13-1・NMF・集約体",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0341.png",
+      "finding": "指針13-1は一つの命令の二行分割であり、ルール型そのものと接続記号が対象。NMFの二目的と既定ロール名も確認。"
+    },
+    {
+      "pdf_page": 342,
+      "figure_or_content": "指針13-2・13-3・ルール例",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0342.png",
+      "finding": "二指針の条件／否定対比の断片結合、hard to underestimateの原表記、28000・545・up-to-22・trueを確認。"
+    },
+    {
+      "pdf_page": 343,
+      "figure_or_content": "図13.8・全称量化の例",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0343.png",
+      "finding": "単一概念型の制約、500 kg未満・5.5 m未満、FORALL x、x,residence.rentのコンマ、rent-fit-incomeの本文表記を確認。"
+    },
+    {
+      "pdf_page": 345,
+      "figure_or_content": "指針13-4・USES",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0345.png",
+      "finding": "一頁に収まらないという条件から分割検討へ続く二断片、全インポート／選択インポート、organの参照先のみgeneral-medical-conceptであることを確認。"
+    },
+    {
+      "pdf_page": 347,
+      "figure_or_content": "図13.9",
+      "path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0347.png",
+      "finding": "灰色が手法固有の修正策・行動に対応し、非灰色がタスク固有の中核であること、26ラベルと多重度、図13.9（第6章）という本文参照を確認。"
+    }
+  ],
+  "source_notes_preserved": [
+    {
+      "id": "u0338-011",
+      "status": "source_variant_preserved",
+      "finding": "本文HAS-PARTと図13.6のHAS-PARTSを原表記どおり保持。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    },
+    {
+      "id": "u0340-006",
+      "status": "source_variant_preserved",
+      "finding": "図13.7のdata-of-visitを原画像で確認。図13.6のdate-of-visitへ黙って修正せず、既注記を維持。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    },
+    {
+      "id": "u0341-005",
+      "status": "source_typography_noted",
+      "finding": "凍結原文It most applicationsの文法上の不備を、元の注記を維持して自然に訳している。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    },
+    {
+      "id": "u0342-003",
+      "status": "source_wording_preserved",
+      "finding": "hard to underestimateを原画像で確認。命名を重視する前後の文脈と合わなくてもoverestimateへ補正しない。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    },
+    {
+      "id": "u0343-010",
+      "status": "source_variant_preserved",
+      "finding": "x,residence.rentのコンマを原画像で確認し、ピリオドに正規化しない。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    },
+    {
+      "id": "u0343-012",
+      "status": "source_variant_preserved",
+      "finding": "本文のrent-fit-incomeとコードrent-fits-incomeの相違を原画像で確認し保持。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    },
+    {
+      "id": "u0345-010",
+      "status": "source_variant_preserved",
+      "finding": "organの参照先だけgeneral-medical-conceptと単数表記であることを確認。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    },
+    {
+      "id": "u0347-030",
+      "status": "source_reference_preserved",
+      "finding": "図13.9（第6章を参照）という原参照を確認。本文を補正せず、新規notesに差異を記録。",
+      "independently_rechecked": true,
+      "translation_blocker": false
+    }
+  ],
+  "context_checks": {
+    "file": "workflow/context/pp337-348.json",
+    "hash": "f94753d048f2406a2292da882a5db10a1a3beee003f2631e0478ae515727a77c",
+    "before_and_after_read": true,
+    "draft_author": "/root",
+    "source_reviewer": "/root/review_029_030",
+    "independent_final_proofreader": "/root/proof_029_030"
+  },
+  "term_review": {
+    "glossary_file": "standards/glossary.json",
+    "glossary_hash": "f051ba7e74dd529082e38bd576efddeb47c7a5615af0b933f213d5dea96dc9bb",
+    "proposal_file": "standards/proposals/review_029_030_terms.json",
+    "proposal_hash": "e3b0989f40a42b8905ab9e5a6e91e6c319fad646ba6481fd2a9da1b1d02a4dd0",
+    "reviewed_terms": 9,
+    "finding": "9語の定義・原文ID・概念関係を独立に対照。empirical-validation patternの反復への余分な含意の除去、NMFのシミュレーション環境という精密化を含めて妥当と判断。採用訳Operation=処理内容、unit=作業単位、knowledge-intensive=知識集約型、discrepancy=逸脱、apartment=集合住宅の住戸を文脈内で再確認。"
+  },
+  "display_groups": [
+    {
+      "kind": "guideline",
+      "ids": [
+        "u0341-013",
+        "u0341-014"
+      ],
+      "join_ja_without_paragraph_break": true
+    },
+    {
+      "kind": "guideline",
+      "ids": [
+        "u0342-004",
+        "u0342-005"
+      ],
+      "join_ja_without_paragraph_break": true
+    },
+    {
+      "kind": "guideline",
+      "ids": [
+        "u0342-007",
+        "u0342-008"
+      ],
+      "join_ja_without_paragraph_break": true
+    },
+    {
+      "kind": "guideline",
+      "ids": [
+        "u0345-003",
+        "u0345-004"
+      ],
+      "join_ja_without_paragraph_break": true
+    }
+  ],
+  "display_group_verification": {
+    "independently_verified": true,
+    "source_images_inspected": true,
+    "count": 4,
+    "unit_order_and_page_attribution_checked": true,
+    "joined_japanese_and_field_meaning_checked": true,
+    "finding": "指針13-1〜13-4の各二断片は一つの文として段落を分断せず表示する。原文に対応する条件・対象・否定範囲と接続を独立に確認した。"
+  },
+  "unresolved": [],
+  "checks": {
+    "all_target_ids_once": true,
+    "every_source_and_revised_unit_read": true,
+    "meaning_subjects_negation_conditions_modality_checked": true,
+    "numbers_units_references_checked": true,
+    "type_hierarchy_part_whole_and_functional_decomposition_distinguished": true,
+    "japanese_plain_style_and_complete_figure_labels_checked": true,
+    "prior_changes_rechecked": true,
+    "code_and_protected_source_exact": true,
+    "source_exact_unit_count": 33,
+    "code_natural_language_notes_checked": true,
+    "all_existing_source_notes_preserved": true,
+    "all_latin_retention_has_reason": true,
+    "no_unpermitted_empty_translations": true,
+    "ja_short_count": 0,
+    "actual_diff_matches_changes": true,
+    "final_translation_array_identical_to_revised": true,
+    "frozen_corpus_and_prior_stages_unchanged": true,
+    "display_groups_independently_verified": true,
+    "final_target_html_render_verified": false
+  },
+  "source_exact_ids_checked": [
+    "u0337-002",
+    "u0338-002",
+    "u0338-003",
+    "u0338-005",
+    "u0339-002",
+    "u0340-002",
+    "u0340-003",
+    "u0340-007",
+    "u0341-002",
+    "u0342-002",
+    "u0342-012",
+    "u0343-002",
+    "u0343-003",
+    "u0343-006",
+    "u0343-010",
+    "u0344-002",
+    "u0344-004",
+    "u0344-005",
+    "u0344-006",
+    "u0344-007",
+    "u0345-002",
+    "u0345-008",
+    "u0345-010",
+    "u0345-011",
+    "u0346-002",
+    "u0347-002",
+    "u0347-004",
+    "u0347-012",
+    "u0347-013",
+    "u0347-018",
+    "u0347-021",
+    "u0347-028",
+    "u0348-002"
+  ],
+  "summary": {
+    "reviewed_units": 191,
+    "changed_units": 0,
+    "changed_fields": 0,
+    "prior_source_changes_rechecked": 39,
+    "prior_ja_changes_rechecked": 6,
+    "prior_notes_changes_rechecked": 1,
+    "prior_retention_reason_changes_rechecked": 32,
+    "source_exact_units_checked": 33,
+    "unresolved_translation_issues": 0
+  },
+  "review_scope_note": "著者rootおよびsource reviewer review_029_030とは独立したfinal再校正。全原文・revised・notes・保持理由を一単位ずつ実読した。追加の翻訳修正は不要と判断し、翻訳配列はrevisedと完全に同一。stageとagentだけをfinal工程へ変更した。原書由来の疑義は注記を保ち、原文を補正していない。原画像と表示結合の論理は確認したが、完成した日本語HTMLのレンダリング検証はこの工程の対象外。",
+  "mechanical_verification": {
+    "tool_chunk_id": "8eb483",
+    "source_draft_revised_hashes_match_source_receipts": true,
+    "source_receipt_change_log_matches_draft_to_revised_diff": true,
+    "catalog_ids_contiguous_and_page_segments_complete": true,
+    "verification_note": "機械検査は全414単位の実読対照を終えた後に実施し、意味判断の代用としていない。"
+  },
+  "frozen_input_hashes": {
+    "corpus/units.json": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+    "workflow/worker-instructions.txt": "28fa5c2beaf0eddd66205433b4066ee015deb1e82eeb398ad80fcf712ca215fd",
+    "standards/style-guide.txt": "3bd5d2d093501863c89158e71e11b677d6f7b7fc68b3d3d3d4917863b14261eb",
+    "standards/glossary.json": "f051ba7e74dd529082e38bd576efddeb47c7a5615af0b933f213d5dea96dc9bb",
+    "standards/proposals/review_029_030_terms.json": "e3b0989f40a42b8905ab9e5a6e91e6c319fad646ba6481fd2a9da1b1d02a4dd0",
+    "corpus/packets/pages-337-348-compact.json": "70c6e83b98f46288005c7006fbe16bd311a954e15c7195e5db45c41c740baabf",
+    "corpus/packets/pages-337-348.json": "48f13b5c408acf4bfc308334f0c44a8681cc43dcdb058066a41ab854d0266421",
+    "translations/draft/pp337-348.json": "d55ca9fce3789bebf82e2ac6dd3587ec2e54d1fc2dcb3f81baa5c58e1eb4071c",
+    "translations/revised/pp337-348.json": "0d3c7f52e505a1dd9b5f2f5f82a1ff985cd46f485a2720f248934f5f864bba68",
+    "reviews/source/pp337-348.json": "762534cfe29396de46c8a825256e815faa059fe8f31a7953668f57c2426c5202",
+    "workflow/context/pp337-348.json": "f94753d048f2406a2292da882a5db10a1a3beee003f2631e0478ae515727a77c"
+  },
+  "completed_at": "2026-11-30T11:08:34.140177+00:00",
+  "cross_figure_consistency": {
+    "source_figure": "13.9",
+    "reference_figure": "6.18",
+    "reference_file": "translations/final/pp169-180.json",
+    "reference_hash": "d7126ddd5638dd8438ea6c7131e76a0376b41657d7a418e852617dd248759815",
+    "all_26_labels_match_by_source_label": true,
+    "finding": "PDF347の図13.9を原画像で確認し、図6.18のu0171-003〜u0171-028の全26原ラベルとfinal訳を一つずつ照合。has-parameterと末尾多重度の単位順序の差を考慮し、意味・採用訳の一致を確認した。"
+  },
+  "saved_verification_evidence": {
+    "tool_chunk_id": "1e3ff7",
+    "finding": "保存済みfinalのID順、reviewed_ids、read_evidenceの被覆、翻訳配列とrevisedの完全一致、final_hashと凍結入力hashを再確認。4指針、全18カタログの結合後の冒頭・末尾、および336→337・360→361の連結本文を再読した。未解決の翻訳上の問題はない。"
+  }
+}

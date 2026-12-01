@@ -1,0 +1,46 @@
+{
+  "html_sha256": "361502721b2b1745f206e6dc7fba5f4a9f65889744bf21d2bb87ca22896b8443",
+  "candidate_pairs_exactly_equal": 11,
+  "candidate_report_sha256": "07eaeab6f59bcb64e251c8fca37058bda7f528891b1f1cfce0702341df6498ec",
+  "renders": [
+    {
+      "name": "240-155",
+      "pdf_bbox": [
+        200,
+        155,
+        280,
+        213
+      ],
+      "scale": 8,
+      "final_file": "tmp/restore-final-proof/remaining-contacts/final-snapshot/240-155-ja.png",
+      "final_sha256": "1cb50828b170d7c08fdecbb8ca2f975663b58c3afb8ef92f1085c09bffc45361",
+      "changed_pixels_from_reviewed_render": 0
+    },
+    {
+      "name": "240-207",
+      "pdf_bbox": [
+        340,
+        207,
+        420,
+        270
+      ],
+      "scale": 8,
+      "final_file": "tmp/restore-final-proof/remaining-contacts/final-snapshot/240-207-ja.png",
+      "final_sha256": "6faed9202c5936677ace5ded9edef325bcfcd4689c0fddaa83b3aa9620adc45b",
+      "changed_pixels_from_reviewed_render": 0
+    },
+    {
+      "name": "324-215",
+      "pdf_bbox": [
+        250,
+        215,
+        345,
+        315
+      ],
+      "scale": 8,
+      "final_file": "tmp/restore-final-proof/remaining-contacts/final-snapshot/324-215-ja.png",
+      "final_sha256": "a410390931aec61ee8bd98a9506c4fcfab89475082fcf5cb3786e3f735f8bf82",
+      "changed_pixels_from_reviewed_render": 0
+    }
+  ]
+}

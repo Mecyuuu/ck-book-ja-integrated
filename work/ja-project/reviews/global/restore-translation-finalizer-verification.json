@@ -1,0 +1,101 @@
+{
+  "schema": "ck-translation-finalizer-verification-v1",
+  "agent": "/root/restore_source_global",
+  "manifest_sha256": "9dce3aeab733c6b3e28bada041bff666d16c69699e415c5d791db3cdb722c61b",
+  "valid_manifest_loaded": true,
+  "valid_isolated_reconstruction_exact": true,
+  "negative_cases": [
+    {
+      "case": "unknown_scope",
+      "rejected": true,
+      "reason": "Unknown correction scope"
+    },
+    {
+      "case": "changed_provenance_path",
+      "rejected": true,
+      "reason": "Correction provenance path or SHA changed: u0006-009"
+    },
+    {
+      "case": "changed_provenance_sha",
+      "rejected": true,
+      "reason": "Correction provenance path or SHA changed: u0006-009"
+    },
+    {
+      "case": "changed_after_value",
+      "rejected": true,
+      "reason": "Saved correction manifest differs from the independently reviewed reconstruction"
+    },
+    {
+      "case": "missing_correction",
+      "rejected": true,
+      "reason": "Saved correction manifest differs from the independently reviewed reconstruction"
+    },
+    {
+      "case": "duplicate_correction",
+      "rejected": true,
+      "reason": "Duplicate correction entry"
+    },
+    {
+      "case": "self_declared_actor",
+      "rejected": true,
+      "reason": "Saved correction manifest differs from the independently reviewed reconstruction"
+    },
+    {
+      "case": "stale_proposal_hash",
+      "rejected": true,
+      "reason": "Review does not pin the current proposal: reviews/global/restore-first72-source.json"
+    },
+    {
+      "case": "missing_approved_id",
+      "rejected": true,
+      "reason": "Approved IDs do not match the entire proposal: reviews/global/restore-first72-source.json"
+    },
+    {
+      "case": "duplicate_approved_id",
+      "rejected": true,
+      "reason": "Approved IDs do not match the entire proposal: reviews/global/restore-first72-source.json"
+    },
+    {
+      "case": "same_proposer_and_source_actor",
+      "rejected": true,
+      "reason": "Correction does not have three distinct actors: u0046-022"
+    },
+    {
+      "case": "incorrect_before_even_with_updated_pins",
+      "rejected": true,
+      "reason": "Correction before value changed: u0046-022"
+    },
+    {
+      "case": "incorrect_base_sha_even_with_updated_pins",
+      "rejected": true,
+      "reason": "Correction FINAL base changed: u0046-022"
+    },
+    {
+      "case": "unsupported_field_even_with_updated_pins",
+      "rejected": true,
+      "reason": "Unsupported correction field: u0046-022"
+    },
+    {
+      "case": "unresolved_source_findings",
+      "rejected": true,
+      "reason": "Unresolved review findings: reviews/global/restore-first72-source.json"
+    },
+    {
+      "case": "incorrect_reviewed_source_hash",
+      "rejected": true,
+      "reason": "Reviewed source hash changed: reviews/global/restore-first72-final.json/u0046-022"
+    },
+    {
+      "case": "protected_code_edit",
+      "rejected": true,
+      "reason": "Correction alters protected code: u0046-022"
+    }
+  ],
+  "all_negative_cases_rejected": true,
+  "canonical_final_packets_unchanged": true,
+  "implementation_files": {
+    "translation_corrections.py": "1a97b393b202a977a00bae6f1b28b34e6d4c3e261de4058a21a37581c3a0b695",
+    "finalize_translation_corrections.py": "128acb418bb60bc6859a5b6e31a6844f8907c67801721eba09d9e0a26ce5f65d"
+  },
+  "created_at": "2026-12-01T10:22:03.123293+00:00"
+}

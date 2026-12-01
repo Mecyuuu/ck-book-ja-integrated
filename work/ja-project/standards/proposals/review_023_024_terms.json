@@ -1,0 +1,368 @@
+{
+  "agent": "/root/review_023_024",
+  "status": "independently_reviewed",
+  "basis": "PDF265–288の原文とdraft全464単位を実読対照。図10.3–10.15と表10.5–10.12を原画像で確認。13語の採用語・定義・関係を個別に検査。",
+  "proposal_hash": "b4a2bda32c0417565cabed48d4158825a26c565e27f05bfcf1bf0be1675a09a3",
+  "source_hashes": {
+    "pp265-276": "9e6ab01fbb27d04cbd36b735f75d6ab2cc83973cecd5abbce9f0e05c88e3f93c",
+    "pp277-288": "0cffeab3b978e3479dd857038b9dfc8fac04200939ff43a1dcfc086776f402fa"
+  },
+  "terms": [
+    {
+      "en": "application assessment",
+      "ja": "申請の評価",
+      "definition_ja": "住宅割当て事例において、申請者の資格と、申請者の事情に対する住宅の適合性を規準に照らして評価するタスク。住宅を優先順位に従って割り当てるタスクとは区別する。",
+      "source_unit_ids": [
+        "u0265-014",
+        "u0266-017",
+        "u0270-010"
+      ],
+      "source_pdf_pages": [
+        265,
+        266,
+        270
+      ],
+      "conceptual_category": "technical_term",
+      "relations": [
+        {
+          "type": "instance_of",
+          "target_en": "assessment"
+        }
+      ],
+      "review_reason": "対象タスクが申請者の入居資格と住宅との適合性を判定し、後続の住宅割当てとは別に位置付くことを確認。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "urgency handler",
+      "ja": "緊急案件担当者",
+      "definition_ja": "住宅割当て事例で新設し、緊急案件の処理を担う人間の職務ロール。タスク知識・推論の入出力を記述する知識ロールとは別の概念である。",
+      "source_unit_ids": [
+        "u0271-006"
+      ],
+      "source_pdf_pages": [
+        271
+      ],
+      "conceptual_category": "case_role",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "agent model"
+        }
+      ],
+      "review_reason": "表10.10で新設する人間の職務ロールであり、知識ロールではない。本文で一貫して使う「緊急案件担当者」を採用語とし、定義で処理担当であることを明記。",
+      "translation_decision": "align_proposal_with_existing_draft_ja",
+      "decision": "accept_with_translation_alignment",
+      "original_ja": "緊急案件の処理担当者"
+    },
+    {
+      "en": "norm value",
+      "ja": "規準の値",
+      "definition_ja": "規準の評価結果を表す動的ロール。住宅割当て事例では、真理値が設定されたresidence-criterionのインスタンスがこのロールを担い、評価（evaluate）推論の出力として照合（match）推論へ渡される。normも同じ領域型へ対応付けられるが、評価結果を含むかどうかで機能的意味が異なる。",
+      "source_unit_ids": [
+        "u0273-017",
+        "u0283-008",
+        "u0283-009",
+        "u0283-010",
+        "u0283-011",
+        "u0282-007",
+        "u0283-004",
+        "u0284-007"
+      ],
+      "source_pdf_pages": [
+        273,
+        282,
+        283,
+        284
+      ],
+      "conceptual_category": "knowledge_role",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "norm"
+        },
+        {
+          "type": "related_to",
+          "target_en": "match"
+        },
+        {
+          "type": "related_to",
+          "target_en": "evaluate"
+        }
+      ],
+      "review_reason": "図10.5、推論evaluateの仕様、norm-valueの領域対応付けを対照。照合推論の結果はdecisionであり、norm-valueは評価推論の結果なので、両者を混同する定義を修正。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept_with_definition_revision",
+      "original_definition_ja": "規準に照らした照合の結果を表すロール。住宅割当て事例ではnormとnorm-valueがともに領域型residence-criterionへ対応付けられるため、領域型が等しいこととロールが等しいことを区別する。"
+    },
+    {
+      "en": "nominal",
+      "ja": "名義型",
+      "definition_ja": "値リストの値の間に順序を仮定しない値型の区分。household-type-valueが例である。形式記法のTYPE欄ではNOMINALを保持する。",
+      "source_unit_ids": [
+        "u0273-023",
+        "u0273-024"
+      ],
+      "source_pdf_pages": [
+        273
+      ],
+      "conceptual_category": "value_type_class",
+      "relations": [
+        {
+          "type": "distinct_from",
+          "target_en": "ordinal"
+        }
+      ],
+      "review_reason": "TYPEスロットが値の順序を仮定しない区分を表すことを、本文とhousehold-type-valueのコードで確認。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "ordinal",
+      "ja": "順序型",
+      "definition_ja": "値リストの値の間に順序が存在する値型の区分。age-categoryが例である。形式記法のTYPE欄ではORDINALを保持する。",
+      "source_unit_ids": [
+        "u0273-024"
+      ],
+      "source_pdf_pages": [
+        273
+      ],
+      "conceptual_category": "value_type_class",
+      "relations": [
+        {
+          "type": "distinct_from",
+          "target_en": "nominal"
+        }
+      ],
+      "review_reason": "本文がage-categoryの値に順序があると明記している。属性値型と、そのTYPE欄の区分を区別する定義として妥当。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "household type",
+      "ja": "世帯型",
+      "definition_ja": "住宅割当て事例で申請者について記述する属性。単身世帯と複数人世帯の値を区別する。コードのhousehold-typeを保持する。",
+      "source_unit_ids": [
+        "u0273-023",
+        "u0274-006",
+        "u0281-004"
+      ],
+      "source_pdf_pages": [
+        273,
+        274,
+        281
+      ],
+      "conceptual_category": "case_attribute",
+      "relations": [
+        {
+          "type": "attribute_of",
+          "target_en": "applicant"
+        }
+      ],
+      "review_reason": "単身／複数人という抽象化された値を取る申請者の属性。世帯人数から得る抽象化であり、人数そのものとは区別する。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "household size",
+      "ja": "世帯人数",
+      "definition_ja": "住宅割当て事例で申請者について記述する世帯の人数。世帯型とは別の属性である。コードのhousehold-sizeを保持する。",
+      "source_unit_ids": [
+        "u0274-006"
+      ],
+      "source_pdf_pages": [
+        274
+      ],
+      "conceptual_category": "case_attribute",
+      "relations": [
+        {
+          "type": "attribute_of",
+          "target_en": "applicant"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "household type"
+        }
+      ],
+      "review_reason": "申請者の人数属性であり、household-typeの抽象化元となる。図10.6の自然数型と本文の1人／複数人の区分に一致。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "age category",
+      "ja": "年齢カテゴリ",
+      "definition_ja": "住宅割当て事例において年齢の区分を表す属性。値に順序がある型の例として挙げられる。コードのage-categoryを保持する。",
+      "source_unit_ids": [
+        "u0273-024",
+        "u0274-006"
+      ],
+      "source_pdf_pages": [
+        273,
+        274
+      ],
+      "conceptual_category": "case_attribute",
+      "relations": [
+        {
+          "type": "attribute_of",
+          "target_en": "applicant"
+        }
+      ],
+      "review_reason": "年齢から抽象化される申請者の属性で、本文の順序型の例に一致する。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "starter",
+      "ja": "新規入居者",
+      "definition_ja": "住宅割当て事例のapplicant-typeに列挙される値の一つ。図10.6ではexisting-residentと対に置かれる。原書のこの箇所にない具体的な法的資格条件までは定義しない。",
+      "source_unit_ids": [
+        "u0274-006"
+      ],
+      "source_pdf_pages": [
+        274
+      ],
+      "conceptual_category": "case_enumerated_value",
+      "relations": [
+        {
+          "type": "distinct_from",
+          "target_en": "existing resident"
+        }
+      ],
+      "review_reason": "図10.6のapplicant-typeでexisting-residentと区別する列挙値として妥当。新規の資格の細目や特定自治体の制度をこの列挙から補わない。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "existing resident",
+      "ja": "既存居住者",
+      "definition_ja": "住宅割当て事例のapplicant-typeに列挙される値の一つ。原記法はexisting-residentであり、starterと区別される。",
+      "source_unit_ids": [
+        "u0274-006"
+      ],
+      "source_pdf_pages": [
+        274
+      ],
+      "conceptual_category": "case_enumerated_value",
+      "relations": [
+        {
+          "type": "distinct_from",
+          "target_en": "starter"
+        }
+      ],
+      "review_reason": "図10.6でstarterと対になる申請者種別。特定住宅の現入居者に限定せず、原列挙値を残した訳として妥当。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "starter residence",
+      "ja": "新規入居者向け住宅",
+      "definition_ja": "住宅割当て事例のresidence.categoryに列挙される値starter-residenceの訳。具体的な適格条件はこの列挙だけから補わない。",
+      "source_unit_ids": [
+        "u0274-005"
+      ],
+      "source_pdf_pages": [
+        274
+      ],
+      "conceptual_category": "case_enumerated_value",
+      "relations": [
+        {
+          "type": "distinct_from",
+          "target_en": "followup residence"
+        }
+      ],
+      "review_reason": "申請者のstarterと住宅のstarter-residenceは別属性の値。新規入居者向けという文脈上の訳を認め、資格条件を列挙から創作しない定義を維持。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "followup residence",
+      "ja": "住み替え向け住宅",
+      "definition_ja": "住宅割当て事例のresidence.categoryに列挙される値followup-residenceの訳。starter-residenceと対になる区分として扱い、原書にない資格条件を補わない。",
+      "source_unit_ids": [
+        "u0274-005"
+      ],
+      "source_pdf_pages": [
+        274
+      ],
+      "conceptual_category": "case_enumerated_value",
+      "relations": [
+        {
+          "type": "distinct_from",
+          "target_en": "starter residence"
+        }
+      ],
+      "review_reason": "starter-residenceと対になる住宅カテゴリとして「住み替え向け住宅」は文脈に適合。新規申請者を排除する条件などを本文へ追加しない。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    },
+    {
+      "en": "order application assessment",
+      "ja": "申請評価の命令",
+      "definition_ja": "住宅割当て事例の通信モデルで申請を受け付けた後に有効となるトランザクション。システムを評価中の状態へ移す。原識別子ORDER APPLICATION ASSESSMENTを保持する。",
+      "source_unit_ids": [
+        "u0285-016",
+        "u0286-006",
+        "u0286-017"
+      ],
+      "source_pdf_pages": [
+        285,
+        286
+      ],
+      "conceptual_category": "case_transaction",
+      "relations": [
+        {
+          "type": "instance_of",
+          "target_en": "transaction"
+        }
+      ],
+      "review_reason": "新規申請の受理で起動し、システムを評価中へ移す命令型トランザクションとして、図10.15とCM-1に一致。",
+      "translation_decision": "retain_draft_ja",
+      "decision": "accept"
+    }
+  ],
+  "consistency_decisions": [
+    {
+      "en": "requirement",
+      "ja": "要求",
+      "finding": "基準の要求、住宅の要求、静的ロールrequirements、case-specific-requirementsの説明を第6章と用語集に統一。型・ロール・具体的条件の違いは文脈で保ち、コード識別子は維持。",
+      "reference_ids": [
+        "u0154-012",
+        "u0279-007",
+        "u0284-004",
+        "u0284-009"
+      ]
+    },
+    {
+      "en": "case datum",
+      "ja": "ケースデータ項目",
+      "finding": "汎用スキーマの概念と抽象化結果の単一項目を表す語として、第6章の既訳に統一。",
+      "reference_ids": [
+        "u0154-005",
+        "u0154-006",
+        "u0277-011",
+        "u0282-004"
+      ]
+    },
+    {
+      "en": "urgency rules",
+      "ja": "緊急案件のルール",
+      "finding": "同一章の知識資産名をPDF261・264の既訳と統一。",
+      "reference_ids": [
+        "u0261-014",
+        "u0264-035",
+        "u0265-027",
+        "u0270-014"
+      ]
+    },
+    {
+      "en": "primary business process",
+      "ja": "主業務プロセス",
+      "finding": "組織モデルの主たる業務プロセスを表す訳として両出現を維持。",
+      "reference_ids": [
+        "u0267-008",
+        "u0270-008"
+      ]
+    }
+  ],
+  "unresolved": []
+}

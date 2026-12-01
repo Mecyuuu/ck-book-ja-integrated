@@ -1,0 +1,1739 @@
+{
+  "batch_id": "pp421-432",
+  "stage": "final",
+  "agent": "/root/restore_final_proof",
+  "translations": [
+    {
+      "id": "u0421-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0421-002",
+      "notes": [],
+      "ja": "404",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0421-003",
+      "notes": [
+        "非終端記号Xの構文をYで定義する生成規則。"
+      ],
+      "ja": "X ::= Y",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-004",
+      "notes": [],
+      "ja": "X（非終端記号）の構文を、Yによって定義する。",
+      "preserved_reason": "X・Y・Nameは構文の規約で用いる該当するプレースホルダとして保持し、記号と説明の対応を保つ。"
+    },
+    {
+      "id": "u0421-005",
+      "notes": [
+        "Xの省略可能性を示す角括弧。"
+      ],
+      "ja": "[ X ]",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-006",
+      "notes": [],
+      "ja": "Xが0回または1回現れる。",
+      "preserved_reason": "X・Y・Nameは構文の規約で用いる該当するプレースホルダとして保持し、記号と説明の対応を保つ。"
+    },
+    {
+      "id": "u0421-007",
+      "notes": [
+        "Xの0回以上の反復。"
+      ],
+      "ja": "X*",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-008",
+      "notes": [],
+      "ja": "Xが0回以上現れる。",
+      "preserved_reason": "X・Y・Nameは構文の規約で用いる該当するプレースホルダとして保持し、記号と説明の対応を保つ。"
+    },
+    {
+      "id": "u0421-009",
+      "notes": [
+        "Xの1回以上の反復。"
+      ],
+      "ja": "X+",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-010",
+      "notes": [],
+      "ja": "Xが1回以上現れる。",
+      "preserved_reason": "X・Y・Nameは構文の規約で用いる該当するプレースホルダとして保持し、記号と説明の対応を保つ。"
+    },
+    {
+      "id": "u0421-011",
+      "notes": [
+        "XをYで区切った、1個以上の並び。"
+      ],
+      "ja": "X Y ...",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-012",
+      "notes": [],
+      "ja": "Yで区切って、Xが1回以上現れる。この構成要素は、主に、コンマ区切りのリストを短く表すために使う。例えば、Name, ...は、Name ⟨, Name ⟩*を短く表したものである。",
+      "preserved_reason": "X・Y・Nameは構文の規約で用いる該当するプレースホルダとして保持し、記号と説明の対応を保つ。"
+    },
+    {
+      "id": "u0421-013",
+      "notes": [
+        "XとYの択一。"
+      ],
+      "ja": "X | Y",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-014",
+      "notes": [],
+      "ja": "XまたはYのどちらか一方（排他的論理和）。",
+      "preserved_reason": "X・Y・Nameは構文の規約で用いる該当するプレースホルダとして保持し、記号と説明の対応を保つ。"
+    },
+    {
+      "id": "u0421-015",
+      "notes": [
+        "Xをまとめる山括弧。"
+      ],
+      "ja": "⟨ X ⟩",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-016",
+      "notes": [],
+      "ja": "演算子の適用範囲を指定するためのグループ化。"
+    },
+    {
+      "id": "u0421-017",
+      "notes": [
+        "太字のsymbolは定義済み終端記号の書体例。"
+      ],
+      "ja": "symbol",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-018",
+      "notes": [],
+      "ja": "太字：言語であらかじめ定義した終端記号。構文の定義では、これらの記号を小文字で示す。CMLファイルでは、大文字で記述しなければならない。",
+      "preserved_reason": "CMLは知識モデル言語の名称として保持する。"
+    },
+    {
+      "id": "u0421-019",
+      "notes": [
+        "Symbolは先頭大文字のユーザー定義終端記号の書体例。"
+      ],
+      "ja": "Symbol",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-020",
+      "notes": [],
+      "ja": "先頭が大文字：言語のユーザー定義の終端記号。"
+    },
+    {
+      "id": "u0421-021",
+      "notes": [
+        "小文字のsymbolは非終端記号の書体例。"
+      ],
+      "ja": "symbol",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-022",
+      "notes": [],
+      "ja": "小文字：非終端記号。"
+    },
+    {
+      "id": "u0421-023",
+      "notes": [
+        "Textは任意のテキストを表すプレースホルダ。引用符も原表記を保持した。"
+      ],
+      "ja": "”Text”",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-024",
+      "notes": [],
+      "ja": "二重引用符で囲んだ任意のテキスト。テキスト内の二重引用符は、バックスラッシュでエスケープできる。"
+    },
+    {
+      "id": "u0421-025",
+      "notes": [
+        "引用符による演算子記号のエスケープ。"
+      ],
+      "ja": "‘X’",
+      "preserved_reason": "構文記号・プレースホルダと大文字小文字を保持し、意味は対応する説明と注記で示す。"
+    },
+    {
+      "id": "u0421-026",
+      "notes": [],
+      "ja": "演算子記号（例えば*）をエスケープし、Xそのものを表す。",
+      "preserved_reason": "X・Y・Nameは構文の規約で用いる該当するプレースホルダとして保持し、記号と説明の対応を保つ。"
+    },
+    {
+      "id": "u0421-027",
+      "notes": [],
+      "ja": "表A.1 構文仕様の規約。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0421-028",
+      "notes": [],
+      "ja": "ハイフン、アンダーバー、空白　ASCII文字集合には、相互に代用される2つの記号、ハイフンとアンダーバーがある。名前にハイフンを使える言語（例えばLisp）もあれば、使えない言語（例えばC）もある。CMLでは、すでに定着した表記を持つ概念（例えばhole-in-1）を表したい場合があるため、両方の文字を使える。CMLの利用者には、概念の表記を、公開資料などに現れるとおりに使うことを勧める。一般に、その結果、アンダーバーよりもハイフンや空白を使うことになる。CMLをほかの言語へ変換する際に実務上の問題を避けるため、CMLパーサには、ハイフンや空白をアンダーバーへ自動変換するためのオプションがいくつかある。",
+      "preserved_reason": "CMLは知識モデル言語の名称として保持する。ASCIIは文字コードの名称、LispとCは言語名、hole-in-1は既に定着した概念名の表記例として保持する。"
+    },
+    {
+      "id": "u0421-029",
+      "notes": [],
+      "ja": "A.1.3 式の演算子",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0421-030",
+      "notes": [],
+      "ja": "表A.2に、式で使える演算子を示す。等しいかどうかを比較する演算子は==であり、=ではないことに注意されたい。式の構文の主な入口は、equationである（A.2.10節、417ページ）。演算子は、優先順位の低いものから順に並べている。同じ優先順位の演算子は、横罫線の間にまとめている。ハイフンは名前の中でも使え、演算子でもあることに注意されたい。そのため、負号の意味で使うハイフンの前後には、空白が必要になる場合がある。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。equationは形式構文の入口となる非終端記号として保持する。"
+    },
+    {
+      "id": "u0421-031",
+      "notes": [
+        "vehicle（乗り物）概念に、INTEGER型のno-of-wheels（車輪数）属性を定義する。"
+      ],
+      "ja": "CONCEPT vehicle;\nATTRIBUTES:\nno-of-wheels: INTEGER;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0421-032",
+      "notes": [
+        "no-of-wheelsが3より大きいという公理。名前のハイフンと比較演算子を原表記で保持する。"
+      ],
+      "ja": "AXIOMS:\nno-of-wheels > 3;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0422-002",
+      "notes": [],
+      "ja": "405",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-003",
+      "notes": [],
+      "ja": "演算子"
+    },
+    {
+      "id": "u0422-004",
+      "notes": [],
+      "ja": "説明"
+    },
+    {
+      "id": "u0422-005",
+      "notes": [],
+      "ja": "等価（数学）"
+    },
+    {
+      "id": "u0422-006",
+      "notes": [],
+      "ja": "=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-007",
+      "notes": [],
+      "ja": "代入（プログラミング）"
+    },
+    {
+      "id": "u0422-008",
+      "notes": [],
+      "ja": ":=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-009",
+      "notes": [],
+      "ja": "より小さい（比較）"
+    },
+    {
+      "id": "u0422-010",
+      "notes": [],
+      "ja": "<",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-011",
+      "notes": [],
+      "ja": "以下（比較）"
+    },
+    {
+      "id": "u0422-012",
+      "notes": [],
+      "ja": "<=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-013",
+      "notes": [],
+      "ja": "より大きい（比較）"
+    },
+    {
+      "id": "u0422-014",
+      "notes": [],
+      "ja": ">",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-015",
+      "notes": [],
+      "ja": "以上（比較）"
+    },
+    {
+      "id": "u0422-016",
+      "notes": [],
+      "ja": ">=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-017",
+      "notes": [],
+      "ja": "等しい（比較）"
+    },
+    {
+      "id": "u0422-018",
+      "notes": [],
+      "ja": "==",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-019",
+      "notes": [],
+      "ja": "等しくない（比較）"
+    },
+    {
+      "id": "u0422-020",
+      "notes": [],
+      "ja": "!=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-021",
+      "notes": [],
+      "ja": "含意（論理）"
+    },
+    {
+      "id": "u0422-022",
+      "notes": [],
+      "ja": "->",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-023",
+      "notes": [],
+      "ja": "逆向きの含意（論理）"
+    },
+    {
+      "id": "u0422-024",
+      "notes": [],
+      "ja": "<-",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-025",
+      "notes": [],
+      "ja": "双方向の含意（論理）"
+    },
+    {
+      "id": "u0422-026",
+      "notes": [],
+      "ja": "<->",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-027",
+      "notes": [],
+      "ja": "論理積（論理）"
+    },
+    {
+      "id": "u0422-028",
+      "notes": [],
+      "ja": "AND",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-029",
+      "notes": [],
+      "ja": "論理和（論理）"
+    },
+    {
+      "id": "u0422-030",
+      "notes": [],
+      "ja": "OR",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-031",
+      "notes": [],
+      "ja": "排他的選択（論理）"
+    },
+    {
+      "id": "u0422-032",
+      "notes": [],
+      "ja": "XOR",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-033",
+      "notes": [],
+      "ja": "加算（算術）"
+    },
+    {
+      "id": "u0422-034",
+      "notes": [],
+      "ja": "+",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-035",
+      "notes": [],
+      "ja": "減算（算術）"
+    },
+    {
+      "id": "u0422-036",
+      "notes": [],
+      "ja": "-",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-037",
+      "notes": [],
+      "ja": "乗算（算術）"
+    },
+    {
+      "id": "u0422-038",
+      "notes": [],
+      "ja": "*",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-039",
+      "notes": [],
+      "ja": "除算（算術）"
+    },
+    {
+      "id": "u0422-040",
+      "notes": [],
+      "ja": "/",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-041",
+      "notes": [],
+      "ja": "べき乗（算術）"
+    },
+    {
+      "id": "u0422-042",
+      "notes": [],
+      "ja": "**",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-043",
+      "notes": [],
+      "ja": "符号反転（算術）"
+    },
+    {
+      "id": "u0422-044",
+      "notes": [],
+      "ja": "-",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-045",
+      "notes": [],
+      "ja": "否定（論理）"
+    },
+    {
+      "id": "u0422-046",
+      "notes": [],
+      "ja": "NOT",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-047",
+      "notes": [],
+      "ja": "参照先の取得（プログラミング）"
+    },
+    {
+      "id": "u0422-048",
+      "notes": [],
+      "ja": ".",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-049",
+      "notes": [],
+      "ja": "微分（数学）"
+    },
+    {
+      "id": "u0422-050",
+      "notes": [],
+      "ja": "‘",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-051",
+      "notes": [],
+      "ja": "グループ化"
+    },
+    {
+      "id": "u0422-052",
+      "notes": [],
+      "ja": "( ...\n)",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-053",
+      "notes": [],
+      "ja": "添字"
+    },
+    {
+      "id": "u0422-054",
+      "notes": [],
+      "ja": "[ ...\n]",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0422-055",
+      "notes": [],
+      "ja": "表A.2 式の演算子一覧。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0422-056",
+      "notes": [],
+      "ja": "A.2 言語の構文",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0422-057",
+      "notes": [],
+      "ja": "A.2.1 同義語",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0422-058",
+      "notes": [
+        "原文の冒頭はTable Table A.3とTableが重複している。日本語では重複を解消した。"
+      ],
+      "ja": "表A.3に、CMLの構文仕様で使う用語の同義語を示す。左列の用語は本資料で使うものであり、右列の用語は、以前のCMLで使われ、現在もCMLパーサが受け付ける同義語である。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。CMLは知識モデル言語の名称として保持する。"
+    },
+    {
+      "id": "u0422-059",
+      "notes": [],
+      "ja": "A.2.2 知識モデル",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0422-060",
+      "notes": [
+        "知識モデルの構文。名前とセミコロンに続き、任意の用語説明、領域知識、推論知識、タスク知識、任意の問題解決手法の知識を並べる。end knowledge-modelで閉じ、末尾のモデル名とセミコロンは省略できる。"
+      ],
+      "ja": "knowledge-model::= knowledge-model Knowledge-model ; [ terminology ] domain-knowledge inference-knowledge task-knowledge [ psm-knowledge ] end knowledge-model [ Knowledge-model ; ] .",
+      "preserved_reason": "BNFの形式構文と識別子を原表記で保持し、構成の日本語説明を注記に記す。"
+    },
+    {
+      "id": "u0423-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0423-002",
+      "notes": [],
+      "ja": "406",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0423-003",
+      "notes": [],
+      "ja": "旧版（現在も有効）"
+    },
+    {
+      "id": "u0423-004",
+      "notes": [],
+      "ja": "用語"
+    },
+    {
+      "id": "u0423-005",
+      "notes": [
+        "attributes：属性。"
+      ],
+      "ja": "attributes",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-006",
+      "notes": [
+        "properties：属性を表す旧表記。"
+      ],
+      "ja": "properties",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-007",
+      "notes": [
+        "domain-schema：領域スキーマ。"
+      ],
+      "ja": "domain-schema",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-008",
+      "notes": [
+        "ontology／domain-knowledge-schema：領域スキーマを表す旧表記。"
+      ],
+      "ja": "ontology, domain-knowledge-schema",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-009",
+      "notes": [
+        "knowledge-base：知識ベース。"
+      ],
+      "ja": "knowledge-base",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-010",
+      "notes": [
+        "domain-model：知識ベースを表す旧表記。"
+      ],
+      "ja": "domain-model",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-011",
+      "notes": [
+        "knowledge-model：知識モデル。"
+      ],
+      "ja": "knowledge-model",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-012",
+      "notes": [
+        "expertise-model：知識モデルを表す旧表記。"
+      ],
+      "ja": "expertise-model",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-013",
+      "notes": [
+        "list-of：リスト型の構成。"
+      ],
+      "ja": "list-of",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-014",
+      "notes": [
+        "listof／list：list-ofの旧表記。"
+      ],
+      "ja": "listof, list",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-015",
+      "notes": [
+        "rule-type：ルール型。"
+      ],
+      "ja": "rule-type",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-016",
+      "notes": [
+        "rule-schema：ルール型を表す旧表記。"
+      ],
+      "ja": "rule-schema",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-017",
+      "notes": [
+        "set-of：集合型の構成。"
+      ],
+      "ja": "set-of",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-018",
+      "notes": [
+        "setof／set：set-ofの旧表記。"
+      ],
+      "ja": "setof, set",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-019",
+      "notes": [
+        "specification：仕様。"
+      ],
+      "ja": "specification",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-020",
+      "notes": [
+        "spec：specificationの旧表記。"
+      ],
+      "ja": "spec",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-021",
+      "notes": [
+        "use：定義の利用。"
+      ],
+      "ja": "use",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-022",
+      "notes": [
+        "uses／import：useの旧表記。"
+      ],
+      "ja": "uses, import",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-023",
+      "notes": [
+        "value-specification：値の仕様。"
+      ],
+      "ja": "value-specification",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-024",
+      "notes": [
+        "value-spec：value-specificationの旧表記。"
+      ],
+      "ja": "value-spec",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-025",
+      "notes": [
+        "value-type：値型。"
+      ],
+      "ja": "value-type",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-026",
+      "notes": [
+        "value-set：値型を表す旧表記。"
+      ],
+      "ja": "value-set",
+      "preserved_reason": "CMLの現行・旧版の構文キーワードの対応を示す表なので原表記を保持し、日本語を注記に記す。"
+    },
+    {
+      "id": "u0423-027",
+      "notes": [],
+      "ja": "表A.3 言語の用語の同義語。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0423-028",
+      "notes": [],
+      "ja": "PSMの知識は、例えばPSMライブラリの一部として、別に定義するのが一般的である。",
+      "preserved_reason": "PSMは問題解決手法の略称として保持する。"
+    },
+    {
+      "id": "u0423-029",
+      "notes": [],
+      "ja": "A.2.3 領域知識",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0423-030",
+      "notes": [
+        "領域知識の構文。名前と任意の用語説明に続き、領域スキーマ、オントロジーマッピング、知識ベースのいずれかを0回以上並べる。end domain-knowledgeで閉じ、名前とセミコロンの再掲は任意。"
+      ],
+      "ja": "domain-knowledge::= domain-knowledge Domain-knowledge ; [ terminology ] ⟨ domain-schema | ontology-mapping | knowledge-base ⟩ * end domain-knowledge [ Domain-knowledge ; ] .",
+      "preserved_reason": "BNFの形式構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0423-031",
+      "notes": [],
+      "ja": "領域スキーマ"
+    },
+    {
+      "id": "u0423-032",
+      "notes": [],
+      "ja": "領域スキーマは、型または構成要素を指定することによって定義する。CMLは、いくつかの表現プリミティブを提供する。concept（A.2.3節、407ページ）、relation（A.2.3節、409ページ）、rule-type（A.2.3節、408ページ）である。スキーマ内で定義する構成要素を導入するキーワードdefinitionsは、もはや必須ではない。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。CMLは知識モデル言語の名称として保持する。concept・relation・rule-type・definitionsはCMLの構文キーワードとして保持する。"
+    },
+    {
+      "id": "u0423-033",
+      "notes": [
+        "領域スキーマの構文。任意の用語説明とuse節、任意のdefinitionsキーワードに続き、0個以上の領域構成要素を置く。useの対象は領域スキーマ全体か、そのスキーマから選ぶ構成要素。領域構成要素には二項関係、概念、数学モデル、関係、ルール型、値型がある。"
+      ],
+      "ja": "domain-schema::= domain-schema Domain-schema ; [ terminology ] [ use : use-construct , ... ; ] [ definitions : ] domain-construct* end domain-schema [ Domain-schema ; ] . use-construct::= Domain-schema | Construct from Domain-schema . domain-construct::= binary-relation | concept | mathematical-model | relation | rule-type | value-type .",
+      "preserved_reason": "BNFの形式構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0424-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0424-002",
+      "notes": [],
+      "ja": "407",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0424-003",
+      "notes": [],
+      "ja": "概念"
+    },
+    {
+      "id": "u0424-004",
+      "notes": [],
+      "ja": "概念という構成要素は、対象領域の中にある、実在する対象や心的な対象のクラスを表すために使う。「概念」は、実体関連モデリングの「実体」、オブジェクト指向アプローチの「クラス」に、おおむね対応する。"
+    },
+    {
+      "id": "u0424-005",
+      "notes": [],
+      "ja": "すべての概念は、名前、すなわち概念の識別子として使える一意の記号を持つ。また、上位概念を持つ場合もある（多重継承も許される）。"
+    },
+    {
+      "id": "u0424-006",
+      "notes": [
+        "概念の構文。任意の用語説明、super-type-ofによる下位概念の指定（排他性disjointと網羅性completeのyes/no指定を含む）、sub-type-ofによる上位概念の指定、部分構成、部分として属する全体、観点、属性、公理を持てる。部分の指定には概念名と任意のロール・多重度を置く。観点にはdimensionによる概念の並びと、任意の排他性・網羅性を指定する。"
+      ],
+      "ja": "concept::= concept Concept ; [ terminology ] [ super-type-of : Concept , ... ; [ disjoint : yes | no ; ] [ complete : yes | no ; ] ] [ sub-type-of : Concept , ... ; ] [ has-parts : has-part+ ] [ part-of : Concept , ... ; ] [ viewpoints : viewpoint+ ] [ attributes ] [ axioms ] end concept [ Concept ; ] . has-part::= Concept ; [ role ] [ cardinality ] . viewpoint::= dimension : Concept , ... ; [ disjoint : yes | no ; ] [ complete : yes | no ; ] .",
+      "preserved_reason": "BNF構文、識別子、yes/noの列挙値を原表記で保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0424-007",
+      "notes": [],
+      "ja": "公理"
+    },
+    {
+      "id": "u0424-008",
+      "notes": [],
+      "ja": "axiomsスロットでは、真であると定める、数学的関係などを指定できる。",
+      "preserved_reason": "axiomsは公理を指定するスロットの構文名として保持する。"
+    },
+    {
+      "id": "u0424-009",
+      "notes": [
+        "公理はaxioms:に続けて、equationで表す式をセミコロンで区切って1個以上並べる。"
+      ],
+      "ja": "axioms::= axioms : equation ; ... .",
+      "preserved_reason": "公理を定めるBNF構文を保持し、日本語を注記する。"
+    },
+    {
+      "id": "u0424-010",
+      "notes": [],
+      "ja": "例　チェス盤のマスchess-squareの定義を考えてみよう。",
+      "preserved_reason": "chess-squareは後続コードで定義する概念の名前として保持する。"
+    },
+    {
+      "id": "u0424-011",
+      "notes": [
+        "chess-square（チェス盤のマス）にINTEGER型のrankとfileを定義する。"
+      ],
+      "ja": "CONCEPT chess-square;\nATTRIBUTES:\nrank: INTEGER;\nfile: INTEGER;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0424-012",
+      "notes": [
+        "原文の不等号は1 >= rank >= 8、1 >= file >= 8である。次ページ本文の「1から8まで」という説明と整合しないが、コードを修正せず保持した。"
+      ],
+      "ja": "AXIOMS:\n1 >= rank >= 8;\n1 >= file >= 8;\nEND CONCEPT chess-square;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0425-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0425-002",
+      "notes": [],
+      "ja": "408",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0425-003",
+      "notes": [
+        "rank（column）／file（row）は原文の対応を保持した。前ページのコードの不等号との不整合は、そのコードに注記している。"
+      ],
+      "ja": "これにより、chess-squareのrank（列）とfile（行）の値は、1から8までに制限される。",
+      "preserved_reason": "chess-square・rank・fileはコード中の概念名・属性名として保持し、原文の列/行の対応も変更しない。"
+    },
+    {
+      "id": "u0425-004",
+      "notes": [],
+      "ja": "属性"
+    },
+    {
+      "id": "u0425-005",
+      "notes": [],
+      "ja": "CMLのほとんどの構成要素は、属性を持てる。属性は、値集合への関数であり、多値の場合もある。いくつかの値集合は、あらかじめ定義されていると仮定する。type-rangeを参照されたい（A.2.3節、410ページ）。値集合は、ユーザーが定義することもできる。value-typeを参照されたい（A.2.3節、410ページ）。属性の値集合を、別の構成要素にすることはできない。構成要素間の関係は、二項関係などの関係としてモデル化しなければならない。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。CMLは知識モデル言語の名称として保持する。type-rangeとvalue-typeは参照する構文要素の名称として保持する。"
+    },
+    {
+      "id": "u0425-006",
+      "notes": [
+        "属性は、属性名とtype-rangeによる値の範囲を持つ。任意で多重度、上位概念の属性からの分化、既定値を指定できる。"
+      ],
+      "ja": "attributes::= attributes : attribute+ . attribute::= Attribute : type-range ; [ cardinality ] [ differentiation-of : Attribute ( Concept ) ; ] [ default-value : Value ; ] .",
+      "preserved_reason": "属性定義のBNF構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0425-007",
+      "notes": [],
+      "ja": "意味。属性の多重度は、その属性がいくつの値を持てるかを定める。多重度を省略した場合は、ちょうど1つと仮定する。属性は、上位の構成要素の属性を分化したものにでき、属性の名前と値集合の両方を分化できる。次の例を考えてみよう。"
+    },
+    {
+      "id": "u0425-008",
+      "notes": [
+        "vehicle（乗り物）概念にINTEGER型のwheels（車輪）属性を定義する。"
+      ],
+      "ja": "CONCEPT vehicle;\nATTRIBUTES:\nwheels: INTEGER;\nEND CONCEPT vehicle;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0425-009",
+      "notes": [
+        "human（人間）概念にINTEGER型のlegs（脚）属性を定義し、vehicleのwheels属性からの分化として指定する。原文どおりの例を保持した。"
+      ],
+      "ja": "CONCEPT human;\nATTRIBUTES:\nlegs: INTEGER;\nDIFFERENTIATION-OF: wheels(vehicle);\nEND CONCEPT human;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0425-010",
+      "notes": [],
+      "ja": "ルール型"
+    },
+    {
+      "id": "u0425-011",
+      "notes": [
+        "ルール型は、名前、任意の用語説明、本体、任意の例文を持つ。本体は制約ルール型か含意ルール型である。制約ルール型は、ユーザー定義型による制約と任意の多重度を指定する。含意ルール型の構文は次ページに続く。"
+      ],
+      "ja": "rule-type::= rule-type Rule-type ; [ terminology ] rule-type-body [ examples : \"Text\" ; ] end rule-type [ Rule-type ; ] . rule-type-body::= constraint-rule-type | implication-rule-type . constraint-rule-type::= constraint : user-defined-type ; [ cardinality ] .",
+      "preserved_reason": "ルール型定義のBNF構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0426-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0426-002",
+      "notes": [],
+      "ja": "409",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0426-003",
+      "notes": [
+        "含意ルール型の構文。前件と後件を、それぞれユーザー定義型と任意の多重度で指定し、接続記号connection-symbolの名前を定める。"
+      ],
+      "ja": "implication-rule-type::= antecedent : user-defined-type ; [ cardinality ] consequent : user-defined-type ; [ cardinality ] connection-symbol : Name ; .",
+      "preserved_reason": "含意ルール型のBNF構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0426-004",
+      "notes": [],
+      "ja": "数学モデル"
+    },
+    {
+      "id": "u0426-005",
+      "notes": [
+        "数学モデルは名前を持ち、用語説明、パラメータ、式のリストは省略できる。各パラメータは名前と型の範囲を持つ。式のリストは、式またはモデル参照を1個以上並べる。モデル参照は、数学モデル名と、括弧内の任意の関数引数からなる。"
+      ],
+      "ja": "mathematical-model::= mathematical-model Mathematical-model ; [ terminology ] [ parameters : parameter+ ] [ equations : equation-list ] end mathematical-model [ Mathematical-model ; ] . parameter::= Parameter : type-range ; . equation-list::= ⟨ equation | model-reference ⟩ + . model-reference::= model Mathematical-model ( [ function-arguments ] ) .",
+      "preserved_reason": "数学モデルのBNF構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0426-006",
+      "notes": [],
+      "ja": "関係"
+    },
+    {
+      "id": "u0426-007",
+      "notes": [
+        "本文は引数を2種類と説明しているが、直後の形式構文にはlist-ofも列挙される。本文と構文をそれぞれ原文どおり保持した。"
+      ],
+      "ja": "関係は、領域をモデル化する際の中心的な構成要素である。CMLでは、知識ベースシステム（KBS）が課す固有の要求に対応するため、さまざまな形の関係を認める。relation構成要素は、概念や関係も含め、あらゆる型のオブジェクトを相互に結び付けるために使う。CMLは、関係の引数として、単一の概念と、そのようなオブジェクトの集合という、2種類をサポートする。",
+      "preserved_reason": "CMLは知識モデル言語の名称として保持する。KBSは知識ベースシステムの略称、relationはCMLの構成要素名として保持する。"
+    },
+    {
+      "id": "u0426-008",
+      "notes": [
+        "関係の構文。用語説明と上位の関係型の指定は任意で、1個以上の引数を持ち、属性と公理も任意である。各引数には型、任意のロールと多重度を指定する。引数の型には領域構成要素型、その集合型、そのリスト型がある。型は組込み型かユーザー定義型を使う。組込み型としてobject、concept、rule-type、relation、binary-relation、mathematical-model、value-typeを、ユーザー定義型の名前としてConcept、Rule-type、Structure、Relation、Binary-relation、Mathematical-modelを列挙している。"
+      ],
+      "ja": "relation::= relation Relation ; [ terminology ] [ sub-type-of : Relation , ... ; ] arguments : argument+ [ attributes ] [ axioms ] end relation [ Relation ; ] . argument::= argument-type ; [ role : Role ; ] [ cardinality ] . argument-type::= domain-construct-type | set-of domain-construct-type | list-of domain-construct-type . domain-construct-type::= built-in-type | user-defined-type . built-in-type::= object | concept | rule-type | relation | binary-relation | mathematical-model | value-type . user-defined-type::= Concept | Rule-type | Structure | Relation | Binary-relation | Mathematical-model .",
+      "preserved_reason": "関係のBNF構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0427-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0427-002",
+      "notes": [],
+      "ja": "410",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0427-003",
+      "notes": [],
+      "ja": "二項関係"
+    },
+    {
+      "id": "u0427-004",
+      "notes": [
+        "二項関係の構文。名前、第1引数、第2引数を指定する。用語説明、上位の関係型の指定、逆関係、関係型、属性、公理は任意である。関係型には、推移的、非対称、対称、非反射的、反射的、反対称を列挙している。"
+      ],
+      "ja": "binary-relation::= binary-relation Relation ; [ terminology ] [ sub-type-of : Relation , ... ; ] [ inverse : Relation ; ] argument-1 : argument argument-2 : argument [ relation-type ] [ attributes ] [ axioms ] end binary-relation [ Relation ; ] . relation-type::= transitive | asymmetric | symmetric | irreflexive | reflexive | antisymmetric .",
+      "preserved_reason": "BNF形式構文を保持し、日本語で構成と列挙値を注記する。"
+    },
+    {
+      "id": "u0427-005",
+      "notes": [],
+      "ja": "型の範囲"
+    },
+    {
+      "id": "u0427-006",
+      "notes": [
+        "型の範囲は、基本型、数値範囲、ユーザー定義の値型、文字列値の列挙のいずれか。基本型は、数、整数、自然数、実数、画像、文字列、真理値、任意の値を許す型、日付、テキストである。数値範囲と整数範囲は、開き括弧、下限、コンマ、上限、閉じ括弧で指定する。"
+      ],
+      "ja": "type-range::= primitive-type | primitive-range | Value-type | { String-value , ...} . primitive-type::= number | integer | natural | real | image | string | boolean | universal | date | text . primitive-range::= number-range open-bracket Number , max-number close-bracket | integer-range open-bracket Integer , max-integer close-bracket .",
+      "preserved_reason": "BNF形式構文を保持し、日本語で構成と列挙値を注記する。"
+    },
+    {
+      "id": "u0427-007",
+      "notes": [],
+      "ja": "値型"
+    },
+    {
+      "id": "u0427-008",
+      "notes": [
+        "値型の構文。名前と任意の用語説明を置き、任意で名義型nominalか順序型ordinalを指定する。値のリストか、基本型またはテキストによる値の仕様を定め、任意で属性を持たせる。"
+      ],
+      "ja": "value-type::= value-type Value-type ; [ terminology ] [ type : nominal | ordinal ; ] ⟨ value-list : { Value , ...} ⟩ | ⟨ value-specification : primitive-type | \"Text\" ⟩ ; [ attributes ] end value-type [ Value-type ; ] .",
+      "preserved_reason": "BNF形式構文を保持し、日本語で構成と列挙値を注記する。"
+    },
+    {
+      "id": "u0427-009",
+      "notes": [],
+      "ja": "A.2.4 知識ベース",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0427-010",
+      "notes": [
+        "知識ベースの構文。名前、任意の用語説明、利用する定義のuse節に続き、任意でインスタンスまたはタプルの列、変数宣言、知識ベースの式、テキスト注釈、属性を置く。instancesという導入キーワード自体も省略可能とされている。"
+      ],
+      "ja": "knowledge-base::= knowledge-base Knowledge-base ; [ terminology ] use : knowledge-base-use , ... ; [ [ instances : ] ⟨ instance | tuple ⟩ + ] [ variables : variable-declaration ; ... ; ] [ expressions : knowledge-base-expression ... ; ] [ annotations : \"Text\" ; ] [ attributes ] end knowledge-base [ Knowledge-base ; ] .",
+      "preserved_reason": "BNF形式構文を保持し、日本語で構成と列挙値を注記する。"
+    },
+    {
+      "id": "u0428-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0428-002",
+      "notes": [],
+      "ja": "411",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0428-003",
+      "notes": [
+        "知識ベースのuse指定を表す非終端記号。"
+      ],
+      "ja": "knowledge-base-use",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-004",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0428-005",
+      "notes": [
+        "領域スキーマ全体か、その領域スキーマから選んだルール型を利用する。"
+      ],
+      "ja": "Domain-schema | Rule-type from Domain-schema .",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-006",
+      "notes": [
+        "変数宣言を表す非終端記号。"
+      ],
+      "ja": "variable-declaration",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-007",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0428-008",
+      "notes": [
+        "コンマ区切りの変数名に、コロンと変数型を続ける。"
+      ],
+      "ja": "Variable , ... : Variable-type ; .",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-009",
+      "notes": [
+        "知識ベースの式を表す非終端記号。"
+      ],
+      "ja": "knowledge-base-expression",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-010",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0428-011",
+      "notes": [
+        "知識ベースの式の選択肢の一つは変数宣言。"
+      ],
+      "ja": "variable-declaration |",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-012",
+      "notes": [
+        "別の選択肢はルール型のインスタンス。"
+      ],
+      "ja": "rule-type-instance |",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-013",
+      "notes": [
+        "もう一つの選択肢は任意のテキスト。"
+      ],
+      "ja": "\"Text\" .",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-014",
+      "notes": [
+        "ルール型の式を表す非終端記号。"
+      ],
+      "ja": "rule-type-expression",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-015",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0428-016",
+      "notes": [
+        "ルール型の式は、式equation、型演算子を付けたルール型の式、または部分演算子で結ぶ二つのルール型の式。"
+      ],
+      "ja": "equation | type-operator rule-type-expression | rule-type-expression part-operator rule-type-expression .",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-017",
+      "notes": [
+        "型演算子を表す非終端記号。"
+      ],
+      "ja": "type-operator",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-018",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0428-019",
+      "notes": [
+        "下位型、上位型、型を表す三つの演算子。"
+      ],
+      "ja": "sub-type-of | super-type-of | type-of .",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-020",
+      "notes": [
+        "部分演算子を表す非終端記号。"
+      ],
+      "ja": "part-operator",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-021",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0428-022",
+      "notes": [
+        "部分を持つこと、次元、ロールを表す三つの演算子。"
+      ],
+      "ja": "has-part | dimension | role .",
+      "preserved_reason": "BNF構文の一部を原表記で保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0428-023",
+      "notes": [],
+      "ja": "インスタンス"
+    },
+    {
+      "id": "u0428-024",
+      "notes": [],
+      "ja": "知識ベースには通常、領域スキーマで定義した構成要素のインスタンスが含まれる。インスタンスを定義できる構成要素を、次の表に示す。"
+    },
+    {
+      "id": "u0428-025",
+      "notes": [],
+      "ja": "領域スキーマ　知識ベース　定義するもの"
+    },
+    {
+      "id": "u0428-026",
+      "notes": [],
+      "ja": "概念　インスタンス　属性値と部分\n二項関係　タプル　引数と属性値\n関係　タプル　引数と属性値"
+    },
+    {
+      "id": "u0428-027",
+      "notes": [],
+      "ja": "概念のインスタンスは、それを一意に識別する名前を持つ。その名前は、関係のインスタンスから参照できる。インスタンスの名前に、意味がある必要はまったくなく、任意の識別子でよい。"
+    },
+    {
+      "id": "u0428-028",
+      "notes": [
+        "インスタンスは名前とinstance-ofによる型指定を持ち、任意で用語説明、部分のインスタンスとそのロール、属性値を置く。タプルは型指定に加え、第1・第2引数の組か、コンマ区切りの引数一覧を任意で置ける。属性値も指定できる。"
+      ],
+      "ja": "instance::= instance Instance ; [ terminology ] instance-of : user-defined-type ; [ has-parts : ⟨ Instance ; [ role : Role ; ] ⟩ + ] [ attributes : ⟨ Attribute : Value ; ⟩ + ] end instance [ Instance ; ] . tuple::= tuple [ terminology ] instance-of : user-defined-type ; [⟨ argument-1 : Instance ; argument-2 : Instance ; ⟩ | ⟨ arguments : Instance , ... ; ⟩ ] [ attributes : ⟨ Attribute : Value ; ⟩ + ] end tuple .",
+      "preserved_reason": "インスタンスとタプルのBNF構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0429-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0429-002",
+      "notes": [],
+      "ja": "412",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0429-003",
+      "notes": [
+        "tournament-participation（大会参加）という領域スキーマの開始。"
+      ],
+      "ja": "DOMAIN-SCHEMA tournament-participation;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0429-004",
+      "notes": [
+        "player（選手）概念。name（氏名）とnationality（国籍）はSTRING型。"
+      ],
+      "ja": "CONCEPT player;\nATTRIBUTES:\nname: STRING;\nnationality: STRING;\nEND CONCEPT player;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0429-005",
+      "notes": [
+        "tournament（大会）概念。city（開催都市）とdates（日程）はSTRING型、participants（参加者数）とrounds（対局数）はINTEGER型。"
+      ],
+      "ja": "CONCEPT tournament;\nATTRIBUTES:\ncity: STRING;\nparticipants: INTEGER;\ndates: STRING;\nrounds: INTEGER;\nEND CONCEPT tournament;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0429-006",
+      "notes": [
+        "played-in（参加した）という二項関係。第1引数はplayer、第2引数はtournamentで、score（得点）はREAL型。"
+      ],
+      "ja": "BINARY-RELATION played-in;\nARGUMENT-1:\nplayer;\nARGUMENT-2:\ntournament;\nATTRIBUTES:\nscore: REAL;\nEND BINARY-RELATION played-in;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0429-007",
+      "notes": [
+        "tournament-participation領域スキーマの終了。"
+      ],
+      "ja": "END DOMAIN-SCHEMA tournament-participation;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0429-008",
+      "notes": [],
+      "ja": "図A.11 チェス大会への参加を表す領域スキーマ。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0429-009",
+      "notes": [],
+      "ja": "例　大会に参加できる選手についての、単純な領域スキーマを図A.11に示す。特定の大会、例えば最初のチェス世界選手権の対戦については、図A.12に示すインスタンスを持つ。この例が示すように、各インスタンスについて、それを定義する構成要素を、当然ながらinstance-ofで指定しなければならない。タプルの引数は、インスタンスの名前を参照する。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。instance-ofはインスタンスの型を指定する構文キーワードとして保持する。"
+    },
+    {
+      "id": "u0429-010",
+      "notes": [],
+      "ja": "A.2.5 推論知識",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0429-011",
+      "notes": [
+        "推論知識の構文。名前、任意の用語説明と利用定義に続き、推論、知識ロール、伝達関数のいずれかを0個以上並べる。end inference-knowledgeで閉じる。"
+      ],
+      "ja": "inference-knowledge::= inference-knowledge Inference-knowledge ; [ terminology ] [ use : use-construct , ... ; ] ⟨ inference | knowledge-role | transfer-function ⟩ * end inference-knowledge [ Inference-knowledge ; ] .",
+      "preserved_reason": "推論知識のBNF構文を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0430-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0430-002",
+      "notes": [],
+      "ja": "413",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0430-003",
+      "notes": [
+        "World Chess Championships（チェス世界選手権）という知識ベースを定義し、tournament-participationスキーマを利用する。"
+      ],
+      "ja": "KNOWLEDGE-BASE ’World Chess Championships’;\nUSE: tournament-participation;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0430-004",
+      "notes": [
+        "steinitzはplayerのインスタンス。氏名はWilliam Steinitz、国籍の記号はAUT。人名と国籍コードを原表記で保持する。"
+      ],
+      "ja": "INSTANCE steinitz;\nINSTANCE-OF: player;\nATTRIBUTES:\nname: ’William Steinitz’;\nnationality: AUT;\nEND INSTANCE",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0430-005",
+      "notes": [
+        "zukertortはplayerのインスタンス。氏名はJohannes Zukertort、国籍の記号はPOL。人名と国籍コードを原表記で保持する。"
+      ],
+      "ja": "INSTANCE zukertort;\nINSTANCE-OF: player;\nATTRIBUTES:\nname: ’Johannes Zukertort’;\nnationality: POL;\nEND INSTANCE",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0430-006",
+      "notes": [
+        "WCC 01はtournamentのインスタンス。開催地はNew York、St Louis、New Orleans（米国）、日程は1886年1月3日から3月11日、参加者数2、対局数20という原文の値を保持する。"
+      ],
+      "ja": "INSTANCE ’WCC 01’;\nINSTANCE-OF: tournament;\nATTRIBUTES:\ncity: ’New York, St Louis, New Orleans (USA)’;\ndates: ’January 3 - March 11, 1886’;\nparticipants: 2;\nrounds: 20;\nEND INSTANCE",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0430-007",
+      "notes": [
+        "played-inのタプルで、steinitzとWCC 01を結び、scoreを12.5と指定する。"
+      ],
+      "ja": "TUPLE\nINSTANCE-OF: played-in;\nARGUMENT-1: steinitz;\nARGUMENT-2: ’WCC 01’;\nATTRIBUTES:\nscore: 12.5;\nEND TUPLE",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0430-008",
+      "notes": [
+        "played-inのタプルで、zukertortとWCC 01を結び、scoreを7.5と指定する。その後、World Chess Championships知識ベースを閉じる。"
+      ],
+      "ja": "TUPLE\nINSTANCE-OF: played-in;\nARGUMENT-1: zukertort;\nARGUMENT-2: ’WCC 01’;\nATTRIBUTES:\nscore: 7.5;\nEND TUPLE\nEND KNOWLEDGE-BASE ’World Chess Championships’;",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0430-009",
+      "notes": [],
+      "ja": "図A.12 チェスの知識ベースにおける、インスタンスの例。",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0431-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0431-002",
+      "notes": [],
+      "ja": "414",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0431-003",
+      "notes": [],
+      "ja": "推論"
+    },
+    {
+      "id": "u0431-004",
+      "notes": [
+        "推論は、名前、任意の用語説明と処理型、入力・出力の動的知識ロール、任意の静的知識ロールと仕様を持つ。ロール一覧はコンマで区切る。"
+      ],
+      "ja": "inference::= inference Inference ; [ terminology ] [ operation-type : Name ; ] roles : input : Dynamic-knowledge-role , ... ; output : Dynamic-knowledge-role , ... ; [ static : Static-knowledge-role , ... ; ] [ specification ] end inference [ Inference ; ] .",
+      "preserved_reason": "BNF構文と識別子を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0431-005",
+      "notes": [],
+      "ja": "伝達関数"
+    },
+    {
+      "id": "u0431-006",
+      "notes": [
+        "伝達関数は、名前、任意の用語説明、provide（提供）、receive（受信）、obtain（取得）、present（提示）のいずれかの型を持つ。入力と出力には動的知識ロールを指定する。"
+      ],
+      "ja": "transfer-function::= transfer-function Transfer-function ; [ terminology ] type : ⟨ provide | receive | obtain | present ⟩ roles : input : Dynamic-knowledge-role , ... ; output : Dynamic-knowledge-role , ... ; end transfer-function [ Transfer-function ; ] .",
+      "preserved_reason": "BNF構文と識別子を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0431-007",
+      "notes": [],
+      "ja": "知識ロール"
+    },
+    {
+      "id": "u0431-008",
+      "notes": [
+        "知識ロールは、名前、任意の用語説明、static（静的）かdynamic（動的）の型、および領域への対応付けを持つ。動的な参照には領域構成要素型、その集合型またはリスト型を使い、静的な参照には知識ベース名も指定する。",
+        "原文の抽出文字列ではdynamic-domain-referenceのreferenceが構文右側へ分離している。原図の改行に由来する位置関係を、形式文字列の改変で補正せず保持した。"
+      ],
+      "ja": "knowledge-role::= knowledge-role Knowledge-role ; [ terminology ] type : static | dynamic ; domain-mapping : ⟨ dynamic-domain-reference | static-domain-reference ⟩ ; end knowledge-role [ Knowledge-role ; ] . dynamic-domain-::= domain-construct-type | reference set-of domain-construct-type | list-of domain-construct-type . static-domain-reference::= domain-construct-type from Knowledge-base .",
+      "preserved_reason": "BNF構文と識別子を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0431-009",
+      "notes": [],
+      "ja": "A.2.6 タスク知識",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0431-010",
+      "notes": [
+        "タスク知識は、名前、任意の用語説明、任意の推論知識の利用指定に続き、0個以上のタスク要素を持つ。"
+      ],
+      "ja": "task-knowledge::= task-knowledge Task-knowledge ; [ terminology ] [ use : Inference-knowledge , ... ; ] task-element* end task-knowledge [ Task-knowledge ; ] .",
+      "preserved_reason": "BNF構文と識別子を保持し、日本語で構成を注記する。"
+    },
+    {
+      "id": "u0432-001",
+      "notes": [],
+      "ja": "付録"
+    },
+    {
+      "id": "u0432-002",
+      "notes": [],
+      "ja": "415",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-003",
+      "notes": [],
+      "ja": "タスク"
+    },
+    {
+      "id": "u0432-004",
+      "notes": [
+        "タスクは名前を持ち、用語説明、領域名、目標の指定は任意である。入力・出力のロール記述をそれぞれ1個以上置き、任意で仕様を記す。ロール記述は、タスクロール名、コロン、二重引用符で囲んだ説明文、セミコロンからなる。"
+      ],
+      "ja": "task::= task Task [ terminology ] [ domain-name : Domain ; ] [ goal : \"Text\" ; ] roles : input : role-description+ output : role-description+ [ specification : \"Text\" ; ] end task [ Task ; ] . role-description::= Task-role : \"Text\" ; .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-005",
+      "notes": [],
+      "ja": "タスク手法"
+    },
+    {
+      "id": "u0432-006",
+      "notes": [
+        "原文のa tasksには単数・複数の不一致がある。「分解先が推論かタスクか不明な場合」という意味を保持して訳した。"
+      ],
+      "ja": "タスク手法の分解では、分解先が推論かタスクか不明な場合に、機能として指定できる。これにより、柔軟なライブラリを構築しやすくなる。"
+    },
+    {
+      "id": "u0432-007",
+      "notes": [
+        "タスク手法は、名前、任意の実現対象タスク、タスク分解、任意の中間ロール、制御構造、任意の仮定を持つ。"
+      ],
+      "ja": "task-method::= task-method Task-method ; [ realizes : Task ; ] task-decomposition [ roles : intermediate : role-description+ ] control-structure : control-structure [ assumptions : \"Text\" ; ] end task-method [ Task-method ; ] .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-008",
+      "notes": [],
+      "ja": "A.2.7 制御構造",
+      "preserved_reason": "Aは付録の節・図表番号を示す識別文字として保持する。"
+    },
+    {
+      "id": "u0432-009",
+      "notes": [
+        "制御構造を表す非終端記号。"
+      ],
+      "ja": "control-structure",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-010",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-011",
+      "notes": [
+        "制御構造は擬似コードで定義する。"
+      ],
+      "ja": "pseudo-code .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-012",
+      "notes": [
+        "擬似コードを表す非終端記号。"
+      ],
+      "ja": "pseudo-code",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-013",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-014",
+      "notes": [
+        "擬似コードは、1個以上の文、または波括弧で囲んだ擬似コード。"
+      ],
+      "ja": "statement+ | ⟨ { pseudo-code } ⟩ .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-015",
+      "notes": [
+        "文を表す非終端記号。"
+      ],
+      "ja": "statement",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-016",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-017",
+      "notes": [
+        "文の選択肢の一つは機能呼出しとセミコロン。"
+      ],
+      "ja": "function-call ; |",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-018",
+      "notes": [
+        "文には制御ループまたは条件文も使える。"
+      ],
+      "ja": "control-loop | conditional-statement |",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-019",
+      "notes": [
+        "文にはロール操作も使える。"
+      ],
+      "ja": "role-operation |",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-020",
+      "notes": [
+        "文には任意のテキストとセミコロンも使える。"
+      ],
+      "ja": "\"Text\" ; .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-021",
+      "notes": [
+        "機能呼出しを表す非終端記号。"
+      ],
+      "ja": "function-call",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-022",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-023",
+      "notes": [
+        "呼び出す機能に続く括弧内で、任意の入力と、矢印に続く任意の出力を指定し、セミコロンで終える。"
+      ],
+      "ja": "function ( [ proc-input ] [ ‘->’ proc-output ] ) ; .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-024",
+      "notes": [
+        "呼び出す機能を表す非終端記号。"
+      ],
+      "ja": "function",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-025",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-026",
+      "notes": [
+        "ここでfunctionが表す機能は、タスク、推論、伝達関数のいずれかである。"
+      ],
+      "ja": "Task | Inference | transfer-function .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-027",
+      "notes": [
+        "処理の入力を表す非終端記号。"
+      ],
+      "ja": "proc-input",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-028",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-029",
+      "notes": [
+        "入力は、+で区切った1個以上のロール。"
+      ],
+      "ja": "Role ‘+’ ... .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-030",
+      "notes": [
+        "処理の出力を表す非終端記号。"
+      ],
+      "ja": "proc-output",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-031",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-032",
+      "notes": [
+        "出力は、+で区切った1個以上のロール。"
+      ],
+      "ja": "Role ‘+’ ... .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-033",
+      "notes": [
+        "制御ループを表す非終端記号。"
+      ],
+      "ja": "control-loop",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-034",
+      "notes": [],
+      "ja": "::=",
+      "preserved_reason": "原本のページ番号・数式・コード・形式識別子は原表記を保持する。"
+    },
+    {
+      "id": "u0432-035",
+      "notes": [
+        "repeatから始め、条件が成立するまで擬似コードを繰り返し、end repeatで閉じるループ。"
+      ],
+      "ja": "⟨ repeat pseudo-code until control-condition ; end repeat ⟩ |",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-036",
+      "notes": [
+        "whileから始め、条件が成立している間、擬似コードを実行し、end whileで閉じるループ。"
+      ],
+      "ja": "⟨ while control-condition do pseudo-code end while ⟩ |",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    },
+    {
+      "id": "u0432-037",
+      "notes": [
+        "for-eachにより、ロール内の各要素について擬似コードを実行し、end for-eachで閉じるループ。"
+      ],
+      "ja": "⟨ for-each Role in Role do pseudo-code end for-each ⟩ .",
+      "preserved_reason": "形式構文の記号・識別子を保持し、日本語で意味を注記する。"
+    }
+  ],
+  "self_check": {
+    "all_target_ids": true,
+    "meaning_checked": true,
+    "numbers_checked": true,
+    "terminology_checked": true,
+    "independent_source_review_complete": true,
+    "independent_final_proofreading_complete": true,
+    "all_source_and_revised_units_reread": true,
+    "original_images_and_page_boundaries_checked": true
+  }
+}

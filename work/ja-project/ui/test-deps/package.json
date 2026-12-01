@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Pinned DOM emulation for offline CommonKADS verification",
+  "dependencies": {
+    "linkedom": "0.18.15"
+  }
+}

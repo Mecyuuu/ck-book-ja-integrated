@@ -1,0 +1,34 @@
+{
+  "item_id": "p0321-flow-009",
+  "stage": "independent_source_reading_order_review",
+  "status": "approved",
+  "agent": "/root/review_027_028",
+  "proposed_by": "/root/draft_027_028",
+  "independent_of_proposer": true,
+  "proposal_file": "workflow/reading-order-proposal-p0321.json",
+  "proposal_hash": "58deeab883cfc402934aa08868e514bb04453b44e2b3f62c4dfadd0b4eb150ab",
+  "source_hash": "db9cdfda48d9d6a975a18a56d3f1fd8e75e7debbc02adbf0480088b3a099c63d",
+  "pdf_page": 321,
+  "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0321.png",
+  "original_unit_order": [
+    "u0321-060",
+    "u0321-061"
+  ],
+  "approved_unit_order": [
+    "u0321-061",
+    "u0321-060"
+  ],
+  "scope": "表示時の本文読順だけを承認する。凍結corpus・source_text・ID・ページ帰属・原SVG座標と図形を変更しない。",
+  "application_status": "review_only_not_applied_to_frozen_corpus",
+  "unresolved": [],
+  "completed_at": "2026-11-30T11:02:28.719582+00:00",
+  "full_sentence_order": [
+    "u0321-059",
+    "u0321-061",
+    "u0321-060",
+    "u0322-063"
+  ],
+  "source_sentence": "Finally, in Figure 12.8 we see the termination of the assessment process for the sample case. All norms have been evaluated and have been found to be true for this case (see the role evaluation-results). This leads to the decision that the applicant is eligible for the residence in question. The execution of the “report-decision” transaction is the final system action.",
+  "finding": "原画像の最終行を独立に実読した。直前行の(seeを受け、左からthe role evaluation-results、閉じ括弧とピリオド、This leads…の順に続く。したがって059→061→060が正しく、次頁063で住宅への入居資格の決定へ接続する。提案を承認。",
+  "japanese_join_check": "最後に、図12.8では、例示したケースの評価過程の終了がわかる。すべての規準が評価され、このケースではすべて真であることがわかっている（参照：ロールevaluation-results）。これにより、申請者には、その住宅への入居資格があると決定される。「report-decision」トランザクションの実行が、システムの最後の動作である。"
+}

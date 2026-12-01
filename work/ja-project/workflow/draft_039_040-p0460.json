@@ -1,0 +1,154 @@
+{
+  "page": 460,
+  "translations": [
+    {
+      "id": "u0460-001",
+      "ja": "参考文献"
+    },
+    {
+      "id": "u0460-002",
+      "ja": "443",
+      "preserved_reason": "原本の紙面ページ番号を保持。"
+    },
+    {
+      "id": "u0460-003",
+      "ja": "Tokyo Research Laboratory, IBM Japan.",
+      "preserved_reason": "前ページu0459-029の文献に続く発行機関名を原綴りで保持。"
+    },
+    {
+      "id": "u0460-004",
+      "ja": "Hori, M., Nakamura, Y., Satoh, H., Maruyama, K., Hama, T., Honda, Takenaka, T., and Sekine, F. (1995). Knowledge-level analysis for eliciting composable scheduling knowledge. Artificial Intelligence in Engineering, 9(4):253–264. ［訳題：組合せ可能なスケジューリング知識を獲得するための知識レベル分析］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。",
+      "notes": [
+        "著者表記『Honda, Takenaka, T.』は原文どおり保持した。索引u0467-008では『Honda Takenaka T.』と表記されている。氏名の分割や欠落した頭文字を推測して補っていない。"
+      ]
+    },
+    {
+      "id": "u0460-005",
+      "ja": "Hori, M. and Yoshida, T. (1998). Domain-oriented library of scheduling methods: Design principle and real-life application. International Journal of Human-Computer Studies, 49(5):601–626. ［訳題：スケジューリング手法の領域指向ライブラリ：設計原則と実世界への応用］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-006",
+      "ja": "Jacobson, I., Christerson, M., Jonsson, P., and Overgaard, G. (1992). Object-Oriented Software Engineering. Reading, MA, Addison-Wesley. ［訳題：オブジェクト指向ソフトウェア工学］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-007",
+      "ja": "Johansson, H. J., McHugh, P., Pendlebury, A. J., and III, W. A. W. (1993). Business Process Reengineering. New York, Wiley. ［訳題：業務プロセスの再設計］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。",
+      "notes": [
+        "著者表記『III, W. A. W.』は原文どおり保持した。索引u0472-050では『Wheeler III W. A.』と記載されている。書誌の著者名を黙って正規化していない。"
+      ]
+    },
+    {
+      "id": "u0460-008",
+      "ja": "Johnson, L. and Johnson, N. (1987). Knowledge elicitation involving teach-back interviewing. In Kidd, A., editor, Knowledge Elicitation for Expert Systems: A Practical Handbook. New York, Plenum Press. ［訳題：ティーチバック面接による知識獲得／収録書：エキスパートシステムのための知識獲得―実践ハンドブック］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-009",
+      "ja": "Kahneman, D., Slovic, P., and Tversky, A., editors (1982). Judgement Under Uncertainty: Heuristics and Biases. New York, Cambridge University Press. ［訳題：不確実性の下での判断：ヒューリスティックスとバイアス］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-010",
+      "ja": "Kelly, G. A. (1955). The Psychology of Personal Constructs. New York, Norton. ［訳題：パーソナル・コンストラクトの心理学］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-011",
+      "ja": "Kirwan, B. and Ainsworth, L. (1992). A Guide to Task Analysis. London, Taylor & Francis. ［訳題：タスク分析の手引き］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-012",
+      "ja": "Klinker, G., Bhola, C., Dallemagne, G., Marques, D., and McDermott, J. (1991). Usable and reusable programming constructs. Knowledge Acquisition, 3:117–136. ［訳題：利用しやすく再利用可能なプログラミング構成要素］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-013",
+      "ja": "Linster, M. (1994). Sisyphus’91/92: Models of problem solving. International Journal of Human Computer Studies, 40(3). ［訳題：Sisyphus’91/92：問題解決のモデル］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-014",
+      "ja": "Marcus, S., editor (1988). Automatic Knowledge Acquisition for Expert Systems. Boston, Kluwer. ［訳題：エキスパートシステムのための自動知識獲得］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-015",
+      "ja": "Martin, B., Subramanian, G., and Yaverbaum, G. (1996). Benefits from expert systems: An exploratory investigation. Expert Systems With Applications, 11(1):53–58. ［訳題：エキスパートシステムの効果：探索的調査］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-016",
+      "ja": "Martin, J. (1990). Information Engineering. Englewood Cliffs, NJ, Prentice-Hall. Three volumes. See especially Vol. 2: Planning and Analysis. ［訳題：情報工学。全3巻。特に第2巻『計画立案と分析』を参照］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-017",
+      "ja": "McGraw, K. L. and Harrison-Briggs, K. (1989). Knowledge Acquisition: Principles and Guidelines. Prentice-Hall International. ［訳題：知識獲得：原則と指針］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-018",
+      "ja": "Meyer, M. A. and Booker, J. M. (1991). Eliciting and Analyzing Expert Judgement: A Practical Guide, Vol. 5 of Knowledge-Based Systems. London, Academic Press. ［訳題：専門家の判断の獲得と分析：実践ガイド／シリーズ『知識ベースシステム』第5巻］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-019",
+      "ja": "Michalski, R. S., Carbonell, J. G., and Mitchell, T. M., editors (1983). Machine Learning: An Artificial Intelligence Approach. Berlin, Springer-Verlag. ［訳題：機械学習：人工知能によるアプローチ］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-020",
+      "ja": "Mintzberg, H. and Quinn, J. (1992). The Strategy Process – Concepts and Contexts. Englewood Cliffs, NJ, Prentice-Hall. ［訳題：戦略プロセス―概念と文脈］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-021",
+      "ja": "Motta, E., Stutt, A., Zdrahal, Z., O’Hara, K., and Shadbolt, N. R. (1996). Solving VT in VITAL: a study in model construction and reuse. International Journal of Human-Computer Studies, 44(3/4):333–372. ［訳題：VITALによるVT問題の解決：モデル構築と再利用の研究］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-022",
+      "ja": "Newell, A. (1982). The knowledge level. Artificial Intelligence, 18:87–127. ［訳題：知識レベル］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-023",
+      "ja": "Nielsen, J. (1998). Usability Engineering. San Diego, Academic Press. ［訳題：ユーザビリティ工学］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-024",
+      "ja": "Nonaka, I. and Takeuchi, H. (1995). The Knowledge-Creating Company. Oxford, UK, Oxford University Press. ［訳題：知識創造企業］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-025",
+      "ja": "Parnas, D. L. and Clements, P. C. (1986). A rational design process: How and why to fake it. IEEE Transactions on Software Engineering, 12:251–257. ［訳題：合理的な設計プロセス：それをどのように、なぜ装うか］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-026",
+      "ja": "Peratec (1994). Total Quality Management. London, UK, Chapman & Hall. ［訳題：総合的品質管理］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-027",
+      "ja": "Porter, M. (1985). Competitive Advantage. New York, Free Press. ［訳題：競争優位］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0460-028",
+      "ja": "Post, W., Koster, R. W., Sramek, M., Schreiber, A. Th., Zocca, V., and de Vries, B. (1996). FreeCall: A system",
+      "preserved_reason": "著者名・年・原題の前半を保持。原題は次ページu0461-003へ続き、その末尾に全題の日本語訳を併記した。",
+      "notes": [
+        "原題の続きはu0461-003。両単位を連続して読む。"
+      ]
+    }
+  ],
+  "self_check": true
+}

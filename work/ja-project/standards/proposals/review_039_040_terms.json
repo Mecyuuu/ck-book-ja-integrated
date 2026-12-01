@@ -1,0 +1,259 @@
+{
+  "agent": "/root/review_039_040",
+  "status": "independently_reviewed",
+  "basis": "PDF457–472の全1,024単位の英語・日本語・notes・preserved_reasonを個別に実読照合。索引9ページの原画像と参照先本文u0335-010–012、u0371-011–012、u0109-026、u0377-023を独立に読み、5件の訳語・定義・関係を個別審査した。",
+  "proposal_path": "standards/proposals/draft_039_040_terms.json",
+  "proposal_hash": "4b71058ddec62a811a8d0037d347fe78c255c619e8603b63ab4fd51ff50270f4",
+  "source_hashes": {
+    "pp109-120": "37959ae8ea9b0ff49dec012b42c7ff21c228b2b83fb364ecb66e2f04835ce7ea",
+    "pp325-336": "b1585eb9824b72a9e02813189b697fe962882fd9ba4ccd2dfd17382cae0c568a",
+    "pp361-372": "19ee61a2b06e1b7a161b02a7dc19620b62b431f8f02d55552596f927a81247c5",
+    "pp373-384": "73ba6929c4f5fe76bd531ad1105d996e2f6b63c8b2edc9b95143806eca3bb0b2",
+    "pp457-468": "2ce5a417729b0cc075d1c1f62fe21cc1ccdbf39f0bbc21fd9729dc3ce21b1770",
+    "pp469-472": "8ff7b2a610a8d7ecd9d9b32644e62b4d0c113c34f4234de594d3c937a6b6205b"
+  },
+  "terms": [
+    {
+      "en": "completeness",
+      "ja": "網羅性",
+      "definition_ja": "下位型関係において、上位型の各インスタンスが少なくとも一つの下位型にも属するかを表す性質。網羅的な関係をcomplete、下位型への所属が任意の関係をpartialとする。一般的な文書・モデルの完全性とは文脈を区別する。",
+      "conceptual_category": "subtype_relation_property",
+      "relations": [
+        {
+          "type": "property_of",
+          "target_en": "subtype relation"
+        },
+        {
+          "type": "related_to",
+          "target_en": "complete"
+        },
+        {
+          "type": "related_to",
+          "target_en": "partial"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "disjointedness"
+        }
+      ],
+      "source_pdf_pages": [
+        335,
+        465
+      ],
+      "source_unit_ids": [
+        "u0335-011",
+        "u0335-012",
+        "u0465-043"
+      ],
+      "decision": "accept_with_existing_term_alignment",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "relations_checked": true,
+      "review_reason": "u0335-011のat least oneとpartial、u0335-012の両方またはどちらでもないという例を確認。訳語と定義を採用する。既存の独立審査済みcompleteness項目が同じ下位型関係の概念を表すため、enキーをcompletenessへ統合し、一般的完全性との区別は定義内に保持する。",
+      "independently_checked_source_ids": [
+        "u0335-011",
+        "u0335-012",
+        "u0465-043"
+      ],
+      "proposed_en": "completeness (subtype relation)"
+    },
+    {
+      "en": "disjointedness",
+      "ja": "排他性",
+      "definition_ja": "下位型関係において、一つの上位型インスタンスが複数の下位型へ重複して属しうるかを表す性質。属する下位型が高々一つならdisjoint、複数への所属が可能ならoverlappingとなる。上位型の全インスタンスを網羅するかとは独立の性質である。",
+      "conceptual_category": "subtype_relation_property",
+      "relations": [
+        {
+          "type": "property_of",
+          "target_en": "subtype relation"
+        },
+        {
+          "type": "related_to",
+          "target_en": "disjoint"
+        },
+        {
+          "type": "related_to",
+          "target_en": "overlapping"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "completeness"
+        }
+      ],
+      "source_pdf_pages": [
+        335,
+        466
+      ],
+      "source_unit_ids": [
+        "u0335-010",
+        "u0335-012",
+        "u0466-004"
+      ],
+      "decision": "accept_with_relation_alignment",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "align_target_with_existing_term",
+      "relations_checked": true,
+      "review_reason": "u0335-010のat most oneと複数所属可能なoverlapping、u0335-012の二つの意味的性質を確認。網羅性と排他性を独立とする定義を採用する。相互関係の参照キーだけを既存のcompletenessへ合わせる。",
+      "independently_checked_source_ids": [
+        "u0335-010",
+        "u0335-012",
+        "u0466-004"
+      ],
+      "relations_before": [
+        {
+          "type": "property_of",
+          "target_en": "subtype relation"
+        },
+        {
+          "type": "related_to",
+          "target_en": "disjoint"
+        },
+        {
+          "type": "related_to",
+          "target_en": "overlapping"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "completeness (subtype relation)"
+        }
+      ]
+    },
+    {
+      "en": "entry action",
+      "ja": "状態進入時のアクション",
+      "definition_ja": "UMLの状態図で、ある状態に入ったときに必ず実行されるアクション。entryは種類を表す形式的な名称として併記できる。",
+      "conceptual_category": "UML_action_kind",
+      "relations": [
+        {
+          "type": "kind_of",
+          "target_en": "action (UML)"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "exit action"
+        }
+      ],
+      "source_pdf_pages": [
+        371,
+        466
+      ],
+      "source_unit_ids": [
+        "u0371-011",
+        "u0466-037"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "relations_checked": true,
+      "review_reason": "u0371-011は状態に入るときに必ず実行すると明記する。entryは状態内の処理の種類であり、状態そのものや状態遷移を意味しない。UMLのactionの種類とする関係を確認。",
+      "independently_checked_source_ids": [
+        "u0371-011",
+        "u0466-037"
+      ]
+    },
+    {
+      "en": "exit action",
+      "ja": "状態終了時のアクション",
+      "definition_ja": "UMLの状態図で、ある状態が終了するたびに実行されるアクション。exitは種類を表す形式的な名称として併記できる。",
+      "conceptual_category": "UML_action_kind",
+      "relations": [
+        {
+          "type": "kind_of",
+          "target_en": "action (UML)"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "entry action"
+        }
+      ],
+      "source_pdf_pages": [
+        371,
+        466
+      ],
+      "source_unit_ids": [
+        "u0371-012",
+        "u0466-047"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "relations_checked": true,
+      "review_reason": "u0371-012は状態が終了するたびに実行すると明記する。状態からの退出時の動作という意味を保持し、アクティビティの完了条件と混同しない。entry actionとの対照関係を確認。",
+      "independently_checked_source_ids": [
+        "u0371-012",
+        "u0466-047"
+      ]
+    },
+    {
+      "en": "universal",
+      "ja": "任意の値を許す型",
+      "definition_ja": "任意の値を許容する標準値型。型名universalまたはUNIVERSALは、形式構文と索引での対応を保つため原綴りで併記・保持する。任意の型を選ぶ操作を意味しない。",
+      "conceptual_category": "value_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "value type"
+        }
+      ],
+      "source_pdf_pages": [
+        109,
+        377,
+        472
+      ],
+      "source_unit_ids": [
+        "u0109-026",
+        "u0377-023",
+        "u0472-015"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "relations_checked": true,
+      "review_reason": "u0109-026はUNIVERSALを任意の値を許す値型とし、u0377-023もany value is allowedと明示する。型の選択操作とは解釈せず、値型の一種とする定義と関係を採用する。",
+      "independently_checked_source_ids": [
+        "u0109-026",
+        "u0377-023",
+        "u0472-015"
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed_terms": 5,
+    "accepted_terms": 5,
+    "ja_retained": 5,
+    "definitions_retained": 5,
+    "canonical_term_keys_aligned": 1,
+    "relation_targets_aligned": 1,
+    "unresolved_count": 0
+  },
+  "index_relationship_policy": {
+    "parent_child": "字下げされた索引の下位項目は検索上の包含・話題関係である。一般的なis-a関係へ変換しない。各訳単位のnotesに親項目のIDを記録した。",
+    "see_references": "seeによる索引の相互参照だけから型継承・同一概念・部分全体関係を追加しない。例えばsupertype relationからsubtype relationへの参照は、両者の方向が同じという意味ではない。",
+    "task_inference": "assessment/evaluate、assignment/assign、classification/classify、prediction/predictは、日本語索引で同じ語になるため原語を併記して識別した。",
+    "numbers": "索引の数字は原本の紙面ページ番号のまま保持し、PDF物理ページ番号へ書き換えていない。"
+  },
+  "glossary_alignment": {
+    "path": "standards/glossary.json",
+    "hash": "9ee7e3f0f0f9dbb75e015f3381c3028226db11edd6bf590bc5af757257434a46",
+    "existing_term_keys": [
+      "completeness",
+      "disjointedness"
+    ],
+    "finding": "同一概念の重複キーを新設せず、索引の用例と定義の出典を既存キーへ追加できる形式とした。"
+  },
+  "read_evidence": {
+    "source_and_prior_translation_chunks": [
+      "30158c",
+      "a6bf58"
+    ],
+    "existing_glossary_alignment_chunk": "60b77f",
+    "reviewed_terms_reread_chunk": "56872e"
+  },
+  "unresolved": [],
+  "completed_at": "2026-11-30T11:36:15.172128+00:00"
+}

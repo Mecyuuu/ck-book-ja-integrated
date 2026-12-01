@@ -1,0 +1,4478 @@
+{
+  "packet_id": "pp217-228",
+  "page_start": 217,
+  "page_end": 228,
+  "source_words": 4328,
+  "target_ids": [
+    "u0217-001",
+    "u0217-002",
+    "u0217-003",
+    "u0217-004",
+    "u0217-005",
+    "u0217-006",
+    "u0217-007",
+    "u0217-008",
+    "u0217-009",
+    "u0217-010",
+    "u0217-011",
+    "u0218-001",
+    "u0218-002",
+    "u0218-003",
+    "u0218-004",
+    "u0218-005",
+    "u0218-006",
+    "u0218-007",
+    "u0218-008",
+    "u0218-009",
+    "u0218-010",
+    "u0219-001",
+    "u0219-002",
+    "u0219-003",
+    "u0219-004",
+    "u0219-005",
+    "u0219-006",
+    "u0219-007",
+    "u0219-008",
+    "u0219-009",
+    "u0219-010",
+    "u0219-011",
+    "u0219-012",
+    "u0219-013",
+    "u0219-014",
+    "u0219-015",
+    "u0219-016",
+    "u0219-017",
+    "u0219-018",
+    "u0219-019",
+    "u0219-020",
+    "u0219-021",
+    "u0219-022",
+    "u0219-023",
+    "u0219-024",
+    "u0219-025",
+    "u0219-026",
+    "u0219-027",
+    "u0219-028",
+    "u0220-001",
+    "u0220-002",
+    "u0220-003",
+    "u0220-004",
+    "u0220-005",
+    "u0220-006",
+    "u0220-007",
+    "u0220-008",
+    "u0220-009",
+    "u0220-010",
+    "u0220-011",
+    "u0220-012",
+    "u0220-013",
+    "u0220-014",
+    "u0220-015",
+    "u0220-016",
+    "u0220-017",
+    "u0220-018",
+    "u0220-019",
+    "u0220-020",
+    "u0220-021",
+    "u0220-022",
+    "u0220-023",
+    "u0220-024",
+    "u0220-025",
+    "u0220-026",
+    "u0220-027",
+    "u0220-028",
+    "u0220-029",
+    "u0220-030",
+    "u0220-031",
+    "u0220-032",
+    "u0220-033",
+    "u0220-034",
+    "u0220-035",
+    "u0220-036",
+    "u0220-037",
+    "u0220-038",
+    "u0220-039",
+    "u0220-040",
+    "u0220-041",
+    "u0220-042",
+    "u0220-043",
+    "u0220-044",
+    "u0220-045",
+    "u0220-046",
+    "u0220-047",
+    "u0220-048",
+    "u0220-049",
+    "u0220-050",
+    "u0220-051",
+    "u0221-001",
+    "u0221-002",
+    "u0221-003",
+    "u0221-004",
+    "u0221-005",
+    "u0221-006",
+    "u0221-007",
+    "u0221-008",
+    "u0221-009",
+    "u0221-010",
+    "u0221-011",
+    "u0221-012",
+    "u0221-013",
+    "u0221-014",
+    "u0221-015",
+    "u0221-016",
+    "u0221-017",
+    "u0221-018",
+    "u0221-019",
+    "u0221-020",
+    "u0221-021",
+    "u0221-022",
+    "u0221-023",
+    "u0221-024",
+    "u0221-025",
+    "u0222-001",
+    "u0222-002",
+    "u0222-003",
+    "u0222-004",
+    "u0222-005",
+    "u0222-006",
+    "u0222-007",
+    "u0222-008",
+    "u0222-009",
+    "u0222-010",
+    "u0222-011",
+    "u0222-012",
+    "u0222-013",
+    "u0222-014",
+    "u0222-015",
+    "u0222-016",
+    "u0222-017",
+    "u0222-018",
+    "u0222-019",
+    "u0222-020",
+    "u0222-021",
+    "u0222-022",
+    "u0222-023",
+    "u0222-024",
+    "u0222-025",
+    "u0222-026",
+    "u0222-027",
+    "u0222-028",
+    "u0222-029",
+    "u0222-030",
+    "u0222-031",
+    "u0222-032",
+    "u0222-033",
+    "u0222-034",
+    "u0222-035",
+    "u0222-036",
+    "u0222-037",
+    "u0222-038",
+    "u0222-039",
+    "u0222-040",
+    "u0222-041",
+    "u0222-042",
+    "u0222-043",
+    "u0222-044",
+    "u0222-045",
+    "u0222-046",
+    "u0222-047",
+    "u0222-048",
+    "u0222-049",
+    "u0222-050",
+    "u0222-051",
+    "u0222-052",
+    "u0222-053",
+    "u0222-054",
+    "u0222-055",
+    "u0222-056",
+    "u0222-057",
+    "u0222-058",
+    "u0222-059",
+    "u0223-001",
+    "u0223-002",
+    "u0223-003",
+    "u0223-004",
+    "u0223-005",
+    "u0223-006",
+    "u0223-007",
+    "u0223-008",
+    "u0223-009",
+    "u0223-010",
+    "u0223-011",
+    "u0224-001",
+    "u0224-002",
+    "u0224-003",
+    "u0224-004",
+    "u0224-005",
+    "u0224-006",
+    "u0224-007",
+    "u0224-008",
+    "u0224-009",
+    "u0224-010",
+    "u0224-011",
+    "u0224-012",
+    "u0224-013",
+    "u0224-014",
+    "u0224-015",
+    "u0224-016",
+    "u0224-017",
+    "u0224-018",
+    "u0224-019",
+    "u0224-020",
+    "u0224-021",
+    "u0224-022",
+    "u0224-023",
+    "u0224-024",
+    "u0224-025",
+    "u0224-026",
+    "u0224-027",
+    "u0224-028",
+    "u0224-029",
+    "u0224-030",
+    "u0224-031",
+    "u0224-032",
+    "u0224-033",
+    "u0224-034",
+    "u0224-035",
+    "u0224-036",
+    "u0224-037",
+    "u0224-038",
+    "u0224-039",
+    "u0224-040",
+    "u0224-041",
+    "u0224-042",
+    "u0224-043",
+    "u0224-044",
+    "u0224-045",
+    "u0224-046",
+    "u0224-047",
+    "u0224-048",
+    "u0224-049",
+    "u0224-050",
+    "u0224-051",
+    "u0224-052",
+    "u0224-053",
+    "u0224-054",
+    "u0224-055",
+    "u0224-056",
+    "u0224-057",
+    "u0224-058",
+    "u0224-059",
+    "u0224-060",
+    "u0224-061",
+    "u0224-062",
+    "u0224-063",
+    "u0224-064",
+    "u0224-065",
+    "u0224-066",
+    "u0224-067",
+    "u0224-068",
+    "u0225-001",
+    "u0225-002",
+    "u0225-003",
+    "u0225-004",
+    "u0225-005",
+    "u0225-006",
+    "u0225-007",
+    "u0225-008",
+    "u0225-009",
+    "u0225-010",
+    "u0225-011",
+    "u0225-012",
+    "u0225-013",
+    "u0225-014",
+    "u0225-015",
+    "u0225-016",
+    "u0225-017",
+    "u0225-018",
+    "u0225-019",
+    "u0225-020",
+    "u0225-021",
+    "u0225-022",
+    "u0225-023",
+    "u0225-024",
+    "u0225-025",
+    "u0225-026",
+    "u0225-027",
+    "u0225-028",
+    "u0225-029",
+    "u0225-030",
+    "u0226-001",
+    "u0226-002",
+    "u0226-003",
+    "u0226-004",
+    "u0226-005",
+    "u0226-006",
+    "u0226-007",
+    "u0226-008",
+    "u0226-009",
+    "u0226-010",
+    "u0226-011",
+    "u0226-012",
+    "u0226-013",
+    "u0226-014",
+    "u0226-015",
+    "u0226-016",
+    "u0226-017",
+    "u0226-018",
+    "u0226-019",
+    "u0226-020",
+    "u0226-021",
+    "u0226-022",
+    "u0226-023",
+    "u0226-024",
+    "u0226-025",
+    "u0226-026",
+    "u0226-027",
+    "u0226-028",
+    "u0226-029",
+    "u0226-030",
+    "u0226-031",
+    "u0226-032",
+    "u0226-033",
+    "u0226-034",
+    "u0226-035",
+    "u0226-036",
+    "u0226-037",
+    "u0226-038",
+    "u0226-039",
+    "u0226-040",
+    "u0226-041",
+    "u0226-042",
+    "u0226-043",
+    "u0226-044",
+    "u0226-045",
+    "u0226-046",
+    "u0226-047",
+    "u0226-048",
+    "u0226-049",
+    "u0226-050",
+    "u0226-051",
+    "u0226-052",
+    "u0226-053",
+    "u0226-054",
+    "u0227-001",
+    "u0227-002",
+    "u0227-003",
+    "u0227-004",
+    "u0227-005",
+    "u0227-006",
+    "u0227-007",
+    "u0227-008",
+    "u0227-009",
+    "u0227-010",
+    "u0227-011",
+    "u0227-012",
+    "u0227-013",
+    "u0227-014",
+    "u0227-015",
+    "u0227-016",
+    "u0227-017",
+    "u0227-018",
+    "u0227-019",
+    "u0227-020",
+    "u0227-021",
+    "u0227-022",
+    "u0227-023",
+    "u0227-024",
+    "u0227-025",
+    "u0227-026",
+    "u0227-027",
+    "u0227-028",
+    "u0227-029",
+    "u0227-030",
+    "u0227-031",
+    "u0227-032",
+    "u0227-033",
+    "u0227-034",
+    "u0227-035",
+    "u0227-036",
+    "u0227-037",
+    "u0227-038",
+    "u0227-039",
+    "u0227-040",
+    "u0227-041",
+    "u0227-042",
+    "u0227-043",
+    "u0227-044",
+    "u0227-045",
+    "u0227-046",
+    "u0227-047",
+    "u0227-048",
+    "u0227-049",
+    "u0227-050",
+    "u0227-051",
+    "u0227-052",
+    "u0227-053",
+    "u0227-054",
+    "u0227-055",
+    "u0227-056",
+    "u0227-057",
+    "u0227-058",
+    "u0227-059",
+    "u0227-060",
+    "u0227-061",
+    "u0227-062",
+    "u0227-063",
+    "u0227-064",
+    "u0227-065",
+    "u0227-066",
+    "u0227-067",
+    "u0227-068",
+    "u0227-069",
+    "u0227-070",
+    "u0227-071",
+    "u0227-072",
+    "u0227-073",
+    "u0227-074",
+    "u0227-075",
+    "u0227-076",
+    "u0227-077",
+    "u0227-078",
+    "u0227-079",
+    "u0227-080",
+    "u0227-081",
+    "u0227-082",
+    "u0227-083",
+    "u0227-084",
+    "u0227-085",
+    "u0227-086",
+    "u0227-087",
+    "u0227-088",
+    "u0227-089",
+    "u0227-090",
+    "u0227-091",
+    "u0227-092",
+    "u0227-093",
+    "u0227-094",
+    "u0227-095",
+    "u0227-096",
+    "u0227-097",
+    "u0227-098",
+    "u0227-099",
+    "u0227-100",
+    "u0227-101",
+    "u0227-102",
+    "u0227-103",
+    "u0227-104",
+    "u0227-105",
+    "u0227-106",
+    "u0227-107",
+    "u0227-108",
+    "u0227-109",
+    "u0227-110",
+    "u0227-111",
+    "u0227-112",
+    "u0227-113",
+    "u0227-114",
+    "u0227-115",
+    "u0227-116",
+    "u0227-117",
+    "u0227-118",
+    "u0227-119",
+    "u0227-120",
+    "u0227-121",
+    "u0227-122",
+    "u0227-123",
+    "u0227-124",
+    "u0228-001",
+    "u0228-002",
+    "u0228-003",
+    "u0228-004",
+    "u0228-005",
+    "u0228-006",
+    "u0228-007",
+    "u0228-008",
+    "u0228-009",
+    "u0228-010",
+    "u0228-011",
+    "u0228-012",
+    "u0228-013",
+    "u0228-014",
+    "u0228-015",
+    "u0228-016",
+    "u0228-017",
+    "u0228-018",
+    "u0228-019",
+    "u0228-020",
+    "u0228-021",
+    "u0228-022"
+  ],
+  "context_before": [
+    {
+      "id": "u0216-011",
+      "page": 216,
+      "en": "8.4.4 Concept Sorting",
+      "context_only": true
+    },
+    {
+      "id": "u0216-012",
+      "page": 216,
+      "en": "Concept sorting is a technique that is useful when we wish to uncover the different ways an expert sees relationships between a fixed set of concepts. In the simplest version an expert",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0217-001",
+      "page": 217,
+      "kind": "running_header",
+      "en": "Chapter 8",
+      "en_sha256": "899522b4bde11bcf0bd7ff2341a4f1e26eb4141a6073a023d83d969f22f97f1f",
+      "protected": false
+    },
+    {
+      "id": "u0217-002",
+      "page": 217,
+      "kind": "page_number",
+      "en": "200",
+      "en_sha256": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf",
+      "protected": true
+    },
+    {
+      "id": "u0217-003",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "is presented with a number of cards on each of which a concept word is printed. The cards are shuffled and the expert is asked to sort the cards into either a fixed number of piles or into any number of piles the expert finds appropriate. This process is repeated many times.",
+      "en_sha256": "e9f8f5bd7076fc4f86063c8cbcc9fb005f632036469bcd2cab38452b2e55cb73",
+      "protected": false,
+      "continuation_from": "u0216-012"
+    },
+    {
+      "id": "u0217-004",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "Using this task one attempts to get multiple views of the structural organization of knowledge by asking the expert to do the same task over and over again. Each time the expert sorts the cards he should create at least one pile that differs in some way from previous sorts. The expert should also provide a name or category label for each pile of each different sort.",
+      "en_sha256": "40ac79fdf0210d17ecbf1933ea30092ac1fb39181b5eeb6ddf3f5d79d993f718",
+      "protected": false
+    },
+    {
+      "id": "u0217-005",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "Variants of the simple sort are different forms of hierarchical sort. One such version is to ask the expert to proceed by producing first two piles; on the second sort, three; then four, and so on. Finally we ask if any two piles have anything in common. If so you have isolated a higher-order concept that can be used as a basis for future elicitation.",
+      "en_sha256": "4317206a01e6bcb2750c1926361fb218f55ac8f2781f403808da1356fd86ceeb",
+      "protected": false
+    },
+    {
+      "id": "u0217-006",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "The advantages of concept sorting can be characterized as follows. It is fast to apply and easy to analyze. It forces into an explicit format the constructs which underlie an expert’s understanding. In fact it is often instructive to the expert. A sort can lead the expert to see structure in his view of the domain which he himself has not consciously articulated before. Finally, in domains where the concepts are perceptual in nature (e.g., x-rays, layouts, and pictures of various kinds), then the cards can be used as a means of presenting these images and attempting to elicit names for the categories and relationships that might link them.",
+      "en_sha256": "b4e7dab6baf2c61f6a561416dc20527ee31e373ecac477f37b921e955b3c6c8d",
+      "protected": false
+    },
+    {
+      "id": "u0217-007",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "There are, of course, features to be wary of with this sort of technique. Experts can often confound dimensions by not consistently applying the same semantic distinctions throughout an elicitation session. Alternatively, they may oversimplify the categorization of elements, missing out on important caveats.",
+      "en_sha256": "99663f535042624e47e996422e6b389a4fd29e46cd695e4979184b1a91d5e8b3",
+      "protected": false
+    },
+    {
+      "id": "u0217-008",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "An important tip with all of the techniques we are reviewing is always to audiotape these sessions. An expert makes many asides, comments, and qualifications in the case of sorting ranking and so on. In fact one may choose to use the contrived methods as a means to carry out auxiliary structured interviews. The structure this time is centered around the activity of the technique.",
+      "en_sha256": "1917ed8d51e2858587fe4c4231b4966c0ea5b4e01a7425e1b1191a6eb275ade4",
+      "protected": false
+    },
+    {
+      "id": "u0217-009",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "When to use Concept sorting can discover new concepts and attributes, and is therefore particularly helpful in constructing a domain schema in unfamiliar domains. The technique is able to uncover many different viewpoints from which one can look at an application domain. Concept sorting requires some prestructuring of the data, e.g., thorough markups of interview transcripts. The technique is complementary to repertory grids.",
+      "en_sha256": "bebe4aaeaca3e90f2a84c3772de5e79519aa05ccbc79d03cbd3ab70207fb231b",
+      "protected": false
+    },
+    {
+      "id": "u0217-010",
+      "page": 217,
+      "kind": "heading",
+      "en": "8.4.5 Repertory Grids",
+      "en_sha256": "8f50c1c85aea7813002e948cf42bf8df530cd9e11695f76c6af4e738ca8de954",
+      "protected": false
+    },
+    {
+      "id": "u0217-011",
+      "page": 217,
+      "kind": "paragraph",
+      "en": "The final technique we will consider is the repertory grid. This technique has its roots in the psychology of personality (Kelly 1955) and is designed to reveal a conceptual map of a domain in a fashion similar to the card sort, as discussed above (see Shaw and Gaines (1987)",
+      "en_sha256": "2d41d55fb839f80e1faf0d2adb37d0f7cc27006fb4ae4a52fc116b68355e908b",
+      "protected": false,
+      "continuation_to": "u0218-003"
+    },
+    {
+      "id": "u0218-001",
+      "page": 218,
+      "kind": "running_header",
+      "en": "Knowledge-Elicitation Techniques",
+      "en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "protected": false
+    },
+    {
+      "id": "u0218-002",
+      "page": 218,
+      "kind": "page_number",
+      "en": "201",
+      "en_sha256": "43974ed74066b207c30ffd0fed5146762e6c60745ac977004bc14507c7c42b50",
+      "protected": true
+    },
+    {
+      "id": "u0218-003",
+      "page": 218,
+      "kind": "paragraph",
+      "en": "for a full discussion). The technique as developed in the 1950s was very time-consuming to administer and analyze by hand. This naturally suggested that an implemented version would be useful.",
+      "en_sha256": "279139130dccc7df8e4dd5f15f676f500f547715d07dc2c0f01cc2d224ecd937",
+      "protected": false,
+      "continuation_from": "u0217-011"
+    },
+    {
+      "id": "u0218-004",
+      "page": 218,
+      "kind": "paragraph",
+      "en": "Briefly, subjects are presented with a range of domain elements and asked to choose three, such that two are similar and different from the third. Suppose we were trying to uncover an astronomer’s understanding of the planets. We might present him with a set of planets, and he might choose Mercury and Venus as the two similar elements, and Jupiter as different from the other two. The subject is then asked the reason for differentiating these elements, and this dimension is known as a construct. In our example ”size” would be a suitable construct. The remaining domain elements are then rated on this construct.",
+      "en_sha256": "7101ebcae0f085e3cdeaa3296aa66a6699b64121415d1d6ed80b869e3a5f003e",
+      "protected": false
+    },
+    {
+      "id": "u0218-005",
+      "page": 218,
+      "kind": "paragraph",
+      "en": "This process continues with different triads of elements until the expert can think of no further discriminating constructs. The result is a matrix of similarity ratings, relating elements, and constructs. This is analyzed using a statistical technique called cluster analysis. In knowledge engineering, as in clinical psychology, the technique can reveal clusters of concepts and elements which the expert may not have articulated in an interview. The repertory grid is built up interactively, and the expert is shown the resultant knowledge. Experts have the opportunity to refine this knowledge during the elicitation process.",
+      "en_sha256": "eaae3958c23b8d11a37f99ace7a1f1745912cca7a2b0fe1d130f54d031e2ae33",
+      "protected": false
+    },
+    {
+      "id": "u0218-006",
+      "page": 218,
+      "kind": "paragraph",
+      "en": "When to use This technique can be seen as the statistical counterpart of concept sorting. Like the latter, the repertory grids is particularly useful when trying to uncover the structure of an unfamiliar domain. It is used mainly to support the specification of the domain schema, both in its initial and in its more advanced stages.",
+      "en_sha256": "677349968fc386d915fa041a559ce063f2b0bdb9c7c61885586b76f8bb649384",
+      "protected": false
+    },
+    {
+      "id": "u0218-007",
+      "page": 218,
+      "kind": "heading",
+      "en": "8.4.6 Other Techniques",
+      "en_sha256": "be1f589d9434ac73f2503d57e77a69ac2acd709db1a39714787ebb67d9b79e09",
+      "protected": false
+    },
+    {
+      "id": "u0218-008",
+      "page": 218,
+      "kind": "paragraph",
+      "en": "Table 8.2 summarizes the main features of the techniques discussed above. The five categories of techniques are just a selection from the available elicitation techniques. For example, rule-induction techniques (Michalski et al. 1983, Carbonell 1989) can be used to derive domain rules automatically. Such a tool can also used to discover rule patterns, leading to specification of rule types in the knowledge model.",
+      "en_sha256": "ae9470c0fca45e372c4337c1e287795ea61437bdaa4d1717d76c4a8a2df50b6c",
+      "protected": false
+    },
+    {
+      "id": "u0218-009",
+      "page": 218,
+      "kind": "heading",
+      "en": "8.5 An Elicitation Scenario",
+      "en_sha256": "905ebf9123dbdf2734b24e8c9e367746b34345a35859f33d7c3b9d10816069b9",
+      "protected": false
+    },
+    {
+      "id": "u0218-010",
+      "page": 218,
+      "kind": "paragraph",
+      "en": "In this scenario we show how the elicitation techniques described above can be applied to a sample problem. The problem domain concerns the assignment of offices to employees of a department of a research institute. In this scenario we make use of the PC-PACK system. PC-PACK is a tool set that supports the use of elicitation techniques. A demo version of this tool set plus this scenario can be downloaded from the CommonKADS website. Tool sets such as PC-PACK are helpful aids for knowledge analysts. In the near future we will see integrated elicitation and modelling tools. At the moment such tools are not yet on the market.",
+      "en_sha256": "9fed7597c14bd86c04c54e78adac22c2ed57e6a59d055c2058414abfbc84e804",
+      "protected": false
+    },
+    {
+      "id": "u0219-001",
+      "page": 219,
+      "kind": "running_header",
+      "en": "Chapter 8",
+      "en_sha256": "899522b4bde11bcf0bd7ff2341a4f1e26eb4141a6073a023d83d969f22f97f1f",
+      "protected": false
+    },
+    {
+      "id": "u0219-002",
+      "page": 219,
+      "kind": "page_number",
+      "en": "202",
+      "en_sha256": "c17edaae86e4016a583e098582f6dbf3eccade8ef83747df9ba617ded9d31309",
+      "protected": true
+    },
+    {
+      "id": "u0219-003",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Used for",
+      "en_sha256": "9cd881a5aac2fa5d9b7a1b4210a55eb0b29dd6ff23c8240d840999aac006563d",
+      "protected": false
+    },
+    {
+      "id": "u0219-004",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Tool support",
+      "en_sha256": "72249e4a610f15858ae7e4de501d27e38be3e3dcbffd046571d7da27dbdb00e0",
+      "protected": false
+    },
+    {
+      "id": "u0219-005",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Technique",
+      "en_sha256": "bf4043a9b3dff077edfe02f1f6addb18d8e03e9a73c4c04bd4579deeef375b77",
+      "protected": false
+    },
+    {
+      "id": "u0219-006",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Familiarization with organization and application domain",
+      "en_sha256": "5c0c5430114534066ab3418610d736d19503283cc37a510226d2e15656d171ea",
+      "protected": false
+    },
+    {
+      "id": "u0219-007",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Markup tools; text analysis",
+      "en_sha256": "20b3ca2303eb0c0a0560f0ada513831149d4ded31c6ba61ccdb62725d1a8d8b0",
+      "protected": false
+    },
+    {
+      "id": "u0219-008",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Unstructured interview",
+      "en_sha256": "cf56eb86e1123ddea114f2f9ed840a56cbc4d1e44eb73db20614998d12f96c82",
+      "protected": false
+    },
+    {
+      "id": "u0219-009",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Knowledge-identification activities; initial knowledge specification; completing the knowledge bases",
+      "en_sha256": "a75e3f70f92b2f7e1d3480e63bbd06416b3b35ed4c9737eb8927f257fc409ac7",
+      "protected": false
+    },
+    {
+      "id": "u0219-010",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Markup tools; rule editor (when used for completing the knowledge base)",
+      "en_sha256": "bb59ac7c35a0ca1958174a0360f6deb384d18a67dc7fe24cd4972ebdea7ab695",
+      "protected": false
+    },
+    {
+      "id": "u0219-011",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Structured interview",
+      "en_sha256": "318b7b282f338e03290f3378731922aa087ff4ec5e3f0db4f9ec278c4d9ec648",
+      "protected": false
+    },
+    {
+      "id": "u0219-012",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Checking a task template Generating an inference/task specification (in case of unfamiliar application domains, for which no models exist yet)",
+      "en_sha256": "7bffdfbfc785f1ac8a7ef29d8455b6bf92292f0abc1d1a48ce32c13393f614c0",
+      "protected": false
+    },
+    {
+      "id": "u0219-013",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Marking up a transcript with inference and/or task markers",
+      "en_sha256": "f22b9b6b38a845d9e09366f86a878db89baf1be6de2b843efd43ce7a3fc5a780",
+      "protected": false
+    },
+    {
+      "id": "u0219-014",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Protocol analysis",
+      "en_sha256": "c363e4d721e3732c4b8cb2cf02bb6b81a6073575501e2d0d5b664daec120a3ba",
+      "protected": false
+    },
+    {
+      "id": "u0219-015",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Preparatory work for domain-schema specification with respect to useful hierarchies and concept attributes",
+      "en_sha256": "60ec094cd2eeac410a4296a70c3acc297ac85bd63533e7469f573c67a28b9922",
+      "protected": false
+    },
+    {
+      "id": "u0219-016",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Graphical support for constructing multiple hierarchies",
+      "en_sha256": "695591a6f314af91c90d3ac792785ed216a49fed0a2ad698d3962884d6d24ac1",
+      "protected": false
+    },
+    {
+      "id": "u0219-017",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Laddering",
+      "en_sha256": "f6a2a735eea482a6be1252cbe8447d264845c276f1054797307af17c49daf7af",
+      "protected": false
+    },
+    {
+      "id": "u0219-018",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Domain-schema specification in unfamiliar domains",
+      "en_sha256": "983ce758e82f6a08d0a3d2fd08b9a7c0a221b0d6bce1bc6a1e76cde8f3e44f4d",
+      "protected": false
+    },
+    {
+      "id": "u0219-019",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Graphical support tool for creating piles and new features",
+      "en_sha256": "3e26c1b835e80d81dc802987f9fa47cf1aed41638775d46cd4a181f2df6bb6e4",
+      "protected": false
+    },
+    {
+      "id": "u0219-020",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Concept sorting",
+      "en_sha256": "25a5238029c5de01b584ce2c4bbb9b1ba8485f6688b6639552156e4591ad953e",
+      "protected": false
+    },
+    {
+      "id": "u0219-021",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Domain-schema specification in unfamiliar domains",
+      "en_sha256": "983ce758e82f6a08d0a3d2fd08b9a7c0a221b0d6bce1bc6a1e76cde8f3e44f4d",
+      "protected": false
+    },
+    {
+      "id": "u0219-022",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Graphical grid presentation/editing plus cluster analysis software",
+      "en_sha256": "e0094ca3d2c7294160fb707d76b39019338f4916555ea2e7410c749f24f7ba06",
+      "protected": false
+    },
+    {
+      "id": "u0219-023",
+      "page": 219,
+      "kind": "figure_label",
+      "en": "Repertory grid",
+      "en_sha256": "8a80c1c56be721826eeef485b86126974d8f162d7e1205b0428fbb54e70b0a6f",
+      "protected": false
+    },
+    {
+      "id": "u0219-024",
+      "page": 219,
+      "kind": "caption",
+      "en": "Table 8.2 Summary of the elicitation techniques discussed.",
+      "en_sha256": "8df5cc6a75d3471ac1c2396809d6422fecbb3019cd14dd7c9637d301611fd6cb",
+      "protected": false
+    },
+    {
+      "id": "u0219-025",
+      "page": 219,
+      "kind": "paragraph",
+      "en": "The scenario shows how elicitation techniques can be used to get the data required by the knowledge-modelling activities described in Chapter 7. In this scenario we assume that an initial knowledge-identification phase has been conducted. The results of this phase are described in the next subsection. In the scenario we go through the initial activities in the knowledge-specification phase (see Figure 7.1).",
+      "en_sha256": "a10f2ed05bf57158381ae0d873878cac0c8d2790a567fe4aa4c0595496652125",
+      "protected": false
+    },
+    {
+      "id": "u0219-026",
+      "page": 219,
+      "kind": "heading",
+      "en": "8.5.1 The Sample Problem: Office Assignment",
+      "en_sha256": "2f07e76e7bf6434c8623dc9099c0af4069a3b1f02480ff8ccf852f439c61c672",
+      "protected": false
+    },
+    {
+      "id": "u0219-027",
+      "page": 219,
+      "kind": "paragraph",
+      "en": "Problem context The members of a research group of a computer science laboratory are moved to a new floor of their building. Due to funding cuts, they get a limited number of rooms. The problem is to build a system which can allocate the members to a suitable office. There is a constraint, however. It is important that the system also provides a cognitive model of the expert. In other words, the resulting system must be able to replicate the expert’s problem-solving and solve new problems as the expert would have solved them.",
+      "en_sha256": "c282a582b69e57d39c52f93a81ce4763cb47de4c6c426a6ec97ae20ab8c6a1dd",
+      "protected": false
+    },
+    {
+      "id": "u0219-028",
+      "page": 219,
+      "kind": "paragraph",
+      "en": "Available information Within the group, there are a number of different types of workers. Thomas is head of the research group. Eva does the administrative management of the group. Monika and Ulrike are the secretaries. Hans, Katharina, and Joachim are heads of research projects. The other people are employed as researchers.",
+      "en_sha256": "73f691a208aac77fc409a806faea82972f44eb118e9c763a623d5cdaf6fbe621",
+      "protected": false
+    },
+    {
+      "id": "u0220-001",
+      "page": 220,
+      "kind": "running_header",
+      "en": "Knowledge-Elicitation Techniques",
+      "en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "protected": false
+    },
+    {
+      "id": "u0220-002",
+      "page": 220,
+      "kind": "page_number",
+      "en": "203",
+      "en_sha256": "4621c1d55fa4e86ce0dae4288302641baac86dd53f76227c892df9d300682d41",
+      "protected": true
+    },
+    {
+      "id": "u0220-003",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Action by the expert",
+      "en_sha256": "244142d52ddf4cd23a97576be6bea2e933f32fb18ccc7e67c7ea40c4af92d06f",
+      "protected": false
+    },
+    {
+      "id": "u0220-004",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Self-report transcript (stylized)",
+      "en_sha256": "801c1179e220cfc4dbc16b12387aab1b9eb9d92512702921c04dd6d25de24042",
+      "protected": false
+    },
+    {
+      "id": "u0220-005",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0220-006",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Put Thomas D. into office C5-117",
+      "en_sha256": "67e285df69372614aba12819537bc0f71073fad1632062c4f9e0a8079ae2dc08",
+      "protected": false
+    },
+    {
+      "id": "u0220-007",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "1a",
+      "en_sha256": "a73fcf339640929207281fb8e038884806e2eb0840f2245694dbba1d5cc89e65",
+      "protected": false
+    },
+    {
+      "id": "u0220-008",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "The head of group needs a central office so that s/he is as close as possible.to all the members of the group . This should be a large office.",
+      "en_sha256": "fc69693740866e8ec7a1944b2a463b6cedeca7a1ff2bd58883e8adaf263da506",
+      "protected": false
+    },
+    {
+      "id": "u0220-009",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "1b",
+      "en_sha256": "2caf767aa0a1dc4247210e3c2cfd50b6321a91dd49ff5ee0fe8d2b8b52317d67",
+      "protected": false
+    },
+    {
+      "id": "u0220-010",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "This assignment is defined first, as the location of the office of the head of group restricts the possibilities of the subsequent assignments.",
+      "en_sha256": "6c8d94e0f0a81363900d679b41a6d64c03f1395f1837c98a6f433a7b7fd97281",
+      "protected": false
+    },
+    {
+      "id": "u0220-011",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "2",
+      "en_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "protected": true
+    },
+    {
+      "id": "u0220-012",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Monika X. and Ulrike U. into office C5-119.",
+      "en_sha256": "7c96d0e9fd8a3885a6fb3aec89f14ccc3093da411368fcf45c0dabdfff05bc79",
+      "protected": false
+    },
+    {
+      "id": "u0220-013",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "2a",
+      "en_sha256": "b2239ae33d9bc5614aeb2e439e5032b1fe77c32f7080d3211c1d03f1b17ffcf6",
+      "protected": false
+    },
+    {
+      "id": "u0220-014",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "The secretaries’ office should be located close to the head of group. Both secretaries should work together in one large office. This assignment is executed as soon as possible, as its possible choices are extremely constrained.",
+      "en_sha256": "6c3b1bbb73321e290afe59129a20f0b6dafe53926aacb5cb9c1a313b8e7abd02",
+      "protected": false
+    },
+    {
+      "id": "u0220-015",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "3",
+      "en_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "protected": true
+    },
+    {
+      "id": "u0220-016",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Eva I. into C5-116",
+      "en_sha256": "7f8fb015dd2950d773f49ba40f67e6c71aa98ef9a42eb8b5a15e38298cb72aa1",
+      "protected": false
+    },
+    {
+      "id": "u0220-017",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "3a",
+      "en_sha256": "f2cd852e505f1084fe70fea3c0f4d577df89414bd356f43c7ae3a29e9e628553",
+      "protected": false
+    },
+    {
+      "id": "u0220-018",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "The manager must have maximum access to the head of group and to the secretariat. At the same time he/she should have a centrally located office. A small office will do.",
+      "en_sha256": "be958719547b2a6ef74b6fe4a4ea2757dc4863a86c18b7bd7a0a64013f221f8d",
+      "protected": false
+    },
+    {
+      "id": "u0220-019",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "3b",
+      "en_sha256": "537b597bd5e3934038c56c0320e4ff7a801b985f521d356119a0d923e52e8758",
+      "protected": false
+    },
+    {
+      "id": "u0220-020",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "This is the earliest point at which this decision can be taken.",
+      "en_sha256": "b06d7c97fdaca0867c8b43a6ef7f97e44050b7de6c48a03abf863ccc5d14f8cd",
+      "protected": false
+    },
+    {
+      "id": "u0220-021",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "4",
+      "en_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+      "protected": true
+    },
+    {
+      "id": "u0220-022",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Joachim I. into C5-115.",
+      "en_sha256": "ae5834398e9bfe9d9e042ab595c9826b19c4cd69c92b62c3d4bf17e37f023d9b",
+      "protected": false
+    },
+    {
+      "id": "u0220-023",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "4a",
+      "en_sha256": "0041fd17a170e05fe66ee053f0f26967369a804724a593c495e2d96a8dce9211",
+      "protected": false
+    },
+    {
+      "id": "u0220-024",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "The heads of large projects should be close to the head of group and the secretariat. There really is no reason for the sequence of assignments of Joachim, Hans, and Katharina.",
+      "en_sha256": "8bdf88b4c445e54093907fa77bf923d3da3688580e77bd6a4527e140e8fead94",
+      "protected": false
+    },
+    {
+      "id": "u0220-025",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "5",
+      "en_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+      "protected": true
+    },
+    {
+      "id": "u0220-026",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Hans W. into C5-114.",
+      "en_sha256": "940cb8f64d640fcbc1d072d5ab7de797b0ada9ae0368ad0deb6acca27250d33b",
+      "protected": false
+    },
+    {
+      "id": "u0220-027",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "5a",
+      "en_sha256": "6c43df135a998cf74c2277557c6c3f42a25a3912305ca537963fcd68fcd7660b",
+      "protected": false
+    },
+    {
+      "id": "u0220-028",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "The heads of large projects should be close to the head of group and the secretariat.",
+      "en_sha256": "390b7d2a772147899ce582de574f34cbc23e8b8674d25c6a692b446600bdb194",
+      "protected": false
+    },
+    {
+      "id": "u0220-029",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "6",
+      "en_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+      "protected": true
+    },
+    {
+      "id": "u0220-030",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Katharina N. into C5-113.",
+      "en_sha256": "0186f2149bb2acedcc80eba3c6fe23f5f7748686dba7f6505c052bf4c7bf53c7",
+      "protected": false
+    },
+    {
+      "id": "u0220-031",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "6a",
+      "en_sha256": "0e9deef32abfc454392d21725f9defeff1f79a1528f24373d20877bacd697959",
+      "protected": false
+    },
+    {
+      "id": "u0220-032",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "The heads of large projects should be close to the head of group and the secretariat.",
+      "en_sha256": "390b7d2a772147899ce582de574f34cbc23e8b8674d25c6a692b446600bdb194",
+      "protected": false
+    },
+    {
+      "id": "u0220-033",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "7",
+      "en_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+      "protected": true
+    },
+    {
+      "id": "u0220-034",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Andy and Uwe T. into C5-120.",
+      "en_sha256": "43f6e32662ddb5d3fcde3ac3b6eca92b5695ce4b1f5fbe459fb1910b92de858b",
+      "protected": false
+    },
+    {
+      "id": "u0220-035",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "7a",
+      "en_sha256": "fdee4726c2847c8788b39cb69f2777cf672711bb11d9622b07f0fe23fac1480e",
+      "protected": false
+    },
+    {
+      "id": "u0220-036",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Both smoke. To avoid conflicts with nonsmokers they share an office. Neither of them is eligible for a single office. This is the first twin-room assignment as the smoker/nonsmoker conflict is a severe one.",
+      "en_sha256": "f64908aa3f8d3a82bb34c3fc118e96fba96c1fffba7eb9de6a74d5c859516551",
+      "protected": false
+    },
+    {
+      "id": "u0220-037",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "8",
+      "en_sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+      "protected": true
+    },
+    {
+      "id": "u0220-038",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Werner L. and Jürgen L. into office C5-123.",
+      "en_sha256": "7f066ee58d55dc30f8b8cbf86c1eef5aed5bb706fa2e7079c6e6546d8321c63a",
+      "protected": false
+    },
+    {
+      "id": "u0220-039",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "8a",
+      "en_sha256": "92da4082022a8e512c9584179320af9df59a6ae15554942250c3724bbabf07c7",
+      "protected": false
+    },
+    {
+      "id": "u0220-040",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "They are both implementing systems, both nonsmokers. They do not work on the same project, but they work on related subjects. Members of the same projects should not share offices. Sharing with members of other projects enhances synergy effects within the research group.",
+      "en_sha256": "2a76a2dd0633c2c063a6af37e0990aa1ee21ec0294b05e067a223f9921707b7a",
+      "protected": false
+    },
+    {
+      "id": "u0220-041",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "8b",
+      "en_sha256": "405333447afa224b08daf1b79d0c3c19a749f98eb0dd5dd632f6a1733053a467",
+      "protected": false
+    },
+    {
+      "id": "u0220-042",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "There are really no criteria for the sequence of twin-room assignments.",
+      "en_sha256": "c5f8b51789fb2cc23a3a8fb08b1ac94169d530fe63590d7cc5bb823184a8fa9c",
+      "protected": false
+    },
+    {
+      "id": "u0220-043",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0220-044",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Marc M. and Angi W. into office C5122.",
+      "en_sha256": "58b0d60a85ecc80d09d25aa686641de67d347bc88e809cf66d015c87bf0f8a21",
+      "protected": false
+    },
+    {
+      "id": "u0220-045",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "9a",
+      "en_sha256": "66e23d5fd298f615e9c790abb337ba0482e69c682b0024ed0267bf74b8b86d34",
+      "protected": false
+    },
+    {
+      "id": "u0220-046",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Marc is implementing systems; Angi isn’t. This should not be a problem. Putting them together would ensure good cooperation between the RESPECT and the KRITON projects.",
+      "en_sha256": "9f490e91cdd9b1ecb42d1cd374fff6d1b8ea0fdeedcd00d2537ac1bf0f481838",
+      "protected": false
+    },
+    {
+      "id": "u0220-047",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "10",
+      "en_sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+      "protected": true
+    },
+    {
+      "id": "u0220-048",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "Harry C. and Michael T. into office C5-121.",
+      "en_sha256": "e96cb7afe9727a8316c80ce3068adacf0ae0d17606f30a655f5320e5afc0d662",
+      "protected": false
+    },
+    {
+      "id": "u0220-049",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "10a",
+      "en_sha256": "f960354918f8e24aedcef3fe373a4169c7dbd3776ca831ee365d91639a70ef8d",
+      "protected": false
+    },
+    {
+      "id": "u0220-050",
+      "page": 220,
+      "kind": "figure_label",
+      "en": "They are both implementing systems. Harry develops object systems. Michael uses them. This should create synergy.",
+      "en_sha256": "378ff008ce0d7b40e1f62af89369466ea0c0ce8bc5ea93afca57c2dafc24dea0",
+      "protected": false
+    },
+    {
+      "id": "u0220-051",
+      "page": 220,
+      "kind": "caption",
+      "en": "Table 8.3 Stylized transcript of a self-report protocol.",
+      "en_sha256": "54d51ed8dd45ec0b9eb32d2bdf081f13ef2f5dfcaf80298aaac38f12aa167847",
+      "protected": false
+    },
+    {
+      "id": "u0221-001",
+      "page": 221,
+      "kind": "running_header",
+      "en": "Chapter 8",
+      "en_sha256": "899522b4bde11bcf0bd7ff2341a4f1e26eb4141a6073a023d83d969f22f97f1f",
+      "protected": false
+    },
+    {
+      "id": "u0221-002",
+      "page": 221,
+      "kind": "page_number",
+      "en": "204",
+      "en_sha256": "fc56dbc6d4652b315b86b71c8d688c1ccdea9c5f1fd07763d2659fde2e2fc49a",
+      "protected": true
+    },
+    {
+      "id": "u0221-003",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-124",
+      "en_sha256": "4baf003010693ddb39f909ed658c581103832662bf65c478be54a500c7016cbc",
+      "protected": false
+    },
+    {
+      "id": "u0221-004",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-123",
+      "en_sha256": "622f979abaef4ce0c646cd6725aaa6b272f7933b7b58dbc83547564f7bd639f7",
+      "protected": false
+    },
+    {
+      "id": "u0221-005",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-122",
+      "en_sha256": "04ecf368c4b9f2f7b10fb2becd844e6549ab13c7e3e1bbd055984ccbdf2d8e67",
+      "protected": false
+    },
+    {
+      "id": "u0221-006",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-121",
+      "en_sha256": "a6e0d95eff5be273702dac826498ceed2c62af8cc49d6768fc458f7613fe58a7",
+      "protected": false
+    },
+    {
+      "id": "u0221-007",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-120",
+      "en_sha256": "5ac67a0343a177f8cc6ef9931dc3673cefb018c9af59fb0d1657466bd6c4cd13",
+      "protected": false
+    },
+    {
+      "id": "u0221-008",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "printer/ copier",
+      "en_sha256": "a1ea3e9bba659abfedaadcb20c4dce4e66f18284c0518b488d3aa0af72a9db12",
+      "protected": false
+    },
+    {
+      "id": "u0221-009",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "service area",
+      "en_sha256": "b8b12be7e83531c652d64574ac277c6d8f36fb0250e0df493da502be2240e083",
+      "protected": false
+    },
+    {
+      "id": "u0221-010",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-119",
+      "en_sha256": "ab77948047b08b5a4872f88a20f42ed2a56a35016e6b061f682099991d1b27c5",
+      "protected": false
+    },
+    {
+      "id": "u0221-011",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-118",
+      "en_sha256": "da6e8b7808182ae51691b4fef813190c3c7f1053e70a02145c52e56bc6dd8b84",
+      "protected": false
+    },
+    {
+      "id": "u0221-012",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-117",
+      "en_sha256": "1a3bbdbc2d93fe75eece98ae39ca807cfb9ae990ba7aabae05e4cfded4466dee",
+      "protected": false
+    },
+    {
+      "id": "u0221-013",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-116",
+      "en_sha256": "040cd8acc2355f592096d2a261f1f7702a75ded5348d8a61f67c29bb7bd280c1",
+      "protected": false
+    },
+    {
+      "id": "u0221-014",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-115",
+      "en_sha256": "b24e2396dadba3b7aeb9b6a10016137f0f5e259740ed103d9f684a1b1b5ccc6e",
+      "protected": false
+    },
+    {
+      "id": "u0221-015",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-114",
+      "en_sha256": "bee47c8b3c96099ae26811c28a5b0172d0fc12832cb267550487767080dfbfdd",
+      "protected": false
+    },
+    {
+      "id": "u0221-016",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "C5-113",
+      "en_sha256": "3b54d9138dce63d1cc8a7e968755bea46f1dbc79a0ec5286753433e013ffb6a1",
+      "protected": false
+    },
+    {
+      "id": "u0221-017",
+      "page": 221,
+      "kind": "figure_label",
+      "en": "seminar room",
+      "en_sha256": "14ade2d624e6c460a1667a9b852662ff45b6ac70756e7dc1795bcc292a928682",
+      "protected": false
+    },
+    {
+      "id": "u0221-018",
+      "page": 221,
+      "kind": "caption",
+      "en": "Figure 8.1 Floor plan of the sample problem.",
+      "en_sha256": "3aef86cf503aa2cd3ec98be805bdd235b33e5c84e09e529bb982373040b009af",
+      "protected": false
+    },
+    {
+      "id": "u0221-019",
+      "page": 221,
+      "kind": "paragraph",
+      "en": "The floor of the building where the group moves to is depicted in Figure 8.1. The shaded rooms are not available as office space. C5-117 and C5-119 to C5-123 are large rooms which can hold two people. The others are rooms for single-person use.",
+      "en_sha256": "d30ce91bbb2c27c8327602257189282be59b2a72d980ea040c7ccc28dcf3dbf1",
+      "protected": false
+    },
+    {
+      "id": "u0221-020",
+      "page": 221,
+      "kind": "paragraph",
+      "en": "In Table 8.3 we have listed part of a transcript in which the expert solves the allocation problem in a self-report setting. This protocol constitutes the main “raw material” we use in this elicitation scenario.",
+      "en_sha256": "22451dc3f3f98d9957a37a492887a6d3a43f855e6b048d9f8c8efe6df516a8f8",
+      "protected": false
+    },
+    {
+      "id": "u0221-021",
+      "page": 221,
+      "kind": "heading",
+      "en": "8.5.2 Creating the Initial Domain Schema",
+      "en_sha256": "1f40b8e89c51436ebe1b8294d8bdd0eee4fd65db48f055311f77fcee8d7c8290",
+      "protected": false
+    },
+    {
+      "id": "u0221-022",
+      "page": 221,
+      "kind": "paragraph",
+      "en": "Several elicitation techniques are useful when building an initial domain schema, particularly when the knowledge engineer does not have some data model or domain schema she can reuse. In this subsection we show the use of the following techniques:",
+      "en_sha256": "0fbbbdd4fa97978c118a60e26ddfb92b6575b06333518b2fbb8190a98ed3c756",
+      "protected": false
+    },
+    {
+      "id": "u0221-023",
+      "page": 221,
+      "kind": "paragraph",
+      "en": "• Protocol analysis A simple mark-up tool can be used to find the relevant domain terms in a transcript and in other information sources.",
+      "en_sha256": "39bc1a2cc8c8f918924fd1a4da1dd03856cf858660c92677116195bb2da35d7b",
+      "protected": false
+    },
+    {
+      "id": "u0221-024",
+      "page": 221,
+      "kind": "paragraph",
+      "en": "• Laddering Laddering is used to create some initial domain hierarchies.",
+      "en_sha256": "d9fbc41679daa5ef349d12eb8a8ca26294eb41d4ca852bcf536adc9bafd2958d",
+      "protected": false
+    },
+    {
+      "id": "u0221-025",
+      "page": 221,
+      "kind": "paragraph",
+      "en": "• Concept sorting and repertory grid Both these tools can be used to discover domain features that were not directly apparent from the domain material, such as a new concept or attribute.",
+      "en_sha256": "ca51569fe14b93bb954848dfc058a4f5f8cbed1fb106544bdf3653cc6fd3692b",
+      "protected": false
+    },
+    {
+      "id": "u0222-001",
+      "page": 222,
+      "kind": "running_header",
+      "en": "Knowledge-Elicitation Techniques",
+      "en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "protected": false
+    },
+    {
+      "id": "u0222-002",
+      "page": 222,
+      "kind": "page_number",
+      "en": "205",
+      "en_sha256": "f8809aff4d69bece79dabe35be0c708b890d7eafb841f121330667b77d2e2590",
+      "protected": true
+    },
+    {
+      "id": "u0222-003",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Protocol Editor - C:\\PCPACK\\PROJ91\\VER17\\PROTOCO4.RTF",
+      "en_sha256": "eea86c246098c0a5bc78cee0591d5fe99038bd2a73ab4118ded880806fd40347",
+      "protected": false
+    },
+    {
+      "id": "u0222-004",
+      "page": 222,
+      "kind": "image_label",
+      "en": "File",
+      "en_sha256": "50009ce1da4d15e1c4a04024df691eed5f0d598e2c4c67092f205366d0adf99e",
+      "protected": false
+    },
+    {
+      "id": "u0222-005",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Edit",
+      "en_sha256": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344",
+      "protected": false
+    },
+    {
+      "id": "u0222-006",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Mark",
+      "en_sha256": "d7cda0ca2c8586e512c425368fcb2bba62e81475bfceb4284f4906de8ec242bc",
+      "protected": false
+    },
+    {
+      "id": "u0222-007",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Options",
+      "en_sha256": "d0db8b5e364b6989e4b8f38a2b3846b87d99a51c1592ebf35d21cc66405a8e39",
+      "protected": false
+    },
+    {
+      "id": "u0222-008",
+      "page": 222,
+      "kind": "image_label",
+      "en": "KBase",
+      "en_sha256": "7d7e5447f31da3147699c8935c7b7fbd39681e365994a0f017666f68d7cc6fec",
+      "protected": false
+    },
+    {
+      "id": "u0222-009",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Tool",
+      "en_sha256": "2e53bdcd0740867b597599e733c04a994f55fb17c89a61595183a001742e5705",
+      "protected": false
+    },
+    {
+      "id": "u0222-010",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Help",
+      "en_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+      "protected": false
+    },
+    {
+      "id": "u0222-011",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Markers",
+      "en_sha256": "4e8d1a7260782cb2cd2eafb4492345c19bf6a29d222ee7e8675e0f3cb25f4290",
+      "protected": false
+    },
+    {
+      "id": "u0222-012",
+      "page": 222,
+      "kind": "image_label",
+      "en": "concept",
+      "en_sha256": "da5e11efa36720a4211ac89acf1479952e99b35636f006a70bcede07495289d6",
+      "protected": false
+    },
+    {
+      "id": "u0222-013",
+      "page": 222,
+      "kind": "image_label",
+      "en": "attribute",
+      "en_sha256": "a92bfd02c450af0360dea55f99018b267c91eb4d4dbe50142135af7282c612e6",
+      "protected": false
+    },
+    {
+      "id": "u0222-014",
+      "page": 222,
+      "kind": "image_label",
+      "en": "value",
+      "en_sha256": "cd42404d52ad55ccfa9aca4adc828aa5800ad9d385a0671fbcbf724118320619",
+      "protected": false
+    },
+    {
+      "id": "u0222-015",
+      "page": 222,
+      "kind": "image_label",
+      "en": "process",
+      "en_sha256": "19ed40bf62c399b8492efda5b9a9184b68cf4d9d4a165b38557b9d14201d0c03",
+      "protected": false
+    },
+    {
+      "id": "u0222-016",
+      "page": 222,
+      "kind": "image_label",
+      "en": "relation",
+      "en_sha256": "fc8fbb48a3a16bfdd85345d0b6aa543ebd805c370e5b763ed75207185093fca3",
+      "protected": false
+    },
+    {
+      "id": "u0222-017",
+      "page": 222,
+      "kind": "image_label",
+      "en": "rule",
+      "en_sha256": "7369949b47ef2c6ba26fbbee659cedc76123a75c17d321a52d8d1ef35e948042",
+      "protected": false
+    },
+    {
+      "id": "u0222-018",
+      "page": 222,
+      "kind": "image_label",
+      "en": "eraser",
+      "en_sha256": "9010072f85ea546925888515cbacd8cf44204c2a640bc4d60ac61ff65ecb73e7",
+      "protected": false
+    },
+    {
+      "id": "u0222-019",
+      "page": 222,
+      "kind": "image_label",
+      "en": "user pens",
+      "en_sha256": "c59bc752aadd4b65f851b09a67c6c8c54521545aaad87ba65da3dbc21891102d",
+      "protected": false
+    },
+    {
+      "id": "u0222-020",
+      "page": 222,
+      "kind": "image_label",
+      "en": "tools",
+      "en_sha256": "f9d35d43770d39092a663e665e82ae1d84a9e0da3d0d10c407acada6a40cd281",
+      "protected": false
+    },
+    {
+      "id": "u0222-021",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Attributes",
+      "en_sha256": "4b0ed88f7d99420fb3ba2c68e20992280f6dcac4afaf32da17bee89c656c2ccf",
+      "protected": false
+    },
+    {
+      "id": "u0222-022",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Processes",
+      "en_sha256": "4a81a7ba5358c26f74fbeb640b04f5db0ecdc2044ee3fc9627591dc72f1af6ff",
+      "protected": false
+    },
+    {
+      "id": "u0222-023",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Rules",
+      "en_sha256": "4228aeb07c410ffc9d15b458bf7c2bf8d9dfa7af632f2c339e69f8cb54654da3",
+      "protected": false
+    },
+    {
+      "id": "u0222-024",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Requires",
+      "en_sha256": "143f0330d2de85b96398c5d349eccda032850dbef0de49866284b815c624aede",
+      "protected": false
+    },
+    {
+      "id": "u0222-025",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Positions",
+      "en_sha256": "fa18433b80e023b99bab6ee06b78483764ba94e3c6d8a225b7f421742c982957",
+      "protected": false
+    },
+    {
+      "id": "u0222-026",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Assumes",
+      "en_sha256": "0363d40fb49c827686644a395610a1d3c43d56a6f6d5d3ca6bbbcc51333bbd75",
+      "protected": false
+    },
+    {
+      "id": "u0222-027",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Concepts",
+      "en_sha256": "0d0a8c6df3ace225e9a8e34274e5c1c1116d1db8319aa5357a8448e8a9ad732f",
+      "protected": false
+    },
+    {
+      "id": "u0222-028",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Values",
+      "en_sha256": "53b09e104f608daac0a306abc28a053b592f4518cfc1dc28d81c5b52813eb599",
+      "protected": false
+    },
+    {
+      "id": "u0222-029",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Relations",
+      "en_sha256": "ba39aabe5da59950f2613ffbe227e06b619cb600ad7e3ec2f7fd296f8edc5026",
+      "protected": false
+    },
+    {
+      "id": "u0222-030",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Instances",
+      "en_sha256": "aa8c181ac3381dcd5890e42f64315a2540a9c7b35897570cf72f7ec1227e52e3",
+      "protected": false
+    },
+    {
+      "id": "u0222-031",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Issues",
+      "en_sha256": "666067dd376e5d4553b8fd554f855855819ad213ae825022d2a32dfa28431115",
+      "protected": false
+    },
+    {
+      "id": "u0222-032",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Arguments",
+      "en_sha256": "7f816072c1c6a23b88dfde54c5aa48559a81803890d297d21f17943c4f2b643d",
+      "protected": false
+    },
+    {
+      "id": "u0222-033",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Notes",
+      "en_sha256": "8a7525b1492fb84833f5c4a69b30f4bfbb134f9b666b61a2c1872d63d234c085",
+      "protected": false
+    },
+    {
+      "id": "u0222-034",
+      "page": 222,
+      "kind": "image_label",
+      "en": "2.1. Data on People and Offices",
+      "en_sha256": "2b6b78ad3ceac9f1ae6c18b8f907b88055092746954ed61c910c7aebe1ed29d4",
+      "protected": false
+    },
+    {
+      "id": "u0222-035",
+      "page": 222,
+      "kind": "image_label",
+      "en": "2.1.1. Description of the Members of YQT:",
+      "en_sha256": "7ccb138017d9baf8f495db7b1492dae85e81c4d009abbf5cc096f7c15041d9f7",
+      "protected": false
+    },
+    {
+      "id": "u0222-036",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Not all members of YQT can profit from this new office space in the",
+      "en_sha256": "db8918a6d4ded69cf9ef3a425a1a0d16ea5cdb6427cefd8a5799f37470f87216",
+      "protected": false
+    },
+    {
+      "id": "u0222-037",
+      "page": 222,
+      "kind": "image_label",
+      "en": "chateau, about half of the group stay in their old offices. Those that are",
+      "en_sha256": "c4b8f0a2716a65a4e83f91c9b7576d51fe3431d3bdfd749b1bc1deec4f0d7bc1",
+      "protected": false
+    },
+    {
+      "id": "u0222-038",
+      "page": 222,
+      "kind": "image_label",
+      "en": "concerned by the new assignment are:",
+      "en_sha256": "c08041d78f08ef7d0a4ba398b3cd0af269c54254064543f2e6ac61bc2335d48b",
+      "protected": false
+    },
+    {
+      "id": "u0222-039",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Werner L. Role = Researcher Project = RESPECT Smoker = No Hacker =",
+      "en_sha256": "c031a4a66bf3b0c72525253b839baffa15ebbb854758a73b2d7c3e07fe9cfe63",
+      "protected": false
+    },
+    {
+      "id": "u0222-040",
+      "page": 222,
+      "kind": "image_label",
+      "en": "True Works-with= Angi W., Marc M.",
+      "en_sha256": "cd3bb72d7a12847a76000f200562fa7885a40da93aa17c5853fc196738080033",
+      "protected": false
+    },
+    {
+      "id": "u0222-041",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Marc M. Role = Researcher Project = KRITON Smoker = No Hacker =",
+      "en_sha256": "6132f253b16ee68e5ea28b13e423c8357d74a9e3a0becde0298849e1b5463994",
+      "protected": false
+    },
+    {
+      "id": "u0222-042",
+      "page": 222,
+      "kind": "image_label",
+      "en": "True Works-with= Angi W., Werner L.",
+      "en_sha256": "ab7a3d39ccb689c04b52e06842ae42f2f127bc86721b2bd37d26aaa1b2c93da9",
+      "protected": false
+    },
+    {
+      "id": "u0222-043",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Andy L. Role = Researcher Project = TUTOR2000 Smoker = Yes Hacker =",
+      "en_sha256": "f73b8dc242c71cbeb03714257735ee6960271634b18530514f5de01a2369f947",
+      "protected": false
+    },
+    {
+      "id": "u0222-044",
+      "page": 222,
+      "kind": "image_label",
+      "en": "No Works-with =",
+      "en_sha256": "c7f1bd3c702126bb5407e1dfe6b534fb4041dee073698aabeb50721397cdcce6",
+      "protected": false
+    },
+    {
+      "id": "u0222-045",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Harry C. Role = Researcher Project = BABYLON Product Smoker = No",
+      "en_sha256": "3c6f719ce84becc10768ab7502cd8daf6c76a6c9e5b2f12f1011d90377d27f97",
+      "protected": false
+    },
+    {
+      "id": "u0222-046",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Hacker = Yes Works-with = Jurgen L., Thomas D.",
+      "en_sha256": "c0ae49423f6cc6007acbb49bd2a38e1effb569e8cd38d27908a81105f2a0666e",
+      "protected": false
+    },
+    {
+      "id": "u0222-047",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Thomas D. Role = Researcher Project = EULISP Smoker = No Hacker =",
+      "en_sha256": "2d4342d6b3e4bed5bc274d3298452dd7ac1ca95b7c78c73fe423670a31fc91dd",
+      "protected": false
+    },
+    {
+      "id": "u0222-048",
+      "page": 222,
+      "kind": "image_label",
+      "en": "No Works-with = Jurgen L., Harry B.",
+      "en_sha256": "69d79c8ac5aa2e3bd36ec0ccdae586e52b9980caec3eec5feb007e501c95c24d",
+      "protected": false
+    },
+    {
+      "id": "u0222-049",
+      "page": 222,
+      "kind": "image_label",
+      "en": "Ulrike U. Role = secretary Smoker = No Hacker = No Works-with =",
+      "en_sha256": "256ebd8961143757849262148a0dc39cf953381bd3c30dce68c2e0e372706f94",
+      "protected": false
+    },
+    {
+      "id": "u0222-050",
+      "page": 222,
+      "kind": "image_label",
+      "en": "[para 42] ASERTI",
+      "en_sha256": "7ba1321c9e38840b6fbed1d4494f818fbb25a7dfde9752fcf4d96ba046001620",
+      "protected": false
+    },
+    {
+      "id": "u0222-051",
+      "page": 222,
+      "kind": "image_label",
+      "en": "[para 36] Autonomous Systems",
+      "en_sha256": "d913dd16ebc1bc595fdaa969626647307dd65c107e3aa6fea79d1387f4e743a4",
+      "protected": false
+    },
+    {
+      "id": "u0222-052",
+      "page": 222,
+      "kind": "image_label",
+      "en": "[para 20] BABYLON",
+      "en_sha256": "3b8ad94b0a9479c6ba2413990698230321792f58a6809fdedf5dd689e81168ad",
+      "protected": false
+    },
+    {
+      "id": "u0222-053",
+      "page": 222,
+      "kind": "image_label",
+      "en": "[para 22] EULISP",
+      "en_sha256": "5f22af9ea04d7658b758d01574bf9a11324a41e8d2da96231f7b90044ab2fa15",
+      "protected": false
+    },
+    {
+      "id": "u0222-054",
+      "page": 222,
+      "kind": "image_label",
+      "en": "[para 16] KRITON",
+      "en_sha256": "674fed7406cdf83b2ea29b0e0da28abaacb7c8d98a5b98d87e7eef1f57c75818",
+      "protected": false
+    },
+    {
+      "id": "u0222-055",
+      "page": 222,
+      "kind": "image_label",
+      "en": "[para 26] Manager",
+      "en_sha256": "4456e313fba547697cf343f64503988f46e145a3d6c59a5aade370a021b0eb0d",
+      "protected": false
+    },
+    {
+      "id": "u0222-056",
+      "page": 222,
+      "kind": "image_label",
+      "en": "[para 28] MLT",
+      "en_sha256": "f0d09fc2073958fd22070cc4d74aa317befaa4bb9bd53511d8e80c0ce274a272",
+      "protected": false
+    },
+    {
+      "id": "u0222-057",
+      "page": 222,
+      "kind": "caption",
+      "en": "Figure 8.2 Marking up domain terms in the office-assignment material.",
+      "en_sha256": "97ea29d0e861f6446ecfe374d4a8a147c27bb167dc45b037908d551f38c0aef2",
+      "protected": false
+    },
+    {
+      "id": "u0222-058",
+      "page": 222,
+      "kind": "paragraph",
+      "en": "Marking up the protocol In using PC-PACK on the example, we need to use a so-called protocol editor to mark-up appropriate words. There are various color-coded markers available. In Figure 8.2 a snapshot of the protocol editor is shown. For the moment, only the concept, attribute, and value markers are used.",
+      "en_sha256": "3ece47c2d58445a37cecc75aa6bdd9666d869c2d4e6d0e175394b664cc216409",
+      "protected": false
+    },
+    {
+      "id": "u0222-059",
+      "page": 222,
+      "kind": "paragraph",
+      "en": "In the introductory material we can markup terms such as “office” and the terms related to the type of work: head-of-group, head-of-project, manager, secretary, and researcher. These terms are marked as concepts. In addition, individual people and offices are marked as concepts. At this stage we are not yet making a distinction between concepts and instances. The term “concept” is used here in a sloppy way.",
+      "en_sha256": "1a9dd039bd8823af818f4e4ee04445850ceaeff3ec04bbeadd15f03eec2117e8",
+      "protected": false
+    },
+    {
+      "id": "u0223-001",
+      "page": 223,
+      "kind": "running_header",
+      "en": "Chapter 8",
+      "en_sha256": "899522b4bde11bcf0bd7ff2341a4f1e26eb4141a6073a023d83d969f22f97f1f",
+      "protected": false
+    },
+    {
+      "id": "u0223-002",
+      "page": 223,
+      "kind": "page_number",
+      "en": "206",
+      "en_sha256": "5cf4e26bd3d87da5e03f80a43a64f1220a1f4ba9e1d6348caea83c06353c3f39",
+      "protected": true
+    },
+    {
+      "id": "u0223-003",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "Other terms can be marked as potential “attributes,” such as the project a person is working on, whether someone is a smoker, and the size and location of a room. Within this tool, the attributes are just identified and not connected to concepts yet. In fact, this should really be seen as a first structuring of raw material. An attribute could easily become a relation in the final domain schema (e.g., the “project” attribute).",
+      "en_sha256": "b1523a34c4581376c1e7cb48e50c4116e9a09587cdb511e328e4486685cec12c",
+      "protected": false
+    },
+    {
+      "id": "u0223-004",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "Finally, some terms can be marked as attribute values. In this scenario example values are large, single, and does-not-smoke, Again, these values might well become full concepts in the final schema.",
+      "en_sha256": "f6b5ee0186b0180eddf3bd3812cd816bfec4d6ed91cca15379c94255e04fe819",
+      "protected": false
+    },
+    {
+      "id": "u0223-005",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "Sometimes when marking up a protocol there is a need to add small annotations, perhaps to clarify why a particular marking-up choice was made or to elaborate on a topic. PC-PACK’s protocol editor supports this by providing Post-it-type annotations for terms.",
+      "en_sha256": "1564b575bb6b9d50aceeedbb6ccee4de1969e1c9d8cfd6edca136d8670ff5900",
+      "protected": false
+    },
+    {
+      "id": "u0223-006",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "Laddering tool PC-PACK contains a tool for performing laddering. The first task in the example will be to create a concept tree to form a useful knowledge structure from the concepts identified. The resulting diagram is shown in Figure 8.3. First, a hierarchy of people, with the management structure and people’s roles, has been created by dragging and dropping the appropriate lower-level concepts marked up in the protocol. A similar method is followed to place all of the room names under the superclass ”Offices.”",
+      "en_sha256": "e6ee66d5d13a2fd6de3be96c0e5389bb300cb2eb2ae960e33a5934ef334a4321",
+      "protected": false
+    },
+    {
+      "id": "u0223-007",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "The next task is to use the laddering tool to structure the attributes elicited from the protocol. For this purpose the laddering tool has an “attribute” mode (see Figure 8.4). The attributes are represented through a parent node, with possible attribute values as children. Not all values may be present as markups in the domain material, but the knowledge analyst is free to add additional attributes and values.",
+      "en_sha256": "2a3dfe5e485c572e976ac1d34c155e197ddb637850bc6816b1e3e75088d13ccb",
+      "protected": false
+    },
+    {
+      "id": "u0223-008",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "In Figure 8.4 we see five attributes that have been identified: role, smoker, gender, size, and location. “Gender” was entered directly by the knowledge engineer. The same holds for the attribute “role,” which was added to model information also represented in the management hierarchy,",
+      "en_sha256": "cd357b2d11f7e0415c880b34201215e61c6b27ff373ea5d97badfe0ad3494385",
+      "protected": false
+    },
+    {
+      "id": "u0223-009",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "The other attributes stem from markups in the material. For some attributes only one value is mentioned in the transcript, e.g., central for the “location” attribute. It is usually easy to come up with alternative values through common sense (e.g., non-central). This can also be noted as a specific question for the next structured interview (“can you tell me what kind of locations you distinguish for rooms?”). This is typical of elicitation: the (provisional) knowledge structures the analysts build are subsequently used to focus the elicitation of expertise data.",
+      "en_sha256": "738626a206f0d645527ef4f8cc558eab075a224c4ad2fb4e94007ef0a0829299",
+      "protected": false
+    },
+    {
+      "id": "u0223-010",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "The newly defined attributes can now be used in the previously defined concept ladder. Three attributes (smoker, gender, and role) can be attached to the person concept; the other two attributes (size, location) contain information related to offices.",
+      "en_sha256": "e29110cc7d2d2d8dbcfef963105c748a50b79d6a030a5a8bf65d28b0685cdb75",
+      "protected": false
+    },
+    {
+      "id": "u0223-011",
+      "page": 223,
+      "kind": "paragraph",
+      "en": "Card-sort tool The card sort tool supports the concept sorting technique. A snapshot of this tool is shown in Figure 8.5. The card sort tool is most effective when sorting an entire set of concepts along a new dimension. As an example, we can add a new dimension to the",
+      "en_sha256": "6859fe9fc31649b0ecc18ee2395bec2ceaabc9077b5784d666df0faf0d4eb046",
+      "protected": false
+    },
+    {
+      "id": "u0224-001",
+      "page": 224,
+      "kind": "running_header",
+      "en": "Knowledge-Elicitation Techniques",
+      "en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "protected": false
+    },
+    {
+      "id": "u0224-002",
+      "page": 224,
+      "kind": "page_number",
+      "en": "207",
+      "en_sha256": "968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a",
+      "protected": true
+    },
+    {
+      "id": "u0224-003",
+      "page": 224,
+      "kind": "image_label",
+      "en": "PC PACK Laddering Tool - Ladder Concepts",
+      "en_sha256": "6f6b67dafa0e3dba590011173218b24098e05635c79b74f70360be6870910a08",
+      "protected": false
+    },
+    {
+      "id": "u0224-004",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Laddering",
+      "en_sha256": "f6a2a735eea482a6be1252cbe8447d264845c276f1054797307af17c49daf7af",
+      "protected": false
+    },
+    {
+      "id": "u0224-005",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Elicit",
+      "en_sha256": "d7688af87d208260c0e570966ff064a69af95d0f127183b67cbacf8ca6dd1e47",
+      "protected": false
+    },
+    {
+      "id": "u0224-006",
+      "page": 224,
+      "kind": "image_label",
+      "en": "View",
+      "en_sha256": "dcc839a4015c4b7dd9db959a8f757833b8adb92462a751b973386e453c6d58a3",
+      "protected": false
+    },
+    {
+      "id": "u0224-007",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Tool",
+      "en_sha256": "2e53bdcd0740867b597599e733c04a994f55fb17c89a61595183a001742e5705",
+      "protected": false
+    },
+    {
+      "id": "u0224-008",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Help",
+      "en_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+      "protected": false
+    },
+    {
+      "id": "u0224-009",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Attributes",
+      "en_sha256": "4b0ed88f7d99420fb3ba2c68e20992280f6dcac4afaf32da17bee89c656c2ccf",
+      "protected": false
+    },
+    {
+      "id": "u0224-010",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Concepts",
+      "en_sha256": "0d0a8c6df3ace225e9a8e34274e5c1c1116d1db8319aa5357a8448e8a9ad732f",
+      "protected": false
+    },
+    {
+      "id": "u0224-011",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Role",
+      "en_sha256": "14736a2eb9f4159f4b6b86f192c3c222243fd9659aadf2ecc0139e3d72bed85c",
+      "protected": false
+    },
+    {
+      "id": "u0224-012",
+      "page": 224,
+      "kind": "image_label",
+      "en": "secretary",
+      "en_sha256": "a8148532caf684760a38c6e5100fe4742cbe0c0030df36ad74a71abbad4d8369",
+      "protected": false
+    },
+    {
+      "id": "u0224-013",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Manager",
+      "en_sha256": "8b2085f74dfa9c78a23b7d573c23d27d6d0b0e50c82a9b13138b193325be3814",
+      "protected": false
+    },
+    {
+      "id": "u0224-014",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Researcher",
+      "en_sha256": "918fcd73c354a24535c25b8bcdcc9bbaf752f6c93acd51ca80c69d62fce901db",
+      "protected": false
+    },
+    {
+      "id": "u0224-015",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Project",
+      "en_sha256": "985959785319747668373cc6dee294b11db782b03cdd90a2851fbdc0637c6b7b",
+      "protected": false
+    },
+    {
+      "id": "u0224-016",
+      "page": 224,
+      "kind": "image_label",
+      "en": "RESPECT",
+      "en_sha256": "65e42f89bc811c4b83a7cf1df9983652832cb8786fe06f255e02f097ebbc0b4c",
+      "protected": false
+    },
+    {
+      "id": "u0224-017",
+      "page": 224,
+      "kind": "image_label",
+      "en": "KRITON",
+      "en_sha256": "2841c919b78079ad33de0d9d87622f37ae1abf56b97bd9d5de80f5f5db2a3b41",
+      "protected": false
+    },
+    {
+      "id": "u0224-018",
+      "page": 224,
+      "kind": "image_label",
+      "en": "TUTOR2000",
+      "en_sha256": "7838dd88120589ec85a9b8c7a126afa9c237eacb2a597609cd5fba8fc4baf121",
+      "protected": false
+    },
+    {
+      "id": "u0224-019",
+      "page": 224,
+      "kind": "image_label",
+      "en": "BABYLON",
+      "en_sha256": "9849f11442130f51e248dad06b9b79b45eaac9182f1d8d42bbe7574e40eba709",
+      "protected": false
+    },
+    {
+      "id": "u0224-020",
+      "page": 224,
+      "kind": "image_label",
+      "en": "EULISP",
+      "en_sha256": "6c51ed70b32b756c55832a47e6cc1bb2186e08f5db2bf438b6890b239edbfaae",
+      "protected": false
+    },
+    {
+      "id": "u0224-021",
+      "page": 224,
+      "kind": "image_label",
+      "en": "MLT",
+      "en_sha256": "7888f80befb16c2061f94cfdcc5bf5a657dcce7215bb18d9c1061e7a0746c77a",
+      "protected": false
+    },
+    {
+      "id": "u0224-022",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Autonomous Sy",
+      "en_sha256": "8983e2e3063dcf783b26b5524849e8b4e504ea2078f053e05a2ac1d48c524ac6",
+      "protected": false
+    },
+    {
+      "id": "u0224-023",
+      "page": 224,
+      "kind": "image_label",
+      "en": "ASERTI",
+      "en_sha256": "a1e9045ebd202a15fd8b9af5d8e15a9f59eddffe7fcafde5763765e92dd2462f",
+      "protected": false
+    },
+    {
+      "id": "u0224-024",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Smoker",
+      "en_sha256": "119096d2823dd87da52f1eae54e26da827bb364824589cd216fd9191d363d2ff",
+      "protected": false
+    },
+    {
+      "id": "u0224-025",
+      "page": 224,
+      "kind": "image_label",
+      "en": "does smoke",
+      "en_sha256": "b754c488cc0b1a6360c8fc21bfc2b87037105dc66b752009e3c0cf3d7a037e85",
+      "protected": false
+    },
+    {
+      "id": "u0224-026",
+      "page": 224,
+      "kind": "image_label",
+      "en": "does not smoke",
+      "en_sha256": "776a0a088f59a0620d225c43ee6a86d160a16f4b2786cf6cb826341a9d5691e5",
+      "protected": false
+    },
+    {
+      "id": "u0224-027",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Hacker",
+      "en_sha256": "bda73679ff0137edc8e4ec93be4c9f59344a920e10958cf172d96643f9822f0a",
+      "protected": false
+    },
+    {
+      "id": "u0224-028",
+      "page": 224,
+      "kind": "image_label",
+      "en": "does hack",
+      "en_sha256": "465956e2fdeddd3be1d588fe346716208da4eb6c8f1b31cabe7e8f3d1d900ab6",
+      "protected": false
+    },
+    {
+      "id": "u0224-029",
+      "page": 224,
+      "kind": "image_label",
+      "en": "does not hack",
+      "en_sha256": "db4260865fdde46c8d7ffd5d9d47216c93c53a4907d9b328abe37ffd9ec024e4",
+      "protected": false
+    },
+    {
+      "id": "u0224-030",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Room size",
+      "en_sha256": "b0e831c411476f29bf69b70b7d79e80bec2184dfcb6d5d6f7c9ac62a6dc22e3b",
+      "protected": false
+    },
+    {
+      "id": "u0224-031",
+      "page": 224,
+      "kind": "image_label",
+      "en": "single",
+      "en_sha256": "947f187506f7629c81c81879a2cb2256455038e4ac770091d897fa0a8b945e3b",
+      "protected": false
+    },
+    {
+      "id": "u0224-032",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Large",
+      "en_sha256": "ab80540d98d274565e355f59f0683df6fb23ff86f735a6f8da60020d3ce05d7b",
+      "protected": false
+    },
+    {
+      "id": "u0224-033",
+      "page": 224,
+      "kind": "image_label",
+      "en": "(object)",
+      "en_sha256": "9df0031d31a57eb6b0cdd3cdab2851065952eda81d373b10824b83f0ee4cd84f",
+      "protected": false
+    },
+    {
+      "id": "u0224-034",
+      "page": 224,
+      "kind": "image_label",
+      "en": "People",
+      "en_sha256": "7db20897053bb2780b9b706e5505227b005de80c236e4a4836aab37a3a7bb298",
+      "protected": false
+    },
+    {
+      "id": "u0224-035",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Offices",
+      "en_sha256": "11e36f72a8b01a5f20a2347ed28fb791cd8e0957f543ee77507053bcbdf1ca8d",
+      "protected": false
+    },
+    {
+      "id": "u0224-036",
+      "page": 224,
+      "kind": "image_label",
+      "en": "head of group",
+      "en_sha256": "09ddde6e9c31c94b8d987c6cd78ad91a30bbfcc4316cadff07718df2a499eb53",
+      "protected": false
+    },
+    {
+      "id": "u0224-037",
+      "page": 224,
+      "kind": "image_label",
+      "en": "managers",
+      "en_sha256": "e6ef1856e376fff10d5159f5f6f5a8d35cb7032a3954c32a616ab9b91e7d19d3",
+      "protected": false
+    },
+    {
+      "id": "u0224-038",
+      "page": 224,
+      "kind": "image_label",
+      "en": "secretaries",
+      "en_sha256": "58225069a2d27a7efaa70f9b581254a7f3fc48b139fbdd1eaac54e787dc62b1e",
+      "protected": false
+    },
+    {
+      "id": "u0224-039",
+      "page": 224,
+      "kind": "image_label",
+      "en": "head of project",
+      "en_sha256": "0e97c9b38a1c5ff4ba5955c248dd894de3f25e4d6fbc19bee00b10ee2dea9b24",
+      "protected": false
+    },
+    {
+      "id": "u0224-040",
+      "page": 224,
+      "kind": "image_label",
+      "en": "staff",
+      "en_sha256": "1562206543da764123c21bd524674f0a8aaf49c8a89744c97352fe677f7e4006",
+      "protected": false
+    },
+    {
+      "id": "u0224-041",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Thomas D.",
+      "en_sha256": "cfb2547a2dbeb1ae5f7828800563fb9b9a964896416ad6152215095edb9c9c1c",
+      "protected": false
+    },
+    {
+      "id": "u0224-042",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Eva I.",
+      "en_sha256": "597c01dd44ffdc63e20e6f95191f4a5b6cfa56b1f2df12c3ad952839c603da74",
+      "protected": false
+    },
+    {
+      "id": "u0224-043",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Monika X.",
+      "en_sha256": "38358bb8328cb85d413d6ef453a8d287e8c2e90b9c202a3d1a3eaf3da7242d39",
+      "protected": false
+    },
+    {
+      "id": "u0224-044",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Ulrike U.",
+      "en_sha256": "6a761b128f5e5b27204dbeb2dda6ffa7fd8b8e0e8ac7df96d9caf0bd59b006c3",
+      "protected": false
+    },
+    {
+      "id": "u0224-045",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Katharina N.",
+      "en_sha256": "50a9432a08f301bb5ac3eaea0cb78f0a8f8c1cf3651aca0a7aee1dd0c328faea",
+      "protected": false
+    },
+    {
+      "id": "u0224-046",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Joachim I.",
+      "en_sha256": "fa66beb27f07c6eef0ebc607878e5f1feb15316c162527e01af93070503e82a2",
+      "protected": false
+    },
+    {
+      "id": "u0224-047",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Hans W.",
+      "en_sha256": "125c28e9d4f30138596f7c9d097770b45d0fc883a790223905a29242812919cb",
+      "protected": false
+    },
+    {
+      "id": "u0224-048",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Werner L.",
+      "en_sha256": "a15e62b0780782054ff0719d6f7de9ccfc570efe5263ddc88ccd3b275185b0ba",
+      "protected": false
+    },
+    {
+      "id": "u0224-049",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Marc M.",
+      "en_sha256": "7325024fbb6439c24988de92dd788b75650b00ff46fdf901ea3e7b283579aa80",
+      "protected": false
+    },
+    {
+      "id": "u0224-050",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Andy L.",
+      "en_sha256": "cb87975934d65d9d6663f356adf0b8d4bbe6b28bf642db0db02271a14aed4037",
+      "protected": false
+    },
+    {
+      "id": "u0224-051",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Harry C.",
+      "en_sha256": "af96fe327739cd58e8d5e686c5d825fe885eb5f29d04d764f70ac5b864e9827d",
+      "protected": false
+    },
+    {
+      "id": "u0224-052",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Jurgen L.",
+      "en_sha256": "c77843a2455c8cf03ff2a4960fe92038e64e53fbe6565b9cd6216d6de6cbef94",
+      "protected": false
+    },
+    {
+      "id": "u0224-053",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Angi W.",
+      "en_sha256": "e4c3a0415ba20ec59576096fe96754eb19ed13ebcb1f72608577dbea68ea8852",
+      "protected": false
+    },
+    {
+      "id": "u0224-054",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Michael T.",
+      "en_sha256": "53ae4d5e8222e08558996757e6bd112b1fe9f0824ca58a9f597b5738478ddbfb",
+      "protected": false
+    },
+    {
+      "id": "u0224-055",
+      "page": 224,
+      "kind": "image_label",
+      "en": "Uwe T.",
+      "en_sha256": "3f9f567dd9c2e35b0974a512734db37e6cb422376cd91d93df1e9a38d5fbff4f",
+      "protected": false
+    },
+    {
+      "id": "u0224-056",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-123",
+      "en_sha256": "622f979abaef4ce0c646cd6725aaa6b272f7933b7b58dbc83547564f7bd639f7",
+      "protected": false
+    },
+    {
+      "id": "u0224-057",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-122",
+      "en_sha256": "04ecf368c4b9f2f7b10fb2becd844e6549ab13c7e3e1bbd055984ccbdf2d8e67",
+      "protected": false
+    },
+    {
+      "id": "u0224-058",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-121",
+      "en_sha256": "a6e0d95eff5be273702dac826498ceed2c62af8cc49d6768fc458f7613fe58a7",
+      "protected": false
+    },
+    {
+      "id": "u0224-059",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-120",
+      "en_sha256": "5ac67a0343a177f8cc6ef9931dc3673cefb018c9af59fb0d1657466bd6c4cd13",
+      "protected": false
+    },
+    {
+      "id": "u0224-060",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-119",
+      "en_sha256": "ab77948047b08b5a4872f88a20f42ed2a56a35016e6b061f682099991d1b27c5",
+      "protected": false
+    },
+    {
+      "id": "u0224-061",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-117",
+      "en_sha256": "1a3bbdbc2d93fe75eece98ae39ca807cfb9ae990ba7aabae05e4cfded4466dee",
+      "protected": false
+    },
+    {
+      "id": "u0224-062",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-113",
+      "en_sha256": "3b54d9138dce63d1cc8a7e968755bea46f1dbc79a0ec5286753433e013ffb6a1",
+      "protected": false
+    },
+    {
+      "id": "u0224-063",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-114",
+      "en_sha256": "bee47c8b3c96099ae26811c28a5b0172d0fc12832cb267550487767080dfbfdd",
+      "protected": false
+    },
+    {
+      "id": "u0224-064",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-115",
+      "en_sha256": "b24e2396dadba3b7aeb9b6a10016137f0f5e259740ed103d9f684a1b1b5ccc6e",
+      "protected": false
+    },
+    {
+      "id": "u0224-065",
+      "page": 224,
+      "kind": "image_label",
+      "en": "C5-116",
+      "en_sha256": "040cd8acc2355f592096d2a261f1f7702a75ded5348d8a61f67c29bb7bd280c1",
+      "protected": false
+    },
+    {
+      "id": "u0224-066",
+      "page": 224,
+      "kind": "image_label",
+      "en": "PC PACK Sisyphus I Demonstration - Version 3 (Mon Jul 29 04:48:32 1996); PC PACK Laddering Tool vR2.11",
+      "en_sha256": "c7337a81271fe4c6c71d8b72783349d6ab38083ffe65531f87d8ac18f0593d03",
+      "protected": false
+    },
+    {
+      "id": "u0224-067",
+      "page": 224,
+      "kind": "caption",
+      "en": "Figure 8.3 A ladder of objects involved in the office-assignment problem.",
+      "en_sha256": "b24252f047742a27454c17fba9dc40d145e22ae3f7fdaf13639f04ba9d8efbc1",
+      "protected": false
+    },
+    {
+      "id": "u0224-068",
+      "page": 224,
+      "kind": "paragraph",
+      "en": "knowledge base: hacker. This dimension is suggested by protocol fragment 8a, in which the expert considers personal features related to implementing systems. New sorting piles must now be elicited for the values of “hacker.” These values are does-hack and does-not-hack. The result is shown in Figure 8.5. The new dimension is added as an attribute to the existing set of attributes.",
+      "en_sha256": "8d9962e62f4d5d0bbba539374c68a430167c8d6d7c380752627d2e6155153268",
+      "protected": false
+    },
+    {
+      "id": "u0225-001",
+      "page": 225,
+      "kind": "running_header",
+      "en": "Chapter 8",
+      "en_sha256": "899522b4bde11bcf0bd7ff2341a4f1e26eb4141a6073a023d83d969f22f97f1f",
+      "protected": false
+    },
+    {
+      "id": "u0225-002",
+      "page": 225,
+      "kind": "page_number",
+      "en": "208",
+      "en_sha256": "8df66f64b57424391d363fd6b811fed3c430c77597da265025728bd637bad804",
+      "protected": true
+    },
+    {
+      "id": "u0225-003",
+      "page": 225,
+      "kind": "image_label",
+      "en": "PC PACK Laddering Tool - Ladder Attributes",
+      "en_sha256": "3eca36c865158716c3bb304b2cc17f0f8039de7f604ef90bb05ea9b0470709b2",
+      "protected": false
+    },
+    {
+      "id": "u0225-004",
+      "page": 225,
+      "kind": "image_label",
+      "en": "Laddering",
+      "en_sha256": "f6a2a735eea482a6be1252cbe8447d264845c276f1054797307af17c49daf7af",
+      "protected": false
+    },
+    {
+      "id": "u0225-005",
+      "page": 225,
+      "kind": "image_label",
+      "en": "Elicit",
+      "en_sha256": "d7688af87d208260c0e570966ff064a69af95d0f127183b67cbacf8ca6dd1e47",
+      "protected": false
+    },
+    {
+      "id": "u0225-006",
+      "page": 225,
+      "kind": "image_label",
+      "en": "View",
+      "en_sha256": "dcc839a4015c4b7dd9db959a8f757833b8adb92462a751b973386e453c6d58a3",
+      "protected": false
+    },
+    {
+      "id": "u0225-007",
+      "page": 225,
+      "kind": "image_label",
+      "en": "Tool",
+      "en_sha256": "2e53bdcd0740867b597599e733c04a994f55fb17c89a61595183a001742e5705",
+      "protected": false
+    },
+    {
+      "id": "u0225-008",
+      "page": 225,
+      "kind": "image_label",
+      "en": "Help",
+      "en_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+      "protected": false
+    },
+    {
+      "id": "u0225-009",
+      "page": 225,
+      "kind": "image_label",
+      "en": "Attributes",
+      "en_sha256": "4b0ed88f7d99420fb3ba2c68e20992280f6dcac4afaf32da17bee89c656c2ccf",
+      "protected": false
+    },
+    {
+      "id": "u0225-010",
+      "page": 225,
+      "kind": "image_label",
+      "en": "(object)",
+      "en_sha256": "9df0031d31a57eb6b0cdd3cdab2851065952eda81d373b10824b83f0ee4cd84f",
+      "protected": false
+    },
+    {
+      "id": "u0225-011",
+      "page": 225,
+      "kind": "image_label",
+      "en": "role",
+      "en_sha256": "4b168d88dc872a7753c2bc35b36a2d4249487af55baf78f247f38cae2fe962da",
+      "protected": false
+    },
+    {
+      "id": "u0225-012",
+      "page": 225,
+      "kind": "image_label",
+      "en": "smoker",
+      "en_sha256": "5d56039c42c9e9dd8c4ac940bf1116f02d6da1109a2b0698f00227cbb75413c8",
+      "protected": false
+    },
+    {
+      "id": "u0225-013",
+      "page": 225,
+      "kind": "image_label",
+      "en": "gender",
+      "en_sha256": "de9feaea8b66f7ba74845ee5fc156cdd22e8e4533de13ca76d71ac495da358ff",
+      "protected": false
+    },
+    {
+      "id": "u0225-014",
+      "page": 225,
+      "kind": "image_label",
+      "en": "size",
+      "en_sha256": "ccdcbe846f3da4eb044fbdf64bf6b57902388ab72fb0c852ba72280f8d478b40",
+      "protected": false
+    },
+    {
+      "id": "u0225-015",
+      "page": 225,
+      "kind": "image_label",
+      "en": "location",
+      "en_sha256": "e6eaea18e885e1078829b56df34896be5ab51439e8f0ba00cb1624b2c572c10e",
+      "protected": false
+    },
+    {
+      "id": "u0225-016",
+      "page": 225,
+      "kind": "image_label",
+      "en": "secretary",
+      "en_sha256": "a8148532caf684760a38c6e5100fe4742cbe0c0030df36ad74a71abbad4d8369",
+      "protected": false
+    },
+    {
+      "id": "u0225-017",
+      "page": 225,
+      "kind": "image_label",
+      "en": "manager",
+      "en_sha256": "6ee4a469cd4e91053847f5d3fcb61dbcc91e8f0ef10be7748da4c4a1ba382d17",
+      "protected": false
+    },
+    {
+      "id": "u0225-018",
+      "page": 225,
+      "kind": "image_label",
+      "en": "researcher",
+      "en_sha256": "3588bb7219b1faa3d01f132a0c60a394258ccc3049d8e4a243b737e62524d147",
+      "protected": false
+    },
+    {
+      "id": "u0225-019",
+      "page": 225,
+      "kind": "image_label",
+      "en": "yes",
+      "en_sha256": "8a798890fe93817163b10b5f7bd2ca4d25d84c52739a645a889c173eee7d9d3d",
+      "protected": false
+    },
+    {
+      "id": "u0225-020",
+      "page": 225,
+      "kind": "image_label",
+      "en": "no",
+      "en_sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "protected": false
+    },
+    {
+      "id": "u0225-021",
+      "page": 225,
+      "kind": "image_label",
+      "en": "M",
+      "en_sha256": "08f271887ce94707da822d5263bae19d5519cb3614e0daedc4c7ce5dab7473f1",
+      "protected": false
+    },
+    {
+      "id": "u0225-022",
+      "page": 225,
+      "kind": "image_label",
+      "en": "F",
+      "en_sha256": "f67ab10ad4e4c53121b6a5fe4da9c10ddee905b978d3788d2723d7bfacbe28a9",
+      "protected": false
+    },
+    {
+      "id": "u0225-023",
+      "page": 225,
+      "kind": "image_label",
+      "en": "single",
+      "en_sha256": "947f187506f7629c81c81879a2cb2256455038e4ac770091d897fa0a8b945e3b",
+      "protected": false
+    },
+    {
+      "id": "u0225-024",
+      "page": 225,
+      "kind": "image_label",
+      "en": "large",
+      "en_sha256": "d35c416a85b807e9b5384915d6ebb4a9f7352713efd89857b45a242f473728a9",
+      "protected": false
+    },
+    {
+      "id": "u0225-025",
+      "page": 225,
+      "kind": "image_label",
+      "en": "central",
+      "en_sha256": "8cb6279a8e1b12a9677497cc5c71e90337f2dfad637b35a9d1be0b0668a85f06",
+      "protected": false
+    },
+    {
+      "id": "u0225-026",
+      "page": 225,
+      "kind": "image_label",
+      "en": "non-central",
+      "en_sha256": "41400e181c9607baa2acc97748a38201ca6ad9bf8579eae783f7354ab1aac413",
+      "protected": false
+    },
+    {
+      "id": "u0225-027",
+      "page": 225,
+      "kind": "image_label",
+      "en": "PC PACK Sisyphus I Demonstration - Version 3 (Mon Jul 29 04:48:32 1996); PC PACK Laddering",
+      "en_sha256": "a55ddd8832d79e794f3bc57b139873f8a241b5933bf63a553d0e6102ff307371",
+      "protected": false
+    },
+    {
+      "id": "u0225-028",
+      "page": 225,
+      "kind": "caption",
+      "en": "Figure 8.4 A ladder of objects involved in the office-assignment problem.",
+      "en_sha256": "487100377684c42ac57ab10863df78427f9bb64f18765eb17b446d359b4c77c5",
+      "protected": false
+    },
+    {
+      "id": "u0225-029",
+      "page": 225,
+      "kind": "paragraph",
+      "en": "Repertory-grid tool In Figure 8.6 we see a sample grid for the office-assignment task. Along the horizontal axis we see a set of concepts within which we want to find some new distinguishing features. Along the vertical axis we see a selection of attributes that are thought to be relevant to this group of concepts. Not all attributes identified in the laddering tool will necessarily be relevant to the grid being constructed. For this example we can use smoker, hacker, gender, and role.",
+      "en_sha256": "981eeafbb8bfad6503f4255494d3539e22c9c13559dc37b975e82eb40048f168",
+      "protected": false
+    },
+    {
+      "id": "u0225-030",
+      "page": 225,
+      "kind": "paragraph",
+      "en": "With all the constructs added, you are now ready to begin rating the elements. The process of rating each construct is as simple as clicking in the box at the desired point along the scale. Using the information from the protocol text, go through the constructs rating the values. For binary constructs, such as smoker/nonsmoker, it is usual to give a score at one of the poles. However, it can be seen that under certain circumstances, for example, if more knowledge were available, binary constructs like smoking can become more continuous, for instance, a rating of number of cigarettes smoked per day. For the ”role” construct a way to rate secretary, manager, head of group, head of project, and researcher must be",
+      "en_sha256": "257341dad7ffb98b8b4b9d4617399e3161aa73824dbef3fe28d7f5451e9e597c",
+      "protected": false
+    },
+    {
+      "id": "u0226-001",
+      "page": 226,
+      "kind": "running_header",
+      "en": "Knowledge-Elicitation Techniques",
+      "en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "protected": false
+    },
+    {
+      "id": "u0226-002",
+      "page": 226,
+      "kind": "page_number",
+      "en": "209",
+      "en_sha256": "83f814f7a92e365cbd79f9addceed185761a8d38a06a2d4350bb1fe4b7632b34",
+      "protected": true
+    },
+    {
+      "id": "u0226-003",
+      "page": 226,
+      "kind": "image_label",
+      "en": "PC PACK Card Sort Tool - All Concepts",
+      "en_sha256": "a839300e52561e9d5d5fb988b014dc5d166d7b4ec8abc5a6b4b416d863ef9e56",
+      "protected": false
+    },
+    {
+      "id": "u0226-004",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Cards",
+      "en_sha256": "a52fcbbc33644d315e787216b2237fa285c1811d68085140430e74f48f4cae57",
+      "protected": false
+    },
+    {
+      "id": "u0226-005",
+      "page": 226,
+      "kind": "image_label",
+      "en": "View",
+      "en_sha256": "dcc839a4015c4b7dd9db959a8f757833b8adb92462a751b973386e453c6d58a3",
+      "protected": false
+    },
+    {
+      "id": "u0226-006",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Tool",
+      "en_sha256": "2e53bdcd0740867b597599e733c04a994f55fb17c89a61595183a001742e5705",
+      "protected": false
+    },
+    {
+      "id": "u0226-007",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Help",
+      "en_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+      "protected": false
+    },
+    {
+      "id": "u0226-008",
+      "page": 226,
+      "kind": "image_label",
+      "en": "role",
+      "en_sha256": "4b168d88dc872a7753c2bc35b36a2d4249487af55baf78f247f38cae2fe962da",
+      "protected": false
+    },
+    {
+      "id": "u0226-009",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Project",
+      "en_sha256": "985959785319747668373cc6dee294b11db782b03cdd90a2851fbdc0637c6b7b",
+      "protected": false
+    },
+    {
+      "id": "u0226-010",
+      "page": 226,
+      "kind": "image_label",
+      "en": "smoker",
+      "en_sha256": "5d56039c42c9e9dd8c4ac940bf1116f02d6da1109a2b0698f00227cbb75413c8",
+      "protected": false
+    },
+    {
+      "id": "u0226-011",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Hacker",
+      "en_sha256": "bda73679ff0137edc8e4ec93be4c9f59344a920e10958cf172d96643f9822f0a",
+      "protected": false
+    },
+    {
+      "id": "u0226-012",
+      "page": 226,
+      "kind": "image_label",
+      "en": "size",
+      "en_sha256": "ccdcbe846f3da4eb044fbdf64bf6b57902388ab72fb0c852ba72280f8d478b40",
+      "protected": false
+    },
+    {
+      "id": "u0226-013",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Hacker",
+      "en_sha256": "bda73679ff0137edc8e4ec93be4c9f59344a920e10958cf172d96643f9822f0a",
+      "protected": false
+    },
+    {
+      "id": "u0226-014",
+      "page": 226,
+      "kind": "image_label",
+      "en": "does hack",
+      "en_sha256": "465956e2fdeddd3be1d588fe346716208da4eb6c8f1b31cabe7e8f3d1d900ab6",
+      "protected": false
+    },
+    {
+      "id": "u0226-015",
+      "page": 226,
+      "kind": "image_label",
+      "en": "does not hack",
+      "en_sha256": "db4260865fdde46c8d7ffd5d9d47216c93c53a4907d9b328abe37ffd9ec024e4",
+      "protected": false
+    },
+    {
+      "id": "u0226-016",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Werner L.",
+      "en_sha256": "a15e62b0780782054ff0719d6f7de9ccfc570efe5263ddc88ccd3b275185b0ba",
+      "protected": false
+    },
+    {
+      "id": "u0226-017",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Marc M.",
+      "en_sha256": "7325024fbb6439c24988de92dd788b75650b00ff46fdf901ea3e7b283579aa80",
+      "protected": false
+    },
+    {
+      "id": "u0226-018",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Harry C.",
+      "en_sha256": "af96fe327739cd58e8d5e686c5d825fe885eb5f29d04d764f70ac5b864e9827d",
+      "protected": false
+    },
+    {
+      "id": "u0226-019",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Katharina N.",
+      "en_sha256": "50a9432a08f301bb5ac3eaea0cb78f0a8f8c1cf3651aca0a7aee1dd0c328faea",
+      "protected": false
+    },
+    {
+      "id": "u0226-020",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Jurgen L.",
+      "en_sha256": "c77843a2455c8cf03ff2a4960fe92038e64e53fbe6565b9cd6216d6de6cbef94",
+      "protected": false
+    },
+    {
+      "id": "u0226-021",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Michael T.",
+      "en_sha256": "53ae4d5e8222e08558996757e6bd112b1fe9f0824ca58a9f597b5738478ddbfb",
+      "protected": false
+    },
+    {
+      "id": "u0226-022",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Uwe T.",
+      "en_sha256": "3f9f567dd9c2e35b0974a512734db37e6cb422376cd91d93df1e9a38d5fbff4f",
+      "protected": false
+    },
+    {
+      "id": "u0226-023",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Ulrike U.",
+      "en_sha256": "6a761b128f5e5b27204dbeb2dda6ffa7fd8b8e0e8ac7df96d9caf0bd59b006c3",
+      "protected": false
+    },
+    {
+      "id": "u0226-024",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Eva I.",
+      "en_sha256": "597c01dd44ffdc63e20e6f95191f4a5b6cfa56b1f2df12c3ad952839c603da74",
+      "protected": false
+    },
+    {
+      "id": "u0226-025",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Monika X.",
+      "en_sha256": "38358bb8328cb85d413d6ef453a8d287e8c2e90b9c202a3d1a3eaf3da7242d39",
+      "protected": false
+    },
+    {
+      "id": "u0226-026",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Andy L.",
+      "en_sha256": "cb87975934d65d9d6663f356adf0b8d4bbe6b28bf642db0db02271a14aed4037",
+      "protected": false
+    },
+    {
+      "id": "u0226-027",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Thomas D.",
+      "en_sha256": "cfb2547a2dbeb1ae5f7828800563fb9b9a964896416ad6152215095edb9c9c1c",
+      "protected": false
+    },
+    {
+      "id": "u0226-028",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Angi W.",
+      "en_sha256": "e4c3a0415ba20ec59576096fe96754eb19ed13ebcb1f72608577dbea68ea8852",
+      "protected": false
+    },
+    {
+      "id": "u0226-029",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Hans W.",
+      "en_sha256": "125c28e9d4f30138596f7c9d097770b45d0fc883a790223905a29242812919cb",
+      "protected": false
+    },
+    {
+      "id": "u0226-030",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Joachim I.",
+      "en_sha256": "fa66beb27f07c6eef0ebc607878e5f1feb15316c162527e01af93070503e82a2",
+      "protected": false
+    },
+    {
+      "id": "u0226-031",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Unsorted",
+      "en_sha256": "30bf3d21c9e5c746dcf367a92725b93440df489bd4f66b099e7602490c041452",
+      "protected": false
+    },
+    {
+      "id": "u0226-032",
+      "page": 226,
+      "kind": "image_label",
+      "en": "People",
+      "en_sha256": "7db20897053bb2780b9b706e5505227b005de80c236e4a4836aab37a3a7bb298",
+      "protected": false
+    },
+    {
+      "id": "u0226-033",
+      "page": 226,
+      "kind": "image_label",
+      "en": "staff",
+      "en_sha256": "1562206543da764123c21bd524674f0a8aaf49c8a89744c97352fe677f7e4006",
+      "protected": false
+    },
+    {
+      "id": "u0226-034",
+      "page": 226,
+      "kind": "image_label",
+      "en": "head of group",
+      "en_sha256": "09ddde6e9c31c94b8d987c6cd78ad91a30bbfcc4316cadff07718df2a499eb53",
+      "protected": false
+    },
+    {
+      "id": "u0226-035",
+      "page": 226,
+      "kind": "image_label",
+      "en": "managers",
+      "en_sha256": "e6ef1856e376fff10d5159f5f6f5a8d35cb7032a3954c32a616ab9b91e7d19d3",
+      "protected": false
+    },
+    {
+      "id": "u0226-036",
+      "page": 226,
+      "kind": "image_label",
+      "en": "secretaries",
+      "en_sha256": "58225069a2d27a7efaa70f9b581254a7f3fc48b139fbdd1eaac54e787dc62b1e",
+      "protected": false
+    },
+    {
+      "id": "u0226-037",
+      "page": 226,
+      "kind": "image_label",
+      "en": "head of project",
+      "en_sha256": "0e97c9b38a1c5ff4ba5955c248dd894de3f25e4d6fbc19bee00b10ee2dea9b24",
+      "protected": false
+    },
+    {
+      "id": "u0226-038",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Undefined",
+      "en_sha256": "f02dfb7da82a40b055700e27ce61e0b3ad10985137f721e7a2c62b3dc3fbaf31",
+      "protected": false
+    },
+    {
+      "id": "u0226-039",
+      "page": 226,
+      "kind": "image_label",
+      "en": "Offices",
+      "en_sha256": "11e36f72a8b01a5f20a2347ed28fb791cd8e0957f543ee77507053bcbdf1ca8d",
+      "protected": false
+    },
+    {
+      "id": "u0226-040",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-123",
+      "en_sha256": "622f979abaef4ce0c646cd6725aaa6b272f7933b7b58dbc83547564f7bd639f7",
+      "protected": false
+    },
+    {
+      "id": "u0226-041",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-122",
+      "en_sha256": "04ecf368c4b9f2f7b10fb2becd844e6549ab13c7e3e1bbd055984ccbdf2d8e67",
+      "protected": false
+    },
+    {
+      "id": "u0226-042",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-121",
+      "en_sha256": "a6e0d95eff5be273702dac826498ceed2c62af8cc49d6768fc458f7613fe58a7",
+      "protected": false
+    },
+    {
+      "id": "u0226-043",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-120",
+      "en_sha256": "5ac67a0343a177f8cc6ef9931dc3673cefb018c9af59fb0d1657466bd6c4cd13",
+      "protected": false
+    },
+    {
+      "id": "u0226-044",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-119",
+      "en_sha256": "ab77948047b08b5a4872f88a20f42ed2a56a35016e6b061f682099991d1b27c5",
+      "protected": false
+    },
+    {
+      "id": "u0226-045",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-117",
+      "en_sha256": "1a3bbdbc2d93fe75eece98ae39ca807cfb9ae990ba7aabae05e4cfded4466dee",
+      "protected": false
+    },
+    {
+      "id": "u0226-046",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-113",
+      "en_sha256": "3b54d9138dce63d1cc8a7e968755bea46f1dbc79a0ec5286753433e013ffb6a1",
+      "protected": false
+    },
+    {
+      "id": "u0226-047",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-114",
+      "en_sha256": "bee47c8b3c96099ae26811c28a5b0172d0fc12832cb267550487767080dfbfdd",
+      "protected": false
+    },
+    {
+      "id": "u0226-048",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-115",
+      "en_sha256": "b24e2396dadba3b7aeb9b6a10016137f0f5e259740ed103d9f684a1b1b5ccc6e",
+      "protected": false
+    },
+    {
+      "id": "u0226-049",
+      "page": 226,
+      "kind": "image_label",
+      "en": "C5-116",
+      "en_sha256": "040cd8acc2355f592096d2a261f1f7702a75ded5348d8a61f67c29bb7bd280c1",
+      "protected": false
+    },
+    {
+      "id": "u0226-050",
+      "page": 226,
+      "kind": "image_label",
+      "en": "PC PACK Sisyphus I Demonstration - Version 5 (Mon Jul 29 07:48:04 1996); PC PACK Card Sort Tool vR2.11",
+      "en_sha256": "9826d22873244d9902846414f244f681fa9ecc50ca887feded83d1161c23433a",
+      "protected": false
+    },
+    {
+      "id": "u0226-051",
+      "page": 226,
+      "kind": "caption",
+      "en": "Figure 8.5 Using the card-sort tool. The piles suggest a new attribute named “hacker” to be added to the ladder.",
+      "en_sha256": "2714ec51c43a7934ff2c3779743731cbbc34a1788d6b291e4f1223682ce4e973",
+      "protected": false
+    },
+    {
+      "id": "u0226-052",
+      "page": 226,
+      "kind": "paragraph",
+      "en": "found. In this case the construct is chosen to rate the amount of involvement in research, from secretary (no research) through to researcher (only research).",
+      "en_sha256": "e8eac0cbc0c8de6db573cffc61ce78e155f9c4935e6e3cee3e6b25e03baccef7",
+      "protected": false
+    },
+    {
+      "id": "u0226-053",
+      "page": 226,
+      "kind": "paragraph",
+      "en": "When all elements have been rated for all four constructs, the repertory grid can be displayed, see Figure 8.6. The constructs are plotted against the elements and the score given is displayed in the grid. The real power of the repertory grid, however, comes from the dendrogram. This part of the diagram, so named because of its resemblance to a tree-like structure, shows at a glance the similarity hierarchy of both elements and constructs. Figure 8.6 for example, shows that Katharina and Uwe are very similar (both females, smokers, and hackers), as are Ulrike and Monika (the two secretaries). Eva is also very similar to this group, which is not surprising since she is the manager and has a lot in common with the secretaries. In a dendrogram, the nearer to that diagram that the branches join, the more similar the elements (or constructs). Thus we can see that broader groupings also exist; for example, the male smokers Andy and Hans form a close subgroup, yet still ultimately join up with the largest group of nonsmoking, male, hacker researchers.",
+      "en_sha256": "b2e8ea95efbddf518470879fc347d5026b84527ed8e02c4d35cada0a65563cb2",
+      "protected": false
+    },
+    {
+      "id": "u0226-054",
+      "page": 226,
+      "kind": "paragraph",
+      "en": "The repertory grid tool appears to elicit similar knowledge to the other tools, the dendrogram resembling the structure of the personnel hierarchy. However, it is only on the",
+      "en_sha256": "33db695af809d4753aefda59c7e3e338ba3b596d8c87a08fc06990854831d055",
+      "protected": false
+    },
+    {
+      "id": "u0227-001",
+      "page": 227,
+      "kind": "running_header",
+      "en": "Chapter 8",
+      "en_sha256": "899522b4bde11bcf0bd7ff2341a4f1e26eb4141a6073a023d83d969f22f97f1f",
+      "protected": false
+    },
+    {
+      "id": "u0227-002",
+      "page": 227,
+      "kind": "page_number",
+      "en": "210",
+      "en_sha256": "d29d53701d3c859e29e1b90028eec1ca8e2f29439198b6e036c60951fb458aa1",
+      "protected": true
+    },
+    {
+      "id": "u0227-003",
+      "page": 227,
+      "kind": "image_label",
+      "en": "PC PACK Rep Grid - Sisyphus Personnel",
+      "en_sha256": "65028ba6707774123f3f5a97ca3d60e260fcf03cc8b6c91e8e99766e5093e574",
+      "protected": false
+    },
+    {
+      "id": "u0227-004",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Grid",
+      "en_sha256": "0d7d12ac624c66e687f98a68ce621c8a44531d5da1db7d0005aa215e2f1d964f",
+      "protected": false
+    },
+    {
+      "id": "u0227-005",
+      "page": 227,
+      "kind": "image_label",
+      "en": "View",
+      "en_sha256": "dcc839a4015c4b7dd9db959a8f757833b8adb92462a751b973386e453c6d58a3",
+      "protected": false
+    },
+    {
+      "id": "u0227-006",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Tool",
+      "en_sha256": "2e53bdcd0740867b597599e733c04a994f55fb17c89a61595183a001742e5705",
+      "protected": false
+    },
+    {
+      "id": "u0227-007",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Help",
+      "en_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+      "protected": false
+    },
+    {
+      "id": "u0227-008",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Werner L.",
+      "en_sha256": "a15e62b0780782054ff0719d6f7de9ccfc570efe5263ddc88ccd3b275185b0ba",
+      "protected": false
+    },
+    {
+      "id": "u0227-009",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Marc M.",
+      "en_sha256": "7325024fbb6439c24988de92dd788b75650b00ff46fdf901ea3e7b283579aa80",
+      "protected": false
+    },
+    {
+      "id": "u0227-010",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Andy L.",
+      "en_sha256": "cb87975934d65d9d6663f356adf0b8d4bbe6b28bf642db0db02271a14aed4037",
+      "protected": false
+    },
+    {
+      "id": "u0227-011",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Harry C.",
+      "en_sha256": "af96fe327739cd58e8d5e686c5d825fe885eb5f29d04d764f70ac5b864e9827d",
+      "protected": false
+    },
+    {
+      "id": "u0227-012",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Thomas D.",
+      "en_sha256": "cfb2547a2dbeb1ae5f7828800563fb9b9a964896416ad6152215095edb9c9c1c",
+      "protected": false
+    },
+    {
+      "id": "u0227-013",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Ulrike",
+      "en_sha256": "14606ecbb43424a58bea7d6b9df597092fc5099328e5f2bfccaef110b0ea472b",
+      "protected": false
+    },
+    {
+      "id": "u0227-014",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Katharina N.",
+      "en_sha256": "50a9432a08f301bb5ac3eaea0cb78f0a8f8c1cf3651aca0a7aee1dd0c328faea",
+      "protected": false
+    },
+    {
+      "id": "u0227-015",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Uwe T.",
+      "en_sha256": "3f9f567dd9c2e35b0974a512734db37e6cb422376cd91d93df1e9a38d5fbff4f",
+      "protected": false
+    },
+    {
+      "id": "u0227-016",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Harry C.",
+      "en_sha256": "af96fe327739cd58e8d5e686c5d825fe885eb5f29d04d764f70ac5b864e9827d",
+      "protected": false
+    },
+    {
+      "id": "u0227-017",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Jurgen L.",
+      "en_sha256": "c77843a2455c8cf03ff2a4960fe92038e64e53fbe6565b9cd6216d6de6cbef94",
+      "protected": false
+    },
+    {
+      "id": "u0227-018",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Michael T.",
+      "en_sha256": "53ae4d5e8222e08558996757e6bd112b1fe9f0824ca58a9f597b5738478ddbfb",
+      "protected": false
+    },
+    {
+      "id": "u0227-019",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Werner L.",
+      "en_sha256": "a15e62b0780782054ff0719d6f7de9ccfc570efe5263ddc88ccd3b275185b0ba",
+      "protected": false
+    },
+    {
+      "id": "u0227-020",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Marc M.",
+      "en_sha256": "7325024fbb6439c24988de92dd788b75650b00ff46fdf901ea3e7b283579aa80",
+      "protected": false
+    },
+    {
+      "id": "u0227-021",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Andy L.",
+      "en_sha256": "cb87975934d65d9d6663f356adf0b8d4bbe6b28bf642db0db02271a14aed4037",
+      "protected": false
+    },
+    {
+      "id": "u0227-022",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Hans W.",
+      "en_sha256": "125c28e9d4f30138596f7c9d097770b45d0fc883a790223905a29242812919cb",
+      "protected": false
+    },
+    {
+      "id": "u0227-023",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Thomas D.",
+      "en_sha256": "cfb2547a2dbeb1ae5f7828800563fb9b9a964896416ad6152215095edb9c9c1c",
+      "protected": false
+    },
+    {
+      "id": "u0227-024",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Joachim I.",
+      "en_sha256": "fa66beb27f07c6eef0ebc607878e5f1feb15316c162527e01af93070503e82a2",
+      "protected": false
+    },
+    {
+      "id": "u0227-025",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Angi W.",
+      "en_sha256": "e4c3a0415ba20ec59576096fe96754eb19ed13ebcb1f72608577dbea68ea8852",
+      "protected": false
+    },
+    {
+      "id": "u0227-026",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Eva I.",
+      "en_sha256": "597c01dd44ffdc63e20e6f95191f4a5b6cfa56b1f2df12c3ad952839c603da74",
+      "protected": false
+    },
+    {
+      "id": "u0227-027",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Ulrike U.",
+      "en_sha256": "6a761b128f5e5b27204dbeb2dda6ffa7fd8b8e0e8ac7df96d9caf0bd59b006c3",
+      "protected": false
+    },
+    {
+      "id": "u0227-028",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Monika X.",
+      "en_sha256": "38358bb8328cb85d413d6ef453a8d287e8c2e90b9c202a3d1a3eaf3da7242d39",
+      "protected": false
+    },
+    {
+      "id": "u0227-029",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Hacker",
+      "en_sha256": "bda73679ff0137edc8e4ec93be4c9f59344a920e10958cf172d96643f9822f0a",
+      "protected": false
+    },
+    {
+      "id": "u0227-030",
+      "page": 227,
+      "kind": "image_label",
+      "en": "gender",
+      "en_sha256": "de9feaea8b66f7ba74845ee5fc156cdd22e8e4533de13ca76d71ac495da358ff",
+      "protected": false
+    },
+    {
+      "id": "u0227-031",
+      "page": 227,
+      "kind": "image_label",
+      "en": "smoker",
+      "en_sha256": "5d56039c42c9e9dd8c4ac940bf1116f02d6da1109a2b0698f00227cbb75413c8",
+      "protected": false
+    },
+    {
+      "id": "u0227-032",
+      "page": 227,
+      "kind": "image_label",
+      "en": "role",
+      "en_sha256": "4b168d88dc872a7753c2bc35b36a2d4249487af55baf78f247f38cae2fe962da",
+      "protected": false
+    },
+    {
+      "id": "u0227-033",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-034",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-035",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-036",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-037",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-038",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-039",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-040",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-041",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-042",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-043",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-044",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-045",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-046",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-047",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-048",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-049",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-050",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-051",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-052",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-053",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-054",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-055",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-056",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-057",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-058",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-059",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-060",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-061",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-062",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-063",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-064",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-065",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-066",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-067",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-068",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-069",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-070",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-071",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-072",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-073",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-074",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-075",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-076",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-077",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-078",
+      "page": 227,
+      "kind": "image_label",
+      "en": "7",
+      "en_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+      "protected": true
+    },
+    {
+      "id": "u0227-079",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-080",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-081",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-082",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-083",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-084",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-085",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-086",
+      "page": 227,
+      "kind": "image_label",
+      "en": "7",
+      "en_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+      "protected": true
+    },
+    {
+      "id": "u0227-087",
+      "page": 227,
+      "kind": "image_label",
+      "en": "5",
+      "en_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+      "protected": true
+    },
+    {
+      "id": "u0227-088",
+      "page": 227,
+      "kind": "image_label",
+      "en": "7",
+      "en_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+      "protected": true
+    },
+    {
+      "id": "u0227-089",
+      "page": 227,
+      "kind": "image_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0227-090",
+      "page": 227,
+      "kind": "image_label",
+      "en": "2",
+      "en_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "protected": true
+    },
+    {
+      "id": "u0227-091",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-092",
+      "page": 227,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0227-093",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Other elements",
+      "en_sha256": "549728d0ea32ce40e816039d35fdef61e9e7ce7eb47f9562e1369226279c41f8",
+      "protected": false
+    },
+    {
+      "id": "u0227-094",
+      "page": 227,
+      "kind": "image_label",
+      "en": "People",
+      "en_sha256": "7db20897053bb2780b9b706e5505227b005de80c236e4a4836aab37a3a7bb298",
+      "protected": false
+    },
+    {
+      "id": "u0227-095",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Offices",
+      "en_sha256": "11e36f72a8b01a5f20a2347ed28fb791cd8e0957f543ee77507053bcbdf1ca8d",
+      "protected": false
+    },
+    {
+      "id": "u0227-096",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Werner",
+      "en_sha256": "31185f00de3ac3ba045fda08bdd47880c3c0820ceebf078c82f05f5b92b0538e",
+      "protected": false
+    },
+    {
+      "id": "u0227-097",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Marc",
+      "en_sha256": "88c3cf364123a25bbab687d4fe8ec6284836b9f00654eda361579d584a43343e",
+      "protected": false
+    },
+    {
+      "id": "u0227-098",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Andy",
+      "en_sha256": "80f2aed3c618c423ddf05a2891229fba44942d907173152442cf6591441ed6dc",
+      "protected": false
+    },
+    {
+      "id": "u0227-099",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Harry",
+      "en_sha256": "a0fef9d66eaf1936fe23f42985d112491e98155b02071850720dc21e19546474",
+      "protected": false
+    },
+    {
+      "id": "u0227-100",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Thomas",
+      "en_sha256": "5dfcf9ef1fb1ecbce32fefe37ae99aff68832a7e2ac74f52daa5a1bcd8038118",
+      "protected": false
+    },
+    {
+      "id": "u0227-101",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Ulrike",
+      "en_sha256": "14606ecbb43424a58bea7d6b9df597092fc5099328e5f2bfccaef110b0ea472b",
+      "protected": false
+    },
+    {
+      "id": "u0227-102",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Eva",
+      "en_sha256": "d6603d1f826c8481c3d52511cd67ddd6ff9bba7afeadc15ac5132de34291eb5f",
+      "protected": false
+    },
+    {
+      "id": "u0227-103",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Katharina",
+      "en_sha256": "cc5bee9942dc2efeacf25e42b7585221c8994fbfa7259141eb30777f297bf6ab",
+      "protected": false
+    },
+    {
+      "id": "u0227-104",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Jurgen",
+      "en_sha256": "c5195df45ec2aa06018d0426e23be4625fdde0ee9d4bad0449943c1e762efd4d",
+      "protected": false
+    },
+    {
+      "id": "u0227-105",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Angi",
+      "en_sha256": "9f25b2fca4e0e7dc33b68a7f7b60b049ee653028945804eebc55310221e8d020",
+      "protected": false
+    },
+    {
+      "id": "u0227-106",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Michael",
+      "en_sha256": "f089eaef57aba315bc0e1455985c0c8e40c247f073ce1f4c5a1f8ffde8773176",
+      "protected": false
+    },
+    {
+      "id": "u0227-107",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Uwe",
+      "en_sha256": "23e47b2162ba38704bdcb03bdce6506d8249099f73a72327dcbfc56f5a4753c2",
+      "protected": false
+    },
+    {
+      "id": "u0227-108",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Monika",
+      "en_sha256": "859e270ddc9686717666c0ef3e4a8fbba9a531edc9aaf823c21d695fa2a012ad",
+      "protected": false
+    },
+    {
+      "id": "u0227-109",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Hans",
+      "en_sha256": "fe7a26f92564ccf64a7ff908765b7d819ee4f0bd0e3f7d7bd9c27b20ff776fb3",
+      "protected": false
+    },
+    {
+      "id": "u0227-110",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Other constructs",
+      "en_sha256": "65bb3bde1399b379d054c2280bccea05c88127de5d2165a6591c266479f19621",
+      "protected": false
+    },
+    {
+      "id": "u0227-111",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Project",
+      "en_sha256": "985959785319747668373cc6dee294b11db782b03cdd90a2851fbdc0637c6b7b",
+      "protected": false
+    },
+    {
+      "id": "u0227-112",
+      "page": 227,
+      "kind": "image_label",
+      "en": "size",
+      "en_sha256": "ccdcbe846f3da4eb044fbdf64bf6b57902388ab72fb0c852ba72280f8d478b40",
+      "protected": false
+    },
+    {
+      "id": "u0227-113",
+      "page": 227,
+      "kind": "image_label",
+      "en": "location",
+      "en_sha256": "e6eaea18e885e1078829b56df34896be5ab51439e8f0ba00cb1624b2c572c10e",
+      "protected": false
+    },
+    {
+      "id": "u0227-114",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Siggi-assign",
+      "en_sha256": "d3a92f08a11a6aa8596150efe3d8eeef00186f6e7a663e908a9a5c53ffbb68c8",
+      "protected": false
+    },
+    {
+      "id": "u0227-115",
+      "page": 227,
+      "kind": "image_label",
+      "en": "required room size",
+      "en_sha256": "d0e6d4af8d1540842d95a0b1b765c5500b3390ce8d081c614775ca94d8797adc",
+      "protected": false
+    },
+    {
+      "id": "u0227-116",
+      "page": 227,
+      "kind": "image_label",
+      "en": "required room locati",
+      "en_sha256": "97e1573ff74fad78523f541a7308ea57478dc34027402e765e583e889d7e2295",
+      "protected": false
+    },
+    {
+      "id": "u0227-117",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Focus",
+      "en_sha256": "9d3cab2b5efed4eaef42a707dbc813da2ffad53220aa713b5f3c950596fe35f5",
+      "protected": false
+    },
+    {
+      "id": "u0227-118",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Element",
+      "en_sha256": "4e5b548d6d61f0006840aca106f7464a4b59e5a854317d5b57861b8423901bf6",
+      "protected": false
+    },
+    {
+      "id": "u0227-119",
+      "page": 227,
+      "kind": "image_label",
+      "en": "Construct",
+      "en_sha256": "67e7c6e28e540b4fd412ad663b634a38572b98d3f4608fc5792f2600d32c1eb9",
+      "protected": false
+    },
+    {
+      "id": "u0227-120",
+      "page": 227,
+      "kind": "image_label",
+      "en": "PC PACK Sisyphus I Demonstration - Version 17 (Sun Aug 11 08:46:54 1996); PC PACK Rep Grid Tool vR2.11",
+      "en_sha256": "6419d3d6db942ede18c7e5fa96ffdf32aa95aa9a546df02f234550878c0d1eca",
+      "protected": false
+    },
+    {
+      "id": "u0227-121",
+      "page": 227,
+      "kind": "caption",
+      "en": "Figure 8.6 Focused repertory grid.",
+      "en_sha256": "c868829ad6f0b4e2a36dbc9572245c572b028deeccf3a9b337629ba3e969aa86",
+      "protected": false
+    },
+    {
+      "id": "u0227-122",
+      "page": 227,
+      "kind": "paragraph",
+      "en": "constructs and entities that are chosen. The grid updates automatically as these are added or removed from the analysis, and this provides a very powerful way to see the effect of different attributes on the knowledge model.",
+      "en_sha256": "4a71f7886eefc48e5233c9d704b278c2715508a1480b6e07d5f9fe0cd2ea176d",
+      "protected": false
+    },
+    {
+      "id": "u0227-123",
+      "page": 227,
+      "kind": "heading",
+      "en": "8.5.3 Choosing the Task Template",
+      "en_sha256": "4b258b749c62642b6783901edab7731faaf252b1409917cbfe312e059100a55a",
+      "protected": false
+    },
+    {
+      "id": "u0227-124",
+      "page": 227,
+      "kind": "paragraph",
+      "en": "We have seen that the most appropriate technique for eliciting knowledge about the reasoning process is protocol analysis of a transcript resulting from a think-aloud session, such as a self-report. In this scenario we show how we can analyze the self-report of the allocation expert to find an appropriate task template. We have classified the task as an assignment task. The fact that the task is called “office assignment” already suggests this, but in practice this is not a guarantee. However, if we look at the definition of assignment (two groups of objects, etc.),it is clear that it matches our current application task. Therefore, we can",
+      "en_sha256": "e7665a827b685d7ec39bdb1d1ca2bd96b232d38168fcfd0e1172019cbaaf7622",
+      "protected": false
+    },
+    {
+      "id": "u0228-001",
+      "page": 228,
+      "kind": "running_header",
+      "en": "Knowledge-Elicitation Techniques",
+      "en_sha256": "9359196c13309bb89238566cfedfabe426512e6821ad47cf164510960baf75ec",
+      "protected": false
+    },
+    {
+      "id": "u0228-002",
+      "page": 228,
+      "kind": "page_number",
+      "en": "211",
+      "en_sha256": "093434a3ee9e0a010bb2c2aae06c2614dd24894062a1caf26718a01e175569b8",
+      "protected": true
+    },
+    {
+      "id": "u0228-003",
+      "page": 228,
+      "kind": "image_label",
+      "en": "PC PACK Laddering Tool - Ladder Processes",
+      "en_sha256": "a883502da8ca9b7dd4b14cc1cd19b2ab5e3d5ef9412adcd34fd4a1ba11be7231",
+      "protected": false
+    },
+    {
+      "id": "u0228-004",
+      "page": 228,
+      "kind": "image_label",
+      "en": "Laddering",
+      "en_sha256": "f6a2a735eea482a6be1252cbe8447d264845c276f1054797307af17c49daf7af",
+      "protected": false
+    },
+    {
+      "id": "u0228-005",
+      "page": 228,
+      "kind": "image_label",
+      "en": "Elicit",
+      "en_sha256": "d7688af87d208260c0e570966ff064a69af95d0f127183b67cbacf8ca6dd1e47",
+      "protected": false
+    },
+    {
+      "id": "u0228-006",
+      "page": 228,
+      "kind": "image_label",
+      "en": "View",
+      "en_sha256": "dcc839a4015c4b7dd9db959a8f757833b8adb92462a751b973386e453c6d58a3",
+      "protected": false
+    },
+    {
+      "id": "u0228-007",
+      "page": 228,
+      "kind": "image_label",
+      "en": "Tool",
+      "en_sha256": "2e53bdcd0740867b597599e733c04a994f55fb17c89a61595183a001742e5705",
+      "protected": false
+    },
+    {
+      "id": "u0228-008",
+      "page": 228,
+      "kind": "image_label",
+      "en": "Help",
+      "en_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+      "protected": false
+    },
+    {
+      "id": "u0228-009",
+      "page": 228,
+      "kind": "image_label",
+      "en": "Processes",
+      "en_sha256": "4a81a7ba5358c26f74fbeb640b04f5db0ecdc2044ee3fc9627591dc72f1af6ff",
+      "protected": false
+    },
+    {
+      "id": "u0228-010",
+      "page": 228,
+      "kind": "image_label",
+      "en": "(object)",
+      "en_sha256": "9df0031d31a57eb6b0cdd3cdab2851065952eda81d373b10824b83f0ee4cd84f",
+      "protected": false
+    },
+    {
+      "id": "u0228-011",
+      "page": 228,
+      "kind": "image_label",
+      "en": "select-subset",
+      "en_sha256": "db1c1301121fd83b06668c51cf54d6470595368f4cb3858367e0eba23823a618",
+      "protected": false
+    },
+    {
+      "id": "u0228-012",
+      "page": 228,
+      "kind": "image_label",
+      "en": "group",
+      "en_sha256": "ad936fcbed631fa67e05c3ea03953905221c9d46af0616b70badf105a966fb11",
+      "protected": false
+    },
+    {
+      "id": "u0228-013",
+      "page": 228,
+      "kind": "image_label",
+      "en": "assign",
+      "en_sha256": "9300b4d2567aad13f65ce033708622fa66e8626e36c75d6b0c477367d1c3af36",
+      "protected": false
+    },
+    {
+      "id": "u0228-014",
+      "page": 228,
+      "kind": "image_label",
+      "en": "PC PACK Sisyphus I Demonstration - Version 5 (Mon Jul 29 07:48:04 1996); PC PACK Laddering Tool vR2.11",
+      "en_sha256": "37690efc464979371ac092f373caf5bb0d4864e04cbeae7004e7367202de6aea",
+      "protected": false
+    },
+    {
+      "id": "u0228-015",
+      "page": 228,
+      "kind": "caption",
+      "en": "Figure 8.7 Process ladder. The three inferences of the assignment template (select, group, assign) are defined as PC-PACK processes, and can subsequently be used for markups.",
+      "en_sha256": "8906345e996100085dd5665dc83e718a677e0dc751f0a2b8b68c89185b16a31e",
+      "protected": false
+    },
+    {
+      "id": "u0228-016",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "propose the assignment template described in Chapter 6 (cf. Figure 6.20)) as a candidate specification of the task and inference knowledge.",
+      "en_sha256": "aa450eaa5fbe9858844869ec19ea1151ae0cc3db3829639d0f874c3e6afd61fd",
+      "protected": false
+    },
+    {
+      "id": "u0228-017",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "We can now use this template as a coding scheme for the protocol, to find out whether the model indeed fits with this application. For this purpose, we have defined the three inferences as PC-PACK “processes,” which we subsequently can use to mark up the transcript. The three process are shown as a process ladder in Figure 8.7.",
+      "en_sha256": "1f6e77dcf214d2feece49e8033ac95824e776e213353c91259981bf24b7e2088",
+      "protected": false
+    },
+    {
+      "id": "u0228-018",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "In Figure 8.8 we see again a snapshot of the PC-PACK protocol editor. At the right-hand side of the figure you can see that we now have three “process” markers, respectively, for the inferences select-subset, group, and assign. The text fragments marked in this figure are all related to the select-subset inference. We can look at a listing of the “select” fragments at the bottom. The text fragments marked all concern the order in which the assignment process is performed.",
+      "en_sha256": "9710f873371fa8307f7b93d52579eaf2cd1a5f8bd1925bc2343c9a83ab6d3d46",
+      "protected": false
+    },
+    {
+      "id": "u0228-019",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "Figure 8.9 shows some additional markups, in this case for the group inference. We can see that the text fragments are all concerned with the way researchers are grouped together in double rooms.",
+      "en_sha256": "607a3e67e07a977ac8d0b6422c71ffdbc910a3c13ba579ef0fc0b66246863c7c",
+      "protected": false
+    },
+    {
+      "id": "u0228-020",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "It is clear that the protocol provides a good “fit” with the task template. This is sufficient to incorporate the task template for assignment with some confidence into the knowledge model for the office-assignment application. In Figure 8.10 we have included an annotated inference structure that can be constructed on the basis of the results of protocol analysis. We now have an already quite detailed initial knowledge model and can safely continue with completing the knowledge-model specification.",
+      "en_sha256": "cd201cacd9d52fb57051c61b5ca1a0ab9cffff7ba191464cea1afd46a11dbba5",
+      "protected": false
+    },
+    {
+      "id": "u0228-021",
+      "page": 228,
+      "kind": "heading",
+      "en": "8.5.4 Further Knowledge Modelling",
+      "en_sha256": "8f9fda2c85f40ec4b0e65e8cd79c35697ae68ebeb90e83520880b0f6c144543c",
+      "protected": false
+    },
+    {
+      "id": "u0228-022",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "Several techniques are useful for detailed knowledge specification. There is a group of techniques that can be used to derive rules automatically or manually from domain data.",
+      "en_sha256": "9b4822cd2b8efd2adb049e3949351f3b7c0b8aa11f6e159cb2a0565865991ec3",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0229-003",
+      "page": 229,
+      "en": "Protocol Editor - C:\\PCPACK\\PROJ91\\VER17\\PROTOCO5.RTF",
+      "context_only": true
+    },
+    {
+      "id": "u0229-004",
+      "page": 229,
+      "en": "File",
+      "context_only": true
+    }
+  ]
+}

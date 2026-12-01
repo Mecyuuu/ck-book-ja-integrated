@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp217-228",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0216-010",
+      "page": 216,
+      "kind": "paragraph",
+      "en": "When to use Laddering is used mostly in the early phases of domain exploration. It is the groundwork for the more formal representation in the knowledge model.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0216-011",
+      "page": 216,
+      "kind": "heading",
+      "en": "8.4.4 Concept Sorting",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0216-012",
+      "page": 216,
+      "kind": "paragraph",
+      "en": "Concept sorting is a technique that is useful when we wish to uncover the different ways an expert sees relationships between a fixed set of concepts. In the simplest version an expert",
+      "continuation_from": null,
+      "continuation_to": "u0217-003"
+    }
+  ],
+  "after": [
+    {
+      "id": "u0229-056",
+      "page": 229,
+      "kind": "caption",
+      "en": "Figure 8.8 Markups in the transcript, indicating inference steps of the assignment template. The inferences act as a coding scheme for the transcript. The markups in this figure are related to the “select” process.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0229-057",
+      "page": 229,
+      "kind": "paragraph",
+      "en": "This technique is known as rule induction. Rule-induction techniques are useful for generating sample rules for the knowledge bases. and are often applied in an exploratory fashion to discover patterns that can be represented with rule types. In addition, these rule-discovery techniques can be applied in the knowledge refinement phase, when the contents of the domain models (= knowledge bases) needs to be completed.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0229-058",
+      "page": 229,
+      "kind": "paragraph",
+      "en": "The subject of rule induction and discovery lies outside the scope of the present work. The reader is referred to other sources, such as the PC-PACK documentation, for more details on these issues. An alternative method of acquiring rules is to mark them up with a tool such as the PC-PACK protocol editor tool. The process of marking up rules is identical",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

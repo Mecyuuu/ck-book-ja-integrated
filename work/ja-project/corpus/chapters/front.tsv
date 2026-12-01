@@ -1,0 +1,252 @@
+id	pdf_page	kind	protected	source_text	ja
+u0001-001	1	image_label	False	KNOWLEDGE ENGINEERING	
+u0001-002	1	image_label	False	AND MANAGEMENT	
+u0001-003	1	image_label	False	The CommonKADS Methodology	
+u0001-004	1	image_label	False	Guus Schreiber, Hans Akkermans,	
+u0001-005	1	image_label	False	Anjo Anjewierden, Robert de Hoog, Nigel Shadbolt,	
+u0001-006	1	image_label	False	Walter Van de Velde, and Bob Wielinga	
+u0002-001	2	heading	False	Knowledge Engineering and Management	
+u0004-001	4	heading	False	Knowledge Engineering and Management The CommonKADS Methodology	
+u0004-002	4	heading	False	Guus Schreiber, Hans Akkermans, Anjo Anjewierden, Robert de Hoog, Nigel Shadbolt, Walter Van de Velde, and Bob Wielinga	
+u0004-003	4	heading	False	A Bradford Book The MIT Press Cambridge, Massachusetts London, England	
+u0005-001	5	text_fragment	False	© 2000 Massachusetts Institute of Technology	
+u0005-002	5	paragraph	False	All rights reserved. No part of this book may be reproduced in any form by any electronic or mechanical means (including photocopying, recording, or information storage and retrieval) without permission in writing from the publisher.	
+u0005-003	5	paragraph	False	This book was set in Times Roman by the authors and was printed and bound in the United States of America.	
+u0005-004	5	paragraph	False	Library of Congress Cataloging-in-Publication Data	
+u0005-005	5	paragraph	False	Schreiber, August Th. Knowledge engineering and management: the CommonKADS methodology / A. Th. Schreiber,... [et al.]. p. cm. Includes bibliographical references and index. ISBN 0-262-19300-0 (hc.: alk. paper)	
+u0005-006	5	paragraph	False	1. Expert systems (Computer science). 2. Database management. I. Schreiber, A. Th. QA76.76.E95K5773 1999 006.3 ′32–dc21 99-19680	
+u0005-007	5	paragraph	False	CIP	
+u0006-001	6	contents_entry	False	Contents	
+u0006-002	6	contents_entry	False	Preface ix	
+u0006-003	6	contents_entry	False	1 Prologue: The Value of Knowledge 1	
+u0006-004	6	contents_entry	False	1.1 The Information Society Is Knowledge-Driven. . . . . . . . . . . . . . 1	
+u0006-005	6	contents_entry	False	1.2 Knowledge in Context. . . . . . . . . . . . . . . . . . . . . . . . . . . 3	
+u0006-006	6	contents_entry	False	1.3 Knowledge Engineering and Knowledge Systems . . . . . . . . . . . . . 5	
+u0006-007	6	contents_entry	False	1.4 Book Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7	
+u0006-008	6	contents_entry	False	1.5 A Road Map for the Reader . . . . . . . . . . . . . . . . . . . . . . . . . 9	
+u0006-009	6	contents_entry	False	1.6 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 11	
+u0006-010	6	contents_entry	False	2 Knowledge-Engineering Basics 13	
+u0006-011	6	contents_entry	False	2.1 Historical Perspective . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13	
+u0006-012	6	contents_entry	False	2.2 The Methodological Pyramid . . . . . . . . . . . . . . . . . . . . . . . . 14	
+u0006-013	6	contents_entry	False	2.3 Principles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15	
+u0006-014	6	contents_entry	False	2.4 Model Suite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17	
+u0006-015	6	contents_entry	False	2.5 Process Roles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20	
+u0006-016	6	contents_entry	False	2.6 Some Terminology . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22	
+u0006-017	6	contents_entry	False	2.7 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 23	
+u0006-018	6	contents_entry	False	3 The Task and Its Organizational Context 25	
+u0006-019	6	contents_entry	False	3.1 Why Organizational Aspects Are So Important. . . . . . . . . . . . . . 25	
+u0006-020	6	contents_entry	False	3.2 The Main Steps in Task and Organization Analysis. . . . . . . . . . . . 27	
+u0006-021	6	contents_entry	False	3.3 The Feasibility Study: Organization Modelling. . . . . . . . . . . . . . 28	
+u0006-022	6	contents_entry	False	3.4 Case: Social Security Services . . . . . . . . . . . . . . . . . . . . . . . 36	
+u0006-023	6	contents_entry	False	3.5 Impact and Improvement Analysis: Task and Agent Modelling . . . . . . 44	
+u0006-024	6	contents_entry	False	3.6 Case: Ice-Cream Product Development. . . . . . . . . . . . . . . . . . 50	
+u0006-025	6	contents_entry	False	3.7 Guidelines for the Context Modelling Process . . . . . . . . . . . . . . . 63	
+u0006-026	6	contents_entry	False	3.8 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 66	
+u0006-027	6	contents_entry	False	4 Knowledge Management 69	
+u0006-028	6	contents_entry	False	4.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69	
+u0006-029	6	contents_entry	False	4.2 Explicit and Tacit Knowledge . . . . . . . . . . . . . . . . . . . . . . . . 69	
+u0006-030	6	contents_entry	False	4.3 The Knowledge Management Cycle . . . . . . . . . . . . . . . . . . . . 71	
+u0006-031	6	contents_entry	False	4.4 Knowledge Management Has a Value and Process Focus . . . . . . . . . 72	
+u0007-001	7	running_header	False	Contents	
+u0007-002	7	page_number	True	vi	
+u0007-003	7	contents_entry	False	4.5 Knowledge Management with CommonKADS. . . . . . . . . . . . . . 75	
+u0007-004	7	contents_entry	False	4.6 Knowledge Management and Knowledge Engineering. . . . . . . . . . 82	
+u0007-005	7	contents_entry	False	4.7 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 83	
+u0007-006	7	contents_entry	False	5 Knowledge Model Components 85	
+u0007-007	7	contents_entry	False	5.1 The Nature of “Knowledge”. . . . . . . . . . . . . . . . . . . . . . . . 85	
+u0007-008	7	contents_entry	False	5.2 Challenges in Representing Knowledge. . . . . . . . . . . . . . . . . . 86	
+u0007-009	7	contents_entry	False	5.3 The Knowledge Model . . . . . . . . . . . . . . . . . . . . . . . . . . . 86	
+u0007-010	7	contents_entry	False	5.4 Domain Knowledge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 91	
+u0007-011	7	contents_entry	False	5.5 Inference Knowledge . . . . . . . . . . . . . . . . . . . . . . . . . . . . 104	
+u0007-012	7	contents_entry	False	5.6 Task Knowledge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112	
+u0007-013	7	contents_entry	False	5.7 Typographic Conventions . . . . . . . . . . . . . . . . . . . . . . . . . . 117	
+u0007-014	7	contents_entry	False	5.8 Comparison with Other Analysis Approaches . . . . . . . . . . . . . . . 118	
+u0007-015	7	contents_entry	False	5.9 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 121	
+u0007-016	7	contents_entry	False	6 Template Knowledge Models 123	
+u0007-017	7	contents_entry	False	6.1 Reusing Knowledge-Model Elements. . . . . . . . . . . . . . . . . . . 123	
+u0007-018	7	contents_entry	False	6.2 A Small Task Template Catalog. . . . . . . . . . . . . . . . . . . . . . 128	
+u0007-019	7	contents_entry	False	6.3 Classification . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 129	
+u0007-020	7	contents_entry	False	6.4 Assessment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 133	
+u0007-021	7	contents_entry	False	6.5 Diagnosis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 138	
+u0007-022	7	contents_entry	False	6.6 Monitoring. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 143	
+u0007-023	7	contents_entry	False	6.7 Synthesis. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146	
+u0007-024	7	contents_entry	False	6.8 Configuration Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . 149	
+u0007-025	7	contents_entry	False	6.9 Assignment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 155	
+u0007-026	7	contents_entry	False	6.10 Planning . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 159	
+u0007-027	7	contents_entry	False	6.11 Scheduling. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160	
+u0007-028	7	contents_entry	False	6.12 Task-Type Combinations . . . . . . . . . . . . . . . . . . . . . . . . . . 165	
+u0007-029	7	contents_entry	False	6.13 Relation to Task and Organization Models . . . . . . . . . . . . . . . . . 166	
+u0007-030	7	contents_entry	False	6.14 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 166	
+u0007-031	7	contents_entry	False	7 Knowledge Model Construction 167	
+u0007-032	7	contents_entry	False	7.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 167	
+u0007-033	7	contents_entry	False	7.2 Stages in Knowledge-Model Construction . . . . . . . . . . . . . . . . . 168	
+u0007-034	7	contents_entry	False	7.3 Knowledge Identification . . . . . . . . . . . . . . . . . . . . . . . . . . 170	
+u0007-035	7	contents_entry	False	7.4 Knowledge Specification . . . . . . . . . . . . . . . . . . . . . . . . . . 173	
+u0007-036	7	contents_entry	False	7.5 Knowledge Refinement . . . . . . . . . . . . . . . . . . . . . . . . . . . 181	
+u0007-037	7	contents_entry	False	7.6 Some Remarks about Knowledge-Model Maintenance. . . . . . . . . . 184	
+u0007-038	7	contents_entry	False	7.7 Documenting the Knowledge Model . . . . . . . . . . . . . . . . . . . . 184	
+u0007-039	7	contents_entry	False	7.8 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 186	
+u0008-001	8	running_header	False	Contents	
+u0008-002	8	page_number	True	vii	
+u0008-003	8	contents_entry	False	8 Knowledge-Elicitation Techniques 187	
+u0008-004	8	contents_entry	False	8.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 187	
+u0008-005	8	contents_entry	False	8.2 Characteristics of Knowledge Elicitation . . . . . . . . . . . . . . . . . . 188	
+u0008-006	8	contents_entry	False	8.3 On Experts. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 189	
+u0008-007	8	contents_entry	False	8.4 Elicitation Techniques. . . . . . . . . . . . . . . . . . . . . . . . . . . 191	
+u0008-008	8	contents_entry	False	8.5 An Elicitation Scenario . . . . . . . . . . . . . . . . . . . . . . . . . . . 201	
+u0008-009	8	contents_entry	False	8.6 Some Final Remarks . . . . . . . . . . . . . . . . . . . . . . . . . . . . 213	
+u0008-010	8	contents_entry	False	8.7 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 214	
+u0008-011	8	contents_entry	False	9 Modelling Communication Aspects 215	
+u0008-012	8	contents_entry	False	9.1 Role and Overview of the Communication Model . . . . . . . . . . . . . 215	
+u0008-013	8	contents_entry	False	9.2 The Communication Plan . . . . . . . . . . . . . . . . . . . . . . . . . . 217	
+u0008-014	8	contents_entry	False	9.3 Case: Homebots — A Multiagent System for Energy Management . . . . 220	
+u0008-015	8	contents_entry	False	9.4 Transactions between Agents . . . . . . . . . . . . . . . . . . . . . . . . 227	
+u0008-016	8	contents_entry	False	9.5 Detailing the Information Exchange . . . . . . . . . . . . . . . . . . . . 229	
+u0008-017	8	contents_entry	False	9.6 The Homebots System Example Continued. . . . . . . . . . . . . . . . 233	
+u0008-018	8	contents_entry	False	9.7 Validating and Balancing the Communication Model. . . . . . . . . . . 236	
+u0008-019	8	contents_entry	False	9.8 A Structured Process for Communication Modelling. . . . . . . . . . . 239	
+u0008-020	8	contents_entry	False	9.9 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 240	
+u0008-021	8	contents_entry	False	10 Case Study: The Housing Application 241	
+u0008-022	8	contents_entry	False	10.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 241	
+u0008-023	8	contents_entry	False	10.2 Application Domain: Rental Residence Assignment . . . . . . . . . . . . 241	
+u0008-024	8	contents_entry	False	10.3 Organization Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 242	
+u0008-025	8	contents_entry	False	10.4 Task Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 249	
+u0008-026	8	contents_entry	False	10.5 Agent Model. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 253	
+u0008-027	8	contents_entry	False	10.6 Summary of Proposed Solution and Its Effects . . . . . . . . . . . . . . . 253	
+u0008-028	8	contents_entry	False	10.7 Knowledge Modelling. . . . . . . . . . . . . . . . . . . . . . . . . . . 253	
+u0008-029	8	contents_entry	False	10.8 Communication Model . . . . . . . . . . . . . . . . . . . . . . . . . . . 268	
+u0008-030	8	contents_entry	False	11 Designing Knowledge Systems 271	
+u0008-031	8	contents_entry	False	11.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 271	
+u0008-032	8	contents_entry	False	11.2 Structure-Preserving Design. . . . . . . . . . . . . . . . . . . . . . . . 273	
+u0008-033	8	contents_entry	False	11.3 Step 1: Design System Architecture . . . . . . . . . . . . . . . . . . . . 276	
+u0008-034	8	contents_entry	False	11.4 Step 2: Identify Target Implementation Platform . . . . . . . . . . . . . . 279	
+u0008-035	8	contents_entry	False	11.5 Step 3: Specify Architectural Components . . . . . . . . . . . . . . . . . 282	
+u0008-036	8	contents_entry	False	11.6 Step 4: Specify Application within Architecture . . . . . . . . . . . . . . 288	
+u0008-037	8	contents_entry	False	11.7 Design of Prototypes . . . . . . . . . . . . . . . . . . . . . . . . . . . . 292	
+u0008-038	8	contents_entry	False	11.8 Distributed Architectures . . . . . . . . . . . . . . . . . . . . . . . . . . 293	
+u0008-039	8	contents_entry	False	11.9 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 294	
+u0009-001	9	running_header	False	Contents	
+u0009-002	9	page_number	True	viii	
+u0009-003	9	contents_entry	False	12 Knowledge-System Implementation 295	
+u0009-004	9	contents_entry	False	12.1 Implementation in Prolog . . . . . . . . . . . . . . . . . . . . . . . . . . 296	
+u0009-005	9	contents_entry	False	12.2 Implementation in Aion . . . . . . . . . . . . . . . . . . . . . . . . . . . 305	
+u0009-006	9	contents_entry	False	12.3 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 314	
+u0009-007	9	contents_entry	False	13 Advanced Knowledge Modelling 317	
+u0009-008	9	contents_entry	False	13.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 317	
+u0009-009	9	contents_entry	False	13.2 Domain Knowledge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 318	
+u0009-010	9	contents_entry	False	13.3 Inference Knowledge . . . . . . . . . . . . . . . . . . . . . . . . . . . . 331	
+u0009-011	9	contents_entry	False	13.4 Task Knowledge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 342	
+u0009-012	9	contents_entry	False	13.5 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 345	
+u0009-013	9	contents_entry	False	14 UML Notations Used in CommonKADS 347	
+u0009-014	9	contents_entry	False	14.1 UML Background . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 347	
+u0009-015	9	contents_entry	False	14.2 Activity Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 348	
+u0009-016	9	contents_entry	False	14.3 State Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 354	
+u0009-017	9	contents_entry	False	14.4 Class Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 357	
+u0009-018	9	contents_entry	False	14.5 Use-Case Diagram. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 368	
+u0009-019	9	contents_entry	False	14.6 General UML constructs . . . . . . . . . . . . . . . . . . . . . . . . . . 370	
+u0009-020	9	contents_entry	False	14.7 A Small Case Study . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 371	
+u0009-021	9	contents_entry	False	14.8 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 376	
+u0009-022	9	contents_entry	False	15 Project Management 377	
+u0009-023	9	contents_entry	False	15.1 Control versus Flexibility: Striking the Balance . . . . . . . . . . . . . . 377	
+u0009-024	9	contents_entry	False	15.2 Project Planning: The CommonKADS Life-Cycle Model . . . . . . . . . 381	
+u0009-025	9	contents_entry	False	15.3 Assessing Risks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 382	
+u0009-026	9	contents_entry	False	15.4 Plan: Setting Objectives through Model States . . . . . . . . . . . . . . . 383	
+u0009-027	9	contents_entry	False	15.5 Notes on Quality and Project Documentation. . . . . . . . . . . . . . . 386	
+u0009-028	9	contents_entry	False	15.6 Case: A Project on Nuclear Reactor Noise Analysis . . . . . . . . . . . . 392	
+u0009-029	9	contents_entry	False	15.7 How Not to Manage a Knowledge-System Project . . . . . . . . . . . . . 399	
+u0009-030	9	contents_entry	False	15.8 Bibliographical Notes and Further Reading. . . . . . . . . . . . . . . . 400	
+u0009-031	9	contents_entry	False	Appendix: Knowledge-Model Language 403	
+u0009-032	9	contents_entry	False	A.1 Language Conventions . . . . . . . . . . . . . . . . . . . . . . . . . . . 403	
+u0009-033	9	contents_entry	False	A.2 Language Syntax . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 405	
+u0009-034	9	contents_entry	False	A.3 Full Knowledge Model for the Housing Application . . . . . . . . . . . . 419	
+u0009-035	9	contents_entry	False	Glossary of Graphical Notations 433	
+u0009-036	9	contents_entry	False	References 441	
+u0009-037	9	contents_entry	False	Index 447	
+u0010-001	10	heading	False	Preface	
+u0010-002	10	heading	False	Aim of This Book	
+u0010-003	10	paragraph	False	This textbook gives a basic but thorough insight into the related disciplines of knowledge engineering and knowledge management. Knowledge engineering is traditionally concerned with the development of information systems in which knowledge and reasoning play pivotal roles. Knowledge management is a recent area in business administration that deals with how to leverage knowledge as a key asset and resource in modern organizations. These two disciplines have strong ties. Managing knowledge within an organization is nowadays hardly conceivable without exploiting the vast potential of advanced information and knowledge systems. On the other hand, information system developers and knowledge engineers have come to realize that successful technical work is only possible if it is properly situated within the wider organizational context. Knowledge-engineering methods have thus gradually broadened their scope: they are not only used for knowledge-based systems development but have also shown their value in knowledge management, requirements engineering, enterprise modelling, and business process reengineering.	
+u0010-004	10	paragraph	False	This book presents a comprehensive methodology that covers the complete route from corporate knowledge management to knowledge analysis and engineering, all the way to knowledge-intensive systems design and implementation, in an integrated fashion. This methodology, called “CommonKADS,” has been developed by a number of industry-university consortia over the past decade, and CommonKADS is nowadays in use worldwide by companies and educational institutions. The term “knowledge intensive” is intentionally vague, as it is often hard to define a strict borderline between knowledge-rich and knowledge-poor domains. In fact, most complex applications contain components that can be characterized as “knowledge intensive.” The applications need not at all be a “classic” knowledge-based system. Beyond information-systems applications, practice has shown that all projects in which knowledge plays an important role significantly benefit from the ideas, concepts, techniques, and experiences that come together in the CommonKADS methodology.	
+u0010-005	10	heading	False	Readership	
+u0010-006	10	paragraph	False	This book is intended for practitioners and students in information systems engineering as well as in knowledge and information management. We assume that you are willing to consider new ways of managing the increasing complexity of information in applications	
+u0011-001	11	running_header	False	Preface	
+u0011-002	11	page_number	True	x	
+u0011-003	11	paragraph	False	and organizations. In reading this book, it will be helpful if you have some background in information systems, have some understanding of information analysis or business process modelling, or have experience in the area of information management. The material of this book has proved to be useful for courses, tutorials, and workshops for industrial practitioners, as well as for advanced undergraduate and first-year graduate students in different information-systems related disciplines.	
+u0011-004	11	heading	False	Unique Features of This Textbook	
+u0011-005	11	paragraph	False	With this book, we aimed to construct several bridges between traditionally different communities within the information-systems and knowledge-management areas:	
+u0011-006	11	paragraph	False	1. For information analysts and knowledge engineers, we show how knowledge analysis constitutes a valuable and challenging extension of established development approaches, particularly of object-oriented approaches such as the Unified Modelling Language (UML, Booch et al. 1998).	
+u0011-007	11	paragraph	False	2. For knowledge managers, we show how a seamless transition and integration can be achieved from business analysis to information-technology (IT) systems modelling and design — a feature absent in almost all business process approaches, as well as systems-engineering methodologies.	
+u0011-008	11	paragraph	False	3. For software engineers, we show how conceptual modelling of information and knowledge naturally provides the necessary baseline structures for reusable software architecture, systems design, and implementation.	
+u0011-009	11	paragraph	False	4. For IT project managers, we show how one can solve the eternal dilemma of balancing management control vs. flexibility in a structured way that is directly based on quality systems development methodology.	
+u0011-010	11	paragraph	False	Throughout the book, these points are illustrated by extensive case studies, which have been taken from real-life application projects carried out in different industries we have been working with over the years.	
+u0011-011	11	paragraph	False	As a guide to readers with different specific interests, the first chapter contains a detailed road map to help you select those parts of the book that are most interesting and relevant to you.	
+u0011-012	11	heading	False	Additional Material	
+u0011-013	11	paragraph	False	This book contains the consolidated baseline of the CommonKADS methodology. The material in this book is sufficient for readers to start useful work on knowledge-intensive applications. There is a wealth of additional material available, which could not be included in this book. For those who want to learn more about CommonKADS, this material	
+u0012-001	12	running_header	False	Preface	
+u0012-002	12	page_number	True	xi	
+u0012-003	12	image_label	False	CommonKADS, Engineering and Managing Knowledge - Netscape	
+u0012-004	12	image_label	False	File	
+u0012-005	12	image_label	False	Edit	
+u0012-006	12	image_label	False	View	
+u0012-007	12	image_label	False	Go	
+u0012-008	12	image_label	False	Communicator	
+u0012-009	12	image_label	False	Help	
+u0012-010	12	image_label	False	Back	
+u0012-011	12	image_label	False	Forward	
+u0012-012	12	image_label	False	Reload	
+u0012-013	12	image_label	False	Home	
+u0012-014	12	image_label	False	Search	
+u0012-015	12	image_label	False	Netscape	
+u0012-016	12	image_label	False	Print	
+u0012-017	12	image_label	False	Security	
+u0012-018	12	image_label	False	Stop	
+u0012-019	12	image_label	False	Bookmarks	
+u0012-020	12	image_label	False	Location	
+u0012-021	12	image_label	False	http://www.commonkads.uva.nl/	
+u0012-022	12	image_label	False	What's Related	
+u0012-023	12	image_label	False	Instant Message	
+u0012-024	12	image_label	False	AltaVista: Main	
+u0012-025	12	image_label	False	CommonKADS home	
+u0012-026	12	image_label	False	CommonKADS site	
+u0012-027	12	image_label	False	SWI Home Page	
+u0012-028	12	image_label	False	ENGINEERING AND MANAGING KNOWLEDGE	
+u0012-029	12	image_label	False	CommonKADS	
+u0012-030	12	image_label	False	KNOWLEDGE MANAGEMENT	
+u0012-031	12	image_label	False	KNOWLEDGE ANALYSIS	
+u0012-032	12	image_label	False	SYSTEM DEVELOPMENT	
+u0012-033	12	image_label	False	CommonKADS	
+u0012-034	12	image_label	False	Overall design by Riverland	
+u0012-035	12	image_label	False	CommonKADS logo design: Jarke J. van Wijk	
+u0012-036	12	image_label	False	The theme of Pallas Athena with owl is based on an old Greek vase and is provided by the courtesy of the Allard Pierson	
+u0012-037	12	image_label	False	Museum	
+u0012-038	12	image_label	False	Page maintenance by ISLA	
+u0012-039	12	image_label	False	Document: Done	
+u0012-040	12	caption	False	Figure 1 Home page of the CommonKADS website at www.commonkads.uva.nl.	
+u0012-041	12	paragraph	False	is accessible through the website at http://www.commonkads.uva.nl (see Figure 1). This website contains a large repository of additional CommonKADS information, including:	
+u0012-042	12	paragraph	False	• exercises related to the material discussed in this book;	
+u0012-043	12	paragraph	False	• case studies of applications;	
+u0012-044	12	paragraph	False	• access to sample running systems;	
+u0012-045	12	paragraph	False	• texts about additional modelling techniques, such as a dedicated formal specification language for knowledge systems;	
+u0012-046	12	paragraph	False	• catalogs of knowledge-model elements developed in previous projects;	
+u0012-047	12	paragraph	False	• pointers to support tools for CommonKADS, such as diagramming tools, elicitation-support tools, CASE tools, and parsers for the languages used.	
+u0012-048	12	heading	False	Background	
+u0012-049	12	paragraph	False	CommonKADS is the product of a series of international research and application projects on knowledge engineering dating back as far as 1983. Historically, knowledge systems	
+u0013-001	13	running_header	False	Preface	
+u0013-002	13	page_number	True	xii	
+u0013-003	13	paragraph	False	developed mainly through trial and error. The methodological aspects received little attention, despite a clear need expressed by industry practitioners for guidelines and techniques to structure and control the development process. Accordingly, system developers and managers greatly appreciated the steps made by CommonKADS to fill this gap.	
+u0013-004	13	paragraph	False	Over the years, the methodology has been gradually extended as a result of feedback from practitioners and scientists. Practical use of CommonKADS showed that many systems projects fail because of a technology-push approach. An organization can implement information and knowledge technology successfully only if both the system’s role and its potential impact on the organization are made explicit, and are agreed upon before and during system development. Thus, the introduction of knowledge-oriented methods and techniques for organizational analysis represents a major advance. Organizational analysis aims at creating an application-pull situation. Such an approach provides assurance to users, clients, and stakeholders that a new system will actually solve a real problem or take advantage of a real opportunity within the organization. Other useful additions to the methodology deal with the modelling of complex user-system interaction; with the introduction of new specification techniques; and with the definition of a flexible, risk-driven, and configurable life-cycle management approach that replaces the waterfall model for information-systems projects, as classic as it is overly rigid.	
+u0013-005	13	heading	False	Experiences	
+u0013-006	13	paragraph	False	Early on, companies began using the knowledge technology products provided by CommonKADS. This contributed greatly to the products’ success. As early as 1986, the Dutch company Bolesian Systems, now part of the large European software firm Cap Gemini, exploited the first version of CommonKADS and refined it into their in-house method for knowledge-systems development. They have built a very large number of commercial systems, mostly in the financial sector. More recently, the Everest company is making use of CommonKADS in a similar manner. Many banks and insurance companies in the Netherlands have systems developed with CommonKADS in daily use for assessing loan and mortgage applications. In Japan, several big companies, including IBM, are using CommonKADS in their in-house development; for example, to increase software-architecture reusability. A well-known application in the UK is the credit card-fraud detection program developed by Touche Ross Management Consultants for Barclay Card. All the “Big Six” worldwide accounting and consultancy firms have integrated smaller or larger parts of CommonKADS into their proprietary in-house development methods.	
+u0013-007	13	paragraph	False	CommonKADS also frequently serves as a baseline for system development and research projects, such as the European IT programme and national government projects. Furthermore, the CommonKADS methods are nowadays in use for purposes other than system development, such as knowledge management, requirements capture, and business-process analysis. The US-based Carnegie Group, for example, has applied CommonKADS	
+u0014-001	14	running_header	False	Preface	
+u0014-002	14	page_number	True	xiii	
+u0014-003	14	paragraph	False	in this way in a project for US West. Likewise, the Unilever company uses CommonKADS as its standard both for knowledge-intensive systems development and for knowledge management.	
+u0014-004	14	heading	False	The Authors	
+u0014-005	14	paragraph	False	Because it is difficult to write a textbook with many different authors, we decided early on that it would be best if only two authors actually wrote the text, and that the others contributed to the drafts. Of course, the material contains ideas and is based on the work of all the authors. Accordingly, Guus Schreiber has been responsible for the general editing process and for chapters 5-7 and 10-14, whereas Hans Akkermans wrote most of chapters 1-4, 9 and 15. Nigel Shadbolt contributed chapter 8, Robert de Hoog wrote part of chapter 4, and Anjo Anjewierden checked the CommonKADS Conceptual Modelling Language examples and contributed the appendix.	
+u0014-006	14	heading	False	Acknowledgments	
+u0014-007	14	paragraph	False	Many persons, companies and institutions have contributed to the CommonKADS knowledge methodology in its various stages of development.	
+u0014-008	14	paragraph	False	The TRACKS workshop participants, who acted as an international industrial review board for the book, are gratefully acknowledged for their extensive reviews of the material. Their suggestions have led to many improvements in the book. We are particularly grateful to Unilever Research Laboratories in Vlaardingen (The Netherlands), also for their financial support. This book has profited from the input and extensive feedback from many colleagues at Unilever. The CUPIDO platform, a group of companies and institutions in the Netherlands and Belgium, provided many forms of support for this book. Members of CUPIDO are Bolesian, CIBIT, Everest, Platinum, Unilever, and the Royal Dutch Navy. The Aion implementation described in Chapter 12 was developed by Leo Hermans and Rob Proper of Everest. The diagnosis model in Chapter 6 is based on input from Richard Benjamins. The scheduling model in Chapter 6 was kindly provided by Masahiro Hori of IBM-Japan. Brice LePape of the ESPRIT office of the European Commission has supported the development of CommonKADS from the beginning. In the final stages we received funds from the Commission through the TRACKS project (ESPRIT P25087) in order to organize a number of workshops to get feedback on the draft book. This project also supported the construction of the website with additional material. Rob Martil, then at Lloyd’s Register, now at ISL, contributed to the development of the CommonKADS model suite and to the ideas about project management. Many ideas about knowledge management (Chapter 4) were developed in cooperation with Rob van der Spek of CIBIT, while teaching CommonKADS to many students with a conventional systems development background at CIBIT helped in clearly focusing ideas about the worldview behind CommonKADS.	
+u0015-001	15	running_header	False	Preface	
+u0015-002	15	page_number	True	xiv	
+u0015-003	15	paragraph	False	Joost Breuker was one of the founding fathers of KADS and developed, together with Paul de Greef and Ton de Jong, the typology for transfer functions (Chapter 5). Peter Terpstra contributed to foundations of the work on knowledge system design and implementation (Chapter 11). The work of Klas Orsvarn (SICS) and Steve Wells (Lloyd’s Register) is acknowledged as an inspiration for the description of the knowledge-modelling process (Chapter 7). Kieron O’Hara provided valuable comments and input for Chapter 8. The work of Frank van Harmelen and Dieter Fensel on formal languages for knowledge-model specification were an important source of information. We are grateful for discussions with Ameen Abu-Hanna, Gertjan van Heijst, Wilfried Post, and Annette ten Teije during their Ph.D. and post-doctoral work at SWI. Wouter Jansweijer and other people working on the KACTUS project contributed to the ideas underlying the material on advanced knowledge modelling (Chapter 13). Marc Linster The first author, Guus Schreiber, is grateful for the feedback given by his course students in “Data and Knowledge Modelling,” who had to study from draft material, and whose experiences have proved valuable in increasing the quality of the book. The second author, Hans Akkermans, would like to thank Rune Gustavsson (University of Karlskrona-Ronneby, Sweden) for his support and feedback on courses and workshops given in Sweden based on the draft textbook, and to Fredrik Ygge, Alex Ratcliffe, Robert Scheltens, Pim Borst, Tim Smithers, Amaia Bernaras, Hans Ottosson, Ioa Gavrila, Alex Kalos, Jan Top, Chris Touw, Carolien Metselaar, Jos Schreinemakers, and Sjaak Kaandorp for providing case study material and/or giving their feedback on Chapter 1, Chapter 3, Chapter 4, Chapter 9 and Chapter 15. Jacobijn Sandberg provided feedback based on the use she made of CommonKADS in other projects. Machiel Jansen helped to develop the classification model in Chapter 6. Xavier Nicaise and Axel Wegner of ARTTIC played an important role in organizing the support actions for this book. Saskia van Loo and Lenie Zandvliet provided many forms of organizational support. Most figures in this book were drawn with Jan Wielemaker’s MODELDRAW program. The CommonKADS logo (elements of which are used in the book cover) was designed by Jarke J. van Wijk.	
+u0015-004	15	text_fragment	False	The research on methodology described in this book has been supported by a number of projects partially funded by the ESPRIT Programme of the Commission of the European Communities, notably projects P12, P314, P1098 (KADS), P5248 (KADS-II), P8145 (KACTUS), and P25087 (TRACKS). The partners in the KADS project were STC Technology Ltd. (UK), SD-Scicon plc. (UK), Polytechnic of the South Bank, (UK), Touche Ross MC (UK), SCS GmbH (Germany), NTE NeuTech (Germany), Cap Gemini Innovation (France), and the University of Amsterdam (the Netherlands). The partners in the KADS-II project were Cap Gemini Innovation (France), Cap Gemini Logic (Sweden), Netherlands Energy Research Foundation ECN (the Netherlands), ENTEL SA (Spain), IBM France (France), Lloyd’s Register (UK), the Swedish Institute of Computer Science (Sweden), Siemens AG (Germany), Touche Ross MC (UK), the University of Amsterdam (the Netherlands), and the Free University of Brussels (Belgium). The partners in the KACTUS project were Cap Gemini Innovation (France), LABEIN (Spain), Lloyd’s Register (United Kingdom), STATOIL (Norway), Cap Programmator (Sweden), University of Amsterdam (the Netherlands), University of Karlsruhe (Germany), IBERDROLA (Spain), DELOS (Italy), FINCANTIERI (Italy), and SINTEF (Norway). The partners in the TRACKS project were Intelligent Systems Lab Amsterdam (the Netherlands), AKMC Knowledge Management BV (the Netherlands), Riverland Next Generation (Belgium), and ARTTIC (Germany). This book reflects the opinions of the authors and not necessarily those of the consortia mentioned.	
+u0016-001	16	heading	False	Knowledge Engineering and Management	

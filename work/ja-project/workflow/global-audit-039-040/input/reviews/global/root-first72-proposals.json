@@ -1,0 +1,40 @@
+{
+  "scope": "最初の72ページの複合専門語候補10件と重複短文5群の横断確認。一般語候補は後続の全体監査対象。",
+  "changes": [
+    {
+      "id": "u0046-022",
+      "base_batch": "pp037-048",
+      "base_final_sha256": "690ea838aa6bc927965ce2b06aa33b6d25dee7eba7227692925180a94bb7e365",
+      "before": "問題と機会のワークシート OM-1",
+      "after": "問題と機会のワークシートOM-1",
+      "issue": "同一ワークシート見出しをu0069-004と一致させる。内容変更はなく識別子前の空白のみ。",
+      "proposed_by": "/root",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "u0048-004",
+      "base_batch": "pp037-048",
+      "base_final_sha256": "690ea838aa6bc927965ce2b06aa33b6d25dee7eba7227692925180a94bb7e365",
+      "before": "変化しうる側面のワークシート OM-2",
+      "after": "可変側面ワークシートOM-2",
+      "issue": "同一ワークシート見出しをu0072-004と一致させ、章を通して同じ参照名とする。",
+      "proposed_by": "/root",
+      "status": "pending_independent_review"
+    }
+  ],
+  "reviewed_compound_candidates": [
+    "u0015-004",
+    "u0062-018",
+    "u0031-004",
+    "u0048-010",
+    "u0048-022",
+    "u0051-022",
+    "u0030-010",
+    "u0044-007"
+  ],
+  "accepted_contextual_variants": {
+    "view": "画面メニューの表示と概念上の観点を区別",
+    "training": "職員の研修と推論/学習文脈の訓練を区別",
+    "people": "人一般と組織資源としての人員を区別"
+  }
+}

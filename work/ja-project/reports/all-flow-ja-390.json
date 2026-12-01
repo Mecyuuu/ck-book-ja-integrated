@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "method": "WeasyPrint 70 local HTML/CSS layout; all label tables and notes expanded. Not a live browser.",
+  "html_sha256": "a6605b27a830804ca6563396e431c77a16947b72e7514bc717fc2fd321116253",
+  "dom_inventory_sha256": "7c805917da8ba0b1a0052a73f07b9163e3a09eb4cefe32035430dd3d3f596fe6",
+  "width_css_pixels": 390,
+  "mode": "ja",
+  "preview": false,
+  "source_pages_found": 472,
+  "units_found": 9499,
+  "expected_units": 9499,
+  "missing_units": [],
+  "rendered_layout_pages": 47,
+  "text_boxes": 59358,
+  "unexpected_horizontal_overflow": [],
+  "intentional_wide_figure_count": 242,
+  "fixture_svg_figures": 341,
+  "translated_svg_pages": 284,
+  "seconds": 84.74,
+  "adaptations": [
+    "Original or translated SVG page is embedded into local figure definitions for renderer reference resolution.",
+    "Viewport media queries are applied explicitly.",
+    "Figure scroll containers clip the wide SVG in this static renderer.",
+    "All details are expanded to check every full translation and note."
+  ]
+}

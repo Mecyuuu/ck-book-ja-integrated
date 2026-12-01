@@ -1,0 +1,32 @@
+{
+  "item_id": "p0318-flow-009",
+  "stage": "independent_source_reading_order_review",
+  "status": "approved",
+  "agent": "/root/review_027_028",
+  "proposed_by": "/root/draft_027_028",
+  "independent_of_proposer": true,
+  "proposal_file": "workflow/reading-order-proposal-p0318.json",
+  "proposal_hash": "eb84eefdd2ecf9989a7a440831ae226e2ecb2067e18e556c9a830c4ab61fbd4f",
+  "source_hash": "db9cdfda48d9d6a975a18a56d3f1fd8e75e7debbc02adbf0480088b3a099c63d",
+  "pdf_page": 318,
+  "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0318.png",
+  "original_unit_order": [
+    "u0318-011",
+    "u0318-012"
+  ],
+  "approved_unit_order": [
+    "u0318-012",
+    "u0318-011"
+  ],
+  "scope": "表示時の本文読順だけを承認する。凍結corpus・source_text・ID・ページ帰属・原SVG座標と図形を変更しない。",
+  "application_status": "review_only_not_applied_to_frozen_corpus",
+  "unresolved": [],
+  "completed_at": "2026-11-30T11:02:28.719273+00:00",
+  "full_sentence_order": [
+    "u0318-012",
+    "u0318-011"
+  ],
+  "source_sentence": "3. Finally, the result is placed in the output role norm-value.",
+  "finding": "原画像の下から2段落目にある番号3の一文を独立に実読した。左の3. Finallyから下線のnorm-valueまでがu0318-012で、その右に末尾ピリオドu0318-011が続く。012→011が自然な読順であるため提案を承認。",
+  "japanese_join_check": "3. 最後に、結果を出力ロールnorm-valueに格納する."
+}

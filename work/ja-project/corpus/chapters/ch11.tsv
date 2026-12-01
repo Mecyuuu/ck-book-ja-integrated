@@ -1,0 +1,462 @@
+id	pdf_page	kind	protected	source_text	ja
+u0288-001	288	heading	True	11	
+u0288-002	288	heading	False	Designing Knowledge Systems	
+u0288-003	288	figure_label	False	Key points of this chapter:	
+u0288-004	288	figure_label	False	• In design we construct a specification of a software system based on the requirements provided by the knowledge model and the communication model.	
+u0288-005	288	figure_label	False	• The preferred design approach is structure-preserving design, meaning that the information contained in the analysis models is maintained during system design.	
+u0288-006	288	figure_label	False	• Applying this principle delivers a reference architecture for CommonKADS systems. This architecture is a powerful support mechanism in the design of CommonKADS-based systems.	
+u0288-007	288	figure_label	False	• The design process can be split into four steps, each of which is recorded in a separate worksheet.	
+u0288-008	288	heading	False	11.1 Introduction	
+u0288-009	288	paragraph	False	In this chapter we look at the problem of turning requirements specified in the analysis models into a software system. The major input for the design process in CommonKADS is the knowledge model, which can be viewed as a specification of the problem-solving requirements. Other inputs are the external interaction requirements (defined in the communication model), and also a set of “nonfunctional” requirements (defined in the organization, task, and agent models) typically related to budget, software. and hardware constraints. Based on these requirements, the CommonKADS design model describes the structure of the software system that needs to be constructed in terms of the subsystems, software modules, computational mechanisms, and representational constructs required to implement the knowledge and communication models.	
+u0289-001	289	running_header	False	Chapter 11	
+u0289-002	289	page_number	True	272	
+u0289-003	289	figure_label	False	Application domain	
+u0289-004	289	figure_label	False	Software system	
+u0289-005	289	figure_label	False	Analysis models	
+u0289-006	289	figure_label	False	experts	
+u0289-007	289	figure_label	False	knowledge model	
+u0289-008	289	figure_label	False	software architecture	
+u0289-009	289	figure_label	False	textbooks	
+u0289-010	289	figure_label	False	algorithm design	
+u0289-011	289	figure_label	False	protocols	
+u0289-012	289	figure_label	False	communication model	
+u0289-013	289	figure_label	False	cases	
+u0289-014	289	figure_label	False	data structure design	
+u0289-015	289	figure_label	False	design model	
+u0289-016	289	figure_label	False	reasoning strategies	
+u0289-017	289	figure_label	False	task model	
+u0289-018	289	figure_label	False	hardware platform	
+u0289-019	289	figure_label	False	required response time	
+u0289-020	289	figure_label	False	agent model	
+u0289-021	289	figure_label	False	problems & opportunities	
+u0289-022	289	figure_label	False	implementation language	
+u0289-023	289	figure_label	False	organization model	
+u0289-024	289	caption	False	Figure 11.1 The design model, contrary to the other five CommonKADS models, is part of the software world.	
+u0289-025	289	paragraph	False	In system design, a radically different viewpoint and vocabulary are used when compared to the other models. System design is concerned with software and its internal organization. It is as if we turn our head from the application domain, and start looking at the other side: the resulting system. The other models, in particular the knowledge and communication models, can be seen as setting the requirements for this design process. This change of viewpoint is shown somewhat intuitively in Figure 11.1.	
+u0289-026	289	paragraph	False	Design of knowledge-intensive systems is essentially not much different from the design of any complex information system. We assume that you have background knowledge of design methods in general software engineering. A good overview of the software design process can be found in the textbook by Sommerville (1995). Here, we mainly focus on design issues that are specific to knowledge-intensive systems.	
+u0290-001	290	running_header	False	Designing Knowledge Systems	
+u0290-002	290	page_number	True	273	
+u0290-003	290	paragraph	False	Central to the design process is the software architecture. A software architecture describes the structure of the software in terms of subsystems and modules, as well as the control regimen(s) through which these subsystems interact. In this chapter we present a reference architecture that can be used for CommonKADS-based knowledge-intensive systems. A reference architecture is a skeletal form of an architecture that can be instantiated for a class of systems. A reference architecture predefines a number of architectural design decisions. A reference architecture is a powerful way of supporting the design process. The CommonKADS reference architecture makes use of an important modern design principle, namely the principle of structure-preserving design. This principle dictates that both the content and the structure of the information contained in the analysis models (in particular the knowledge model and the communication model) are preserved during design. As we shall see, this principle facilitates transparency and maintainability of the design, and therefore ensures a high design quality.	
+u0290-004	290	paragraph	False	Similar to earlier chapters, we document the design model through a number of worksheets that act as a checklist for the design decisions that need to be taken. This chapter starts off with a more detailed discussion about the principle of structure-preservingdesign, because it is considered central to design in CommonKADS. We then give an overview of the design process in the form of four typical design steps that one needs to take. Subsequently, these four steps are described in greater detail. Each step has an associated worksheet. We finally look at two special cases of design, namely design of prototypes and design of distributed systems.	
+u0290-005	290	heading	False	11.2 Structure-Preserving Design	
+u0290-006	290	heading	False	11.2.1 Design Quality	
+u0290-007	290	paragraph	False	As a general rule, realizing a system will be simple and transparent if the gap between application and architecture specification is small, meaning that the knowledge and communication constructs map easily onto computational primitives in the architecture. For example, although it is in principle possible to map the knowledge model onto a first-generation rule-based architecture, such a design would result in loss of the distinctions between the various types of knowledge. All knowledge types would be mapped onto the flat rule base. This approach reduces maintainability and reusability.	
+u0290-008	290	paragraph	False	In principle, the designer is free to make any set of design decisions that result in meeting the requirements formulated during analysis. However, from a methodological viewpoint a structure-preserving design should be strongly favored. By “structure-preserving” we mean that the information content and structure present in the analysis models is preserved in the final artifact. For example, it should be possible to retrieve from the final system both the domain-knowledge structures specified during analysis as well as their relations to knowledge roles. In other words, design should be a process of adding implementation detail to the analysis models.	
+u0291-001	291	running_header	False	Chapter 11	
+u0291-002	291	page_number	True	274	
+u0291-003	291	paragraph	False	Thus, the basic principle behind this approach is that distinctions made in the analysis models are maintained in the design and the implemented artifact, while design decisions that add information to the knowledge and communication models are explicitly documented. Design decisions specify computational aspects that are left open during analysis, such as representational formats, computational methods used to compute inferences, dynamic data storage, and the communication media. The advantage of a structure-preserving design is that the knowledge and communication models act as a high-level documentation of the implementation and thus provide pointers to elements of the code that must be changed if the model specifications change.	
+u0291-004	291	paragraph	False	Preservation of information is the key notion. Structure-preserving design ensures that the design process meets quality criteria. These quality criteria are:	
+u0291-005	291	paragraph	False	• Reusability of code Structure-preserving design prepares the route for reusability of code fragments of a knowledge system, because the purpose and role of code fragments are made explicit. Reusable code fragments can be of various types and grain size, ranging from implementations of inferences to implementations of an aggregation of inferences plus control knowledge. The layered structure of CommonKADS knowledge models facilitates this type of reusability.	
+u0291-006	291	paragraph	False	• Maintainability and adaptability The preservation of the structure of the analysis model makes it possible to trace an omission or inconsistency in the implemented artifact back to a particular part of the model. This considerably simplifies maintenance of the final system. It also facilitates future functionality extensions. Experience with systems designed in a structure-preserving fashion indicates that they are indeed much easier to maintain than conventional systems.	
+u0291-007	291	paragraph	False	• Explanation The need to explain the rationale behind the reasoning process is a typical feature of knowledge-intensivesystems. A structure-preservingapproach facilitates the development of explanation facilities that explain the reasoning process in the vocabulary of the knowledge model. For example, for some piece of domain knowledge it should be possible to ask:	
+u0291-008	291	paragraph	False	– in which elementary problem-solving steps it is used and which role it plays; – when and why it is used to solve a particular problem.	
+u0291-009	291	paragraph	False	As the knowledge model is phrased in a vocabulary understandable to a human observer, a structure-preserving design can provide the building blocks for “sensible” explanations.	
+u0291-010	291	paragraph	False	• Knowledge-elicitation support Given a structure-preserving design, the knowledge-model description can fulfill the role of semantic information about pieces of code of the artifact. This additional information can be used to support knowledge elicitation, debugging and refinement in various ways. Some examples:	
+u0291-011	291	paragraph	False	– One can construct editors for entering domain knowledge directly into the system	
+u0291-012	291	paragraph	False	which interact with the user in the vocabulary of the model.	
+u0292-001	292	running_header	False	Designing Knowledge Systems	
+u0292-002	292	page_number	True	275	
+u0292-003	292	paragraph	False	– One can build debugging and refinement tools which spot errors and/or gaps in par-	
+u0292-004	292	paragraph	False	ticular parts of a knowledge base by examining its intended usage during problem-solving. – It is possible to focus the use of machine-learning techniques to generate a partic-	
+u0292-005	292	paragraph	False	ular type of knowledge, e.g., abstraction and specification knowledge.	
+u0292-006	292	paragraph	False	Structure-preserving design is currently also being advocated in software engineering in general, especially in the area of object-oriented modelling and design. The motivation there follows a similar rationale, with an emphasis on reusability and maintenance.	
+u0292-007	292	heading	False	11.2.2 Overview of the Design Process	
+u0292-008	292	paragraph	False	A typical design process starts with a specification of the software architecture. Once the general structure of the software is defined though the architecture, a detailed architecture specification can be made. This serves as the basis for the actual application. In addition, design decisions need to be taken with respect to the hardware and software platforms designated for implementation. As these latter decisions might influence the rest of the design process, these decisions should be taken early on in the design process.	
+u0292-009	292	paragraph	False	This leads to a design process consisting of four steps:	
+u0292-010	292	paragraph	False	Step 1: Design the system architecture In the first step we specify the general architecture of the system. Typically, this step is largely predefined by the reference architecture provided by CommonKADS (see the next section), and can therefore be carried out quickly.	
+u0292-011	292	paragraph	False	Step 2: Identify the target implementation platform In this step we choose the hardware and software that should be used for system implementation. This choice is made early on in the design process, because choices in this area can seriously affect the design decisions in steps 3 and 4. Often, the choice is largely or completely predefined by the customer, so there is in reality not much to choose from.	
+u0292-012	292	paragraph	False	Step 3: Specify the architectural components In this step the subsystems identified in the architecture are designed in detail. Their interfaces are specified and detailed design choices with respect to representation and control are made. CommonKADS provides a checklist for the design decisions that need to be made here.	
+u0292-013	292	paragraph	False	Step 4: Specify the application within the architecture In the final step we take the ingredients from the analysis models (e.g., tasks, inferences, knowledge bases, transactions) and map those onto the architecture. As we will see, the strength of the CommonKADS reference architecture is that it already predefines to a large extent how this mapping should be performed.	
+u0292-014	292	paragraph	False	The design process is graphically summarized in Figure 11.2. The next four sections describe the four steps in more detail. Each section defines a worksheet that acts as a	
+u0293-001	293	running_header	False	Chapter 11	
+u0293-002	293	page_number	True	276	
+u0293-003	293	figure_label	False	Step 1	
+u0293-004	293	figure_label	False	Step 2	
+u0293-005	293	figure_label	False	Step 3	
+u0293-006	293	figure_label	False	Step 4	
+u0293-007	293	figure_label	False	detailed architecture specification	
+u0293-008	293	figure_label	False	detailed application design	
+u0293-009	293	figure_label	False	design architecture	
+u0293-010	293	figure_label	False	specify hw/sw platform	
+u0293-011	293	figure_label	False	CommonKADS reference architecture	
+u0293-012	293	figure_label	False	list of available environments	
+u0293-013	293	figure_label	False	checklist of architecture decisions	
+u0293-014	293	figure_label	False	predefined mappings to architecture	
+u0293-015	293	figure_label	False	support knowledge for CommonKADS design	
+u0293-016	293	caption	False	Figure 11.2 The four steps in system design. The lower part of the figure shows the support knowledge provided by CommonKADS to help in constructing the design model.	
+u0293-017	293	paragraph	False	documentation of the design step. Together, the filled-in worksheets constitute the design model of an application.	
+u0293-018	293	paragraph	False	At this point it might be useful to make a note about the ordering of steps in the design process. As we all know, design is a creative process. When humans perform a design activity, they hardly ever do this in a purely rational top-down fashion. Designers design in an ad hoc fashion, mixing bottom-up with top-down design at will. This is all normal and should not be regarded as “bad.” However, in documenting the design it is wise to write it down as if the design had been done in a rational way. This makes the design much more understandable to outsiders. The reader is referred to the paper entitled “A Rational Design Process: How and Why to Fake It” by Parnas and Clements (1986) for a convincing argument in favor of this approach.	
+u0293-019	293	heading	False	11.3 Step 1: Design System Architecture	
+u0293-020	293	paragraph	False	The system architecture defines the general structure of the software you are constructing. An architecture description typically consists of three elements (Sommerville 1995, chapter 13):	
+u0294-001	294	running_header	False	Designing Knowledge Systems	
+u0294-002	294	page_number	True	277	
+u0294-003	294	paragraph	False	1. a decomposition of the system into subsystems:	
+u0294-004	294	paragraph	False	2. the overall control regimen;	
+u0294-005	294	paragraph	False	3. the decomposition of subsystems into software modules.	
+u0294-006	294	paragraph	False	For CommonKADS we have defined a reference architecture that can be used in most applications. This architecture is described at two levels of granularity.	
+u0294-007	294	heading	False	11.3.1 Global System Architecture	
+u0294-008	294	paragraph	False	We first describe the architecture of the system as a whole. The architecture is based on the Model-View-Controller (MVC) metaphor (Goldberg 1990). The MVC architecture was developed as a paradigm for designing programs in the object-oriented programming language SmallTalk-80. In this architecture three major subsystems are distinguished:	
+u0294-009	294	paragraph	False	• Application model This subsystem specifies the functions and data that together deliver the functionality of the application. In the case of a CommonKADS-based system, the application model contains the reasoning functions. The “data” in the application model are the respective knowledge bases and the dynamic data manipulated during the reasoning process.	
+u0294-010	294	paragraph	False	• Views The “views” subsystem specifies external views on the application functions and data. Typically, these views are visualizations of application objects on a user-interface screen, but it could also be a view of a data request in terms of a SQL query. Views make static and dynamic information of the application available to external agents, such as users and other software systems. The separation of application objects from their visualizations is one of the important strengths of an MVC-type architecture. Application objects are decoupled from their visualizations, and built-in update mechanisms are used to ensure the integrity of the visualizations. Typically, there can be multiple visualizations of the same object. The original MVC architecture focused mainly on views as user-interface objects, but they can equally well be used to interface with other software systems.	
+u0294-011	294	paragraph	False	• Controller The controller subsystem is the central “command & control” unit. Typically, it implements an event-driven control regimen. The controller contains handles for both external and internal events, and may also have a clock and start a system process in a demon-like fashion. The controller activates application functions, and decides what to do when the results come back. The controller defines its own view objects to provide information (e.g., on a user interface) about the system-control process. The controller implements the communication model, in particular the control information specified in the communication plan and within the transactions.	
+u0294-012	294	paragraph	False	Although this architecture was originally developed in an object-oriented environment, there is nothing “inherently” object-oriented about it. In fact, one can see it as a functional decomposition of groups of objects. However, realizing this architecture might indeed be	
+u0295-001	295	running_header	False	Chapter 11	
+u0295-002	295	page_number	True	278	
+u0295-003	295	figure_label	False	User Input	
+u0295-004	295	figure_label	False	views	
+u0295-005	295	figure_label	False	controller	
+u0295-006	295	figure_label	False	User interface	
+u0295-007	295	figure_label	False	controller views	
+u0295-008	295	figure_label	False	handles input from external agents and from internal functions	
+u0295-009	295	figure_label	False	External system interface	
+u0295-010	295	figure_label	False	Sensors	
+u0295-011	295	figure_label	False	provides output to external agents (user interface, database query)	
+u0295-012	295	figure_label	False	Databases	
+u0295-013	295	figure_label	False	result report	
+u0295-014	295	figure_label	False	updates	
+u0295-015	295	figure_label	False	function invocations	
+u0295-016	295	figure_label	False	information access	
+u0295-017	295	figure_label	False	application model	
+u0295-018	295	figure_label	False	reasoning functions (tasks, inferences)	
+u0295-019	295	figure_label	False	domain schema(s)	
+u0295-020	295	figure_label	False	data/knowledge bases	
+u0295-021	295	caption	False	Figure 11.3 Reference architecture for a CommonKADS system. The architecture is essentially an instantiation of the MVC (Model-View-Controller) architecture.	
+u0295-022	295	paragraph	False	easier in an O-O programming language, because the control regimen lends itself well to a message-passing approach. The message-passing control paradigm also fits well with the way communication is modelled in CommonKADS (see Chapter 9).	
+u0295-023	295	paragraph	False	This global system architecture is depicted graphically in Figure 11.3. System inputs are handled by the controller. The controller can send activation messages to one or more application functions, which in the CommonKADS case are typically reasoning functions (i.e., the activation of a task).	
+u0295-024	295	paragraph	False	The “application model” subsystem has itself a more fine-grained architectural description, as we will see in the next section. Further on in this chapter, we discuss in more detail the detailed specification of this architecture (step 3) and how one can design the application within it (step 4).	
+u0295-025	295	heading	False	11.3.2 Architecture of the “Application-Model” Subsystem	
+u0295-026	295	paragraph	False	The application model contains the software components that should realize the functions and data specified during analysis. In CommonKADS terms, the application model con-	
+u0296-001	296	running_header	False	Designing Knowledge Systems	
+u0296-002	296	page_number	True	279	
+u0296-003	296	paragraph	False	tains the reasoning functions (the tasks and inferences) and the information and knowledge structures (the domain knowledge). The reference architecture of this subsystem is shown in Figure 11.4. The architecture is based on the following principles:	
+u0296-004	296	paragraph	False	1. The architecture should follow the principle of “structure-preserving design,” and thus supports an easy mapping of analysis material onto design, and also provides hooks for the necessary design-specific refinements.	
+u0296-005	296	paragraph	False	2. For several reasons we have opted for an object-oriented decomposition of the architectural components of this subsystem:	
+u0296-006	296	paragraph	False	a. Although some of the analysis components have a functional character (e.g., task,	
+u0296-007	296	paragraph	False	inference), their description during analysis is that of an information object. Tasks and inferences are described in a declarative way, which easily maps onto an object specification. b. Integration and/or coordination with other systems becomes more important in the	
+u0296-008	296	paragraph	False	design stage. As O-O is the prevailing paradigm in contemporary software engineering, an O-O-based design of a knowledge-intensive system will make an integration easier. c. Also, because many implementation environments use an object-oriented approach,	
+u0296-009	296	paragraph	False	the mapping onto such an environment will be easier.	
+u0296-010	296	paragraph	False	The basic idea behind the objects in Figure 11.4 is that we incorporate the structure of the knowledge model into the design and add implementation-specific details. For example, we see in Figure 11.4 that the object “inference method” is introduced. This object does not occur during analysis, because inferences are specified as a black box. However, during design we have to specify a method (algorithm) for implementing the inference, using the roles specified for this inference. Other objects in the architecture come directly from analysis, but contain additional design-specific details. For example, the dynamic roles have an associated datatype as well as a number of access/modify operations, which enable the use of the dynamic roles as the “working memory” of the reasoning system. In the section on step 3 of the design process, we go through the full list of design-specific extensions, and outline the options from which the designer has to choose.	
+u0296-011	296	paragraph	False	Worksheet DM-1 (see Table 11.1) summarizes the outcome of this first step in the design process. In Table 11.2 one can find an instantiated version of this worksheet based on the decisions taken for the reference CommonKADS architecture described in this section. This sample sheet can be used as the point of departure for system design. Deviations from the reference architecture should be clearly reported in this worksheet.	
+u0296-012	296	heading	False	11.4 Step 2: Identify Target Implementation Platform	
+u0296-013	296	paragraph	False	Theoretically, one can carry out a design completely independent of the implementation platform that will be used. We can make a complete object-oriented design and implement	
+u0297-001	297	running_header	False	Chapter 11	
+u0297-002	297	page_number	True	280	
+u0297-003	297	figure_label	False	task	
+u0297-004	297	figure_label	False	I/O roles method	
+u0297-005	297	figure_label	False	task method	
+u0297-006	297	figure_label	False	intermediate roles control specification	
+u0297-007	297	figure_label	False	execute	
+u0297-008	297	figure_label	False	execute	
+u0297-009	297	figure_label	False	inference	
+u0297-010	297	figure_label	False	I/O roles static roles method	
+u0297-011	297	figure_label	False	inference method	
+u0297-012	297	figure_label	False	execute has-solution? new-solution?	
+u0297-013	297	figure_label	False	algorithm  spec local vars	
+u0297-014	297	figure_label	False	execute	
+u0297-015	297	figure_label	False	transfer function	
+u0297-016	297	figure_label	False	I/O roles	
+u0297-017	297	figure_label	True		
+u0297-018	297	figure_label	False	static role	
+u0297-019	297	figure_label	False	domain mapping	
+u0297-020	297	figure_label	False	access functions	
+u0297-021	297	figure_label	False	dynamic role	
+u0297-022	297	figure_label	False	knowledge base	
+u0297-023	297	figure_label	False	datatype domain mapping current binding	
+u0297-024	297	figure_label	False	knowledge-base name uses	
+u0297-025	297	figure_label	False	domain construct	
+u0297-026	297	figure_label	False	access functions inferencing functions	
+u0297-027	297	figure_label	False	access/update functions	
+u0297-028	297	caption	False	Figure 11.4 Architecture of the “application-model” subsystem. The subsystem is decomposed in an object-oriented way and follows the structure-preserving design principle. The dotted lines indicate method-invocation paths; the solid lines are information-access paths.	
+u0297-029	297	paragraph	False	it in COBOL. It will usually take more time than if we had chosen an object-oriented implementation language, but in principle there is no inherent limitation. In practice, however, it matters.	
+u0297-030	297	paragraph	False	For this reason it is usually a good idea to identify early on in the project what the constraints are with respect to the implementation platform. In particular, if the platform is fixed in advance by the customer, you have to be careful.	
+u0298-001	298	running_header	False	Designing Knowledge Systems	
+u0298-002	298	page_number	True	281	
+u0298-003	298	figure_label	False	Design Model	
+u0298-004	298	figure_label	False	Worksheet DM-1: System Architecture	
+u0298-005	298	figure_label	False	Architecture decision	
+u0298-006	298	figure_label	False	Format	
+u0298-007	298	figure_label	False	SUBSYSTEM STRUCTURE	
+u0298-008	298	figure_label	False	Refer to diagram with subsystems. One can also refer here to standard subsystem structures such as a repository model, a client-server model, MVC model, abstract machine model, . . .	
+u0298-009	298	figure_label	False	CONTROL MODEL	
+u0298-010	298	figure_label	False	Characterization of the overall system control regimen. E.g., event-driven, centralized control, call-return model, . . .	
+u0298-011	298	figure_label	False	SUB-SYSTEM DECOMPOSITION	
+u0298-012	298	figure_label	False	Refer to diagrams in which subsystems are being decomposed. Indicate for each decomposition the paradigm underlying the decomposition, e.g., object-oriented or function-oriented.	
+u0298-013	298	caption	False	Table 11.1 Worksheet DM-1: System architecture description. The structure of this worksheet is based on the description of a system architecture given by Sommerville (1995, Chapter 13).	
+u0298-014	298	figure_label	False	Design Model	
+u0298-015	298	figure_label	False	Worksheet DM-1: System Architecture	
+u0298-016	298	figure_label	False	Architecture decision	
+u0298-017	298	figure_label	False	Format	
+u0298-018	298	figure_label	False	SUBSYSTEM STRUCTURE	
+u0298-019	298	figure_label	False	See Figure 11.3. The architecture is a variation of the MVC model.	
+u0298-020	298	figure_label	False	CONTROL MODEL	
+u0298-021	298	figure_label	False	Centralized control with a “manager” that handles incoming events and that may have its own internal clock and agenda.	
+u0298-022	298	figure_label	False	SUBSYSTEM DECOMPOSITION	
+u0298-023	298	figure_label	False	The subsystem “application model” is decomposed into modules in Figure 11.4. This decomposition follows object-oriented principles.	
+u0298-024	298	caption	False	Table 11.2 Worksheet DM-1: Instantiation for the reference CommonKADS architecture. This sheet can be used as a template in which deviations from the reference architecture should be clearly reported.	
+u0298-025	298	paragraph	False	Guideline 11-1: IF THERE ARE NO EXTERNAL CONSTRAINTS FOR THIS STEP, DEFER	
+u0298-026	298	text_fragment	False	IT TO AFTER STEP 3	
+u0298-027	298	paragraph	False	Rationale: Steps 2 and 3 influence each other. If you are free in selecting a platform, you can select the one that suits best your architectural decisions.	
+u0298-028	298	paragraph	False	Nowadays, the choice of an implementation platform is mainly a software choice. The number of widely used hardware platforms has decreased considerably, and most popular software is available on different platforms. Therefore, we concentrate here on the software choice.	
+u0298-029	298	paragraph	False	The following characteristics are relevant to the software choice:	
+u0298-030	298	paragraph	False	• Availability of a library of “view” objects Absence of such a facility will undoubtedly imply much extra implementation work. A pure offline batch-processing system could be an exception.	
+u0298-031	298	paragraph	False	• Declarative knowledge representation The knowledge in the system (often in the form of “rules”) needs to be available in a form in which it can be easily managed, updated, and refined. Therefore, a declarative representation of knowledge is best. This is sometimes a problem in O-O environments.	
+u0299-001	299	running_header	False	Chapter 11	
+u0299-002	299	page_number	True	282	
+u0299-003	299	paragraph	False	• Standard interfaces to other software Often, access to databases is needed. You then need to use a protocol for interacting with the database, e.g., ODBC. For a distributed system, a standard CORBA-type interface is desirable.	
+u0299-004	299	paragraph	False	• Language typing Given the O-O nature of the architecture design, an object-oriented typing of software objects simplifies the mapping of analysis and design onto code. In a language like Prolog with hardly any typing, the designer has to build her own type representation.	
+u0299-005	299	paragraph	False	• Control flow Does the environment support a message-passing approach? It is possible to have multiple threads of control?	
+u0299-006	299	paragraph	False	• CommonKADS support Does the software provide an implemented CommonKADS architecture, e.g., through a library package? Does it support a link with a CASE tool for CommonKADS analysis, e.g., reading in knowledge-model and communication-model descriptions? Both facilities can speed up the implementation considerably and are particularly useful if prototyping is required.	
+u0299-007	299	paragraph	False	Worksheet DM-2 (see Table 11.3) provides a checklist for the selection of a software environment. In the next chapter we look at two sample software environments each of which could be a reasonable choice. It is not meant as a limitative list, but more as typical examples of a class of software environments. The two environments are:	
+u0299-008	299	paragraph	False	1. A Prolog environment is described as an example of the class of traditional knowledge-system programminglanguages. We have chosen a Prolog with an add-on O-O package of predefined view objects. Its main disadvantage is the weak language typing.	
+u0299-009	299	paragraph	False	2. The Aion-8 system is a dedicated object-oriented environment for knowledge-intensive systems. It is a richer environment than Prolog, but also less flexible.	
+u0299-010	299	heading	False	11.5 Step 3: Specify Architectural Components	
+u0299-011	299	paragraph	False	In step 3 of the design process we define the architecture components in more detail. In particular we define the interfaces between the subsystems and/or system modules. In this section we describe for each component which generic architectural facilities can be provided, and what kind of options the designer has in making these design decisions. For the components involved we refer back to Figures 11.3 and 11.4.	
+u0299-012	299	paragraph	False	Some platforms may actually provide you with a CommonKADS architecture in which the decisions have been predefined. That has advantages (step 3 hardly takes any time), but destroys your potential for creativity (if there was a need for that anyway).	
+u0299-013	299	heading	False	11.5.1 Controller	
+u0299-014	299	paragraph	False	The controller realizes an event-driven control approach with one central control component. It can be viewed as the implementation of the communication model. The fol-	
+u0300-001	300	running_header	False	Designing Knowledge Systems	
+u0300-002	300	page_number	True	283	
+u0300-003	300	figure_label	False	Design Model	
+u0300-004	300	figure_label	False	Worksheet DM-2: Target Implementation Platform	
+u0300-005	300	figure_label	False	SOFTWARE PACKAGE	
+u0300-006	300	figure_label	False	Name of the software package	
+u0300-007	300	figure_label	False	POTENTIAL HARDWARE	
+u0300-008	300	figure_label	False	Hardware platforms the package runs on	
+u0300-009	300	figure_label	False	TARGET HARDWARE	
+u0300-010	300	figure_label	False	Platform the software will actually run on	
+u0300-011	300	figure_label	False	VISUALIZATION LIBRARY	
+u0300-012	300	figure_label	False	Library available? Facilities for views: automatic updates, etc.	
+u0300-013	300	figure_label	False	LANGUAGE TYPING	
+u0300-014	300	figure_label	False	Strong vs. weak typing. Full O-O typing? Including multiple inheritance?	
+u0300-015	300	figure_label	False	KNOWLEDGE REPRESENTATION	
+u0300-016	300	figure_label	False	Declarative or procedural? Possibility to define rule sets?	
+u0300-017	300	figure_label	False	INTERACTION PROTOCOLS	
+u0300-018	300	figure_label	False	Protocols supported for interacting with the outside world: ODBC, CORBA, . . .	
+u0300-019	300	figure_label	False	CONTROL FLOW	
+u0300-020	300	figure_label	False	Message-passing protocol? Multiple threads of control?	
+u0300-021	300	figure_label	False	COMMONKADS SUPPORT	
+u0300-022	300	figure_label	False	Does the software provide an implemented CommonKADS architecture, e.g., through a library package? Does it support a link with a CASE tool for CommonKADS analysis, e.g., reading in knowledge-model and communication-model descriptions?	
+u0300-023	300	caption	False	Table 11.3 Worksheet DM-2: Specification of the facilities offered by a software environment in which the target system will be implemented.	
+u0300-024	300	paragraph	False	lowing is a list of typical design decisions that need to be taken in connection with the controller:	
+u0300-025	300	paragraph	False	• Decide on an interface of an event handler, both for external events (incoming data or requests) and internal events (return values of application-model functions).	
+u0300-026	300	paragraph	False	• Decide whether the controller should be able to perform demon-like control, in which case an internal clock and an agenda mechanism need to be designed for the controller.	
+u0300-027	300	paragraph	False	• Should interrupts be possible, e.g., of the execution of tasks?	
+u0300-028	300	paragraph	False	• Is there a need for concurrent processing?	
+u0300-029	300	paragraph	False	Guideline 11-2: BE CAREFUL WITH ALLOWING INTERRUPTS AND/OR CONCUR-	
+u0300-030	300	text_fragment	False	RENCY	
+u0300-031	300	paragraph	False	Rationale: Specification of control in either case is both difficult and error-prone. Make yourself familiar with the specialized literature on this subject.	
+u0300-032	300	paragraph	False	The need for complex architectural facilities for the controller depends heavily on the complexity of the communication model. A system with a highly interactive style such as the Homebots system used as an example in Chapter 9 will require elaborate facilities. On the other hand, a system performing the assessment of residence applications discussed in Chapter 10 (which is mainly a batch-processing system) have only very few demands. The following facilities are typically needed:	
+u0300-033	300	paragraph	False	• Event handlers for activating application-model functions asked for by an external agent (an external event).	
+u0301-001	301	running_header	False	Chapter 11	
+u0301-002	301	page_number	True	284	
+u0301-003	301	paragraph	False	• Event handlers for receive transfer functions in the application model.	
+u0301-004	301	paragraph	False	• Event handlers for internal events, in particular events generated by transfer functions of the type obtain. This may also require suspend and resume operations on application-model functions.	
+u0301-005	301	paragraph	False	• Event handlers for providing information about the reasoning process: tracing information, what-if scenarios, printing reports, and so on.	
+u0301-006	301	paragraph	False	• Event handlers for aborting execution of a function.	
+u0301-007	301	paragraph	False	Typically, each transaction will be implemented as an event handler or as a combination of event handlers. The controller defines its own view objects to represent “meta” information about the system-control process.	
+u0301-008	301	heading	False	11.5.2 Application Model: Task	
+u0301-009	301	paragraph	False	For the task object we need to define two operations: (1) an initialize operation that can be used to set values for the input values of the task, and (2) an execute operation, which should invoke the corresponding task method. For the latter operation one has to decide whether it has a boolean return value, indicating success or failure of the task method. This decision depends on the type of control used in the operationalization of the control structure (see below).	
+u0301-010	301	heading	False	11.5.3 Application Model: Task Method	
+u0301-011	301	paragraph	False	The two main decisions for the design of a task method are concerned with the operationalization of the control structure. The first decision concerns the control language used. Control in knowledge models is usually specified in an imperative form, but is still defined in informal pseudocode. The designer has to decide on a set of control constructs for implementing the control structures. You need at least sequencing, selection (if ...then ...else) and iteration (repeat ...until, while ...do, for ...do). You may also want to consider control constructs for concurrent processing and synchronization. Part of the control language is provided by invocation of operations on other architecture objects, such as dynamic roles (working memory operations), tasks, inferences, and transfer functions (all subfunction calls).	
+u0301-012	301	paragraph	False	The second decision is concerned with the place where the control structure is defined. In an O-O approach it seems natural to view this as the implementation of an execute operation, but this destroys the declarative nature. For example, it would then not be easy to define a view that shows the flow of control. The alternative is to “objectify” the whole control structure, which implies a significant amount of work. This decision is typically strongly influenced by the target implementation platform. We will see example solutions in Chapter 12.	
+u0302-001	302	running_header	False	Designing Knowledge Systems	
+u0302-002	302	page_number	True	285	
+u0302-003	302	heading	False	11.5.4 Application Model: Inference	
+u0302-004	302	paragraph	False	Like a task, the design of the inference object is largely based on the information contained in the knowledge model. In design we usually assume that an inference has an “internal memory” for the solutions found. This memory is “reset” each time a task in which the inference is involved terminates. An inference execution fails if no new solution is found. The design decisions with respect to inferences are related to the definition of operations that enable inference execution. We usually need three operations, namely:	
+u0302-005	302	paragraph	False	• The execute operation retrieves the static and dynamic inference inputs and invokes the inference method. If a new solution is found, it should be stored in some internal state variable.	
+u0302-006	302	paragraph	False	• The has-solution? and new-solution? operations are tests that can be used in the task-method control language and “try” an inference method without actually changing the state of working memory. Implementation of these operations might actually benefit from a truth-maintenance mechanism for the operations on dynamic roles (see below).	
+u0302-007	302	paragraph	False	In the implementation there is ample room for efficiency improvement, in particular by storing intermediate results of inference-method invocations. The design of inferences is usually easy within a logic-programming environment (e.g., Prolog), because inference execution behaves very much like backtracking in this type of language.	
+u0302-008	302	heading	False	11.5.5 Application Model: Inference Method	
+u0302-009	302	paragraph	False	Inferences do not specify how the inference will be achieved. This how description is typically something that has to be added during design. During analysis, the knowledge engineer often takes what one could call an automated-deduction view of a particular inference: the knowledge engineer specifies an inference in such a way that she knows that it is possible to derive a conclusion, given the available knowledge, no matter how complex such a derivation might be in practice. In analysis, the emphasis lies on a competence-oriented description: can I make this inference in principle, and what is the information I need for making it happen? An inference method specifies a computational technique that actually does the job. Some example inference methods are constraint satisfaction, forward and backward chaining, matching algorithms, and generalization.	
+u0302-010	302	paragraph	False	One can take the view that inference methods are part of inferences (i.e., included in the implementation of the execute operation) and thus should not have the status of separate architectural components. However, the relation between inferences and inference methods is typically not one-to-one. Several inferences may apply the same inference method, but for different purposes. The reverse can also be true, namely that one inference is realized through multiple methods. Thus, incorporating inference methods into inference prevents making full use of reusability. To enable reuse, inference methods should not have direct access to the dynamic and static roles, but rather receive these as input arguments when the	
+u0303-001	303	running_header	False	Chapter 11	
+u0303-002	303	page_number	True	286	
+u0303-003	303	paragraph	False	method is invoked by an inference. This makes it possible for designers to keep a catalog of inference methods available that can be used for many tasks. In practice it turns out that many applications just require some simple rule-chaining methods plus some set-selection methods.	
+u0303-004	303	heading	False	11.5.6 Application Model: Dynamic Role	
+u0303-005	303	paragraph	False	For dynamic roles two architectural design decisions need to be taken:	
+u0303-006	303	paragraph	False	1. Which datatypes do you support for dynamic roles? Example datatypes are element (single role filler), set (unordered, no duplicates), bag (unordered, duplicates allowed), and list (ordered, duplicates allowed).	
+u0303-007	303	paragraph	False	2. What access and modification operations do you support for each datatype? For example, for sets you can think of select (retrieve a random member from the set), add (add elements to a set), subtract (delete elements from a set), and empty? (a test to see whether the set has any members).	
+u0303-008	303	paragraph	False	In addition, you might want to provide some mechanisms for truth maintenance, which would support “what-if” questions and the test operations on inferences (has-solution? and new-solution?). The need for truth maintenance might be a factor influencing the choice of a target implementation platform.	
+u0303-009	303	heading	False	11.5.7 Application Model: Static Role	
+u0303-010	303	paragraph	False	For the static role object, the architecture needs to provide access functions. They can typically be of three kinds:	
+u0303-011	303	paragraph	False	1. Give all instances of a knowledge role.	
+u0303-012	303	paragraph	False	2. Give a single knowledge instance of the role.	
+u0303-013	303	paragraph	False	3. Does a certain knowledge instance exist?	
+u0303-014	303	paragraph	False	The first request is by far the most common access function and is for most applications sufficient. The access functions typically delegate the request to the access functions defined for the corresponding knowledge base.	
+u0303-015	303	heading	False	11.5.8 Application Model: Knowledge Base	
+u0303-016	303	paragraph	False	For the knowledge bases three decisions have to be taken:	
+u0303-017	303	paragraph	False	1. We have to decide on the representational format for the instances of rule types. Note that this need not necessarily be a production rule formalism. Sometimes, a relational table-like formalism can suffice. Dedicated environments such as AionDS provide a rule formalism together with some associated inference methods. In programming	
+u0304-001	304	running_header	False	Designing Knowledge Systems	
+u0304-002	304	page_number	True	287	
+u0304-003	304	paragraph	False	languages such as Prolog and Java, this will have to be constructed by the designer and, subsequently, the implementer.	
+u0304-004	304	paragraph	False	2. We have to define some access and modify functions. These access functions typically match the needs of the access functions of the static role object (see above).	
+u0304-005	304	paragraph	False	3. We are likely to need knowledge-base modification and/or analyze functions. These functions are related to the editor functions that allow a knowledge maintainer to update, debug, and/or refine the system knowledge bases.	
+u0304-006	304	heading	False	11.5.9 Application Model: Domain Constructs	
+u0304-007	304	paragraph	False	The domain constructs such as concepts, relations, and rule types are usually only included for documentation purposes, and do not require any additional architectural facilities.	
+u0304-008	304	heading	False	11.5.10 Views	
+u0304-009	304	paragraph	False	Views realize the presentation of the system to external agents. In the architecture we have to provide two types of facilities for realizing views:	
+u0304-010	304	paragraph	False	1. a number of view types, such as windows, menu types, browsers, figures, and so on;	
+u0304-011	304	paragraph	False	2. architectural facilities for linking an application-model object to one or more views, and ensuring integrity of the views by sending update messages to the relevant views at the moment an application-model object changes.	
+u0304-012	304	paragraph	False	With respect to view types for user interfaces, the current state of the art is to use a number of predefined graphical user-interface methods. Most implementation environments provide a standard set of those facilities. Also, views to present information to other software systems have been standardized. For example, most implementation environments can handle SQL output to other systems.	
+u0304-013	304	paragraph	False	Two types of user interfaces are typically required for knowledge-intensive systems, namely (1) the interface with the end user(s), and (2) the interface with the expert(s). We briefly discuss the architectural facilities for both interfaces.	
+u0304-014	304	paragraph	False	End-user interface Typically, the end user is not the same person as the domain expert that helped to develop the system. In most cases the system goal is to make the expert’s knowledge available to (relatively speaking) laypersons.	
+u0304-015	304	paragraph	False	For this end-user interface the main architectural design decision is whether the target environment delivers you with sufficient “view” power. Does it provide the facilities required? The state of the art is a graphical direct-manipulation interface. However, if you want to have speech recognition and/or generation, then special facilities may need to be designed.	
+u0305-001	305	running_header	False	Chapter 11	
+u0305-002	305	page_number	True	288	
+u0305-003	305	paragraph	False	Expert interface Assuming the domain experts are not the end users of the system, we usually need an additional interface to allow the experts to interact with the system. This expert interface typically consists of two components:	
+u0305-004	305	paragraph	False	1. An architectural facility that allows the expert to trace the reasoning process of the system in the terminology of the knowledge model. This allows the expert to see the reasoning subsystem “in action” and to identify errors and/or gaps in the underlying knowledge.	
+u0305-005	305	paragraph	False	2. Facilities to edit, refine, and extend the knowledge bases. An example would be a dedicated rule editor, which in the ideal case would be specialized for specific rule types.	
+u0305-006	305	paragraph	False	In Figure 11.5 an archetype of a tracer interface for the reasoning component is shown. The window contains four areas:	
+u0305-007	305	paragraph	False	1. In the upper-left part the control structure of the task method that is currently being executed is shown. The current locus of control is shown in highlighted form.	
+u0305-008	305	paragraph	False	2. The upper-right box shows the inference structure. Inferences blink when these are executed.	
+u0305-009	305	paragraph	False	3. In the lower-left quadrant the current bindings are shown of the active dynamic roles. Each role is shown as a “place” with the name of the role and a listing of the domain instance(s) that currently play(s) this role.	
+u0305-010	305	paragraph	False	4. Finally, the lower-right part shows the static role for the (last) inference being executed. The instances listed are typically rules of a certain knowledge base.	
+u0305-011	305	paragraph	False	Such a tracer facility can be of great help in the knowledge refinement stage.	
+u0305-012	305	heading	False	11.5.11 Summary of Architecture Specification	
+u0305-013	305	paragraph	False	Worksheet DM-3 (see Table 11.4) provides a checklist for the decisions that need to be taken during architecture specification.	
+u0305-014	305	heading	False	11.6 Step 4: Specify Application within Architecture	
+u0305-015	305	paragraph	False	Finally, the design needs to be completed by specifying the application-specific parts within the architecture. We can distinguish two steps in this process:	
+u0305-016	305	paragraph	False	Step 4a: Map the analysis information on the architecture specified in the previous step.	
+u0305-017	305	paragraph	False	Step 4b: Add additional details needed for application design.	
+u0305-018	305	paragraph	False	We discuss these two steps in turn.	
+u0306-001	306	running_header	False	Designing Knowledge Systems	
+u0306-002	306	page_number	True	289	
+u0306-003	306	figure_label	False	Application tracer	
+u0306-004	306	figure_label	False	Task control	
+u0306-005	306	figure_label	False	Inference structure	
+u0306-006	306	figure_label	False	EXECUTING  task t2	
+u0306-007	306	figure_label	False	X	
+u0306-008	306	figure_label	False	Z	
+u0306-009	306	figure_label	False	B	
+u0306-010	306	figure_label	False	REPEAT NEW-SOLUTION(inference B)	
+u0306-011	306	figure_label	False	A	
+u0306-012	306	figure_label	False	C	
+u0306-013	306	figure_label	False	inference A	
+u0306-014	306	figure_label	False	inference B	
+u0306-015	306	figure_label	False	D	
+u0306-016	306	figure_label	False	UNTIL HAS-SOLUTION(inference D)	
+u0306-017	306	figure_label	False	U	
+u0306-018	306	figure_label	False	W	
+u0306-019	306	figure_label	False	V	
+u0306-020	306	figure_label	False	Dynamic role bindings	
+u0306-021	306	figure_label	False	Static role bindings	
+u0306-022	306	figure_label	False	Domain knowledge used by inference A	
+u0306-023	306	figure_label	False	Role U	
+u0306-024	306	figure_label	False	Role V	
+u0306-025	306	figure_label	False	Role W	
+u0306-026	306	figure_label	False	object 1	
+u0306-027	306	figure_label	False	object 1 object 2	
+u0306-028	306	figure_label	False	object 3	
+u0306-029	306	figure_label	False	"IF obj.a1 > 2 AND obj.a2 < 4 THEN obj.a3 = ""xyz"""	
+u0306-030	306	figure_label	False	Role X	
+u0306-031	306	figure_label	False	Role Y	
+u0306-032	306	figure_label	False	Role Z	
+u0306-033	306	figure_label	False	"IF obj.a1 =< 2 THEN obj.a3 = ""abc"""	
+u0306-034	306	figure_label	False	object 4 object 5	
+u0306-035	306	figure_label	False	object 7	
+u0306-036	306	figure_label	False	object 6	
+u0306-037	306	caption	False	Figure 11.5 Archetype of a tracer interface for the reasoning components. The window contains four areas. In the upper-left the control structure of the task method that is currently being executed is shown. The current locus of control is shown in highlighted form. The upper-right box shows the inference structure. Inferences blink when these are executed. In the lower-left quadrant the current bindings are shown of the active dynamic roles. Each role is shown as a “place” with the name of the role and a listing of the domain instance(s) that currently play(s) this role. Finally, the lower-right part shows the static role for the (last) inference being executed. The instances listed are typically rules of a certain knowledge base.	
+u0306-038	306	heading	False	11.6.1 Step 4a: Map Analysis Information	
+u0306-039	306	paragraph	False	From the reference architecture it will be clear that the analysis information, in particular the knowledge model, can be mapped easily onto architecture components, thus creating a number of architecture component instances (tasks, inferences, etc.). For example, for each task in the knowledge model a corresponding architectural task object needs to be created. This mapping process can be done manually or through some automatic means. The latter approach is preferred, because it reduces the chance of errors. One criterion for implementation environment selection is therefore whether the target environment has some mapping support tools. Information about available mapping tools can be found on the CommonKADS website (see the preface).	
+u0306-040	306	paragraph	False	The scope of the mapping tools may vary. In particular, the following ingredients might or might not be present:	
+u0307-001	307	running_header	False	Chapter 11	
+u0307-002	307	page_number	True	290	
+u0307-003	307	figure_label	False	Design Model	
+u0307-004	307	figure_label	False	Worksheet DM-3: Architecture Specification	
+u0307-005	307	figure_label	False	Architecture component	
+u0307-006	307	figure_label	False	Typical decision points	
+u0307-007	307	figure_label	False	Mechanisms for internal/external event handling. Concurrency? Interrupts possible? Allow what-if scenarios? User control over reasoning strategy?	
+u0307-008	307	figure_label	False	CONTROLLER	
+u0307-009	307	figure_label	False	Can a task fail? Initialization method.	
+u0307-010	307	figure_label	False	TASK	
+u0307-011	307	figure_label	False	Language for control structure. Define where and in what way the internal method control is specified: declarative or procedural.	
+u0307-012	307	figure_label	False	TASK METHOD	
+u0307-013	307	figure_label	False	INFERENCE	
+u0307-014	307	figure_label	False	Define internal state variable; when should this variable be reset, e.g., after task completion? Define operations for execution and “probe” tests (has-solution?, new-solution?).	
+u0307-015	307	figure_label	False	INFERENCE METHOD	
+u0307-016	307	figure_label	False	Many-to-many mapping from inference to inference method. Algorithm should be selected. Catalog of inference methods?	
+u0307-017	307	figure_label	False	DYNAMIC ROLE	
+u0307-018	307	figure_label	False	Data types for roles. Access/modification operations for each data type.	
+u0307-019	307	figure_label	False	STATIC ROLE	
+u0307-020	307	figure_label	False	Define access operation: give-all, give-one, exists-one?	
+u0307-021	307	figure_label	False	KNOWLEDGE BASE	
+u0307-022	307	figure_label	False	Decide about rule-instance representation. Define access and modify/analyze methods. Cf. the domain-expert interface.	
+u0307-023	307	figure_label	False	VIEWS	
+u0307-024	307	figure_label	False	Standard graphical direct-manipulation interface? Special facilities required (e.g., natural language production)? Different interface: end-user, expert-user. Provide generic tracing facilities?	
+u0307-025	307	caption	False	Table 11.4 Worksheet DM-3: Checklist of decisions with respect architecture specification.	
+u0307-026	307	paragraph	False	• Automatic creation of the control-structure specification	
+u0307-027	307	paragraph	False	• Automatic creation of the rule instances	
+u0307-028	307	paragraph	False	• Automatic creation of controller objects	
+u0307-029	307	paragraph	False	For controller objects CommonKADS does not provide much in terms of standardized object descriptions, which means that extensive mapping support is unlikely to be present for this part.	
+u0307-030	307	heading	False	11.6.2 Step 4b: Add Design-Specific Details	
+u0307-031	307	paragraph	False	In this section we list the additional design decisions that need to be made for a certain application. The decisions are discussed in connection with the component involved. Three components are not mentioned, because they do not require any further application design after their mapping in step 4a: tasks, static roles, and domain constructs.	
+u0307-032	307	paragraph	False	Controller As we saw in step 4a, in most cases the designer will have to do some hand-work to transform the communication model into a controller specification. . The amount of work needed depends heavily on the facilities required here. As a minimum, a bootstrapping procedure is needed for starting the system. Event handlers for obtaining user information are almost always necessary as well.	
+u0308-001	308	running_header	False	Designing Knowledge Systems	
+u0308-002	308	page_number	True	291	
+u0308-003	308	paragraph	False	Some complicating factors for controller design are:	
+u0308-004	308	paragraph	False	• Complex external interaction (cf. Homebots system).	
+u0308-005	308	paragraph	False	• Strong user control over the reasoning process. An example of such a system is the system developed by Post et al. (1996), which supports the dispatching of ambulances by emergency call operators. Due to potential time constraints, the system control needed to be extremely flexible and adaptive.	
+u0308-006	308	paragraph	False	• Need for “what-if” scenarios.	
+u0308-007	308	paragraph	False	• Need for concurrent reasoning processes.	
+u0308-008	308	paragraph	False	• Need for demon-like behavior. In this case you have to define when the system should become active through an agenda mechanism.	
+u0308-009	308	paragraph	False	In case of a real-time system, the designer should become familiar with the specialized literature on this subject.	
+u0308-010	308	paragraph	False	Task method Formalize the method control structure in the control language provided by the architecture.	
+u0308-011	308	paragraph	False	Inference Write a specification of the invocation of an inference method. This method invocation should show how the dynamic and static roles map onto arguments of the inference method. Often, some “massaging” of the inputs is necessary, as the representation of roles is purposely not optimized for reasoning purposes.	
+u0308-012	308	paragraph	False	Inference method For each inference the designer needs to specify or select an inference method. These methods can be reasoning methods described in the AI literature, or simple standard algorithms (sorting, subset selection, etc.).	
+u0308-013	308	paragraph	False	Dynamic role Choose a datatype for each role. This choice is constrained by the datatypes provided by the architecture. Use real role sets (instead of lists) whenever possible, as it leads to more natural dynamic behavior (random selection of set elements and therefore more reasoning-behavior variation).	
+u0308-014	308	paragraph	False	Views The choice of the type of view (e.g., a browser or a menu) is guided by general user-interface design principles, which are already described adequately in other works. Chapter 17 of Sommerville (1995) is a good starting point and provides a set of useful guidelines. In the case of the end-user interface the choice of the view types should be strongly guided by available application-domain representations.	
+u0308-015	308	paragraph	False	Guideline 11-3: CHOOSE VIEWS THE END USER IS ALREADY FAMILIAR WITH Rationale: Still too often computer scientists try to impose on end users representations that they like themselves. Typically, each application domain has its own “views” of information, which have developed over the years and have proved their worth in practice. It is usually best to try to base your views as much as possible on these existing representations. It considerably raises your chances of user acceptance.	
+u0309-001	309	running_header	False	Chapter 11	
+u0309-002	309	page_number	True	292	
+u0309-003	309	figure_label	False	Design Model	
+u0309-004	309	figure_label	False	Worksheet DM-4: Application Design	
+u0309-005	309	figure_label	False	Element	
+u0309-006	309	figure_label	False	Design decision	
+u0309-007	309	figure_label	False	Comments	
+u0309-008	309	figure_label	False	CONTROLLER	
+u0309-009	309	figure_label	False	Translate communication-plan control plus the transactions into event handlers.	
+u0309-010	309	figure_label	False	Need for real-time behavior? Need for concurrency? Need for user control over reasoning?	
+u0309-011	309	figure_label	False	TASK METHODS	
+u0309-012	309	figure_label	False	Formalize control structure.	
+u0309-013	309	figure_label	False	Strongly constrained by control language provided by the architecture. Some mapping tools already do this task for you.	
+u0309-014	309	figure_label	False	DYNAMIC ROLES	
+u0309-015	309	figure_label	False	Choose a datatype for each role.	
+u0309-016	309	figure_label	False	Constrained by datatypes provided by architecture. Use real role sets (instead of lists) whenever possible, as it leads to more natural reasoning behavior (random selection).	
+u0309-017	309	figure_label	False	INFERENCES	
+u0309-018	309	figure_label	False	Write a specification of the invocation of the inference method(s).	
+u0309-019	309	figure_label	False	This method invocation should show how the dynamic and static roles map onto arguments of the method. Often, some “massaging” of the inputs is necessary, as the role representation of (static) roles are purposely not optimized for reasoning purposes.	
+u0309-020	309	figure_label	False	INFERENCE METHODS	
+u0309-021	309	figure_label	False	Specify or select inference methods.	
+u0309-022	309	figure_label	False	Choose an appropriate reasoning technique or algorithm. Limit the number of methods by trying to use a method for more than one inference.	
+u0309-023	309	figure_label	False	KNOWLEDGE BASES	
+u0309-024	309	figure_label	False	Translate knowledge-base instances into the representational format provided by the architecture.	
+u0309-025	309	figure_label	False	Some mapping tools already do this task for you.	
+u0309-026	309	figure_label	False	VIEW OBJECTS	
+u0309-027	309	figure_label	False	Select appropriate views for the application-model and the controller objects.	
+u0309-028	309	figure_label	False	For the end-user interface: use as much as possible domain-specific representations.	
+u0309-029	309	caption	False	Table 11.5 Worksheet DM-4: Checklist for application-design decisions.	
+u0309-030	309	heading	False	11.6.3 Summary of Application Design	
+u0309-031	309	paragraph	False	Worksheet DM-4 (see Table 11.3) provides a checklist for the various application-design decisions that need to be taken.	
+u0309-032	309	heading	False	11.7 Design of Prototypes	
+u0309-033	309	paragraph	False	“Rapid prototyping” has a bad reputation because the term has been used to refer to quick-and-dirty partial implementations that never scale up. However, in modern project-management (see Chapter 15) prototyping is a well-articulated technique to try out a “risky” or poorly understood part of the prospective system. We briefly discuss two types of prototype design.	
+u0310-001	310	running_header	False	Designing Knowledge Systems	
+u0310-002	310	page_number	True	293	
+u0310-003	310	heading	False	11.7.1 Prototype of the Reasoning System	
+u0310-004	310	paragraph	False	There are two standard situations in which it may be useful to develop a prototype of the reasoning part (without an elaborate controller or user interface) :	
+u0310-005	310	paragraph	False	• The knowledge model is not based on an existing task template, but is constructed “by hand.” In this case there is usually a risk that the reasoning behavior will be different from what the analyst expects.	
+u0310-006	310	paragraph	False	• There seem to be gaps in the domain knowledge but it not clear what these gaps precisely are.	
+u0310-007	310	paragraph	False	Prototypes of the reasoning engine should allow us to trace the reasoning process in knowledge-model terms and therefore need an interface such as sketched in Figure 11.5. Such a reasoning trace can give the expert or the knowledge engineer a deeper insight into the “knowledge-model dynamics” and reveals problems or errors that are not apparent from the static knowledge-model description.	
+u0310-008	310	paragraph	False	To carry out this type of prototyping without spending a large amount of time (and resources) on it, it is important to have some tools available for supporting the prototype generation. In particular, the knowledge-model mapping tools are important in addition to an implementation environment with a “CommonKADS package.” With the right tools designing and implementing a prototype should normally be achievable within a matter of days.	
+u0310-009	310	heading	False	11.7.2 Prototype of the User Interface	
+u0310-010	310	paragraph	False	Often, it is also useful to build early on a prototype of the user interface, containing both “controller” and “view” objects. In particular, if either the views or the controller require complex representations, such prototypes are useful. In case of complex user-system requirements, such a prototype plus some associated user experiments might be the only way of getting the information necessary for a proper communication model. Again, see the work of Post et al. (1996) for an example of this type of prototyping.	
+u0310-011	310	heading	False	11.8 Distributed Architectures	
+u0310-012	310	paragraph	False	Increasingly, applications are built in a distributed fashion. With “distributed” we mean that subsystems of a single application are spread over multiple physical sites. This is not the place for a detailed discussion on this topic. We limit the discussion to three potential ways in which knowledge-system components can be used in a distributed architecture.	
+u0310-013	310	paragraph	False	1. Reasoning service The most straightforward way of distributed usage is to make the bare reasoning engine available as a “service” without any real user interface and	
+u0311-001	311	running_header	False	Chapter 11	
+u0311-002	311	page_number	True	294	
+u0311-003	311	paragraph	False	without event handlers. For example, the residence-assessment application could be made available such that only the “knowledge-model” elements are implemented. This application could be accessed by potential applicants to test the residences they want to apply for. It is fair to say that this approach is only in a limited way “distributed.”	
+u0311-004	311	paragraph	False	2. Knowledge-base/ontology server There is a growing need to standardize, share, and exchange knowledge descriptions. For example, efforts are underway to build “knowledge-rich” thesauri to define the relevant terms in diverse fields such as medicine and art. The domain descriptions can be modelled with the CommonKADS domain-knowledge constructs. We can then implement a broker that delivers on request a domain-knowledge element, such as a standardized description of a Chinese vase of a certain period. The first generation of these systems is currently being built. A good example of the possibilities is the terminology server for art objects built in the context of the European research project GRASP (Wielinga et al. 1997). The server is part of a distributed system that assists in finding the rightful owners of stolen art objects.	
+u0311-005	311	paragraph	False	3. Method service One can imagine that implementation of the various task templates can be used as services in a distributed system. The domain knowledge would in that case be provided by the client, who may actually be able to get this domain knowledge from another server (see the previous point). The practical use of this type of service is, however, still a research issue.	
+u0311-006	311	paragraph	False	If you are seriously considering building an application with distributed characteristics, you will want to choose an implementation language in step 2 that supports a protocol for distributed systems. A popular protocol is the CORBA architecture (Ben-Natan 1995).	
+u0311-007	311	heading	False	11.9 Bibliographical Notes and Further Reading	
+u0311-008	311	paragraph	False	There is not much literature on design of knowledge systems. The best approach to get a background in this field is to study a modern text on software design in general, and to specialize this for design of knowledge systems.	

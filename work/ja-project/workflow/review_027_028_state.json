@@ -1,0 +1,481 @@
+{
+  "agent": "/root/review_027_028",
+  "status": "complete_source_review",
+  "read_pages": [
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336
+  ],
+  "read_evidence": [
+    {
+      "pages": [
+        313,
+        319
+      ],
+      "finding": "原文・draft ja・全notesと保持理由を1件ずつ読んだ。語義・否定・可能性・四項目と三項目の原文不整合・append/union注記・コードコメント対訳・312→313および318→319接続を照合。現時点で修正不要。"
+    },
+    {
+      "pages": [
+        320,
+        322
+      ],
+      "finding": "168単位の原文・ja・notesを1件ずつ照合。各画面の成功/失敗・起動/終了・データ値と日本語注記、追跡の領域、抽象化と照合の手順、図12.5–12.7のキャプション、320→321/321→322境界を実読。7単位に用語統一のみ必要。"
+    },
+    {
+      "pages": [
+        323,
+        324
+      ],
+      "finding": "83単位を原文・ja・notesまで個別照合。追跡画面の終了メッセージのfinishe/d分割、norms集合縮小、四つの規準の真理値、入居資格ありの決定、Aionの四層と再利用、323→324/324→325の接続を確認。"
+    },
+    {
+      "pages": [
+        325,
+        329
+      ],
+      "finding": "210単位を原文・ja・notesまで個別照合。フレームワークの定義、通常/可能な限りという限定、インターフェースとクラスの継承、タスクテンプレートと応用領域の分離、実装時のロール束縛、全スクリーンショット識別子の日本語説明、329の未確定領域の注記を確認。"
+    },
+    {
+      "pages": [
+        330,
+        332
+      ],
+      "finding": "90単位を原文・ja・notesまで個別照合。必須/任意の拡張、Aionでルール型の構成要素がないこと、CASEとウィザードの提案、トレーサの三画面、成功/失敗・null/yes/noと数値・メールアドレス・文献年を確認。"
+    },
+    {
+      "pages": [
+        333,
+        336
+      ],
+      "finding": "PDF333には対象単位がなく、PDF334–336の36単位を原文・ja・notesまで個別照合。五項目の列挙、推論標準化の否定、複数の観点・型階層、排他性の高々一つと網羅性の少なくとも一つ、NO/NOのコード、図式表現の対象限定、336→337の接続を確認。"
+    }
+  ],
+  "changes": {
+    "u0321-031": {
+      "id": "u0321-031",
+      "issue": "household type / age categoryの訳を既存用語集「世帯型」「年齢カテゴリ」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0321-031",
+        "ja": "applicant:household_type=multi_person",
+        "notes": [
+          "申請者の世帯種別＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0321-031",
+        "ja": "applicant:household_type=multi_person",
+        "notes": [
+          "申請者の世帯型＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0321-052": {
+      "id": "u0321-052",
+      "issue": "household type / age categoryの訳を既存用語集「世帯型」「年齢カテゴリ」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0321-052",
+        "ja": "applicant:household_type=multi_person",
+        "notes": [
+          "申請者の世帯種別＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0321-052",
+        "ja": "applicant:household_type=multi_person",
+        "notes": [
+          "申請者の世帯型＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0321-053": {
+      "id": "u0321-053",
+      "issue": "household type / age categoryの訳を既存用語集「世帯型」「年齢カテゴリ」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0321-053",
+        "ja": "applicant:age_category=upto 22",
+        "notes": [
+          "申請者の年齢区分＝22歳以下。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0321-053",
+        "ja": "applicant:age_category=upto 22",
+        "notes": [
+          "申請者の年齢カテゴリ＝22歳以下。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0321-054": {
+      "id": "u0321-054",
+      "issue": "household type / age categoryの訳を既存用語集「世帯型」「年齢カテゴリ」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0321-054",
+        "ja": "図12.6 タスク「abstract-case」が終了した。年齢区分と世帯種別という、ケースの二つの新しい属性が生成された（ロール「abstracted-case-description」の最後の2行を参照）。"
+      },
+      "after": {
+        "id": "u0321-054",
+        "ja": "図12.6 タスク「abstract-case」が終了した。年齢カテゴリと世帯型という、ケースの二つの新しい属性が生成された（ロール「abstracted-case-description」の最後の2行を参照）。"
+      }
+    },
+    "u0321-056": {
+      "id": "u0321-056",
+      "issue": "household type / age categoryの訳を既存用語集「世帯型」「年齢カテゴリ」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0321-056",
+        "ja": "2番目の図（図12.6）では、タスクABSTRACT-CASEが実行されている。左下の枠に示すように、抽象化推論は2回成功し、年齢区分と世帯種別という、ケースの二つの新しい属性を生成している（ロールabstracted-case-descriptionの最後の2行を参照）。推論が失敗すると、抽象化",
+        "notes": [
+          "原文では参照の括弧を閉じる記号が欠けている。日本語では参照の範囲を明確にするため閉じ括弧を補った。"
+        ]
+      },
+      "after": {
+        "id": "u0321-056",
+        "ja": "2番目の図（図12.6）では、タスクABSTRACT-CASEが実行されている。左下の枠に示すように、抽象化推論は2回成功し、年齢カテゴリと世帯型という、ケースの二つの新しい属性を生成している（ロールabstracted-case-descriptionの最後の2行を参照）。推論が失敗すると、抽象化",
+        "notes": [
+          "原文では参照の括弧を閉じる記号が欠けている。日本語では参照の範囲を明確にするため閉じ括弧を補った。"
+        ]
+      }
+    },
+    "u0322-045": {
+      "id": "u0322-045",
+      "issue": "household type / age categoryの訳を既存用語集「世帯型」「年齢カテゴリ」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0322-045",
+        "ja": "applicant:household_type=multi_person",
+        "notes": [
+          "申請者の世帯種別＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0322-045",
+        "ja": "applicant:household_type=multi_person",
+        "notes": [
+          "申請者の世帯型＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0322-046": {
+      "id": "u0322-046",
+      "issue": "household type / age categoryの訳を既存用語集「世帯型」「年齢カテゴリ」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0322-046",
+        "ja": "applicant:age_category=upto 22",
+        "notes": [
+          "申請者の年齢区分＝22歳以下。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0322-046",
+        "ja": "applicant:age_category=upto 22",
+        "notes": [
+          "申請者の年齢カテゴリ＝22歳以下。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0329-044": {
+      "id": "u0329-044",
+      "issue": "画面内識別子の説明を既存用語集の「世帯型」「年齢カテゴリ」「既存居住者」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0329-044",
+        "ja": "age_category  [Applicant]",
+        "notes": [
+          "Applicantの年齢区分属性。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0329-044",
+        "ja": "age_category  [Applicant]",
+        "notes": [
+          "Applicantの年齢カテゴリ属性。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0329-046": {
+      "id": "u0329-046",
+      "issue": "画面内識別子の説明を既存用語集の「世帯型」「年齢カテゴリ」「既存居住者」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0329-046",
+        "ja": "AGE_CATEGORY_23_64  [...",
+        "notes": [
+          "23歳から64歳の年齢区分を表す定数。角括弧以降は画面で省略されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0329-046",
+        "ja": "AGE_CATEGORY_23_64  [...",
+        "notes": [
+          "23歳から64歳の年齢カテゴリを表す定数。角括弧以降は画面で省略されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0329-048": {
+      "id": "u0329-048",
+      "issue": "画面内識別子の説明を既存用語集の「世帯型」「年齢カテゴリ」「既存居住者」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0329-048",
+        "ja": "AGE_CATEGORY_65plus  [...",
+        "notes": [
+          "65歳以上の年齢区分を表す定数。角括弧以降は画面で省略されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0329-048",
+        "ja": "AGE_CATEGORY_65plus  [...",
+        "notes": [
+          "65歳以上の年齢カテゴリを表す定数。角括弧以降は画面で省略されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0329-050": {
+      "id": "u0329-050",
+      "issue": "画面内識別子の説明を既存用語集の「世帯型」「年齢カテゴリ」「既存居住者」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0329-050",
+        "ja": "AGE_CATEGORY_UPTO22 ...",
+        "notes": [
+          "22歳以下の年齢区分を表す定数。末尾は画面で省略されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0329-050",
+        "ja": "AGE_CATEGORY_UPTO22 ...",
+        "notes": [
+          "22歳以下の年齢カテゴリを表す定数。末尾は画面で省略されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0329-058": {
+      "id": "u0329-058",
+      "issue": "画面内識別子の説明を既存用語集の「世帯型」「年齢カテゴリ」「既存居住者」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0329-058",
+        "ja": "EXISTING_RESIDENT  [Ap...",
+        "notes": [
+          "既存入居者を表す定数。角括弧内のクラス名は画面上で途中まで表示されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0329-058",
+        "ja": "EXISTING_RESIDENT  [Ap...",
+        "notes": [
+          "既存居住者を表す定数。角括弧内のクラス名は画面上で途中まで表示されている。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0331-021": {
+      "id": "u0331-021",
+      "issue": "画面内識別子の説明を既存用語集の「世帯型」「年齢カテゴリ」「既存居住者」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0331-021",
+        "ja": "household_type = multi person",
+        "notes": [
+          "世帯種別＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0331-021",
+        "ja": "household_type = multi person",
+        "notes": [
+          "世帯型＝複数人世帯。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0331-023": {
+      "id": "u0331-023",
+      "issue": "画面内識別子の説明を既存用語集の「世帯型」「年齢カテゴリ」「既存居住者」に統一する。識別子・値は変更しない。",
+      "before": {
+        "id": "u0331-023",
+        "ja": "age_category = upto22",
+        "notes": [
+          "年齢区分＝22歳以下。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      },
+      "after": {
+        "id": "u0331-023",
+        "ja": "age_category = upto22",
+        "notes": [
+          "年齢カテゴリ＝22歳以下。"
+        ],
+        "preserved_reason": "画面内のデータ表現・識別子・値を原文どおり保持し、日本語の意味を注記。"
+      }
+    },
+    "u0336-008": {
+      "id": "u0336-008",
+      "issue": "No graphical formatの対象を直前文の排他性・網羅性という意味的性質に明確に限定する。図13.1には下位型関係そのものの図が存在するため、図式表現全般がないという誤読を避ける。u0335-012の説明とも照合。",
+      "before": {
+        "id": "u0336-008",
+        "ja": "図13.1 排他性と網羅性は、上位型のレベルで指定する。このためには、テキスト仕様でsupertype-ofを明示的に宣言し、その後に意味的性質を定義する必要がある（上記参照）。図式表現は用意していない。この例は、上位型「従業員」を示している。この定義で意図している意味は、この概念のインスタンスは、任意に、一つ以上の下位型のインスタンスでもありうるということである。"
+      },
+      "after": {
+        "id": "u0336-008",
+        "ja": "図13.1 排他性と網羅性は、上位型のレベルで指定する。このためには、テキスト仕様でsupertype-ofを明示的に宣言し、その後に意味的性質を定義する必要がある（上記参照）。これらの意味的性質の図式表現は用意していない。この例は、上位型「従業員」を示している。この定義で意図している意味は、この概念のインスタンスは、任意に、一つ以上の下位型のインスタンスでもありうるということである。"
+      }
+    },
+    "u0322-052": {
+      "id": "u0322-052",
+      "issue": "原画面で2回目の集合更新のロール名がnormsであることを独立確認。frozen enのnormとの転記不一致を注記する。rootも独立確認しsource-corrections overlayと別担当finalで処理予定。sourceとdraftは変更しない。",
+      "before": {
+        "id": "u0322-052",
+        "ja": "ロール「norm」の新しい値："
+      },
+      "after": {
+        "id": "u0322-052",
+        "ja": "ロール「norm」の新しい値：",
+        "notes": [
+          "転記不一致：凍結原文ではロール名がnormとなっているが、原画像のこの行はnormsと読める。直後には未選択の3要素が続き、次の行のnorm（選択された1要素）とは別である。この段階では凍結原文に従う表記を保持し、原画像と訂正記録を参照する。"
+        ]
+      }
+    }
+  },
+  "visual_source_checks": [
+    {
+      "pdf_page": 313,
+      "finding": "図12.1の3層、O-O/CommonKADSカーネル、推論手法ライブラリの直接基盤接続と独立した追加機能を確認。アーキテクチャの層を型階層と混同していない。",
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0313.png"
+    },
+    {
+      "pdf_page": 316,
+      "finding": "図12.3のtask/inference→function、dynamic/static role→knowledge roleの継承と、task method/transaction/knowledge baseの独立クラスを確認。全ラベル・属性型・操作・列挙値の訳/保持/注記を照合。",
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0316.png"
+    },
+    {
+      "pdf_page": 318,
+      "finding": "原画像の下から2段落目にある番号3の一文を独立に実読した。左の3. Finallyから下線のnorm-valueまでがu0318-012で、その右に末尾ピリオドu0318-011が続く。012→011が自然な読順であるため提案を承認。 原文append表記も実見した。",
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0318.png"
+    },
+    {
+      "pdf_page": 321,
+      "finding": "原画像の最終行を独立に実読した。直前行の(seeを受け、左からthe role evaluation-results、閉じ括弧とピリオド、This leads…の順に続く。したがって059→061→060が正しく、次頁063で住宅への入居資格の決定へ接続する。提案を承認。 また図12.6の画面データと原文の括弧欠落を確認。",
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0321.png"
+    },
+    {
+      "pdf_page": 315,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0315.png",
+      "finding": "図12.2の3種類のコメント（DEFINITIONS/ACTIONS/QUERIES）の訳注、束縛の+/-/?、コード中RetrunTypeとis_a、キャプションのis-a、空リスト[]の説明を原画像と照合した。"
+    },
+    {
+      "pdf_page": 317,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0317.png",
+      "finding": "三つの種類という本文表記と4項目の箇条書きが原画像に実在することを確認した。原書の不整合を修正せず注記を保持する。"
+    },
+    {
+      "pdf_page": 319,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0319.png",
+      "finding": "図12.4のunion節、backward、true/falseの分岐、repeat/untilのコードとコメント訳注を原画像で確認した。PDF318のappendとの不一致は原書由来。"
+    },
+    {
+      "pdf_page": 320,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0320.png",
+      "finding": "図12.5の三つのビュー、入力ケース属性、数値と識別子、trueのtr/ue改行を確認した。"
+    },
+    {
+      "pdf_page": 322,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0322.png",
+      "finding": "図12.7の規準集合、選択されたcorrect_household_sizeと真理値、matchの失敗を確認した。拡大画像でu0322-052のnormsがfrozen enのnormと異なることを検出した。rootが別途独立確認済み。"
+    },
+    {
+      "pdf_page": 323,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0323.png",
+      "finding": "図12.8の終了メッセージfinishe/dの改行、四規準の真とeligibleの結論、各推論の成功/失敗を確認した。"
+    },
+    {
+      "pdf_page": 324,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0324.png",
+      "finding": "図12.9の四層、実線/破線の実装済み/追加可能なライブラリ、評価フレームワークの囲いを確認した。層は構成関係であり、型の継承図ではない。"
+    },
+    {
+      "pdf_page": 325,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0325.png",
+      "finding": "図12.10でFrameAgentからTaskObjectへのクラス継承とIFrameAgentからITaskObjectへのインターフェースの階層、pDelegateのpointer to ITaskObjectを確認した。"
+    },
+    {
+      "pdf_page": 327,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0327.png",
+      "finding": "図12.11でInference[FrameAgent]、Task[TaskObject]、IDynamicRoleなどのインターフェースと具体的推論のクラス階層を確認した。角括弧内の上位クラス/型を正しく説明している。"
+    },
+    {
+      "pdf_page": 328,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0328.png",
+      "finding": "図12.12でAssessmentTaskの下位クラス、IAssessmentRoleの下位インターフェース、MatchCaseTaskの操作とpDelegateの型を確認した。タスク分解と実装クラス継承を区別している。"
+    },
+    {
+      "pdf_page": 329,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0329.png",
+      "finding": "図12.13でCaseObject/Applicant/Residence、SystemObject/Criterion/具体基準、Decisionの継承、年齢カテゴリの定数と型を確認した。右端pointer to _systemの欠けとスクロール領域下端の判読不能文字は補完せず、注記と原画像を保持した。"
+    },
+    {
+      "pdf_page": 331,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0331.png",
+      "finding": "図12.14のタスク/動的ロールの2シート、Decisionのno、Applicantの属性と36.000,00の区切り表記を確認した。"
+    },
+    {
+      "pdf_page": 332,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0332.png",
+      "finding": "図12.15の推論と動的ロールの2シート、MatchNorm失敗、NormのnullとEvaluatedNormsのyesを保持していることを確認した。"
+    },
+    {
+      "pdf_page": 335,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0335.png",
+      "finding": "排他性のat most one、網羅性のat least one、SUPERTYPE-OFの本文表記、図式では意味的性質を省く説明を確認した。"
+    },
+    {
+      "pdf_page": 336,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0336.png",
+      "finding": "図13.1のemployeeの3下位型の矢印、SUPER-TYPE-OFのコード表記、DISJOINT:NO/COMPLETE:NOを確認した。排他性・網羅性の指定はテキストのみで、下位型関係の図そのものは存在する。"
+    }
+  ],
+  "input_hashes": {
+    "pp313-324": {
+      "source_compact_hash": "db9cdfda48d9d6a975a18a56d3f1fd8e75e7debbc02adbf0480088b3a099c63d",
+      "draft_hash": "748fe33f17f77102792650cf8ecdc52cad754dcb02ff87d25edcb518b5a04285"
+    },
+    "pp325-336": {
+      "source_compact_hash": "b1585eb9824b72a9e02813189b697fe962882fd9ba4ccd2dfd17382cae0c568a",
+      "draft_hash": "f1526c5b7940fd2e238c37c702ce428a32684d81a7ea47fe48fd5fd18e83f804"
+    }
+  },
+  "completed_at": "2026-11-30T11:11:46.663762+00:00"
+}

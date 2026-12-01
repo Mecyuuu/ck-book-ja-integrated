@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp229-240",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0228-020",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "It is clear that the protocol provides a good “fit” with the task template. This is sufficient to incorporate the task template for assignment with some confidence into the knowledge model for the office-assignment application. In Figure 8.10 we have included an annotated inference structure that can be constructed on the basis of the results of protocol analysis. We now have an already quite detailed initial knowledge model and can safely continue with completing the knowledge-model specification.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0228-021",
+      "page": 228,
+      "kind": "heading",
+      "en": "8.5.4 Further Knowledge Modelling",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0228-022",
+      "page": 228,
+      "kind": "paragraph",
+      "en": "Several techniques are useful for detailed knowledge specification. There is a group of techniques that can be used to derive rules automatically or manually from domain data.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0241-003",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "Informally, the task distribution over agents is as follows. To begin with, a software agent representing the utility (say, at the level of a transformer station) announces the start of a load management action to the customer agents (which may represent a smart electricity meter in a household or plant, or equipment beyond that such as radiators). For example, if its goal is to reduce current energy consumption, it may offer a price or tariff different from the usual one. The customer agents then determine to what extent they are interested in participating in the load management action. This is based on the customer’s preferences and is, of course, also changeable and programmable by the customer. On this basis, the customer agents prepare bids to sell some power (that is: to postpone or reduce energy use) in return for a financial rebate as offered by the utility, cf. Figure 9.5.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0241-004",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "The totality of bids is then assessed in an auction as in a free competitive market. The auction results in a reallocation of the available power. In our system, power is treated as any resource or commodity that is traded on a market. In a load management action there is a certain (limited) supply of it. Both the utility and the customer agents also have a certain demand for it, for which they are willing to pay a certain price. How much everyone gets, and at what price, is determined automatically in the auction.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0241-005",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "In realizing an auction on the computer, we employ long-established formal theory on the functioning of competitive markets, which is available from economic science (especially from the field known as micro-economic theory). Customer preferences are in this framework expressed in terms of so-called utility functions. They represent the value for the customer for getting a certain amount of power in a numerical way: the higher the number, the higher the demand. Due to its rigorous mathematical form, this theory is readily adaptable for implementation on a computer. The corresponding algorithms that calculate the market equilibrium have been adapted from numerical analysis and optimization (since market mechanisms can be reformulated as a kind of optimum search problems).",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

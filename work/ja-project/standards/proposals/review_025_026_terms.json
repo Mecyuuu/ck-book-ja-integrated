@@ -1,0 +1,687 @@
+{
+  "agent": "/root/review_025_026",
+  "status": "independently_reviewed",
+  "basis": "凍結されたPDF289–312の原文とdraft全462単位を一つずつ実読。提案17語の全参照元単位を独立確認し、採用訳、定義の条件と範囲、型の上下位・構成・実現・対応関係、固有名称との区別を確認した。図11.1–11.5と表11.1–11.5は原画像でも照合した。",
+  "proposal_hash": "07587b4dfcaea99c9378be35d1dac6ac9e76810a2b770651698c79c744c555b8",
+  "source_hashes": {
+    "pp289-300": "2d49b5c7d146968c1b7984b5710543dd73d9e5e8f9a49055d4762539d6e88048",
+    "pp301-312": "18ffb2420f5912029fcb236e196bc4338896824f05ec7ec30cfb049a7423e0e7"
+  },
+  "source_compact_hashes": {
+    "pp289-300": "dfa176d0182d2d18959756e41d5d4ce1e197dc748bb4acdfe5eb8de17d60f5d0",
+    "pp301-312": "637c24de23d0c947d747bef3f9d529ec9cdb7acc6b9b8825071eeaf10e927644"
+  },
+  "term_count": 17,
+  "decision_counts": {
+    "accept": 14,
+    "accept_with_definition_revision": 3
+  },
+  "terms": [
+    {
+      "en": "reference architecture",
+      "ja": "参照アーキテクチャ",
+      "definition_ja": "ある種類のシステム向けに具体化できる、アーキテクチャの骨格。複数のアーキテクチャ上の設計判断を事前に定めることで設計過程を支援する。CommonKADSの参照アーキテクチャは構造保存型設計の原則を用いる。",
+      "source_unit_ids": [
+        "u0290-003",
+        "u0294-006",
+        "u0295-021"
+      ],
+      "source_pdf_pages": [
+        290,
+        294,
+        295
+      ],
+      "conceptual_category": "architecture_pattern",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "architecture"
+        },
+        {
+          "type": "supports",
+          "target_en": "structure-preserving design"
+        }
+      ],
+      "review_reason": "u0290-003のskeletal form、class of systems、predefines design decisionsを確認。u0294-006と図11.3はCommonKADS用の具体化であり、提案定義と一致する。",
+      "hierarchy_review": "ある種類のシステムに具体化するアーキテクチャの骨格。MVCとの関係は具体化／変形であり、分析の六モデルの上位型ではない。",
+      "proper_term_review": "一般的な設計用語。CommonKADSは方法論の固有名、MVCは名称を保持するアーキテクチャであり、参照アーキテクチャ一般と同一視しない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0290-003",
+        "u0294-006",
+        "u0295-021"
+      ]
+    },
+    {
+      "en": "control regimen",
+      "ja": "制御方式",
+      "definition_ja": "ソフトウェアのサブシステムが相互作用する際の全体的な制御の方式。イベント駆動型、集中制御、呼出し・復帰モデルなどが例として挙げられる。個々のタスク手法の制御構造だけを指す語ではない。",
+      "source_unit_ids": [
+        "u0290-003",
+        "u0294-004",
+        "u0294-011",
+        "u0298-010"
+      ],
+      "source_pdf_pages": [
+        290,
+        294,
+        298
+      ],
+      "conceptual_category": "architecture_design_property",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "architecture"
+        },
+        {
+          "type": "related_to",
+          "target_en": "control structure"
+        }
+      ],
+      "review_reason": "u0290-003のサブシステム間の相互作用と、u0294-004/011、u0298-010の全体制御・イベント駆動・集中制御・呼出し復帰の例を確認。",
+      "hierarchy_review": "アーキテクチャの制御上の性質。タスク手法の制御構造だけを指す概念でも、コントローラという構成要素そのものでもない。",
+      "proper_term_review": "一般的な設計用語。製品名やCommonKADS固有のモデル名称ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0290-003",
+        "u0294-004",
+        "u0294-011",
+        "u0298-010"
+      ]
+    },
+    {
+      "en": "inference method",
+      "ja": "推論手法",
+      "definition_ja": "分析時にはブラックボックスとして規定した推論を実際に実現する計算技法またはアルゴリズム。推論との対応は多対多になりうるため、参照アーキテクチャでは再利用可能な独立の構成要素として扱う。再利用を可能にするため、動的ロールと静的ロールへ直接アクセスせず、推論から呼び出された際に入力引数として受け取る。タスクの分解と制御を記述するタスク手法とは異なる。",
+      "source_unit_ids": [
+        "u0296-010",
+        "u0297-011",
+        "u0302-009",
+        "u0302-010",
+        "u0303-003",
+        "u0307-016",
+        "u0308-012"
+      ],
+      "source_pdf_pages": [
+        296,
+        297,
+        302,
+        303,
+        307,
+        308
+      ],
+      "conceptual_category": "design_architecture_component",
+      "proposal_kind": "existing_entry_definition_extension",
+      "relations": [
+        {
+          "type": "implements",
+          "target_en": "inference"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "task method"
+        }
+      ],
+      "review_reason": "u0296-010で分析時のブラックボックスに設計時のアルゴリズムを追加すること、u0302-009/010とu0303-003で多対多対応・引数経由のアクセス・再利用を確認。DM-3の多対多表記も一致する。既存用語への定義補強として採用。",
+      "hierarchy_review": "推論を実現する手法であり、推論の下位型ではない。参照アーキテクチャでは独立した構成要素として扱う。タスク手法はタスクの分解・制御を記述し、別の構成要素である。",
+      "proper_term_review": "本書で明確に定義された設計概念。一般的なreasoning methodsの訳である推論方式と無条件には同一視しない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0296-010",
+        "u0297-011",
+        "u0302-009",
+        "u0302-010",
+        "u0303-003",
+        "u0307-016",
+        "u0308-012"
+      ]
+    },
+    {
+      "en": "working memory",
+      "ja": "作業記憶",
+      "definition_ja": "推論システムが動的なデータを保持し、アクセス・変更操作を行うための記憶。本章の参照アーキテクチャでは、データ型とアクセス・変更操作を備えた動的ロールがこの役割を果たす。推論が発見済みの解を保持する内部記憶とは区別する。",
+      "source_unit_ids": [
+        "u0296-010",
+        "u0301-011",
+        "u0302-006"
+      ],
+      "source_pdf_pages": [
+        296,
+        301,
+        302
+      ],
+      "conceptual_category": "reasoning_state_storage",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "dynamic role"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "internal memory"
+        }
+      ],
+      "review_reason": "u0296-010のdatatype/access-modify操作をもつ動的ロール、u0301-011のworking memory operations、u0302-006の状態を変えない試行検査を確認。",
+      "hierarchy_review": "動的ロールが果たす記憶上の働きであり、動的ロールの下位型ではない。推論の発見済み解を保存する内部記憶とは用途が異なる。",
+      "proper_term_review": "一般の推論システム用語を、本章の参照アーキテクチャ内の役割に限定して定義している。固有の製品名ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0296-010",
+        "u0301-011",
+        "u0302-006"
+      ]
+    },
+    {
+      "en": "internal memory",
+      "ja": "内部記憶",
+      "definition_ja": "設計時に、推論が見つけた解を保存するものとして通常仮定する記憶。その推論が関わるタスクの終了時にリセットされる。新しい解を見つけられない場合、推論の実行は失敗する。動的ロールが担う作業記憶と同一視しない。",
+      "source_unit_ids": [
+        "u0302-004",
+        "u0302-005",
+        "u0302-006"
+      ],
+      "source_pdf_pages": [
+        302
+      ],
+      "conceptual_category": "inference_state_storage",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "inference"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "working memory"
+        }
+      ],
+      "review_reason": "u0302-004で見つけた解の保存、当該推論が関与するタスク終了時のリセット、新しい解がなければ失敗という規定を確認。u0302-005の内部状態変数とも一致。",
+      "hierarchy_review": "推論オブジェクトの内部状態のための記憶。動的ロールが担う作業記憶との型継承／同義関係を設定しない。",
+      "proper_term_review": "引用符付きの機能的な名称を「内部記憶」と採用。ハードウェアの記憶装置名に限定しない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0302-004",
+        "u0302-005",
+        "u0302-006"
+      ]
+    },
+    {
+      "en": "truth maintenance",
+      "ja": "真理維持",
+      "definition_ja": "本章では、動的ロールに対する操作に関わり、仮定を変えた質問や、作業記憶を実際に変更せずに推論を試す検査操作を支援するために用意できる機構として扱う。その必要性は実装基盤の選択に影響しうる。具体的なアルゴリズムはこの箇所では規定されない。",
+      "source_unit_ids": [
+        "u0302-006",
+        "u0303-008"
+      ],
+      "source_pdf_pages": [
+        302,
+        303
+      ],
+      "conceptual_category": "optional_architectural_facility",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "dynamic role"
+        },
+        {
+          "type": "related_to",
+          "target_en": "working memory"
+        }
+      ],
+      "review_reason": "u0302-006の動的ロール操作の真理維持と、u0303-008のwhat-if／has-solution?／new-solution?支援、基盤選択への影響を確認。具体的アルゴリズムを補わない定義を採用。",
+      "hierarchy_review": "任意に提供できるアーキテクチャ上の機構。推論手法の必須の下位型や、作業記憶そのものではない。",
+      "proper_term_review": "一般的な技術用語。特定製品・特定アルゴリズムの名称を追加しない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0302-006",
+        "u0303-008"
+      ]
+    },
+    {
+      "en": "binding",
+      "ja": "束縛",
+      "definition_ja": "実行時に、知識ロールと、その時点でそのロールを担う領域インスタンスとの間に成立する結び付き。トレーサの動的ロール欄には、ロール名と、そのロールを現在担うインスタンスの一覧として示す。領域スキーマの型の継承や、ロールの型定義そのものとは異なる。",
+      "source_unit_ids": [
+        "u0297-023",
+        "u0305-009",
+        "u0306-020",
+        "u0306-021",
+        "u0306-037"
+      ],
+      "source_pdf_pages": [
+        297,
+        305,
+        306
+      ],
+      "conceptual_category": "runtime_role_relation",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "knowledge role"
+        },
+        {
+          "type": "related_to",
+          "target_en": "instance"
+        }
+      ],
+      "original_definition_ja": "実行中のロールに、その時点でどの領域インスタンスが対応しているかという結び付き。トレーサの動的ロール欄には、ロール名と、そのロールを現在担うインスタンスの一覧として示す。領域スキーマの型の継承や、ロールの型定義そのものとは異なる。",
+      "review_reason": "u0305-009と図11.5は、現在ロールを担う領域インスタンスの一覧をbindingsとしている。「実行中のロール」を「実行時に…成立する結び付き」に変更し、ロール自体が実行される機能であるかのような読みを避けた。採用訳は保持。",
+      "hierarchy_review": "領域インスタンスが機能的ロールを担う対応関係。ロールの型継承、領域スキーマの下位型、タスクの実行のいずれとも異なる。",
+      "proper_term_review": "一般的な束縛という用語を、この箇所では知識ロールと実行時インスタンスの対応に用いる。固有名ではない。",
+      "decision": "accept_with_definition_revision",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revised",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0297-023",
+        "u0305-009",
+        "u0306-020",
+        "u0306-021",
+        "u0306-037"
+      ]
+    },
+    {
+      "en": "tracer interface",
+      "ja": "トレーサ・インターフェース",
+      "definition_ja": "知識モデルの用語でシステムの推論過程を追跡するためのインターフェース。典型例は、実行中のタスク手法の制御構造、推論構造、動的ロールの束縛、実行中または直近の推論の静的ロールを示す四領域からなり、専門家による知識の誤りや欠落の同定を支援する。",
+      "source_unit_ids": [
+        "u0305-004",
+        "u0305-006",
+        "u0305-007",
+        "u0305-008",
+        "u0305-009",
+        "u0305-010",
+        "u0305-011",
+        "u0306-037"
+      ],
+      "source_pdf_pages": [
+        305,
+        306
+      ],
+      "conceptual_category": "interface_facility",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "expert interface"
+        },
+        {
+          "type": "supports",
+          "target_en": "knowledge refinement"
+        }
+      ],
+      "review_reason": "u0305-004/006–011とu0306-037、図11.5の原画像を確認。四領域の位置、制御位置の強調、推論の点滅、動的／静的ロールの表示と知識の精緻化支援が一致する。",
+      "hierarchy_review": "専門家インターフェースの追跡機能を具体化するもの。四領域は表示の構成部分であって、四つの下位型ではない。",
+      "proper_term_review": "一般的なインターフェース機能の名称。本書の四領域構成は典型例であり、製品名ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0305-004",
+        "u0305-006",
+        "u0305-007",
+        "u0305-008",
+        "u0305-009",
+        "u0305-010",
+        "u0305-011",
+        "u0306-037"
+      ]
+    },
+    {
+      "en": "expert interface",
+      "ja": "専門家インターフェース",
+      "definition_ja": "領域専門家がエンドユーザーではない場合に、専門家とシステムとの相互作用のために通常追加するインターフェース。通常、知識モデルの用語による推論過程の追跡と、知識ベースの編集・精緻化・拡張という二つの機能群からなる。",
+      "source_unit_ids": [
+        "u0304-013",
+        "u0305-003",
+        "u0305-004",
+        "u0305-005"
+      ],
+      "source_pdf_pages": [
+        304,
+        305
+      ],
+      "conceptual_category": "interface_type",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "interface"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "end-user interface"
+        }
+      ],
+      "original_definition_ja": "領域専門家がエンドユーザーではない場合に、専門家とシステムとの相互作用のために通常追加するインターフェース。知識モデルの用語による推論過程の追跡と、知識ベースの編集・精緻化・拡張という二つの機能群を備える。",
+      "review_reason": "u0305-003の仮定、usually、typicallyを独立に確認。二機能群の構成が常に必須であるという定義にならないよう、その文にも「通常」を追加した。内容と採用訳は保持。",
+      "hierarchy_review": "ユーザーインターフェースの用途上の二種類の一つ。追跡と編集等の二機能群は構成部分であり、エンドユーザー・インターフェースの下位型ではない。",
+      "proper_term_review": "利用者の立場で区別する一般名称。領域専門家という人物の役割とインターフェースを混同しない。",
+      "decision": "accept_with_definition_revision",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revised",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0304-013",
+        "u0305-003",
+        "u0305-004",
+        "u0305-005"
+      ]
+    },
+    {
+      "en": "end-user interface",
+      "ja": "エンドユーザー・インターフェース",
+      "definition_ja": "システムのエンドユーザーとのインターフェース。本章では、エンドユーザーは通常システム開発を支援した領域専門家とは別人であり、多くの場合、専門知識を相対的にいえば非専門家にも利用可能にすることがシステムの目標とされる。ビュー型の選択では、その応用領域ですでに使われている表現を重視する。",
+      "source_unit_ids": [
+        "u0304-013",
+        "u0304-014",
+        "u0304-015",
+        "u0308-014",
+        "u0308-015"
+      ],
+      "source_pdf_pages": [
+        304,
+        308
+      ],
+      "conceptual_category": "interface_type",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "interface"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "expert interface"
+        }
+      ],
+      "original_definition_ja": "システムのエンドユーザーとのインターフェース。本章では、エンドユーザーは通常システム開発を支援した領域専門家とは別人であり、専門知識を非専門家にも利用可能にすることが目標とされる。ビュー型の選択では、その応用領域ですでに使われている表現を重視する。",
+      "review_reason": "u0304-014のtypicallyとin most cases、およびrelatively speakingを確認。システム目標の記述に頻度と相対性の留保を補い、u0308-014/015の既存表現重視と整合させた。採用訳は保持。",
+      "hierarchy_review": "ユーザーインターフェースの用途上の二種類の一つ。採用するビュー型はこのインターフェースを構成する表現であり、領域型の継承ではない。",
+      "proper_term_review": "一般名称。専門家インターフェースとの区別は利用目的と対象利用者に基づく。",
+      "decision": "accept_with_definition_revision",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revised",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0304-013",
+        "u0304-014",
+        "u0304-015",
+        "u0308-014",
+        "u0308-015"
+      ]
+    },
+    {
+      "en": "domain construct",
+      "ja": "領域の構成要素",
+      "definition_ja": "概念、関係、ルール型など、領域を記述する構成要素の総称。本章のアーキテクチャでは通常、文書化の目的で含めるものであり、追加のアーキテクチャ機能を必要としない。これらの構成要素を、領域スキーマの下位型とみなすものではない。",
+      "source_unit_ids": [
+        "u0297-025",
+        "u0304-006",
+        "u0304-007",
+        "u0307-031"
+      ],
+      "source_pdf_pages": [
+        297,
+        304,
+        307
+      ],
+      "conceptual_category": "domain_representation_construct_group",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "domain schema"
+        }
+      ],
+      "review_reason": "u0304-007のconcepts/relations/rule typesと通常の文書化目的、u0307-031の段階4a後の追加設計不要を確認。図11.4に構成要素として表示されている。",
+      "hierarchy_review": "領域を表現する概念・関係・ルール型などの総称。これらは領域スキーマの構成要素であり、領域スキーマの下位型ではない。",
+      "proper_term_review": "一般的な構成要素の名称。レパートリー・グリッドのconstruct＝構成概念とは区別する。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0297-025",
+        "u0304-006",
+        "u0304-007",
+        "u0307-031"
+      ]
+    },
+    {
+      "en": "set",
+      "ja": "集合",
+      "definition_ja": "動的ロールのデータ型として挙げられる、要素に順序がなく、重複を認めないもの。ロールのデータにこの型を使い、要素を無作為に選択すると、推論の振る舞いがより多様になると説明される。動的ロールそのものの下位型を定義する記述ではない。",
+      "source_unit_ids": [
+        "u0303-006",
+        "u0303-007",
+        "u0308-013",
+        "u0309-016"
+      ],
+      "source_pdf_pages": [
+        303,
+        308,
+        309
+      ],
+      "conceptual_category": "dynamic_role_datatype",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target_en": "bag"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "list"
+        }
+      ],
+      "review_reason": "u0303-006のunordered/no duplicatesを確認。u0303-007の無作為選択とu0308-013/u0309-016のリストより集合を選ぶ指針も一致。",
+      "hierarchy_review": "動的ロールの値に用いるデータ型の選択肢。bag/listと並列であり、動的ロール自体の下位型ではない。",
+      "proper_term_review": "一般的なデータ型名。set-selectionというアルゴリズムや知識ロール名そのものとは区別する。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0303-006",
+        "u0303-007",
+        "u0308-013",
+        "u0309-016"
+      ]
+    },
+    {
+      "en": "bag",
+      "ja": "バッグ",
+      "definition_ja": "動的ロールのデータ型として挙げられる、要素に順序がなく、重複を認めるもの。重複を認めない集合、順序をもつリストと区別する。",
+      "source_unit_ids": [
+        "u0303-006"
+      ],
+      "source_pdf_pages": [
+        303
+      ],
+      "conceptual_category": "dynamic_role_datatype",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target_en": "set"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "list"
+        }
+      ],
+      "review_reason": "u0303-006のunordered/duplicates allowedを確認。集合との差は重複可否、リストとの差は順序の有無である。",
+      "hierarchy_review": "動的ロールの値に用いるデータ型。set/listの構成部分や下位型という関係を追加しない。",
+      "proper_term_review": "一般的なデータ型名。本文の採用語はバッグとし、製品・機能の固有名として扱わない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0303-006"
+      ]
+    },
+    {
+      "en": "list",
+      "ja": "リスト",
+      "definition_ja": "動的ロールのデータ型として挙げられる、要素に順序があり、重複を認めるもの。順序のない集合やバッグとは区別する。",
+      "source_unit_ids": [
+        "u0303-006",
+        "u0308-013"
+      ],
+      "source_pdf_pages": [
+        303,
+        308
+      ],
+      "conceptual_category": "dynamic_role_datatype",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target_en": "set"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "bag"
+        }
+      ],
+      "review_reason": "u0303-006のordered/duplicates allowedを確認。u0308-013の集合との比較は順序をもつ実装データ型の選択に関するもの。",
+      "hierarchy_review": "動的ロールの値に用いるデータ型。バッグとは順序の有無で区別し、役割の型階層を作らない。",
+      "proper_term_review": "一般的なデータ型名。単なる文中の列挙を意味するlistとは文脈で区別する。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0303-006",
+        "u0308-013"
+      ]
+    },
+    {
+      "en": "reasoning service",
+      "ja": "推論サービス",
+      "definition_ja": "実質的なユーザーインターフェースやイベントハンドラを付けずに、推論エンジンそのものをサービスとして利用可能にする方式。知識モデルの要素だけを実装する住宅事例が挙げられる。本書は、この方式が分散といえるのは限定的な意味であるとしている。",
+      "source_unit_ids": [
+        "u0310-013",
+        "u0311-003"
+      ],
+      "source_pdf_pages": [
+        310,
+        311
+      ],
+      "conceptual_category": "distributed_usage_option",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target_en": "method service"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "knowledge-base/ontology server"
+        }
+      ],
+      "review_reason": "u0310-013とu0311-003の跨頁文を接続し、bare reasoning engine、実質的UIとイベントハンドラの不在、住宅例、limited way distributedの留保を確認。",
+      "hierarchy_review": "分散利用の三つの選択肢の一つ。単一のinferenceという基本機能の下位型ではなく、推論エンジンのサービス提供形態である。",
+      "proper_term_review": "提供方式の一般名称。住宅事例は具体例であり、この用語の固有名ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0310-013",
+        "u0311-003"
+      ]
+    },
+    {
+      "en": "knowledge-base/ontology server",
+      "ja": "知識ベース／オントロジーサーバー",
+      "definition_ja": "要求に応じて、標準化した用語記述などの領域知識の要素を提供するサービスの方式。領域記述はCommonKADSの領域知識の構成要素でモデル化できる。美術品の用語を提供するGRASPプロジェクトのサーバーが例であり、タスク手法の実行サービスとは別の用途である。",
+      "source_unit_ids": [
+        "u0311-004"
+      ],
+      "source_pdf_pages": [
+        311
+      ],
+      "conceptual_category": "distributed_usage_option",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "domain knowledge"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "method service"
+        }
+      ],
+      "review_reason": "u0311-004の標準化・共有・交換、要求時に領域知識の要素を提供するbroker、GRASPの美術品用語サーバーの例を確認。",
+      "hierarchy_review": "分散利用の選択肢。領域知識を提供するサービスとして、タスクテンプレートの実行を提供する手法サービスと区別する。知識モデルの下位型ではない。",
+      "proper_term_review": "サービス方式の一般名称。GRASPは欧州研究プロジェクトの固有名であり、このサーバー方式全般の名称ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0311-004"
+      ]
+    },
+    {
+      "en": "method service",
+      "ja": "手法サービス",
+      "definition_ja": "タスクテンプレートの実装を分散システムのサービスとして用い、領域知識をクライアント側から提供する方式の構想。クライアントが別の知識サーバーから領域知識を取得する場合も考えられる。原書の時点では、実用化は依然として研究課題とされている。推論手法だけの提供に限定した語ではない。",
+      "source_unit_ids": [
+        "u0311-005"
+      ],
+      "source_pdf_pages": [
+        311
+      ],
+      "conceptual_category": "distributed_usage_option",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "task template"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "reasoning service"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "knowledge-base/ontology server"
+        }
+      ],
+      "review_reason": "u0311-005のタスクテンプレート実装のサービス化、クライアントによる領域知識の提供、別サーバー利用の可能性、原書時点での研究課題という留保をすべて確認。",
+      "hierarchy_review": "タスクテンプレートの実装を提供する分散利用の方式。inference methodだけのサービスやtask methodの下位型に限定しない。領域知識はクライアント側から供給する構成。",
+      "proper_term_review": "構想としてのサービス方式の名称。製品名ではなく、原書の時点を超えて実用化状況を補わない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0311-005"
+      ]
+    }
+  ],
+  "conceptual_audit": [
+    "CommonKADSの六モデルは側面モデルであり、その上下位型階層を作らない。図11.1では五つの分析モデルとソフトウェア側の設計モデルを区別する。",
+    "MVCのアプリケーションモデル／ビュー／コントローラはシステムの三つの構成部分。アプリケーションモデルを知識モデル全体や六モデルの上位型と同一視しない。",
+    "タスクは目標と入出力、タスク手法は分解と制御、推論は分析時の基本機能、推論手法はその実装計算技法、伝達関数は外部情報交換機能。これらを同じ種類の手法にまとめない。",
+    "知識ロールは機能的な役割であり、領域インスタンスが実行時にそれを担う。bindingはその対応関係。ロールのデータ型である集合／バッグ／リストをロール自身の下位型としない。",
+    "動的ロールが担う作業記憶と、推論が発見済みの解を記録する内部記憶を区別する。has-solution?/new-solution?は作業記憶を実際に変えずに試す検査である。",
+    "構造保存型設計では、分析の情報内容と構造を保持しながら実装詳細を追加する。アーキテクチャ構成要素への対応付け／その具体化と、領域知識の型継承を混同しない。",
+    "Model-View-Controller/MVC、SmallTalk-80、COBOL、Prolog、Java、Aion-8、AionDS、AionDS 8.0、Aion、Platinum、GRASP、Homebots、CommonKADS、ODBC、CORBA、SQL、CASEは原資料の固有表記・略称として保持。各出現の綴りを勝手に統一しない。",
+    "図11.4の点線はメソッド呼出し、実線は情報アクセス。これらを型継承や部分全体の記号に取り違えない。"
+  ],
+  "unresolved": []
+}

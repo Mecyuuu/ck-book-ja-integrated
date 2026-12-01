@@ -1,0 +1,1311 @@
+{
+  "packet_id": "pp085-096",
+  "page_start": 85,
+  "page_end": 96,
+  "source_words": 3657,
+  "target_ids": [
+    "u0086-001",
+    "u0086-002",
+    "u0086-003",
+    "u0086-004",
+    "u0086-005",
+    "u0086-006",
+    "u0086-007",
+    "u0086-008",
+    "u0086-009",
+    "u0086-010",
+    "u0087-001",
+    "u0087-002",
+    "u0087-003",
+    "u0087-004",
+    "u0087-005",
+    "u0087-006",
+    "u0087-007",
+    "u0087-008",
+    "u0087-009",
+    "u0087-010",
+    "u0087-011",
+    "u0087-012",
+    "u0087-013",
+    "u0087-014",
+    "u0087-015",
+    "u0087-016",
+    "u0087-017",
+    "u0088-001",
+    "u0088-002",
+    "u0088-003",
+    "u0088-004",
+    "u0088-005",
+    "u0088-006",
+    "u0088-007",
+    "u0088-008",
+    "u0088-009",
+    "u0088-010",
+    "u0088-011",
+    "u0088-012",
+    "u0088-013",
+    "u0088-014",
+    "u0088-015",
+    "u0088-016",
+    "u0088-017",
+    "u0088-018",
+    "u0088-019",
+    "u0088-020",
+    "u0089-001",
+    "u0089-002",
+    "u0089-003",
+    "u0089-004",
+    "u0089-005",
+    "u0089-006",
+    "u0089-007",
+    "u0089-008",
+    "u0089-009",
+    "u0089-010",
+    "u0090-001",
+    "u0090-002",
+    "u0090-003",
+    "u0090-004",
+    "u0090-005",
+    "u0090-006",
+    "u0090-007",
+    "u0090-008",
+    "u0090-009",
+    "u0090-010",
+    "u0090-011",
+    "u0090-012",
+    "u0090-013",
+    "u0091-001",
+    "u0091-002",
+    "u0091-003",
+    "u0091-004",
+    "u0091-005",
+    "u0091-006",
+    "u0091-007",
+    "u0091-008",
+    "u0091-009",
+    "u0092-001",
+    "u0092-002",
+    "u0092-003",
+    "u0092-004",
+    "u0092-005",
+    "u0092-006",
+    "u0092-007",
+    "u0092-008",
+    "u0092-009",
+    "u0092-010",
+    "u0092-011",
+    "u0092-012",
+    "u0092-013",
+    "u0093-001",
+    "u0093-002",
+    "u0093-003",
+    "u0093-004",
+    "u0093-005",
+    "u0093-006",
+    "u0093-007",
+    "u0093-008",
+    "u0093-009",
+    "u0093-010",
+    "u0093-011",
+    "u0093-012",
+    "u0093-013",
+    "u0093-014",
+    "u0094-001",
+    "u0094-002",
+    "u0094-003",
+    "u0094-004",
+    "u0094-005",
+    "u0094-006",
+    "u0094-007",
+    "u0094-008",
+    "u0094-009",
+    "u0094-010",
+    "u0094-011",
+    "u0095-001",
+    "u0095-002",
+    "u0095-003",
+    "u0095-004",
+    "u0095-005",
+    "u0095-006",
+    "u0095-007",
+    "u0095-008",
+    "u0095-009",
+    "u0095-010",
+    "u0095-011",
+    "u0095-012",
+    "u0095-013",
+    "u0095-014",
+    "u0096-001",
+    "u0096-002",
+    "u0096-003",
+    "u0096-004",
+    "u0096-005",
+    "u0096-006",
+    "u0096-007",
+    "u0096-008",
+    "u0096-009",
+    "u0096-010"
+  ],
+  "context_before": [
+    {
+      "id": "u0084-003",
+      "page": 84,
+      "en": "limited in their consideration of wider organizational feasibility and benefits aspects. This still even holds for the very recent object-oriented approaches (Eriksson and Penker 1998). One of the very few exceptions is James Martin’s Information Engineering approach (Martin 1990).",
+      "context_only": true
+    },
+    {
+      "id": "u0084-004",
+      "page": 84,
+      "en": "In job, task, and workplace analysis, there is, of course, also much existing work relevant to knowledge engineering and management, from the areas of organizational behavior (Harrison 1994), human resource management (Fletcher 1997), and ergonomics (Kirwan and Ainsworth 1992). Ideas and techniques from these areas you will find reflected in the CommonKADS task and agent modelling. All in all, CommonKADS contains a state-of-the-art organization and workplace analysis method, with a special emphasis on the knowledge aspects and on its integration with modern information modelling.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0086-001",
+      "page": 86,
+      "kind": "heading",
+      "en": "4",
+      "en_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+      "protected": true
+    },
+    {
+      "id": "u0086-002",
+      "page": 86,
+      "kind": "heading",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0086-003",
+      "page": 86,
+      "kind": "figure_label",
+      "en": "Key points of this chapter:",
+      "en_sha256": "90ca6ab8ed946a7275ae91192b50b234c1172195040ed8b806471c8137b2eda7",
+      "protected": false
+    },
+    {
+      "id": "u0086-004",
+      "page": 86,
+      "kind": "figure_label",
+      "en": "• How knowledge management and knowledge engineering can be seamlessly linked by using parts of the CommonKADS model suite.",
+      "en_sha256": "0ca987fef0fc59721461ae3f30a63b90c162a237e676160446b62525c339e872",
+      "protected": false
+    },
+    {
+      "id": "u0086-005",
+      "page": 86,
+      "kind": "figure_label",
+      "en": "• Some do’s and don’ts for carrying out the three main knowledge management activities.",
+      "en_sha256": "5f90adcedaa6f6a5cc4df15801a7c2bc0dc8a830e6f2619d50d0bd615ce94a8b",
+      "protected": false
+    },
+    {
+      "id": "u0086-006",
+      "page": 86,
+      "kind": "figure_label",
+      "en": "• What knowledge engineering can contribute to knowledge management, and vice versa.",
+      "en_sha256": "9d83166ea580e38a4f179e3bd95323e651c02f5a25cbcfee0970d06a458dc603",
+      "protected": false
+    },
+    {
+      "id": "u0086-007",
+      "page": 86,
+      "kind": "heading",
+      "en": "4.1 Introduction",
+      "en_sha256": "e1ef128040c610e74e147bfcb8dedce380c2e743046cd57e767729b03c3f4991",
+      "protected": false
+    },
+    {
+      "id": "u0086-008",
+      "page": 86,
+      "kind": "paragraph",
+      "en": "Organization and task analysis are knowledge-engineering activities that directly hook up with business administration and managerial aspects. A recent field that has emerged in business administration is knowledge management. It takes knowledge as a central subject for organizational decision-making in its own right, and attempts to deal with the management control issues regarding leveraging knowledge. In this chapter, we give a brief sketch of some central concepts in knowledge management and indicate how they are related to features of the CommonKADS methodology. To understand the basics is important for knowledge engineers and system builders, because knowledge engineering and knowledge management touch or even overlap each other at several points.",
+      "en_sha256": "4988baf8325efbe9f1b41ab90ea14226709c375e3bafeb007ec0fa7abfeb3808",
+      "protected": false
+    },
+    {
+      "id": "u0086-009",
+      "page": 86,
+      "kind": "heading",
+      "en": "4.2 Explicit and Tacit Knowledge",
+      "en_sha256": "2c991e0cdf0763daa7ff895410d08f3b082e60765a79d0b62165df5bf52fe3e3",
+      "protected": false
+    },
+    {
+      "id": "u0086-010",
+      "page": 86,
+      "kind": "paragraph",
+      "en": "In the area of knowledge management, it has been pointed out — based upon old work in philosophy, by the way — that a large part of knowledge is not explicit but tacit. That is,",
+      "en_sha256": "0299f12e560f7354d239801797b4ebe22b9d48c57da4576bf807a0380eb34dc4",
+      "protected": false
+    },
+    {
+      "id": "u0087-001",
+      "page": 87,
+      "kind": "running_header",
+      "en": "Chapter 4",
+      "en_sha256": "24eac3fefb58a26a9bb95f96a216fdb0b0dc0edda866f72e3a66442b0d70259f",
+      "protected": false
+    },
+    {
+      "id": "u0087-002",
+      "page": 87,
+      "kind": "page_number",
+      "en": "70",
+      "en_sha256": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a",
+      "protected": true
+    },
+    {
+      "id": "u0087-003",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Tacit Knowledge",
+      "en_sha256": "50f550bfc3de84354e0bdb7e95721c8c82e7a8c7800f63e72db3ee27da7fa6f5",
+      "protected": false
+    },
+    {
+      "id": "u0087-004",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Explicit Knowledge",
+      "en_sha256": "e4be2665770a1791b8c75c65411973025c84b50f30810057091d7ccf8fa0b1bb",
+      "protected": false
+    },
+    {
+      "id": "u0087-005",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "To",
+      "en_sha256": "f4b06ef6d3c81436f60a318c81c42f8f7e2d774d45a22f3b9b5f3b6980d28146",
+      "protected": false
+    },
+    {
+      "id": "u0087-006",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Socialization",
+      "en_sha256": "a2ecd706ceadf487f5f322e5dedc0cbdfa6c224524a96cade4aa7aa81b2f5b2e",
+      "protected": false
+    },
+    {
+      "id": "u0087-007",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Externalization",
+      "en_sha256": "b5bb1bd91b45563788d9b1a40ee1c74e0c2ab4bac01068b1181b497e7e8df5c0",
+      "protected": false
+    },
+    {
+      "id": "u0087-008",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Tacit Knowledge",
+      "en_sha256": "50f550bfc3de84354e0bdb7e95721c8c82e7a8c7800f63e72db3ee27da7fa6f5",
+      "protected": false
+    },
+    {
+      "id": "u0087-009",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "From",
+      "en_sha256": "218197693424e0154cefc0af31aed96c084b987e08136e91d5528ddbb5461e24",
+      "protected": false
+    },
+    {
+      "id": "u0087-010",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Explicit Knowledge",
+      "en_sha256": "e4be2665770a1791b8c75c65411973025c84b50f30810057091d7ccf8fa0b1bb",
+      "protected": false
+    },
+    {
+      "id": "u0087-011",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Internalization",
+      "en_sha256": "d6a96e7969c92f45ea61442ff64afdcdc998cc1b662d54e3c5919737bd5d534c",
+      "protected": false
+    },
+    {
+      "id": "u0087-012",
+      "page": 87,
+      "kind": "figure_label",
+      "en": "Combination",
+      "en_sha256": "51f9b3e644ea5a1c653b79e21b43ff1e8547edf3e9ad63d87a08ee77afa51387",
+      "protected": false
+    },
+    {
+      "id": "u0087-013",
+      "page": 87,
+      "kind": "caption",
+      "en": "Figure 4.1 Nonaka’s model of the dynamics of knowledge creation, built upon the distinction between explicit and tacit knowledge.",
+      "en_sha256": "0b8054fcffbb45b901bb680a045523d72fb285d19868caca63730eae351b15a5",
+      "protected": false
+    },
+    {
+      "id": "u0087-014",
+      "page": 87,
+      "kind": "paragraph",
+      "en": "knowledge is often not explicitly describable by the people who possess it, nor is it easy to explain and to formalize in books or manuals. Instead, it is a “background” capability, partly unconscious and stemming from experience, that is used in problem-solving and other human tasks. Knowledge is knowledge in action. As Hugh Cottam, a researcher in knowledge acquisition, phrased it: “You may know more than you think!”",
+      "en_sha256": "9382b55f4a98f5c672d25c8dfe26fb310a859e74e5519ed6edc3a65d19d0157f",
+      "protected": false
+    },
+    {
+      "id": "u0087-015",
+      "page": 87,
+      "kind": "paragraph",
+      "en": "In their book The Knowledge-Creating Company, Nonaka and Takeuchi (1995) have built a whole theory about knowledge and its creation, on the basis of this distinction between tacit and explicit knowledge. As shown in Figure 4.1, four modes of knowledge production are identified:",
+      "en_sha256": "b30b5defe55e4027900f1fc7f5fd3f24d6113b520832a274c862a698e55bcd93",
+      "protected": false
+    },
+    {
+      "id": "u0087-016",
+      "page": 87,
+      "kind": "paragraph",
+      "en": "1. from tacit to tacit knowledge (= socialization): we can teach each other by showing rather than speaking about the subject matter;",
+      "en_sha256": "d01c43ccd1fb0852b6aac47b5cdaf567b84242773ad5712cdef1993fb6283b54",
+      "protected": false
+    },
+    {
+      "id": "u0087-017",
+      "page": 87,
+      "kind": "paragraph",
+      "en": "2. from tacit to explicit knowledge (= externalization): knowledge-intensive practices are clarified by putting them down on paper, formulate them in formal procedures, and the like;",
+      "en_sha256": "0e014cda4527a5e82a4eeaed3007b3fe873321b1bdf863d1060ae077cf4db39a",
+      "protected": false
+    },
+    {
+      "id": "u0088-001",
+      "page": 88,
+      "kind": "running_header",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0088-002",
+      "page": 88,
+      "kind": "page_number",
+      "en": "71",
+      "en_sha256": "7f2253d7e228b22a08bda1f09c516f6fead81df6536eb02fa991a34bb38d9be8",
+      "protected": true
+    },
+    {
+      "id": "u0088-003",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Maintain, Control quality",
+      "en_sha256": "77f64dff6418bd3238165ddc91fa80f67c71b0397294b86c588b8971281e89d2",
+      "protected": false
+    },
+    {
+      "id": "u0088-004",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Dispose",
+      "en_sha256": "808e9c29f7a1a04432dd3b02dd7e977c9e737e70575e23375638b52c5a37dc1f",
+      "protected": false
+    },
+    {
+      "id": "u0088-005",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Identify",
+      "en_sha256": "4786cd5110a4a25d7f290ecdc62053c3e521475e725dcee6df863e0e86fd9c60",
+      "protected": false
+    },
+    {
+      "id": "u0088-006",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Plan",
+      "en_sha256": "fa8ed0bdabdd6bcb1c0746f1d3e15212f7f3439d74339fbaaf16c60c0a80fb8e",
+      "protected": false
+    },
+    {
+      "id": "u0088-007",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Acquire Develop",
+      "en_sha256": "f56ce2113e63e454f2d1191b1203b167e1a4b0519f5ac902d7505c06d514c514",
+      "protected": false
+    },
+    {
+      "id": "u0088-008",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Distribute",
+      "en_sha256": "b0585a6eba7b0a233074625fc76c8243af3f7511dc4ebf8b34038be748abaea9",
+      "protected": false
+    },
+    {
+      "id": "u0088-009",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Foster use",
+      "en_sha256": "a7b96201763436c731c46422c752a25b2bc10c64143d8223d887a9d518e88270",
+      "protected": false
+    },
+    {
+      "id": "u0088-010",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "Figure 4.2 Activities in knowledge management and the associated knowledge-value chain.",
+      "en_sha256": "5b7ed1e382ac3f89b07ef4137c5f607bb5c041aec4140a195d2574f46b81d209",
+      "protected": false
+    },
+    {
+      "id": "u0088-011",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "3. from explicit to explicit knowledge (= combination): creating knowledge through the integration of different pieces of explicit knowledge; 4. from explicit to tacit knowledge = internalization: performing a task frequently leads to a personal state where we can carry out a task successfully without thinking about it.",
+      "en_sha256": "038961691de3337931606360f87690e510149bae9ad0c5448d22fe7627e83fd4",
+      "protected": false
+    },
+    {
+      "id": "u0088-012",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "According to these authors, organizational knowledge creation continuously needs all four types of knowledge production. The aim of knowledge management is to properly facilitate and stimulate these knowledge processes, so that an upward, dynamic spiral of knowledge emerges. In such a view, knowledge engineering as discussed in this book is a methodology especially useful in “externalization,” that is, converting tacit into explicit knowledge. This is a unique feature of knowledge engineering, because there is hardly any other mature scientific methodology capable of externalizing tacit knowledge. Also, the combination of knowledge is well supported in knowledge engineering, e.g., through libraries of reusable task and domain models. The importance of tacit knowledge is nowadays widely acknowledged in knowledge engineering and management.",
+      "en_sha256": "1aa2113a95408638c3f3257ebe3ac7b6a8ef5a02bc531484b35fbdd9bc00cca0",
+      "protected": false
+    },
+    {
+      "id": "u0088-013",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "4.3",
+      "en_sha256": "cf0cdaad3303f6f430f548897210bf2b1e58b4ba51475c5236a16cbf145b2723",
+      "protected": true
+    },
+    {
+      "id": "u0088-014",
+      "page": 88,
+      "kind": "figure_label",
+      "en": "The Knowledge Management Cycle",
+      "en_sha256": "bd69bc4b19d03d71eeaaaf99a9f75478ae13c39e6c1a4e7ef61842bf102bb071",
+      "protected": false
+    },
+    {
+      "id": "u0088-015",
+      "page": 88,
+      "kind": "paragraph",
+      "en": "Today, there are many frameworks for knowledge management around. They all have in common their intention to cover the complete life cycle of knowledge within the organization. Typically, the following activities with respect to knowledge and its management are distinguished by many authors (see Figure 4.2).",
+      "en_sha256": "a73990c52e14575b7369200fdf4c49f2a2dd17d37d35eeab7e68886c3f655133",
+      "protected": false
+    },
+    {
+      "id": "u0088-016",
+      "page": 88,
+      "kind": "paragraph",
+      "en": "• Identify internally and externally existing knowledge.",
+      "en_sha256": "d4e0a1d23f011e51aae685ca60650c046db2f83f32e20eb14c96e7bf8f87890f",
+      "protected": false
+    },
+    {
+      "id": "u0088-017",
+      "page": 88,
+      "kind": "paragraph",
+      "en": "• Plan what knowledge will be needed in the future.",
+      "en_sha256": "0c59ba65533cfc3d437719983064e4a09b39612e4bc48477a0905f139596c70c",
+      "protected": false
+    },
+    {
+      "id": "u0088-018",
+      "page": 88,
+      "kind": "paragraph",
+      "en": "• Acquire and/or develop the needed knowledge.",
+      "en_sha256": "0c5e24d37786db2bc43e3897c3da96adf59b31ac3b3d6e89d77035b383b11008",
+      "protected": false
+    },
+    {
+      "id": "u0088-019",
+      "page": 88,
+      "kind": "paragraph",
+      "en": "• Distribute the knowledge to where it is needed.",
+      "en_sha256": "12f57f6e914fb267f26d180b1e1dffdf0c34e4dbd1641ed0e0901d33e8f60982",
+      "protected": false
+    },
+    {
+      "id": "u0088-020",
+      "page": 88,
+      "kind": "paragraph",
+      "en": "• Foster the application of knowledge in the business processes of the organization.",
+      "en_sha256": "a4efa8167889d5d203a05e0010500e80e8664dddff250cdb631487cbdf6de843",
+      "protected": false
+    },
+    {
+      "id": "u0089-001",
+      "page": 89,
+      "kind": "running_header",
+      "en": "Chapter 4",
+      "en_sha256": "24eac3fefb58a26a9bb95f96a216fdb0b0dc0edda866f72e3a66442b0d70259f",
+      "protected": false
+    },
+    {
+      "id": "u0089-002",
+      "page": 89,
+      "kind": "page_number",
+      "en": "72",
+      "en_sha256": "8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede",
+      "protected": true
+    },
+    {
+      "id": "u0089-003",
+      "page": 89,
+      "kind": "paragraph",
+      "en": "• Control the quality of knowledge and maintain it.",
+      "en_sha256": "f297b8e30ede6db8684ab63772ba3daec405fc40ee148e8353047a9d6d315597",
+      "protected": false
+    },
+    {
+      "id": "u0089-004",
+      "page": 89,
+      "kind": "paragraph",
+      "en": "• Dispose of knowledge when it is no longer needed.",
+      "en_sha256": "9054d9a674e50f3a843e7b24b8d24aa25a242ff2ef75513bd8ababaf1b23d4bb",
+      "protected": false
+    },
+    {
+      "id": "u0089-005",
+      "page": 89,
+      "kind": "paragraph",
+      "en": "Thus, a simple, but very practical definition of knowledge management is: a framework and tool set for improving the organization’s knowledge infrastructure, aimed at getting the right knowledge to the right people in the right form at the right time. Although this book is not on knowledge management per se, the CommonKADS knowledge engineering methodology does offer a number of practical instruments in this direction, particularly the techniques for knowledge-oriented organization and task analysis, and the methods to enhance knowledge sharing and reuse.",
+      "en_sha256": "185e2e1eec0f12c3c7515152f2cb9ba248feaee0463b8c5e2af257349c3a0a88",
+      "protected": false
+    },
+    {
+      "id": "u0089-006",
+      "page": 89,
+      "kind": "paragraph",
+      "en": "Obviously, knowledge management is not a one-shot activity. Authors see knowledge management as embedded in a cyclic model of the learning organization. This is based, for example, on Argyris’ model of “double-loop” organizational learning — the first loop is direct learning about an application, product, or activity; the second loop runs on top of that and is learning about knowledge and learning itself — whereby the mission, goals, and strategy of the organization act as the driving force. Knowledge management helps the organization to obtain feedback and continuously learn from its own experiences, on the basis of which it improves its knowledge infrastructure for the future.",
+      "en_sha256": "4e6dbc17297c945e85268b1a72c8c7b4153328f92e656e4cef457c8069fb8718",
+      "protected": false
+    },
+    {
+      "id": "u0089-007",
+      "page": 89,
+      "kind": "paragraph",
+      "en": "Accordingly, the listed knowledge-process activities form the elements of a coherent whole, called the knowledge-value chain, and depicted in Figure 4.2. This is in analogy to the famous value chain, proposed by Michael Porter (1985). Here, an organization is considered as consisting of a collection of activities jointly aimed at the creation of value, which is embodied in products and services that are appreciated by its customers. In this value-chain concept, knowledge management is a support activity focusing on facilitating and improving the application of organizational knowledge.",
+      "en_sha256": "f73773aab5f97bcfa2d1346e462589c527cca79b13c030cf19efacc212af81ef",
+      "protected": false
+    },
+    {
+      "id": "u0089-008",
+      "page": 89,
+      "kind": "heading",
+      "en": "4.4 Knowledge Management Has a Value and Process Focus",
+      "en_sha256": "b4e7d66df4d947f1cbf1fbba0950fb9ad262928df86906a2a73ad355bd66a5e0",
+      "protected": false
+    },
+    {
+      "id": "u0089-009",
+      "page": 89,
+      "kind": "paragraph",
+      "en": "Figure 4.3 sketches the wider context of knowledge and its management within the organization. As outlined previously, knowledge is a prime enabler to successfully carry out the business processes within the organization, which in turn create value for the recipients of its products and services. The formulation of a knowledge-management strategy follows the opposite, outside-in direction. It starts by considering the value-creation goals of the organization, and how this value is delivered by the organization’s business processes. Knowledge assets are those bodies of knowledge that the organization employs in its processes to deliver value. The knowledge management question then is what actions are useful for increasing the leverage of the knowledge underlying these processes. Knowledge engineering as discussed in this book is one of the instruments available for this purpose.",
+      "en_sha256": "b74c34daf588dd463b333c96fbc14ada23b6aac8000b26a17c2725eb843b377a",
+      "protected": false
+    },
+    {
+      "id": "u0089-010",
+      "page": 89,
+      "kind": "paragraph",
+      "en": "A very wide range of managerial actions to enhance the flow and leverage of knowledge are conceivable. Many case studies, such as those done in industries in Japan, show",
+      "en_sha256": "64eebda2407ff0f6d99afc87da7fb39c80f7f6fc429f7a3271802e000186ef6c",
+      "protected": false
+    },
+    {
+      "id": "u0090-001",
+      "page": 90,
+      "kind": "running_header",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0090-002",
+      "page": 90,
+      "kind": "page_number",
+      "en": "73",
+      "en_sha256": "96061e92f58e4bdcdee73df36183fe3ac64747c81c26f6c83aada8d2aabb1864",
+      "protected": true
+    },
+    {
+      "id": "u0090-003",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "E n v i r o n m e n t",
+      "en_sha256": "cd1d9cf2af868740be80b55d3847491f0797f536f3bd0b6823745bfc63a27660",
+      "protected": false
+    },
+    {
+      "id": "u0090-004",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "Knowledge",
+      "en_sha256": "dcb3e1c00e79236dc91f5fd8b7b37dcc44364a8c2b61f05d04063a26588e77fe",
+      "protected": false
+    },
+    {
+      "id": "u0090-005",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "Process",
+      "en_sha256": "e083bd83e9d3e97e3b3e7dbe6cca0dcac2c1342b57cb7984792ec01beee22c28",
+      "protected": false
+    },
+    {
+      "id": "u0090-006",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "Value",
+      "en_sha256": "8e37953d23daca5ff01b8282c33f4e0a2152f1d1885f94c06418617e3ee1d24e",
+      "protected": false
+    },
+    {
+      "id": "u0090-007",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "organization",
+      "en_sha256": "af3a1bb312bf8430055d0f513e3a27c4c54c776603c80ffc73917abc0094e211",
+      "protected": false
+    },
+    {
+      "id": "u0090-008",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0090-009",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "KM strategy",
+      "en_sha256": "354cb9bd9847f0ce7af23ec092baaa2390c0595619645f9a652bf6071b3564e5",
+      "protected": false
+    },
+    {
+      "id": "u0090-010",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "Figure 4.3 Knowledge management in relation to the business processes and value creation by the organization.",
+      "en_sha256": "42c2ca89d6794ca4b101173891d8d22c8a5dd2ebe227a0b8998658c2e8d8ccd5",
+      "protected": false
+    },
+    {
+      "id": "u0090-011",
+      "page": 90,
+      "kind": "figure_label",
+      "en": "the importance of creating multifunctional and cross-disciplinary teams to build a richer knowledge base for innovative product design. In some cases, knowledge is concentrated within special expertise centers in order to achieve a sufficient critical mass, e.g., in emerging advanced technology areas. In other cases, knowledge is spread out, by reallocating specialist knowledge from",
+      "en_sha256": "144f9035c900666ec8f52cbae464a84735ae49764850bb0ff8b4908f9f13bf08",
+      "protected": false
+    },
+    {
+      "id": "u0090-012",
+      "page": 90,
+      "kind": "paragraph",
+      "en": "headquarters to small local offices by means of decision support systems: this has been done, for example, by banking and insurance companies in Europe, in order to better and more quickly serve the local customer with financial services such as loans and mortgages. Research organizations rethink and redesign their “knowledge logistics,” seeking new ways of transferring their knowledge to target groups and taking advantage of the new opportunities for attractive visualization of information on the Internet and its World Wide Web. Here, information gathering is supported by intelligent software agents that assist us as a kind of knowledge broker. US-based internationally operating enterprises have installed knowledge repositories, for example, in the form of a distributed database of projects carried out and lessons learned, in order to strengthen worldwide management consulting.",
+      "en_sha256": "366f9eb5d2fd40b69914328a8c6a415cf15c825a3b4f4848f86338c4b39342b4",
+      "protected": false
+    },
+    {
+      "id": "u0090-013",
+      "page": 90,
+      "kind": "paragraph",
+      "en": "Other forms of organizational memory enhancing knowledge sharing exist in libraries of reusable model fragments, information, and software components, to facilitate assembly of new information systems (this book devotes a special chapter to this topic), speed up engineering design studies, and reduce time to market. Automotive companies have created new knowledge feedback loops by organizing special regular meetings with their car dealers and customers, the results of which are then used in car redesign. Yet other organizations experiment with network-oriented, so-called virtual organizations speeding up the flow of knowledge, for example, in faster creation of new customer services and strengthening its competitive position in a deregulating energy utility market. Knowledge systems based on top-level specialist expertise act as task assistants at different geographical lo-",
+      "en_sha256": "273b35299e0b0698490f0cfe6b042c1b915c10f91892f04cac31d44cd4cf095c",
+      "protected": false,
+      "continuation_to": "u0091-003"
+    },
+    {
+      "id": "u0091-001",
+      "page": 91,
+      "kind": "running_header",
+      "en": "Chapter 4",
+      "en_sha256": "24eac3fefb58a26a9bb95f96a216fdb0b0dc0edda866f72e3a66442b0d70259f",
+      "protected": false
+    },
+    {
+      "id": "u0091-002",
+      "page": 91,
+      "kind": "page_number",
+      "en": "74",
+      "en_sha256": "eb624dbe56eb6620ae62080c10a273cab73ae8eca98ab17b731446a31c79393a",
+      "protected": true
+    },
+    {
+      "id": "u0091-003",
+      "page": 91,
+      "kind": "paragraph",
+      "en": "cations of food-processing plants, to disseminate best practices, and achieve top-quality standardization. And so on.",
+      "en_sha256": "9cd957afdd3db64fbe57411d716ed5cd4320d470ea2fb6f944b86d15241a0923",
+      "protected": false,
+      "continuation_from": "u0090-013"
+    },
+    {
+      "id": "u0091-004",
+      "page": 91,
+      "kind": "paragraph",
+      "en": "When we look at this great, perhaps even bewildering, variety, it is clear that there is no silver bullet in knowledge management. But although this is a young field, there are several clear lessons to be learned from the experience of organizations at the forefront of knowledge-based thinking. Here are a number of them.",
+      "en_sha256": "db7f3afaee0dd54621b3ed1b68ff5861c930ad758a4711e96c5bc91c9b0f359d",
+      "protected": false
+    },
+    {
+      "id": "u0091-005",
+      "page": 91,
+      "kind": "paragraph",
+      "en": "• The new truism: Knowledge is a key asset, but it is often tacit and private. The knowledge manager’s challenge is to deal with the fact that knowledge is an organizational asset, and at the same time mostly resides in individual people. Moreover, in contrast to assets like plants and buildings, human knowledge assets are mobile and may easily walk away at 5 o’clock (to their home or to the nearest competitor). Knowledge management and engineering actions should therefore not have a mechanistic or bureaucratic nature. Instead, they have to be people-oriented.",
+      "en_sha256": "d614c9a2e05bd5501b0f22371025b11cc90fc3f9e15576ba9fe6d580202f2761",
+      "protected": false
+    },
+    {
+      "id": "u0091-006",
+      "page": 91,
+      "kind": "paragraph",
+      "en": "• Knowledge is not what you know but it is what you do! The notion of asset can be a bit deceiving, as it has a passive “just-sitting-there” connotation like a plant. Instead, we repeatedly stress the nature of knowledge as a potential for action. Knowledge can realize its value only when it is used. What knowledge is depends on the context of use.",
+      "en_sha256": "641a12a4c39c7b4acea451912169f73cb7f02370e27be900ac114dcd0557cef7",
+      "protected": false
+    },
+    {
+      "id": "u0091-007",
+      "page": 91,
+      "kind": "paragraph",
+      "en": "• Creating knowledge pull instead of information push: Knowledge management has an outside-in, value, and process focus. The information society and its new technological capabilities have a tendency to overload us with information. The information society may well begin to develop the signs of a new disease: information infarction. Knowledge management needs to counteract this danger by introducing selectivity and enhancing focus, a point already discussed (cf. Figure 4.3). Basic communication of information is not sufficient, and may even lead to overload, if it is not supplemented with goal-orientedsharing of experience and expertise. Knowledge management often has a bottom-up orientation in order to become practically successful, creating and sustaining pull derived from ongoing application project needs.",
+      "en_sha256": "e9074c8304c50789cb349193ccf04f23c600805b128a7d8ff3d1d37c815a95bf",
+      "protected": false
+    },
+    {
+      "id": "u0091-008",
+      "page": 91,
+      "kind": "paragraph",
+      "en": "• Knowledge transfer is not just handing over something: There is no such thing as a knowledge-burger. Knowledge has traditionally been viewed as an attribute of competent people, rather than as an entity in itself. The latter view (that we also adhere to in this book) is quite recent, linked as it is to reflections about the impact of the Information Age. It is a step forward, but the knowledge-as-a-substance view also has its limitations and dangers. Knowledge is not like a hamburger you can just produce at one place and hand over at another. Many failed knowledge and technology transfer projects are witness to the fact that you cannot treat knowledge as a thing you throw over the wall.",
+      "en_sha256": "6101c456f43b9c06a680df086849476dec6838c52278133afa9d32a6ef1845cd",
+      "protected": false
+    },
+    {
+      "id": "u0091-009",
+      "page": 91,
+      "kind": "paragraph",
+      "en": "• The knowledge exchange mechanism: Knowledge sharing = communication + knowledge recreation. Much more appropriate than a simplistic transport or sender-receiver view on knowledge transfer, is the idea of knowledge sharing. Transfer is bet-",
+      "en_sha256": "0544d17fc9ccc7ae7fab7d1ba5679e6067ee82c5166b92a738f2d3da90b0a26a",
+      "protected": false,
+      "continuation_to": "u0092-003"
+    },
+    {
+      "id": "u0092-001",
+      "page": 92,
+      "kind": "running_header",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0092-002",
+      "page": 92,
+      "kind": "page_number",
+      "en": "75",
+      "en_sha256": "f369cb89fc627e668987007d121ed1eacdc01db9e28f8bb26f358b7d8c4f08ac",
+      "protected": true
+    },
+    {
+      "id": "u0092-003",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "ter thought of in terms of coproduction or comakership of knowledge. This is reason to stress the importance of multifunctional and multidisciplinary teamwork in knowledge-intensive organizations. Similar experiences are reported by so-called virtual organizations, where different companies at different locations form a network to achieve a joint goal. In knowledge engineering, experience has led to discarding the old idea that knowledge can be “mined” as jewels out of the expert’s head. Rather, knowledge engineering is a constructive and collaborative activity in which modelling of knowledge is central.",
+      "en_sha256": "4173c479d092ba993b0a88aa77263251c8638903e575f1b8fbadbbce75774b8c",
+      "protected": false,
+      "continuation_from": "u0091-009"
+    },
+    {
+      "id": "u0092-004",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "• Knowledge management is about facilitating knowledge sharing by people. It is about increasing their connectivity. This is what you will hear many experienced knowledge managers say. Simple bottom-up measures will often do the job. Most see knowledge management as a lightweight activity that balances soft and hard aspects. It has a facilitatory role, helping to create knowledge pull, instead of installing rigid structures ultimately giving rise to information overload.",
+      "en_sha256": "e807a26b752ae1154b28b1d13d09650880c9ea0c723104a8ce3859cb1bbd0a04",
+      "protected": false
+    },
+    {
+      "id": "u0092-005",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "Although this only sketches a high-level picture, it does give the general flavor of what knowledge management is.",
+      "en_sha256": "4efeb32ff9ee79e30879e6f85849b6449c5f4820f358eea98817bd6201b0f11c",
+      "protected": false
+    },
+    {
+      "id": "u0092-006",
+      "page": 92,
+      "kind": "heading",
+      "en": "4.5 Knowledge Management with CommonKADS",
+      "en_sha256": "0701ec1672790d966f36e98c517cf9f1ecbf7a6ef58b3a4d1717fec56fd4f364",
+      "protected": false
+    },
+    {
+      "id": "u0092-007",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "As has been said in the introduction and elsewhere, knowledge management can be seamlessly linked to knowledge engineering. Substantial parts of the CommonKADS models will be instantiated as a result of knowledge-management actions, thus reducing the need to develop them again in a knowledge-intensive system project. This also works the other way: in a knowledge-system project, building CommonKADS models will produce information that can be useful for knowledge-management purposes. The goal of this section is to elaborate on this link.",
+      "en_sha256": "416e8e187c6eb6ddb4c81f7112fb0e012e6bd4b7dc04aae7f6ba5e289fcd687a",
+      "protected": false
+    },
+    {
+      "id": "u0092-008",
+      "page": 92,
+      "kind": "heading",
+      "en": "4.5.1 Basic Approach",
+      "en_sha256": "fc9c58e382dab37bc449daabc16596ce8c82db6c5579f03d6e973cf89cd2fe26",
+      "protected": false
+    },
+    {
+      "id": "u0092-009",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "Our basic approach to knowledge management is visualized in Figure 4.4. It distinguishes a management level and a knowledge object level. This is very similar to the distinction made between management-level activities and development work in knowledge projects (see Chapter 15).",
+      "en_sha256": "31272312664e4f92f810f8c57b9448254f15cfd4e3e8bc1f2c38964f36150d5d",
+      "protected": false
+    },
+    {
+      "id": "u0092-010",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "The upper part, the knowledge-management level, comprises management tasks. When we see knowledge as a resource, then this level has to manage this resource, just as any other resource. Basically, this means that the resource has to be made available:",
+      "en_sha256": "a923f0bc31d31f7ef3b53ecf0f8f7e1964856c3db7dfce0fcf151cf0c2f33bd2",
+      "protected": false
+    },
+    {
+      "id": "u0092-011",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "• at the right time;",
+      "en_sha256": "93d35e27ddb253ae3d20fcfdaa9a899eab942168e45458f258d3848d1691808a",
+      "protected": false
+    },
+    {
+      "id": "u0092-012",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "• at the right place;",
+      "en_sha256": "8012909c814427136c366410c4951c1c54b12f8f6298540b0aad384497a86923",
+      "protected": false
+    },
+    {
+      "id": "u0092-013",
+      "page": 92,
+      "kind": "paragraph",
+      "en": "• in the right shape;",
+      "en_sha256": "26318d676f248d5c95024e2c523fbbd6d84e2206df49a0ede1a2ab4f2c0aef49",
+      "protected": false
+    },
+    {
+      "id": "u0093-001",
+      "page": 93,
+      "kind": "running_header",
+      "en": "Chapter 4",
+      "en_sha256": "24eac3fefb58a26a9bb95f96a216fdb0b0dc0edda866f72e3a66442b0d70259f",
+      "protected": false
+    },
+    {
+      "id": "u0093-002",
+      "page": 93,
+      "kind": "page_number",
+      "en": "76",
+      "en_sha256": "f74efabef12ea619e30b79bddef89cffa9dda494761681ca862cff2871a85980",
+      "protected": true
+    },
+    {
+      "id": "u0093-003",
+      "page": 93,
+      "kind": "figure_label",
+      "en": "Organizational goals knowledge as a resource value chain",
+      "en_sha256": "bf1a3e4e9cc152a4a46ec9c977953a5a59a158dc04082ee57d987958604d2eb5",
+      "protected": false
+    },
+    {
+      "id": "u0093-004",
+      "page": 93,
+      "kind": "figure_label",
+      "en": "Knowledge management level",
+      "en_sha256": "c5686dbea6bec5011a87bda826ae526222b3ddb43cc8727427547eeadf8a8051",
+      "protected": false
+    },
+    {
+      "id": "u0093-005",
+      "page": 93,
+      "kind": "figure_label",
+      "en": "Knowledge management actions",
+      "en_sha256": "dd07d28d7e2fe613abf666e82c49ad3fc8f15389fd6e930d55fc4e33ccae0810",
+      "protected": false
+    },
+    {
+      "id": "u0093-006",
+      "page": 93,
+      "kind": "figure_label",
+      "en": "Report experiences",
+      "en_sha256": "aaffa8ab1f6b177c3b37aabcce95616630a1ff341254c1db50c57c3c347cd622",
+      "protected": false
+    },
+    {
+      "id": "u0093-007",
+      "page": 93,
+      "kind": "figure_label",
+      "en": "Knowledge assets organizational roles business processes",
+      "en_sha256": "481bba053386a6a611f58047691c3b9ad2f166a35d2e040f653183171882b0b9",
+      "protected": false
+    },
+    {
+      "id": "u0093-008",
+      "page": 93,
+      "kind": "figure_label",
+      "en": "Knowledge object  level",
+      "en_sha256": "d8f213626e4927e9fc8e790ee2b20e6211d933cd6b70431f46aa164d3bf39941",
+      "protected": false
+    },
+    {
+      "id": "u0093-009",
+      "page": 93,
+      "kind": "caption",
+      "en": "Figure 4.4 Knowledge management, like other management tasks, can be seen as a metalevel activity that acts on an object level.",
+      "en_sha256": "c89571b73728189661ee5fa3910cb176c8d31f4faa3f16563569f1a4f16df3e0",
+      "protected": false
+    },
+    {
+      "id": "u0093-010",
+      "page": 93,
+      "kind": "paragraph",
+      "en": "• with the needed quality;",
+      "en_sha256": "19b55f6c18bb4b11a46c66eaaaec479334e7644936e9100a5ff2e26227487a4c",
+      "protected": false
+    },
+    {
+      "id": "u0093-011",
+      "page": 93,
+      "kind": "paragraph",
+      "en": "• against the lowest possible costs.",
+      "en_sha256": "b45effaae8c120cb23ce4150db005e7fd03e4920ed7204c817a44f4a0550821d",
+      "protected": false
+    },
+    {
+      "id": "u0093-012",
+      "page": 93,
+      "kind": "paragraph",
+      "en": "Knowledge as a resource has certain properties which make this management task rather different from managing physical, tangible resources (see Wiig et al. (1997b) for an enumeration of these properties). This justifies the existence of a separate discipline of knowledge management and knowledge engineering. Knowledge management initiates and executes knowledge-managementactions which operate on the knowledge object level, consisting of knowledge assets, organizational roles, and business processes. It monitors the achievements through reports and observations.",
+      "en_sha256": "68ac8e54752b0d575fddf75fae24f0679b6aecc6024cf86280d1999a00750e80",
+      "protected": false
+    },
+    {
+      "id": "u0093-013",
+      "page": 93,
+      "kind": "paragraph",
+      "en": "To make knowledge management a viable enterprise, more flesh must be added to the skeletal model in Figure 4.4. This means describing a process model for the management level and an “object model” for the object level. Note that this is very similar to what CommonKADS does for knowledge engineering. The project management approach in Chapter 15 is the specification of the management level, while the models elaborated in Chapters 3, 5, 9, and 11 specify the project work level. For specifying the object level in knowledge management, large parts of the CommonKADS model suite can be reused.",
+      "en_sha256": "4ed1849bacc0d89e06d22d6b97064952283e54913a3268c92aa27892bfac40e0",
+      "protected": false
+    },
+    {
+      "id": "u0093-014",
+      "page": 93,
+      "kind": "paragraph",
+      "en": "Let us first present a model for the knowledge-management level. As depicted in Figure 4.5, knowledge management is a cyclic process, consisting of three different type of management activities: conceptualize, reflect, and act. Note that this is different from the model of Figure 4.2, not only in the activities it contains but also in its cyclic nature. We discuss the three main activities in some detail later on.",
+      "en_sha256": "3cd32c07afa910116189c953fe58b1c5d9b4098f8c435cb29eda085cd719ee5b",
+      "protected": false
+    },
+    {
+      "id": "u0094-001",
+      "page": 94,
+      "kind": "running_header",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0094-002",
+      "page": 94,
+      "kind": "page_number",
+      "en": "77",
+      "en_sha256": "a88a7902cb4ef697ba0b6759c50e8c10297ff58f942243de19b984841bfe1f73",
+      "protected": true
+    },
+    {
+      "id": "u0094-003",
+      "page": 94,
+      "kind": "figure_label",
+      "en": "REFLECT",
+      "en_sha256": "1de280684d494d30eb8afe956ec232575047b7f37b18afad31578cf454ceca91",
+      "protected": false
+    },
+    {
+      "id": "u0094-004",
+      "page": 94,
+      "kind": "figure_label",
+      "en": "identify improvements plan changes",
+      "en_sha256": "1d0988d3e713b89c507a70fb32003009db4026694d65e752cd74b650a65fcca9",
+      "protected": false
+    },
+    {
+      "id": "u0094-005",
+      "page": 94,
+      "kind": "figure_label",
+      "en": "CONCEPTUALIZE",
+      "en_sha256": "a76084215ab1d5780c5a9a8b4a3bf8ebe8a5c4f8dc6fb91f181b69a3b1a6b1c3",
+      "protected": false
+    },
+    {
+      "id": "u0094-006",
+      "page": 94,
+      "kind": "figure_label",
+      "en": "identify knowledge analyze strength/ weaknesses",
+      "en_sha256": "8b41a0335a82577423eb2b548b3740144dda25a2d7602a6171f5b0e95ef4acd4",
+      "protected": false
+    },
+    {
+      "id": "u0094-007",
+      "page": 94,
+      "kind": "figure_label",
+      "en": "ACT",
+      "en_sha256": "ee71241ebf18aa7e04fb4ba1d76c17c3cefe11398a9849dc515e53573cebce61",
+      "protected": false
+    },
+    {
+      "id": "u0094-008",
+      "page": 94,
+      "kind": "figure_label",
+      "en": "implement changes monitor improvements",
+      "en_sha256": "6c5b77ca412de5aaa5e2dd40b99d9c98c2c9937bf31e6f8a049afb00b354f69c",
+      "protected": false
+    },
+    {
+      "id": "u0094-009",
+      "page": 94,
+      "kind": "caption",
+      "en": "Figure 4.5 Knowledge management consists of a cyclic execution of three main activities: conceptualize, reflect, and act.",
+      "en_sha256": "8f26718f811af15d0caf70d73446b64c12abf01b97ba2054c11e465a02b13512",
+      "protected": false
+    },
+    {
+      "id": "u0094-010",
+      "page": 94,
+      "kind": "paragraph",
+      "en": "The knowledge object level is defined in Figure 4.6. The three main components making up the knowledge object level — agents, business processes, and knowledge assets — are shown. The knowledge-managementactions indicated in Figure 4.4 will effect changes in one or more of these components: in practice most actions will affect all three. These actions will aim at improvements in one or more of the quality criteria for resources mentioned above. If we take the housing application, which will be elaborated in Chapter 10, we can see the building of that knowledge system as a knowledge-management action which will increase, for example, the quality of the knowledge and its availability in terms of time and place. The system will change the agents (some assets move from people to software, new agents are introduced), the business process (the way requests are handled), and features (form, nature) of the knowledge asset (housing allocation knowledge).",
+      "en_sha256": "f20eaef2e815d2e5e6cd72c99ed47803f18151df0253399869d91c96a7099e3a",
+      "protected": false
+    },
+    {
+      "id": "u0094-011",
+      "page": 94,
+      "kind": "paragraph",
+      "en": "A closer look at this simple housing example shows that the components affected by the knowledge-management actions (the object level) to a large extent coincide with what is modelled by the CommonKADS models addressing the context of a knowledge system. This is indicated in Figure 4.6 by the notes attached to agents, business process, and knowledge assets. They refer precisely to those elements from the CommonKADS model suite which can be linked to knowledge management. The organization model will show the resulting change in people and (possibly) structure; the agent model will deal with new agents; the organization model and task model will reflect the change in the process and",
+      "en_sha256": "c42c0bd65be5672a8c45e6788f467a254b18f5f357c93a9d1d61c5b5d16ab9e5",
+      "protected": false
+    },
+    {
+      "id": "u0095-001",
+      "page": 95,
+      "kind": "running_header",
+      "en": "Chapter 4",
+      "en_sha256": "24eac3fefb58a26a9bb95f96a216fdb0b0dc0edda866f72e3a66442b0d70259f",
+      "protected": false
+    },
+    {
+      "id": "u0095-002",
+      "page": 95,
+      "kind": "page_number",
+      "en": "78",
+      "en_sha256": "349c41201b62db851192665c504b350ff98c6b45fb62a8a2161f78b6534d8de9",
+      "protected": true
+    },
+    {
+      "id": "u0095-003",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "Organization model OM-2: people & structure Agent model:: AM-1: agent descriptions (software, humans)",
+      "en_sha256": "077c766f279701a511406774b73448bd5422b143b8c134d792a894bfa51e15ab",
+      "protected": false
+    },
+    {
+      "id": "u0095-004",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "Organization model OM-2: overall process OM-3:  process tasks Task model: TM-1: task descriptions",
+      "en_sha256": "c9f0c960138dbe9529465e92f45ca2701a8d3ef88a372880111dbdd375ce2f89",
+      "protected": false
+    },
+    {
+      "id": "u0095-005",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "business process",
+      "en_sha256": "f6cf6df6da242b7450e21330b52c10128569c29440d5d9d8014f0e1b9afab638",
+      "protected": false
+    },
+    {
+      "id": "u0095-006",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "participate in",
+      "en_sha256": "1efedcc7788a49005f95ef918d0a53e0c675ba9b35119911524ce5796f590226",
+      "protected": false
+    },
+    {
+      "id": "u0095-007",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "agents",
+      "en_sha256": "8c70b25cbbbe8e7935bbc70516181551934ae5e917b40d25c4a72bbbd865f2e4",
+      "protected": false
+    },
+    {
+      "id": "u0095-008",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "possess",
+      "en_sha256": "4db4f7fc05070b09f946b00c0b490092ad7bc53a1e17720a90b0a93138ff3f64",
+      "protected": false
+    },
+    {
+      "id": "u0095-009",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "requires",
+      "en_sha256": "b9014eaab626647d8cbb266e1e87c18be0ddd847def16bfbd4e25f7097555d88",
+      "protected": false
+    },
+    {
+      "id": "u0095-010",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "Organization model: OM-4: knowledge assets coarse grained description form, nature, time, location Task model: TM-2: knowledge bottlenecks Knowledge model: knowledge specification fine-grained",
+      "en_sha256": "31d8fa4f79ec74bac3edbeb780398b20d56ea66b8f0a5f9101ef0550815b55b7",
+      "protected": false
+    },
+    {
+      "id": "u0095-011",
+      "page": 95,
+      "kind": "figure_label",
+      "en": "knowledge assets",
+      "en_sha256": "f24c5cca4bbca19c6e2e19f082c39ec1a60e9088953ec785f9d82bff717081e5",
+      "protected": false
+    },
+    {
+      "id": "u0095-012",
+      "page": 95,
+      "kind": "caption",
+      "en": "Figure 4.6 Knowledge-management actions are defined in terms of three objects: agents that possess knowledge assets and participate in the business process. The notes indicate which parts of the CommonKADS models describe these objects.",
+      "en_sha256": "7b1ac94ca283b4f79001ded9976499cf6a26995ce7eeb496bb4e6c9389cba60e",
+      "protected": false
+    },
+    {
+      "id": "u0095-013",
+      "page": 95,
+      "kind": "paragraph",
+      "en": "the resolved knowledge bottlenecks. The housing application does not lead to a new fine-grained knowledge specification, but in many cases this will happen. This in turn can be part of Nonaka’s model of model creation: the move from tacit to explicit knowledge (see Figure 4.1). This implies, in our terminology, that the knowledge has changed its form.",
+      "en_sha256": "e77923c2791e3a5abe51ec72df049cc3dc75a6bcb7921cadd76c042cf8b65d30",
+      "protected": false
+    },
+    {
+      "id": "u0095-014",
+      "page": 95,
+      "kind": "paragraph",
+      "en": "What has been said here emphasizes the seamless linking of knowledge management and knowledge engineering. However, it should be kept in mind that, although linked, they are still essentially different because they are attached to organizational roles with a different scope, purview, and discretion. Confusing knowledge management and knowledge engineering is not a good idea. Building knowledge systems (whether based on explicit knowledge representation or on machine-learning techniques) is not to be portrayed as coinciding with knowledge management.",
+      "en_sha256": "a3fea54b0fb94a06dd549202ae616354740818b8fd9d7feb69b07a8854d1116b",
+      "protected": false
+    },
+    {
+      "id": "u0096-001",
+      "page": 96,
+      "kind": "running_header",
+      "en": "Knowledge Management",
+      "en_sha256": "d4600717bc40b8403c645f995f71094b5d7186d482be0bb804bddff108f11200",
+      "protected": false
+    },
+    {
+      "id": "u0096-002",
+      "page": 96,
+      "kind": "page_number",
+      "en": "79",
+      "en_sha256": "98a3ab7c340e8a033e7b37b6ef9428751581760af67bbab2b9e05d4964a8874a",
+      "protected": true
+    },
+    {
+      "id": "u0096-003",
+      "page": 96,
+      "kind": "paragraph",
+      "en": "Knowledge systems should be viewed as tools for knowledge management. They offer potential solutions to knowledge resource problems detected, analyzed, and prioritized by knowledge management. The resulting action, building a knowledge system, is “delegated” to knowledge engineering. This is visualized in Figure 2.6 where there is a clear distinction between the “knowledge manager” and the “project manager.” If you wonder in Chapter 15 where the management reports from the project manager will be sent to, than the answer is the knowledge manager. These are the reports shown in Figure 4.4.",
+      "en_sha256": "b42e1cfc86a38326bbb2265ef1ab88d5e194330ff35a4c740ae0a61e273b926a",
+      "protected": false
+    },
+    {
+      "id": "u0096-004",
+      "page": 96,
+      "kind": "paragraph",
+      "en": "However, a strong point of the CommonKADS methodology is that the models indicated in Figure 4.6 can be shared between the knowledge manager and the project manager, and in a wider sense between all agents shown in Figure 2.6. In this way they create a common ground, thus counteracting one of the most destructive tendencies in any human endeavor, not understanding what the other means. In addition it reduces redoing work: filling parts of models can be done either from the knowledge-management side or from the knowledge-engineering side. But as both sides need them for their work, there is no need to redo filling parts of models, when it has already been done by the other side.",
+      "en_sha256": "a563157daa898c3c6254ca98f1b866df2dfe581933def840540fd27f5185f0b0",
+      "protected": false
+    },
+    {
+      "id": "u0096-005",
+      "page": 96,
+      "kind": "paragraph",
+      "en": "Thus, the main link between knowledge management and knowledge engineering is found at the knowledge object level. For the management level the similarities are far less, which is to be expected, since managing knowledge is definitely not the same as managing a knowledge-system development project.",
+      "en_sha256": "9efc23caaa21c1bf8c8d3f4d4c1e5ed414859d9b70de5d773846beddf98a5439",
+      "protected": false
+    },
+    {
+      "id": "u0096-006",
+      "page": 96,
+      "kind": "paragraph",
+      "en": "The main model for the management-level activities in knowledge management is the cycle depicted in Figure 4.5. Below we briefly discuss the three main activities in this cycle.",
+      "en_sha256": "0d84337fe6aed6d5541f3c290df419f5d24a8b1b4c60f3b80f1ecf38c48321a5",
+      "protected": false
+    },
+    {
+      "id": "u0096-007",
+      "page": 96,
+      "kind": "heading",
+      "en": "4.5.2 Conceptualize",
+      "en_sha256": "a5e843541bbc1812989c6b85a31eec7092f6792c9f2da972556c74f90b32241f",
+      "protected": false
+    },
+    {
+      "id": "u0096-008",
+      "page": 96,
+      "kind": "paragraph",
+      "en": "The main goals of the conceptualize activity are to get a view on the knowledge in the organization and its strong and weak points. The first goal will be served by filling the knowledge object level, while the second can be supported by bottleneck analysis based on a closer inspection of the properties of the knowledge assets involved. In carrying out this activity most of the guidelines from Chapter 3 can be applied. However, from the knowledge-management perspective a few must be added.",
+      "en_sha256": "6c345a3995f28e5f0ebb400e493a65759c61619be3097e9574c02212431b4a3e",
+      "protected": false
+    },
+    {
+      "id": "u0096-009",
+      "page": 96,
+      "kind": "paragraph",
+      "en": "Guideline 4-1: FIND A PROPER SCOPE FOR THE CONCEPTUALIZATION Rationale: As knowledge management is far less constrained than building knowledge-systems, there is a danger that without a good scoping the activity will go on without clear purpose or end, because only rarely can “everything”be described. Good starting points for scoping are initial bottlenecks, new business opportunities, and human resource problems.",
+      "en_sha256": "e2e540c9a4fc11fa8c8b5e57e3249ec540c842fa6cf6ef4234a756d8967f842a",
+      "protected": false
+    },
+    {
+      "id": "u0096-010",
+      "page": 96,
+      "kind": "paragraph",
+      "en": "Guideline 4-2: CHOOSE THE PROPER LEVEL OF DETAIL Rationale: For knowledge-management purposes it is almost never necessary to go into too much detail. This holds in particular for analyzing the knowledge. Generally speaking the coarse-grained level in worksheet TM-2 will be sufficient",
+      "en_sha256": "777f52d29c1c6d5c25285ab0425417ce5acb6c60f175c9df484ddf0fae5c2e19",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0097-003",
+      "page": 97,
+      "en": "Guideline 4-3: BE AWARE OF “HIDDEN” KNOWLEDGE Rationale: There is not a straightforward relation between the visibility of knowledge and its importance. This holds especially for “informal” knowledge that everybody takes for granted.",
+      "context_only": true
+    },
+    {
+      "id": "u0097-004",
+      "page": 97,
+      "en": "Guideline 4-4: NEVER RELY ON A SINGLE SOURCE WHEN TRYING TO LINK KNOWL-",
+      "context_only": true
+    }
+  ]
+}

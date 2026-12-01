@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp337-348",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0336-009",
+      "page": 336,
+      "kind": "heading",
+      "en": "13.2.2 Multiple Subtype Hierarchies",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0336-010",
+      "page": 336,
+      "kind": "paragraph",
+      "en": "Constructing subtype hierarchies is usually seen as an important activity in data modelling in general, and thus also in domain-knowledge modelling. Subtypes provide the analyst with a powerful abstraction mechanism, and have the well-known advantages of parsimony (through attribute inheritance) and reuse (through domain generalization). In some domains such as classification of a flora species, the knowledge engineer will find large predefined hierarchies. However, in most domains, these hierarchies need to be constructed by the knowledge engineer.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0336-011",
+      "page": 336,
+      "kind": "paragraph",
+      "en": "There are usually several possible ways to organize a subtype hierarchy. Figure 13.2 shows a typical example of a problem frequently encountered in hierarchy organization. The figure shows a small fragment of a hierarchy of infections organized in two different ways. In the left tree, pneumonia has viral pneumonia and bacterial pneumonia as its immediate subtypes. One level lower, the distinction between acute and chronic is made. In the tree fragment at the right, these two levels are inverted. The problem is often",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0349-003",
+      "page": 349,
+      "kind": "paragraph",
+      "en": "Unfortunately, no such standard set exists to date. Several proposals have been put forward. A good overview and discussion of the issues involved can be found in the work of Aben (1995). Still, when we choose names for inferences we do so carefully, trying to be as precise as possible. In this book we have tried to keep the same intuitive interpretation whenever an inference was used at more than one place. However, there is no formal theory behind it.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0349-004",
+      "page": 349,
+      "kind": "paragraph",
+      "en": "For the moment, the best we can do is offer you a small catalog of the inferences used in this book. This catalog is a structured textual description. For each inference we briefly indicate the following characteristics:",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0349-005",
+      "page": 349,
+      "kind": "paragraph",
+      "en": "• Operation: A description of the sort of input and output the inference operates on.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

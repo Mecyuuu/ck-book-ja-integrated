@@ -1,0 +1,542 @@
+{
+  "agent": "/root/review_007_008",
+  "status": "independently_reviewed",
+  "basis": "提供されたPDF73–96の凍結原文、全468翻訳単位の独立照合、および既存用語集との概念・関係型の比較。",
+  "proposal_file": "standards/proposals/draft_007_008_terms.json",
+  "proposal_hash": "f096422004269b8021f610ea92ad8b593a5ab5c6c43900de6494674fb5cab5e1",
+  "source_hashes": {
+    "pages-073-084-compact.json": "c561200e74889f265dad823dc12eec3e74f6774f6d80f752ab7f03fef35332fd",
+    "pages-085-096-compact.json": "d0f74acd3c568b9297e49a560534f9d4317d7d54c65878572b079b9fa68ca17e"
+  },
+  "completed_at": "2026-11-30T09:15:23.873327+00:00",
+  "terms": [
+    {
+      "en": "explicit knowledge",
+      "ja": "形式知",
+      "definition_ja": "明示的に表現され、書籍・手順などの形で説明や統合の対象になりうる知識。暗黙知との対比で用いる。",
+      "conceptual_category": "knowledge_form",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "tacit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        86,
+        87,
+        88,
+        95
+      ],
+      "decision": "accept",
+      "review_reason": "形式知と暗黙知の対比、図4.1の変換先・変換元、本文の説明に一致する。",
+      "source_unit_ids": [
+        "u0086-009",
+        "u0087-004",
+        "u0087-014",
+        "u0087-015",
+        "u0087-017",
+        "u0088-011",
+        "u0095-013"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "tacit knowledge",
+      "ja": "暗黙知",
+      "definition_ja": "保有者が明示的に記述しにくく、経験に由来する背景的能力として行為に用いる知識。無意識の側面を含む。",
+      "conceptual_category": "knowledge_form",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "explicit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        86,
+        87,
+        88,
+        91,
+        95
+      ],
+      "decision": "accept",
+      "review_reason": "背景的能力、経験、部分的な無意識、および形式知との対比という定義は原文に支えられる。",
+      "source_unit_ids": [
+        "u0086-010",
+        "u0087-003",
+        "u0087-014",
+        "u0087-015",
+        "u0091-005",
+        "u0095-013"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "socialization",
+      "ja": "共同化",
+      "definition_ja": "実際に示すことなどを通じて、暗黙知から暗黙知へ知識を生み出す様式。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "tacit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "tacit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87
+      ],
+      "decision": "accept",
+      "review_reason": "暗黙知→暗黙知という方向と、話すより実際に示して教え合うという説明に一致する。",
+      "source_unit_ids": [
+        "u0087-006",
+        "u0087-016"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "externalization",
+      "ja": "表出化",
+      "definition_ja": "知識集約的な実践を文書や手順に表し、暗黙知を形式知へ変換する様式。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "tacit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "explicit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87,
+        88
+      ],
+      "decision": "accept",
+      "review_reason": "暗黙知→形式知という方向と、紙や手順による明示化という説明に一致する。",
+      "source_unit_ids": [
+        "u0087-007",
+        "u0087-017",
+        "u0088-012"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "combination",
+      "ja": "連結化",
+      "definition_ja": "異なる形式知の断片を統合し、形式知から形式知へ知識を創造する様式。一般語の組合せとは文脈を区別する。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "explicit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "explicit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87,
+        88
+      ],
+      "decision": "accept",
+      "review_reason": "形式知→形式知という方向と、複数の形式知の統合という説明に一致する。一般語のcombinationとの区別も適切である。",
+      "source_unit_ids": [
+        "u0087-012",
+        "u0088-011",
+        "u0088-012"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "internalization",
+      "ja": "内面化",
+      "definition_ja": "形式知を暗黙知へ変換する様式。タスクを実行すると、意識的に考えずに遂行できる状態に至ることが多いと説明される。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "explicit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "tacit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87,
+        88
+      ],
+      "decision": "accept_with_definition_revision",
+      "review_reason": "採用語「内面化」と形式知→暗黙知の方向は適切である。定義にはfrequently leads toの結果頻度を反映し、タスク実行からの必然的帰結と読ませない。",
+      "source_unit_ids": [
+        "u0087-011",
+        "u0088-011"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "conceptualize",
+      "ja": "概念化",
+      "definition_ja": "組織内の知識を同定し、その強みと弱みを把握する知識管理の活動。知識対象レベルの記述とボトルネック分析を含む。",
+      "conceptual_category": "knowledge_management_activity",
+      "relations": [
+        {
+          "type": "activity_in",
+          "target": "knowledge management cycle"
+        },
+        {
+          "type": "describes",
+          "target": "knowledge object level"
+        }
+      ],
+      "source_pdf_pages": [
+        93,
+        94,
+        96
+      ],
+      "decision": "accept",
+      "review_reason": "図4.5の知識の同定・強みと弱みの分析、および4.5.2の対象レベルの記述・ボトルネック分析に一致する。",
+      "source_unit_ids": [
+        "u0093-014",
+        "u0094-005",
+        "u0094-006",
+        "u0094-009",
+        "u0096-007",
+        "u0096-008"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "reflect",
+      "ja": "省察",
+      "definition_ja": "改善点を特定し、変更を計画する知識管理サイクルの活動。",
+      "conceptual_category": "knowledge_management_activity",
+      "relations": [
+        {
+          "type": "activity_in",
+          "target": "knowledge management cycle"
+        }
+      ],
+      "source_pdf_pages": [
+        93,
+        94
+      ],
+      "decision": "accept",
+      "review_reason": "図4.5のidentify improvements／plan changesに一致する。conceptualizeやactと混同していない。",
+      "source_unit_ids": [
+        "u0093-014",
+        "u0094-003",
+        "u0094-004",
+        "u0094-009"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "act",
+      "ja": "行動",
+      "definition_ja": "変更を実施し、改善を監視する知識管理サイクルの活動。",
+      "conceptual_category": "knowledge_management_activity",
+      "relations": [
+        {
+          "type": "activity_in",
+          "target": "knowledge management cycle"
+        }
+      ],
+      "source_pdf_pages": [
+        93,
+        94
+      ],
+      "decision": "accept",
+      "review_reason": "図4.5のimplement changes／monitor improvementsに一致する。一般語の行動とは管理サイクルの活動名という文脈で区別できる。",
+      "source_unit_ids": [
+        "u0093-014",
+        "u0094-007",
+        "u0094-008",
+        "u0094-009"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "knowledge object level",
+      "ja": "知識対象レベル",
+      "definition_ja": "知識管理の行動が働きかける対象のレベル。知識資産、エージェントまたは組織内のロール、業務プロセスを扱う。管理レベルとの区別であり、型の上下位関係ではない。",
+      "conceptual_category": "management_analysis_level",
+      "relations": [
+        {
+          "type": "managed_by",
+          "target": "knowledge management level"
+        },
+        {
+          "type": "has_component",
+          "target": "knowledge assets"
+        },
+        {
+          "type": "has_component",
+          "target": "agents / organizational roles"
+        },
+        {
+          "type": "has_component",
+          "target": "business processes"
+        }
+      ],
+      "source_pdf_pages": [
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "decision": "accept",
+      "review_reason": "管理作用の対象というレベルの区別であり、知識資産・エージェント／組織内ロール・業務プロセスは構成要素である。型階層ではないとする注記と関係型が適切である。",
+      "source_unit_ids": [
+        "u0092-009",
+        "u0093-007",
+        "u0093-008",
+        "u0093-009",
+        "u0093-012",
+        "u0094-010",
+        "u0095-012",
+        "u0096-005"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "knowledge management level",
+      "ja": "知識管理レベル",
+      "definition_ja": "知識を資源として管理し、対象レベルへの行動を開始・実行し、報告や観察によって成果を監視するレベル。",
+      "conceptual_category": "management_analysis_level",
+      "relations": [
+        {
+          "type": "acts_on",
+          "target": "knowledge object level"
+        }
+      ],
+      "source_pdf_pages": [
+        92,
+        93,
+        94,
+        96
+      ],
+      "decision": "accept",
+      "review_reason": "資源としての知識を管理し、対象レベルへ作用し、報告と観察によって監視するという原文の説明に一致する。",
+      "source_unit_ids": [
+        "u0092-009",
+        "u0092-010",
+        "u0093-004",
+        "u0093-012",
+        "u0093-013",
+        "u0093-014",
+        "u0096-005",
+        "u0096-006"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "knowledge-value chain",
+      "ja": "知識価値連鎖",
+      "definition_ja": "知識の同定、計画、獲得・開発、配分、利用促進、品質管理・維持、廃棄の各活動を、一貫した全体として捉えたもの。",
+      "conceptual_category": "knowledge_management_framework",
+      "relations": [
+        {
+          "type": "analogy_with",
+          "target": "value chain"
+        }
+      ],
+      "source_pdf_pages": [
+        88,
+        89
+      ],
+      "decision": "accept",
+      "review_reason": "原文に列挙された知識ライフサイクルの活動群と、一貫した全体・価値連鎖との類推という位置付けに一致する。",
+      "source_unit_ids": [
+        "u0088-010",
+        "u0088-015",
+        "u0088-016",
+        "u0088-017",
+        "u0088-018",
+        "u0088-019",
+        "u0088-020",
+        "u0089-003",
+        "u0089-004",
+        "u0089-007"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "knowledge transfer",
+      "ja": "知識移転",
+      "definition_ja": "ある主体や場所の知識を別の主体や場所で使えるようにする活動。本章では単純な物の受渡しではなく、共有や共同的な再創造を伴うものと説明する。",
+      "conceptual_category": "knowledge_activity",
+      "relations": [
+        {
+          "type": "related_to",
+          "target": "knowledge sharing"
+        }
+      ],
+      "source_pdf_pages": [
+        74,
+        75,
+        79,
+        90,
+        91,
+        92
+      ],
+      "decision": "accept",
+      "review_reason": "シナリオ名の知識移転と、単なる受渡しではなく共有・共同生産として捉える本文の説明を区別しつつ結び付けている。",
+      "source_unit_ids": [
+        "u0074-035",
+        "u0075-006",
+        "u0079-039",
+        "u0090-012",
+        "u0091-008",
+        "u0091-009",
+        "u0092-003"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "knowledge pull",
+      "ja": "知識への需要",
+      "definition_ja": "進行中の応用プロジェクトのニーズを出発点に生じ、知識管理が作り出し維持する、知識を必要とする側からの要請。",
+      "conceptual_category": "knowledge_management_orientation",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "information push"
+        }
+      ],
+      "source_pdf_pages": [
+        91,
+        92
+      ],
+      "decision": "accept",
+      "review_reason": "進行中の応用プロジェクトのニーズを出発点とする需要という説明に一致する。情報のpushとの対比も保持されている。",
+      "source_unit_ids": [
+        "u0091-007",
+        "u0092-004"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "knowledge logistics",
+      "ja": "知識の物流",
+      "definition_ja": "知識を対象集団へ移転する方法や流れ。本章では研究機関が再考・再設計する対象として引用符付きで用いる。",
+      "conceptual_category": "knowledge_distribution_concept",
+      "relations": [],
+      "source_pdf_pages": [
+        90
+      ],
+      "decision": "accept",
+      "review_reason": "研究機関による引用符付きの比喩であり、知識を対象集団へ移転する方法や流れとしての限定は妥当である。",
+      "source_unit_ids": [
+        "u0090-012"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "knowledge repository",
+      "ja": "知識リポジトリ",
+      "definition_ja": "知識を蓄積して利用に供する仕組み。本章では実施したプロジェクトと得られた教訓の分散データベースを例に挙げる。",
+      "conceptual_category": "knowledge_storage_construct",
+      "relations": [],
+      "source_pdf_pages": [
+        90
+      ],
+      "decision": "accept",
+      "review_reason": "実施済みプロジェクトと得られた教訓の分散データベースが例として挙げられており、蓄積・利用の仕組みという定義は適切である。",
+      "source_unit_ids": [
+        "u0090-012"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "organizational memory",
+      "ja": "組織記憶",
+      "definition_ja": "組織の知識共有を支える蓄積。本章では、その一形態として、再利用可能なモデル断片、情報、ソフトウェア構成要素のライブラリを挙げる。",
+      "conceptual_category": "organizational_knowledge_construct",
+      "relations": [
+        {
+          "type": "supports",
+          "target": "knowledge sharing"
+        }
+      ],
+      "source_pdf_pages": [
+        90
+      ],
+      "decision": "accept_with_definition_revision",
+      "review_reason": "採用語「組織記憶」は適切である。原文はモデル断片等のライブラリを組織記憶の一形態として提示しているため、例示を定義の範囲そのものにしないよう修正する。",
+      "source_unit_ids": [
+        "u0090-013"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    },
+    {
+      "en": "feasibility phase",
+      "ja": "実現可能性検討段階",
+      "definition_ja": "アイスクリーム製品開発事例において、新製品アイデアを合意済み仕様にすることで、製品特性、加工、包装、マーケティング面の実現可能性を確認する段階。",
+      "conceptual_category": "case_process_phase",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "ice-cream product development process"
+        }
+      ],
+      "source_pdf_pages": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "decision": "accept",
+      "review_reason": "本事例の製品開発プロセス内の段階であり、合意済み仕様、製品特性・加工・包装・マーケティングという目的と検討対象が原文に一致する。一般の実現可能性調査と自動的に同一視していない。",
+      "source_unit_ids": [
+        "u0073-020",
+        "u0073-021",
+        "u0073-023",
+        "u0074-034",
+        "u0075-016",
+        "u0076-006",
+        "u0076-010",
+        "u0077-012",
+        "u0078-010"
+      ],
+      "translation_decision": "retain_proposed_ja"
+    }
+  ],
+  "changes": [
+    {
+      "en": "internalization",
+      "field": "definition_ja",
+      "issue": "採用語「内面化」と形式知→暗黙知の方向は適切である。定義にはfrequently leads toの結果頻度を反映し、タスク実行からの必然的帰結と読ませない。",
+      "before": "タスクの実行を通して、意識的に考えずに遂行できる状態に至る、形式知から暗黙知への変換様式。",
+      "after": "形式知を暗黙知へ変換する様式。タスクを実行すると、意識的に考えずに遂行できる状態に至ることが多いと説明される。"
+    },
+    {
+      "en": "organizational memory",
+      "field": "definition_ja",
+      "issue": "採用語「組織記憶」は適切である。原文はモデル断片等のライブラリを組織記憶の一形態として提示しているため、例示を定義の範囲そのものにしないよう修正する。",
+      "before": "組織の知識共有を支える、再利用可能なモデル断片、情報、ソフトウェア構成要素などの蓄積。",
+      "after": "組織の知識共有を支える蓄積。本章では、その一形態として、再利用可能なモデル断片、情報、ソフトウェア構成要素のライブラリを挙げる。"
+    }
+  ],
+  "summary": {
+    "terms_reviewed": 18,
+    "ja_accepted": 18,
+    "accepted_without_revision": 16,
+    "accepted_with_definition_revision": 2,
+    "rejected": 0,
+    "existing_glossary_modified": false
+  },
+  "unresolved": [],
+  "source_anomaly_note": {
+    "id": "u0095-013",
+    "finding": "原書のmodel of model creationはPDF95のレンダリングでも確認済み。モデル創造モデルという原文保持の訳と誤記可能性の注記は妥当である。これは本書の正式な一般用語として用語集へ追加しない。"
+  }
+}

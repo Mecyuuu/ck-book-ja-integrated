@@ -1,0 +1,815 @@
+1. flow-u0020-010 u0020-010→u0020-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  stop. In contrast, an alien being who had just landed on Earth from outer space, and → happened to find itself on a discovery tour in his earth shuttle near the Paris périp
+JA を求める指示として解釈される。これに対し、宇宙から地球に降り立ったばかりの異星人が、 → たまたま地上用シャトルでParis périphérique付近を探索していて、
+2. flow-u0033-004 u0033-004→u0033-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN , states that knowledge is to be modelled at a conceptual level, in a way independent → of specific computational constructs and software implementations. The concepts used 
+JA 982）が初めて提唱した知識レベルの原則は、知識を概念レベルでモデル化し、その際には → 特定の計算上の構成要素やソフトウェア実装から独立した形にするべきだと述べている。知識
+3. flow-u0040-009 u0040-009→u0040-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN roaches in the United States such as Generic Tasks (Chandrasekaran and Johnson 1993), → PROTÉGÉ(Tu et al. 1995) and Role-Limiting Methods (Marcus 1988). The publications
+JA ic Tasks（Chandrasekaran and Johnson 1993）、 → PROTÉGÉ（Tu et al. 1995）、Role-Limiting Meth
+4. flow-u0040-009 u0040-010→u0040-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN PROTÉGÉ(Tu et al. 1995) and Role-Limiting Methods (Marcus 1988). The publications → about the so-called Sisyphus studies give a good overview of the contemporary knowled
+JA ethods（Marcus 1988）などの米国のアプローチからも影響を受けている。 → いわゆるSisyphus研究についての出版物は、当時の知識工学手法の優れた概観を示し
+5. flow-u0044-008 u0044-008→u0044-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN a. Identifying problem/opportunity areas and potential solutions, and putting them → into a wider organizational perspective. b. Deciding about economic, technical, and p
+JA a. 問題・機会のある領域と考えられる解決策を明らかにし、それらを → より広い組織の観点から位置づける。
+b. 経済的、技術的、プロジェクト上の実現可能性
+6. flow-u0044-008 u0044-009→u0044-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN . Deciding about economic, technical, and project feasibility, in order to select the → most promising focus area and target solution.
+JA る。
+b. 経済的、技術的、プロジェクト上の実現可能性について判断する。その目的は、 → 最も有望な焦点領域と対象となる解決策を選ぶことである。
+7. flow-u0044-012 u0044-012→u0044-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN a. Gathering insights into the interrelationships between the task, agents involved, → and use of knowledge for successful performance, and what improvements may be achieve
+JA a. タスク、それに関与するエージェント、 → そして遂行を成功させるための知識利用の間にある相互関係と、ここでどのような改善が可能
+8. flow-u0044-012 u0044-013→u0044-014 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  b. Deciding about organizational measures and task changes, in order to ensure orga- → nizational acceptance and integration of a knowledge-system solution.
+JA かについて理解を深める。
+b. 組織的な施策とタスクの変更について判断する。それは、 → 知識システムによる解決策が組織に受け入れられ、統合されることを確実にするためである。
+9. flow-u0062-017 u0062-017→u0062-018 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ess. The notion of task has also emerged as a crucial one in the theory and methodol- → ogy of knowledge systems and of knowledge sharing and reuse. Later we will see that i
+JA ）意味で捉えた。タスクという概念は、知識システムおよび知識の共有・再利用の理論と方法 → 論においても、重要なものとして登場している。後に見るように、専門知識のモデリングにお
+10. flow-u0080-008 u0080-008→u0080-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN dentifying problem/opportunity areas and potential solutions, and putting them into a → wider organizational perspective; b. deciding about economic, technical, and project 
+JA a. 問題や機会のある領域と、考えられる解決策を特定し、それらを、 → より広い組織的な観点から位置付ける。
+b. 経済面、技術面、プロジェクト面の実現可能
+11. flow-u0080-008 u0080-009→u0080-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN iding about economic, technical, and project feasibility, in order to select the most → promising focus area and target solution.
+JA ら位置付ける。
+b. 経済面、技術面、プロジェクト面の実現可能性について判断し、最も → 有望な重点領域と目標とする解決策を選択する。
+12. flow-u0080-012 u0080-012→u0080-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ering insights into the interrelationships between the task, agents involved, and use → of knowledge for successful performance, and what improvements may be achieved here; 
+JA a. タスク、関与するエージェント、およびタスクを首尾よく遂行するための → 知識利用の相互関係と、ここで達成できる改善について理解を深める。
+b. 組織上の措置
+13. flow-u0080-012 u0080-013→u0080-014 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN deciding about organizational measures and task changes, to ensure organizational ac- → ceptance and integration of a knowledge-system solution.
+JA 上の措置とタスクの変更について判断し、知識システムによる解決策が組織に受け入れられ、 → 統合されることを確実にする。
+14. flow-u0090-011 u0090-011→u0090-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN s. In other cases, knowledge is spread out, by reallocating specialist knowledge from → headquarters to small local offices by means of decision support systems: this has be
+JA る。別の場合には、専門知識を再配置することによって、知識を分散させる。その移転元は、 → 本社であり、移転先は小規模な地域拠点である。この再配置には、意思決定支援システムを用
+15. flow-u0097-004 u0097-004→u0097-005 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 4-4: NEVER RELY ON A SINGLE SOURCE WHEN TRYING TO LINK KNOWL- → EDGE TO AGENTS
+JA 指針4-4：知識を → エージェントと結び付ける際には、決して単一の情報源だけに頼らない
+16. flow-u0097-008 u0097-008→u0097-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 4-6: SOME QUANTIFICATION IS BETTER THAN NO QUANTIFICATION AT → ALL
+JA 指針4-6：まったく定量化しないよりは、ある程度でも定量化する → ほうがよい
+17. flow-u0097-014 u0097-014→u0097-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 4-8: AVOID THE TRAPDOORS OF “SOLVING THE WRONG PROBLEM” AND → “SELECTING THE WRONG SOLUTION”
+JA 指針4-8：「問題を取り違えて解く」という落とし穴と → 「解決策を選び間違える」という落とし穴を避ける
+18. flow-u0122-009 u0122-009→u0122-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  would have have two dynamic knowledge roles: (1) an input role complaint, denoting a → domain object representing a complaint about the behavior of the system, and (2) an o
+JA つの動的知識ロールがある。（1）入力ロールである不具合情報（complaint）は、 → システムの振る舞いに関する不具合情報を表す領域オブジェクトを示し、（2）出力ロールで
+19. flow-u0123-008 u0123-008→u0123-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ngine-behavior can be complaints (see Figure 5.11). The role hypothesis can be played → by all invisible-states. The static role causal-model
+JA けが不具合情報になれることを意味する（図5.11を参照）。仮説のロールを担えるのは、 → すべてのinvisible-statesである。静的ロールcausal-modelは
+20. flow-u0123-008 u0123-009→u0123-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN by all invisible-states. The static role causal-model → maps to the state dependencies in the
+JA べてのinvisible-statesである。静的ロールcausal-modelは、 → 知識ベース内の状態依存関係に
+21. flow-u0123-008 u0123-010→u0123-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN maps to the state dependencies in the → knowledge base car-network.
+JA 知識ベース内の状態依存関係に → 対応付けられる。その知識ベースはcar-networkである。
+22. flow-u0125-004 u0125-004→u0125-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ulary, independent of the domain the task is performed in. For example, in diagnostic → tasks we encounter knowledge roles such as hypothesis
+JA スクごとに、そのタスクを遂行する領域とは独立した固有のロール語彙がある。例えば、診断 → タスクでは、仮説
+23. flow-u0125-004 u0125-009→u0125-007 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN tasks we encounter knowledge roles such as hypothesis → , complaint
+JA タスクでは、仮説 → 、不具合情報
+24. flow-u0125-004 u0125-007→u0125-008 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN , complaint → , differential
+JA 、不具合情報 → 、鑑別候補群
+25. flow-u0125-004 u0125-008→u0125-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN , differential → (= the active
+JA 、鑑別候補群 → （＝現在有効な
+26. flow-u0125-004 u0125-005→u0125-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN (= the active → set of hypotheses), finding
+JA （＝現在有効な → 仮説の集合）、所見
+27. flow-u0125-004 u0125-006→u0125-010 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN set of hypotheses), finding → , and evidence
+JA 仮説の集合）、所見 → 、証拠といった知識ロールが現れる
+28. flow-u0125-004 u0125-010→u0125-011 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN , and evidence → .
+JA 、証拠といった知識ロールが現れる → .
+29. flow-u0127-019 u0127-019→u0127-023 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN re for the car-diagnosis example. The cover inference takes as input the dynamic role → complaint
+JA を示す。この図は、自動車診断の例の推論構造を表している。被覆推論は、動的ロールである → 不具合情報
+30. flow-u0127-019 u0127-023→u0127-020 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN complaint → and produces a hypothesis
+JA 不具合情報 → を入力として受け取り、仮説
+31. flow-u0127-019 u0127-020→u0127-021 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN and produces a hypothesis → as output. The causal-model
+JA を入力として受け取り、仮説 → を出力する。因果モデル
+32. flow-u0127-019 u0127-021→u0127-022 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN as output. The causal-model → is used as a static role
+JA を出力する。因果モデル → は静的ロールとして
+33. flow-u0129-010 u0129-010→u0129-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN sk knowledge. In this case, a top-level task DIAGNOSIS is decomposed by a task method → DIAGNOSIS-THROUGH-GENERATE-AND-TEST. This leads to the four subfunctions we already e
+JA スク知識の階層構造を図示する。この場合、最上位タスクDIAGNOSISは、タスク手法 → DIAGNOSIS-THROUGH-GENERATE-AND-TESTによって分解さ
+34. flow-u0130-015 u0130-015→u0130-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Figure 5.22 shows a simple specification of the DIAGNOSE task. The GOAL and → SPECIFICATION slots give an informal textual description of, respectively, the goal o
+JA 図5.22に、DIAGNOSEタスクの単純な仕様を示す。GOALスロットと → SPECIFICATIONスロットには、それぞれ、タスクの目標、およびタスクの入力と
+35. flow-u0131-008 u0131-008→u0131-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN asoning results. A typical example of such an additional task role is a hypothesis in → which the candidate solution that is currently being pursued is stored. In Figure 5.2
+JA 加のタスクロールを定義してもよい。このような追加のタスクロールの典型例が仮説であり、 → 現在検討中の候補解を格納する。図5.23に、DIAGNOSEタスクのタスク手法の例を
+36. flow-u0132-009 u0132-009→u0132-010 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN 3. The observations made by obtain are added to the knowledge role evidence → , the second
+JA 3. 取得によって得られた観測は、知識ロールである証拠に追加する。 → 証拠は、診断の第2の
+37. flow-u0132-009 u0132-010→u0132-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN , the second → output of diagnosis which collects all additional data gathered.
+JA 証拠は、診断の第2の → 出力であり、収集したすべての追加データをまとめる。
+38. flow-u0138-004 u0138-004→u0138-005 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN rameworks proposed in the knowledge engineering literature. Some other well-known ap- → proaches are PROTÉGÉ (Tu et al. 1995), Generic Tasks (Chandrasekaran 1988), Role-
+JA 識工学の文献で提案されてきた一連のモデリングの枠組みの一つである。ほかのよく知られた → アプローチには、PROTÉGÉ（Tu et al. 1995）、Generic Ta
+39. flow-u0138-004 u0138-005→u0138-006 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN proaches are PROTÉGÉ (Tu et al. 1995), Generic Tasks (Chandrasekaran 1988), Role- → Limiting Methods (Marcus 1988), Components of Expertise (Steels 1993), DIDS (Runkel e
+JA Chandrasekaran 1988）、Role-Limiting Methods → （Marcus 1988）、Components of Expertise（Stee
+40. flow-u0146-009 u0146-009→u0146-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Classification is concerned with establishing the correct class (or → category) for an object. The object should be available for inspection. The classific
+JA 目標　分類は、対象の正しいクラス（または → カテゴリ）を確定することを扱う。対象は調べられる状態にあるべきである。分類は対象の特
+41. flow-u0146-011 u0146-011→u0146-012 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Terminology Object: the object of which one wants to find the class or cate- → gory, e.g., a certain apple. Class: a group of objects that share similar characteris
+JA 用語　対象：クラスまたはカテゴリを → 求めたい対象。例えば、あるリンゴ。クラス：類似した特性を共有する対象の集合。例えば、
+42. flow-u0146-013 u0146-013→u0146-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN s(es) found. Features Classification is one of the simplest analytic tasks, for which → many methods exist. Other analytic tasks can sometimes be reduced to a classification
+JA 出力　見いだされた一つ以上のクラス。特徴　分類は最も単純な分析型タスクの一つであり、 → 多くの手法が存在する。ほかの分析型タスクも、分類問題に帰着できる場合がある。特に診断
+43. flow-u0150-010 u0150-010→u0150-011 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Find a decision category for a case based on a set of domain- → specific norms. Typical example Decide whether a person gets a loan she applied for.
+JA 目標　領域固有の → 規準の集合に基づいて、ケースの決定カテゴリを求める。典型例　ある人が申請した融資を受
+44. flow-u0150-012 u0150-012→u0150-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Terminology Case: the case to be assessed, e.g., data about the lender and the → requested loan. Decision category: e.g., eligible-for-loan yes or no. Norms: domain k
+JA 用語　ケース：評価対象のケース。例えば、貸し手と → 申請された融資に関するデータ。決定カテゴリ：例えば、融資適格性が「あり」か「なし」か
+45. flow-u0155-012 u0155-012→u0155-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN the fault(s) Features In principle, a diagnosis task should always have some model of → the behavior of the system being diagnosed. Sometimes however, a diagnosis task is re
+JA 故障について収集した証拠。特徴　原則として、診断タスクでは常に、診断対象のシステムの → 振る舞いに関する何らかのモデルを備えているべきである。しかし、振る舞いのモデルを症状
+46. flow-u0160-006 u0160-006→u0160-007 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Analyze an ongoing process to find out whether it behaves ac- → cording to expectations. Typical example Monitoring progress in a software project. M
+JA 目標　進行中のプロセスを分析し、予想どおりに → 振る舞っているかどうかを調べる。典型例　ソフトウェアプロジェクトの進捗の監視。産業
+47. flow-u0160-006 u0160-007→u0160-008 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ions. Typical example Monitoring progress in a software project. Monitoring an indus- → trial plant. Terminology Parameter: an entity for which the current value can be rele
+JA 振る舞っているかどうかを調べる。典型例　ソフトウェアプロジェクトの進捗の監視。産業 → プラントの監視。用語　パラメータ：現在の値が、異常な振る舞いを検出する目的に
+48. flow-u0160-006 u0160-008→u0160-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN l plant. Terminology Parameter: an entity for which the current value can be relevant → to the purpose of detecting abnormal behavior. Norm: the expected value or value rang
+JA プラントの監視。用語　パラメータ：現在の値が、異常な振る舞いを検出する目的に → 関わりうる実体。規準：正常な振る舞いの場合に予期される、パラメータの値または値域。逸
+49. flow-u0160-006 u0160-009→u0160-010 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ion, and so on. Input Historical data about the system being monitored, usually gath- → ered during prior monitoring cycles. Output The discrepancy found (if any). Features 
+JA を順序付けたリストが存在する。入力　監視対象のシステムに関する過去のデータ。通常は、 → 以前の監視サイクル中に収集される。出力　見つかった逸脱（あれば）。特徴　監視と診断の
+50. flow-u0160-006 u0160-010→u0160-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN d (if any). Features The crucial distinction between monitoring and diagnosis lies in → the nature of the output. Monitoring “just” observes a discrepancy, without any explo
+JA ル中に収集される。出力　見つかった逸脱（あれば）。特徴　監視と診断の決定的な違いは、 → 出力の性質にある。監視は、システムの逸脱した振る舞いの背後にある原因や故障を一切調べ
+51. flow-u0163-017 u0163-017→u0163-018 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Given a set of requirements construct a system structure that ful- → fills these requirements
+JA 目標　要求の集合が与えられたとき、それらの要求を → 満たすシステム構造を構築する。
+52. flow-u0163-019 u0163-019→u0163-020 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Terminology System structure: the system being synthesized, e.g., a physical → artifact, a plan, a schedule, or a set of assignments. Constraint, preference, requir
+JA 用語　システム構造：合成されるシステム。例えば、物理的な → 人工物、計画、スケジュール、割当ての集合などである。制約、選好、要求：これら三つの用
+53. flow-u0164-003 u0164-003→u0164-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ription(s). Features This synthesis method can be used in synthetic application tasks → in which the amount of possible system structures is limited. For example, in some th
+JA 造の記述（またはそのリスト）。特徴　この合成手法は、可能なシステム構造の数が限られる → 合成型アプリケーションタスクに利用できる。例えば、ある種の治療計画立案タスクでは、設
+54. flow-u0164-010 u0164-010→u0164-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  The actual preferences, e.g., that the system should be as cheap as possible. In our → society this is often an important, if not the only preference criterion.
+JA  実際の選好。例えば、システムは可能な限り安価であるべきだというものである。私たちの → 社会では、これが唯一の選好基準でないとしても、重要な基準であることが多い。
+55. flow-u0165-006 u0165-006→u0165-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN b. The relative importance of the preferences. Preferences are often rated according → to some preference scale.
+JA b. 選好の相対的な重要性。選好は、何らかの選好尺度に → 従って格付けされることが多い。
+56. flow-u0166-020 u0166-020→u0166-021 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Given a set of predefined components, find an assembly of com- → ponents that satisfies the requirements and obeys the constraints.
+JA らかじめ定義された構成要素の集合が与えられたとき、要求を満たし、制約に従う構成要素の → 組立体を求める。
+57. flow-u0166-023 u0166-023→u0166-024 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Terminology Component: a part of the assembly, e.g., the car of an elevator, → the hard disk of a computer.
+JA 用語　構成要素：組立体の一部。例えば、エレベータのかご、 → コンピュータのハードディスクなどである。
+58. flow-u0167-005 u0167-005→u0167-006 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Output An assembly consisting of components and instantiated parame- → ter values.
+JA 出力　構成要素と、具体化されたパラメータ → 値から成る組立体。
+59. flow-u0167-007 u0167-007→u0167-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Features Configuration design is a form of design that is well suited to → automation. However, computationally the task is usually much more demanding than ana
+JA 特徴　構成設計は、自動化に → 適した設計の一形態である。ただし、通常、このタスクは計算の面で分析型タスクよりはるか
+60. flow-u0172-009 u0172-009→u0172-010 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Create a relation between two groups of objects, subjects and re- → sources, that meets the requirements and obeys the constraints. Typical example Assig
+JA 目標　二つの対象群、すなわち主体と → 資源の間に、要求を満たし制約に従う関係を作る。典型例　従業員へのオフィスの割当て。飛
+61. flow-u0172-009 u0172-010→u0172-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN aints. Typical example Assignment of offices to employees. Assignment of airplanes to → gates. Terminology Subject: An object (employee, airplane) that needs to get a cer-
+JA 間に、要求を満たし制約に従う関係を作る。典型例　従業員へのオフィスの割当て。飛行機の → ゲートへの割当て。用語　主体：対象（従業員、飛行機）であり、特定の
+62. flow-u0172-009 u0172-011→u0172-012 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN gates. Terminology Subject: An object (employee, airplane) that needs to get a cer- → tain resource. Resource: An object (office, gate) that can used for a certain purpose
+JA ゲートへの割当て。用語　主体：対象（従業員、飛行機）であり、特定の → 資源を得る必要があるもの。資源：主体が特定の目的のために使える対象（オフィス、ゲート
+63. flow-u0172-009 u0172-012→u0172-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN d a resource. Input Two object sets, one set consisting of subjects and the other set → consisting of resources available for assignment. Possible additional inputs: existin
+JA プ。配分：主体と資源の間の関係。入力　二つの対象集合。一方は主体からなり、もう一方は → 割当てに利用できる資源からなる。追加の入力となりうるもの：既存の割当て、構成要素に固
+64. flow-u0173-003 u0173-003→u0173-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Features Assignment is a relatively simple synthetic task. One can see it as → a variation of configuration design, the main difference being the underlying system 
+JA 特徴　割当ては比較的単純な合成型タスクであり、 → 構成設計の一変種とみなせる。主な違いは、基礎となるシステム構造であり、割当てでは、こ
+65. flow-u0173-008 u0173-008→u0173-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN . b. Then apply successive “select-subset” steps in which constraints and preferences → are used in a specific order to filter out unwanted or less-preferred groupings.
+JA をすべて生成する。b. 次に、「部分集合の選択」のステップを順に適用し、制約と選好を → 所定の順序で用いて、望ましくないグループ分けや選好の低いグループ分けを除外する。
+66. flow-u0176-005 u0176-005→u0176-006 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Given some goal description, generate a plan consisting of a (par- → tially) ordered set of actions or activities that meet the goal. Typical example Plan
+JA 目標　与えられた目標の記述から、（部分的に） → 順序付けられた、その目標を満たす行動または活動の集合からなる計画を生成する。典型例　
+67. flow-u0176-007 u0176-007→u0176-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Terminology Goal: the goal that one intends to achieve through carrying out → the plan, e.g., cure an acute bacterial infection. Action: a basic plan element, e.g.
+JA 用語　目標：計画を実行することによって → 達成しようとする目標。例えば、急性細菌感染症の治癒。行動：計画の基本要素。例えば、「
+68. flow-u0176-007 u0176-008→u0176-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ing the goal. Features Be aware that in many domains the term “planning” is used in a → different sense. The term “planning” may map to “scheduling” in the terminology of th
+JA 。出力　目標の達成を目的とする行動計画。特徴　多くの領域で「計画立案」という用語が、 → 異なる意味で使われていることに注意する必要がある。「計画立案」という用語が、本章の用
+69. flow-u0176-011 u0176-011→u0176-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN , you have to separate the goal role from the other requirements, and use it as input → for the generate step. Also, the role terminology can be made specific for planning. 
+JA るには、簡単な改良をいくつか加える必要がある。まず、目標ロールを他の要求から分離し、 → 生成ステップへの入力として用いなければならない。また、ロールの用語を、計画立案に固有
+70. flow-u0177-022 u0177-022→u0177-023 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Goal Given a set of predefined jobs, each of which consists of tem- → porally sequenced activities called units, assign all the units to resources, while s
+JA 目標　作業単位と呼ばれる活動を時間順に並べて構成した、 → あらかじめ定義されたジョブの集合が与えられたとき、制約を満たしながら、すべての作業単
+71. flow-u0178-005 u0178-005→u0178-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN g of units. Output Mapping of units on resources, in which all start and end times of → units are determined. Features Scheduling problems take activities whose temporal seq
+JA 件。入力　作業単位からなるジョブの集合。出力　すべての作業単位の開始時刻と終了時刻が → 定められた、作業単位から資源への対応付け。特徴　スケジューリング問題は、活動の時間的
+72. flow-u0178-005 u0178-006→u0178-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN are determined. Features Scheduling problems take activities whose temporal sequences → are predefined as input, while the creation of such temporal sequences of activities 
+JA た、作業単位から資源への対応付け。特徴　スケジューリング問題は、活動の時間的な順序が → あらかじめ定義されているものを入力とする。一方、活動のこうした時間的な系列を作り出す
+73. flow-u0178-005 u0178-007→u0178-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN t problem. Reference This description of the scheduling template is, with permission, → taken from Hori (1998) .
+JA して行われることもある。出典　このスケジューリングテンプレートの記述は、許可を得て、 → Hori (1998)から転載した。
+74. flow-u0188-004 u0188-004→u0188-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-1: TALK TO PEOPLE IN THE ORGANIZATION WHO HAVE TO TALK TO → EXPERTS BUT ARE NOT EXPERTS THEMSELVES
+JA 指針7-1：組織内で、専門家と話す必要があるが、 → 自分自身は専門家ではない人に話を聞く
+75. flow-u0188-007 u0188-007→u0188-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-2: AVOID DIVING INTO DETAILED, COMPLICATED THEORIES UNLESS → THEIR USEFULNESS IS PROVEN
+JA 指針7-2：詳細で複雑な理論には、 → その有用性が実証されていない限り、深入りしない
+76. flow-u0188-010 u0188-010→u0188-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-3: CONSTRUCT A FEW TYPICAL SCENARIOS WHICH YOU UNDERSTAND → AT A GLOBAL LEVEL
+JA 指針7-3：全体的な水準で理解できる → 典型的なシナリオをいくつか作成する
+77. flow-u0189-009 u0189-009→u0189-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-5: NAMES GIVEN TO APPLICATION TASKS DO NOT NECESSARILY MAP → TO GENERIC TASK-TYPE NAMES
+JA 指針7-5：アプリケーションのタスクに付けられた名称は、必ずしも → 汎用的なタスク型の名称に対応するとは限らない
+78. flow-u0190-018 u0190-018→u0190-019 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-7: IF YOU THINK YOU HAVE FOUND A SUITABLE TEMPLATE, CON- → STRUCT AN “ANNOTATED” INFERENCE STRUCTURE
+JA 指針7-7：適切なテンプレートが見つかったと思ったら、 → 「注釈付き」の推論構造を作成する
+79. flow-u0191-003 u0191-003→u0191-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-8: IF NO TEMPLATE SEEMS TO FIT WITH THE APPLICATION TASK, → QUESTION THE KNOWLEDGE-INTENSIVE CHARACTER OF THE TASK
+JA 指針7-8：アプリケーションのタスクに適合するテンプレートが見当たらない場合は、 → そのタスクが知識集約型であるかどうかを問い直す
+80. flow-u0191-012 u0191-012→u0191-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-10: BASE DOMAIN-SPECIFIC CONCEPTUALIZATIONS ON EXISTING → DATA MODELS AS MUCH AS POSSIBLE
+JA 指針7-10：領域固有の概念化は、できる限り既存の → データモデルに基づいて行う
+81. flow-u0191-015 u0191-015→u0191-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-11: LIMIT USE OF THE COMMONKADS KNOWLEDGE-MODELLING → LANGUAGE TO CONCEPTS, SUBTYPES AND RELATIONS
+JA 指針7-11：CommonKADSの知識モデリング言語の利用は、 → 概念、下位型、関係に限定する
+82. flow-u0192-010 u0192-010→u0192-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-12: THE INFERENCE STRUCTURE IS DETAILED ENOUGH IF AND ONLY → IF THE EXPLANATION IT PROVIDES US OF THE REASONING PROCESS IS SUFFICIENTLY DETAILED
+JA 指針7-12：推論構造が十分に詳細であるのは、 → それが与える推論過程の説明が十分に詳細である場合、かつその場合に限る
+83. flow-u0193-014 u0193-014→u0193-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-13: THE INFERENCE STRUCTURE IS DETAILED ENOUGH IF IT IS EASY → TO FIND FOR EACH INFERENCE A SINGLE TYPE OF DOMAIN KNOWLEDGE THAT CAN ACT AS A STATIC
+JA 指針7-13：推論構造は、次のことが容易であれば十分に詳細である。 → 各推論について、その推論の静的ロールとなりうる領域知識の型を一つ見つけること。
+84. flow-u0195-005 u0195-005→u0195-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-14: WHEN STARTING TO SPECIFY A TASK METHOD, BEGIN WITH THE → CONTROL STRUCTURE
+JA 指針7-14：タスク手法の仕様を作成し始めるときは、 → まず制御構造から始める
+85. flow-u0195-008 u0195-008→u0195-009 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-15: WHEN WRITING DOWN THE CONTROL STRUCTURE, DO NOT CON- → CERN YOURSELF TOO MUCH WITH DETAILS OF WORKING MEMORY REPRESENTATION
+JA 指針7-15：制御構造を書き記す際には、 → 作業記憶の表現の細部にこだわりすぎない
+86. flow-u0195-011 u0195-011→u0195-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-16: CHOOSE ROLE NAMES THAT CLEARLY INDICATE HOW THIS DATA → ITEM IS USED WITHIN THE TASK
+JA 指針7-16：ロール名は、そのデータ項目が → タスク内でどのように使われるかを明確に示すものを選ぶ
+87. flow-u0195-014 u0195-014→u0195-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-17: DO NOT INCLUDE STATIC KNOWLEDGE ROLES AS PART OF TASK → INPUT/OUTPUT
+JA 指針7-17：静的知識ロールをタスクの → 入出力の一部に含めない
+88. flow-u0195-017 u0195-017→u0195-018 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-18: FOR REAL-TIME APPLICATIONS, CONSIDER USING A DIFFERENT → REPRESENTATION THAN PSEUDOCODE FOR THE CONTROL STRUCTURE OF A TASK METHOD
+JA 指針7-18：リアルタイム・アプリケーションでは、 → タスク手法の制御構造に、擬似コードとは異なる表現を使うことを検討する
+89. flow-u0196-005 u0196-005→u0196-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-19: START WITH DEVELOPING THE GRAPHICAL REPRESENTATION OF → THE INFERENCE STRUCTURE
+JA 指針7-19：まず、 → 推論構造の図式表現を作成する
+90. flow-u0196-010 u0196-010→u0196-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-22: INFERENCES THAT HAVE NO INPUT OR THAT HAVE MANY OUTPUTS → ARE SUSPECT
+JA 指針7-22：入力を持たない推論や、多数の出力を持つ推論は → 疑ってみるべきである
+91. flow-u0197-004 u0197-004→u0197-005 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-25: DO NOT BOTHER TOO MUCH ABOUT THE DYNAMICS OF ROLE OB- → JECTS IN THE INFERENCE STRUCTURE
+JA 指針7-25：推論構造における → ロールのオブジェクトの動的な振る舞いを、あまり気にしすぎない
+92. flow-u0197-007 u0197-007→u0197-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-26: USE THE SPECIFICATION SLOT FOR A CLEAR SPECIFICATION OF → WHAT THE INFERENCE IS SUPPOSED TO DO, AND POSSIBLY WHAT METHODS CAN BE CONSIDERED IN 
+JA 指針7-26：仕様欄を使って、 → 推論が何をするものなのかを明確に定め、必要に応じて、設計段階でどのような手法を検討で
+93. flow-u0197-012 u0197-012→u0197-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-27: A DOMAIN-KNOWLEDGE TYPE THAT IS USED AS A STATIC ROLE BY → AN INFERENCE IS NOT REQUIRED TO HAVE EXACTLY THE “RIGHT” REPRESENTATION NEEDED FOR TH
+JA 指針7-27：ある推論が静的ロールとして用いる領域知識の型は、 → その推論が必要とする厳密に「正しい」表現になっている必要はない
+94. flow-u0198-003 u0198-003→u0198-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-28: THE SCOPE OF THE DOMAIN KNOWLEDGE IS TYPICALLY BROADER → THAN WHAT IS BEING COVERED BY THE INFERENCES
+JA 指針7-28：領域知識の範囲は、通常、 → 推論が扱う範囲より広い
+95. flow-u0200-011 u0200-011→u0200-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-29: IF IT TURNS OUT TO BE DIFFICULT TO FIND INSTANCES OF CERTAIN → KNOWLEDGE TYPES, RECONSIDER THIS PART OF THE SCHEMA
+JA 指針7-29：特定の知識型の → インスタンスを見つけるのが難しいと分かった場合、そのスキーマの部分を再検討する
+96. flow-u0201-003 u0201-003→u0201-004 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 7-30: LOOK ALSO FOR EXISTING KNOWLEDGE BASES IN THE SAME DO- → MAIN
+JA 指針7-30：同じ領域の → 既存の知識ベースも探す
+97. flow-u0210-029 u0210-029→u0210-030 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN An outline of the task, including a description of the possible solutions or outcomes → of the task; b. A description of the variables which affect the choice of solutions o
+JA a. 考えられる解や成果の説明を含む、 → タスクの概要。
+b. 解や成果の選択に影響する変数の説明。
+c. 変数を解や成果に結
+98. flow-u0215-005 u0215-005→u0215-006 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 8-4: IN GENERAL, THE PRESENCE OF THE KNOWLEDGE ENGINEER IS RE- → QUIRED IN A PA SESSION
+JA 指針8-4：一般に、 → PAの実施には知識技術者の同席が必要である
+99. flow-u0239-006 u0239-006→u0239-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN same time, they serve the customer’s interest, since they allow for cost reduction by → taking advantage of tailored and more flexible tariffs and client contracts.
+JA 事業の投資の削減と先送りに大きな効果をもつ。同時に、顧客の利益にもなる。というのも、 → 個々に合わせた、より柔軟な料金体系や顧客契約を活用することで、費用を削減できるからで
+100. flow-u0240-013 u0240-013→u0240-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN e 9.4. In everyday language, it is now technologically possible for software-equipped → communicating devices to “talk to,” “negotiate,” “make decisions,” and “cooperate” wi
+JA トウェアを、図9.4のように機器に備える。日常的な言葉で言えば、ソフトウェアを備えた → 通信可能な機器同士が、低圧の電力網やその他の媒体を通じて「話し合い」「交渉し」「意思
+101. flow-u0255-005 u0255-005→u0255-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN mber of rules and guidelines for what the boundaries and connections should be of the → communication model vis-à-vis the other models. These rules and guidelines are:
+JA モデルと他のモデルとの関係は、本章の導入で説明し、図9.1にも示した。これに基づき、 → 他のモデルに対して通信モデルがもつべき境界とつながりについて、いくつかの規則と指針を
+102. flow-u0262-015 u0262-015→u0262-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 10-1: CONSIDER SPLITTING THE BUSINESS PROCESS INTO AT LEAST → TWO SUBPROCESSES: A PRIMARY PROCESS AND A SECONDARY PROCESS
+JA 指針10-1：業務プロセスを少なくとも → 主プロセスと副次プロセスの2つのサブプロセスに分けることを検討する
+103. flow-u0276-020 u0276-020→u0276-021 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN bed in a domain-independentvocabulary. We use a term such as case-description instead → of residence-application. The task method for the top-level assessment task structure
+JA 彙で記述される点に注意されたい。例えば、case-descriptionという語を、 → residence-applicationの代わりに用いる。最上位の評価タスクのタス
+104. flow-u0276-020 u0276-021→u0276-022 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN sidence-application. The task method for the top-level assessment task structures the → reasoning process into two steps:
+JA ence-applicationの代わりに用いる。最上位の評価タスクのタスク手法は、 → 推論過程を次の二つの段階に構造化する。
+105. flow-u0277-006 u0277-006→u0277-007 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN The task control within the ASSESS-CASE task is a simple sequence of the two sub- → tasks. The task method introduces one additional role, namely abstracted-case
+JA ASSESS-CASEタスク内の制御は、二つのサブタスクを → 順に実行するだけである。タスク手法では、abstracted-caseという追加のロ
+106. flow-u0277-006 u0277-007→u0277-008 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN tasks. The task method introduces one additional role, namely abstracted-case → . This is an
+JA ある。タスク手法では、abstracted-caseという追加のロールを一つ導入する → 。これは、
+107. flow-u0277-006 u0277-008→u0277-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN . This is an → example of an intermediate reasoning result, introduced by the decomposition.
+JA 。これは、 → 分解によって導入された、中間的な推論結果の例である。
+108. flow-u0279-005 u0279-005→u0279-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN , depending on the value type of the operand. For example, if the expression concerns → a numeric attribute, the standard operator set is =, ≠, >, ≥, <, ≤.
+JA 算子の値型に応じた標準的な式演算子の集合が用意されていると仮定する。例えば、その式が → 数値属性に関するものであれば、標準的な演算子の集合は =、≠、>、≥、<、≤ である
+109. flow-u0282-012 u0282-012→u0282-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN rence roles to domain-knowledge constructs. The input role case-description is mapped → onto the domain-knowledge relation residence-application. This means that all objects
+JA 識の構成要素への対応付けを示している。入力ロールcase-descriptionは、 → 領域知識の関係residence-applicationに対応付けられる。これは、r
+110. flow-u0283-007 u0283-007→u0283-010 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  necessary for static roles, where by default we assume that it concerns a set. Note- → worthy is also that the roles norm
+JA されたい。静的ロールでは、既定で集合を扱うと仮定するため、SET-OFは不要である。 → また、ロールnorm
+111. flow-u0283-007 u0283-010→u0283-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN worthy is also that the roles norm → and norm-value
+JA また、ロールnorm → とnorm-valueが
+112. flow-u0283-007 u0283-008→u0283-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN and norm-value → both map onto the same domain type
+JA とnorm-valueが → ともに同じ領域型である
+113. flow-u0283-007 u0283-009→u0283-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN both map onto the same domain type → residence-criterion. The difference between the two roles is that the value for the t
+JA ともに同じ領域型である → residence-criterionに対応付けられる点も注目に値する。二つのロール
+114. flow-u0291-011 u0291-011→u0291-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN – One can construct editors for entering domain knowledge directly into the system → which interact with the user in the vocabulary of the model.
+JA – 領域知識をシステムへ直接入力するためのエディタを構築できる。 → そのエディタは、モデルの語彙を用いてユーザーと対話する。
+115. flow-u0292-003 u0292-003→u0292-004 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN – One can build debugging and refinement tools which spot errors and/or gaps in par- → ticular parts of a knowledge base by examining its intended usage during problem-solv
+JA – デバッグと精緻化のためのツールを構築し、知識ベースの特定の → 部分が問題解決でどのように使われることを意図されているかを調べることによって、その部
+116. flow-u0292-003 u0292-004→u0292-005 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  It is possible to focus the use of machine-learning techniques to generate a partic- → ular type of knowledge, e.g., abstraction and specification knowledge.
+JA ることによって、その部分の誤りや欠落を発見できる。 – 機械学習技法の利用を、特定の → 種類の知識、例えば抽象化知識や指定知識の生成に絞ることが可能である。
+117. flow-u0296-006 u0296-006→u0296-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN a. Although some of the analysis components have a functional character (e.g., task, → inference), their description during analysis is that of an information object. Tasks
+JA a. 分析の構成要素の一部には機能的な性格があるが（例えば、タスクや → 推論）、分析中には情報オブジェクトとして記述される。タスクと推論は宣言的に記述される
+118. flow-u0296-006 u0296-007→u0296-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN . b. Integration and/or coordination with other systems becomes more important in the → design stage. As O-O is the prevailing paradigm in contemporary software engineering,
+JA 、オブジェクトの仕様へ容易に対応付けられる。 b. ほかのシステムとの統合や連携は、 → 設計段階では、より重要になる。現代のソフトウェア工学ではオブジェクト指向が主流のパラ
+119. flow-u0296-006 u0296-008→u0296-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN r. c. Also, because many implementation environments use an object-oriented approach, → the mapping onto such an environment will be easier.
+JA になる。 c. また、多くの実装環境がオブジェクト指向のアプローチを用いているため、 → そのような環境への対応付けも容易になる。
+120. flow-u0298-025 u0298-025→u0298-026 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 11-1: IF THERE ARE NO EXTERNAL CONSTRAINTS FOR THIS STEP, DEFER → IT TO AFTER STEP 3
+JA 指針11-1：この段階に外部からの制約がない場合は、実施を → 段階3の後へ延期する。
+121. flow-u0300-029 u0300-029→u0300-030 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 11-2: BE CAREFUL WITH ALLOWING INTERRUPTS AND/OR CONCUR- → RENCY
+JA 指針11-2：割込みや並行処理を認める際には、 → 慎重にする。
+122. flow-u0318-012 u0318-012→u0318-011 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN 3. Finally, the result is placed in the output role norm-value → .
+JA 3. 最後に、結果を出力ロールnorm-valueに格納する → .
+123. flow-u0321-056 u0321-056→u0321-057 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN es of the role abstracted-case-description. Once the inference fails, the abstraction → task will be terminated.
+JA ed-case-descriptionの最後の2行を参照）。推論が失敗すると、抽象化 → タスクは終了する。
+124. flow-u0321-059 u0321-059→u0321-061 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN case. All norms have been evaluated and have been found to be true for this case (see → the role evaluation-results
+JA かる。すべての規準が評価され、このケースではすべて真であることがわかっている（参照： → ロールevaluation-results
+125. flow-u0321-059 u0321-061→u0321-060 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN the role evaluation-results → ). This leads to the decision that the applicant is eligible for the
+JA ロールevaluation-results → ）。これにより、申請者には、その
+126. flow-u0349-012 u0349-012→u0349-013 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  answer is yes, the inference can be used in a loop, using the control primitive NEW- → SOLUTION.
+JA 推論が複数の解を生成できるか。できる場合は、ループ内でその推論を使用し、制御基本要素 → NEW-SOLUTIONを使える。
+127. flow-u0383-014 u0383-014→u0383-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  the name of the class it belongs to. One can also define an anonymous object by just → writing :class-name
+JA と下線で示し、その後にコロンと、そのオブジェクトが属するクラス名を続ける。また、単に → :class-nameと書く
+128. flow-u0383-014 u0383-016→u0383-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN writing :class-name → in the object box. The object notation is also used in other diagrams,
+JA :class-nameと書く → だけで、オブジェクトの枠内に匿名オブジェクトを定義することもできる。オブジェクトの表
+129. flow-u0383-014 u0383-015→u0383-017 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN in the object box. The object notation is also used in other diagrams, → such as the activity diagram.
+JA トの枠内に匿名オブジェクトを定義することもできる。オブジェクトの表記法は、ほかの図、 → 例えばアクティビティ図でも使われる。
+130. flow-u0410-023 u0410-023→u0410-024 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ult of which it will vibrate within the reactor vessel. This generates noise that can → be measured with the help of the neutron detectors located around the vessel. An exam
+JA る。これによって炉心に力が加わり、原子炉容器の中で振動する。その結果、雑音が発生し、 → 容器の周囲に置いた中性子検出器で測定できる。測定した雑音スペクトルの例を図15.8に
+131. flow-u0412-018 u0412-018→u0412-019 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN KM-a As a preliminary part of the domain layer of the knowledge model, make a → glossary of important domain concepts and a first-cut domain-specific ontology (cf. C
+JA KM-a　知識モデルの領域層の予備的な作業として、 → 重要な領域概念の用語集と、領域固有のオントロジーの初案を作る（第7章を参照）。
+132. flow-u0412-021 u0412-021→u0412-022 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN OM-b Develop the organization model for the envisaged new situation, with knowledge → system introduced.
+JA OM-b　知識システムを → 導入した、想定する新しい状況について組織モデルを作成する。
+133. flow-u0412-023 u0412-023→u0412-024 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN TM-a Make a first version of the task model for the existing mathematical signal- → processing software system.
+JA TM-a　既存の数学的信号処理 → ソフトウェアシステムについて、タスクモデルの初版を作る。
+134. flow-u0412-025 u0412-025→u0412-026 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN TM-b Make a first version of the task model for the noise interpretation tasks of the → expert.
+JA TM-b　専門家が行う → 雑音解釈タスクについて、タスクモデルの初版を作る。
+135. flow-u0458-004 u0458-004→u0458-005 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': True}]
+EN hreinemakers, J., editor, Knowledge Management – Organization, Competence and Method- → ology, pp. 128–142. Würzburg, Germany, Ergon Verlag.
+JA Method- ［訳題：Homebots：エネルギー管理のための知的な分散サービス］ → ology, pp. 128–142. Würzburg, Germany, Erg
+136. flow-u0459-029 u0459-029→u0460-003 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': ' ', 'remove_trailing_hyphen': False}]
+EN ). Scheduling knowledge model in CommonKADS. Technical Report Research Report RT0233, → Tokyo Research Laboratory, IBM Japan.
+JA t RT0233, ［訳題：CommonKADSにおけるスケジューリング知識モデル］ → Tokyo Research Laboratory, IBM Japan.
+137. flow-u0460-028 u0460-028→u0461-003 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': ' ', 'remove_trailing_hyphen': False}]
+EN Sramek, M., Schreiber, A. Th., Zocca, V., and de Vries, B. (1996). FreeCall: A system → for emergency-call handling support. Methods of Information in Medicine, 35(3):242–25
+JA nd de Vries, B. (1996). FreeCall: A system → for emergency-call handling support. Metho
+138. flow-u0461-005 u0461-005→u0461-006 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN roblemlösungsmethoden in Expertensystemen. Studienreihe Informatik. Berlin, Springer- → Verlag.
+JA r- ［訳題：エキスパートシステムにおける問題解決手法／シリーズ名：情報学研究叢書］ → Verlag.
+139. flow-u0461-029 u0461-029→u0461-030 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': ' ', 'remove_trailing_hyphen': False}]
+EN H., Gennari, J. H., Shahar, Y., and Musen, M. A. (1995). Ontology-based configuration → of problem-solving methods and generation of knowledge acquisition tools: The applica
+JA M. A. (1995). Ontology-based configuration → of problem-solving methods and generation 
+140. flow-u0461-029 u0461-030→u0462-003 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': ' ', 'remove_trailing_hyphen': False}]
+EN thods and generation of knowledge acquisition tools: The application of PROTÉGÉ-II to → protocol-based decision support. Artificial Intelligence in Medicine, 7(5).
+JA on tools: The application of PROTÉGÉ-II to → protocol-based decision support. Artificia
+141. flow-u0462-007 u0462-007→u0462-008 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': True}]
+EN , B. J., Bredeweg, B., Schreiber, A. Th., Karbach, W., Reinders, M., Voss, A., Akker- → mans, J. M., Bartsch-Spörl, B., and Vinkhuyzen, E. (1992). Knowledge-level reflection
+JA arbach, W., Reinders, M., Voss, A., Akker- → mans, J. M., Bartsch-Spörl, B., and Vinkhu
+142. flow-u0462-007 u0462-008→u0462-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': ' ', 'remove_trailing_hyphen': False}]
+EN -Spörl, B., and Vinkhuyzen, E. (1992). Knowledge-level reflection. In Pape, B. L. and → Steels, L., editors, Enhancing the Knowledge Engineering Process – Contributions from
+JA flection. In Pape, B. L. and ［訳題：知識レベルの省察］ → Steels, L., editors, Enhancing the Knowled
+143. flow-u0462-012 u0462-012→u0462-013 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': True}]
+EN öök, K., Gustavsson, R., and Holm, P. (1993). The CommonKADS Communication Model. Es- → prit Project P5248 Deliverable KADS-II/M3/SICS/TR/003, Swedish Institute of Computer 
+JA munication Model. Es- ［訳題：CommonKADS通信モデル］ → prit Project P5248 Deliverable KADS-II/M3/
+144. flow-u0341-013 u0341-013→u0341-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 13-1: SPEND TIME TO FIND APPROPRIATE NAMES FOR THE RULE TYPE → ITSELF AND FOR THE CONNECTION SYMBOL
+JA 指針13-1：ルール型そのものと → 接続記号に適切な名前を見つけるために、時間をかける。
+145. flow-u0342-004 u0342-004→u0342-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 13-2: WHEN A SHORT NAME CANNOT BE FOUND, DO NOT BE AFRAID OF → LONG NAMES
+JA 指針13-2：短い名前が見つからない場合は、 → 長い名前を恐れない。
+146. flow-u0342-007 u0342-007→u0342-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 13-3: RULE TYPES MODEL REAL-WORLD “RULES” OR DEPENDENCIES, → NOT AN IMPLEMENTATION CONSTRUCT
+JA 指針13-3：ルール型がモデル化するのは、現実世界の「規則」や依存関係であり、 → 実装の構成要素ではない。
+147. flow-u0345-003 u0345-003→u0345-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Guideline 13-4: IF THE SCHEMA DIAGRAM DOES NOT FIT ON A SINGLE PAGE, THEN → CONSIDER SPLITTING THE SCHEMA INTO MODULES
+JA 指針13-4：スキーマ図が1ページに収まらなければ、 → スキーマをモジュールに分割することを検討する。
+148. flow-u0349-019 u0349-019→u0349-020 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Input is some data set, output is either a new given ab- → stracted from the data set, or the input set plus an abstracted given (i.e., the upda
+JA 処理内容：入力は、あるデータ集合である。出力は、そのデータ集合から → 抽象化した新しい所与情報、または、その抽象化した所与情報を入力集合に加えたもの（すな
+149. flow-u0350-003 u0350-003→u0350-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN rarchy. Typical task types: Abstraction occurs mainly in analytic tasks. In this book → the inference is found in the assessment task template and is mentioned as a typical 
+JA 化ルール、下位型階層。典型的なタスク型：抽象化は主に分析型タスクに現れる。本書では、 → この推論は評価タスクのテンプレートに現れ、診断に対する典型的な拡張としても言及されて
+150. flow-u0350-003 u0350-004→u0350-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN s: Assessment. Control behavior: This inference typically may succeed more than once. → Make sure to add any abstraction found to the data set to allow for chained abstracti
+JA 。使用されるテンプレート：評価。制御上の振る舞い：この推論は通常、複数回成功しうる。 → 抽象化を連鎖させられるように、得られた抽象化結果は必ずデータ集合に追加する。計算手法
+151. flow-u0350-003 u0350-005→u0350-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN tion. Computational methods: Forward reasoning with abstraction rules, generalization → in a subtype hierarchy. Remarks: Although theoretically abstraction is reduction of i
+JA ずデータ集合に追加する。計算手法：抽象化ルールを用いた前向き推論、下位型階層における → 一般化。備考：理論的には抽象化は情報の削減であるが、
+152. flow-u0350-003 u0350-006→u0350-007 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN btype hierarchy. Remarks: Although theoretically abstraction is reduction of informa- → tion, in knowledge-engineering practice it is in effect an addition of information, b
+JA 一般化。備考：理論的には抽象化は情報の削減であるが、 → 知識工学の実務では、実質的には情報の追加となる。システムは古いデータを保持し、抽象化
+153. flow-u0350-009 u0350-009→u0350-010 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: This inference is concerned with a resource that is as- → signed to an actor, a unit, or similar “active” objects. Example: Assign a room to an
+JA 処理内容：この推論は、資源を → 主体、作業単位、またはそれに類する「能動的な」対象へ割り当てることを扱う。例：従業員
+154. flow-u0350-009 u0350-010→u0350-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN nces. Typical task types: The inference is rather specific for synthetic tasks; it is → hard to think of an example of assignment in an analytic task. Used in templates: Ass
+JA わせて使用する。典型的なタスク型：この推論は、合成型タスクにかなり特有のものであり、 → 分析型タスクで割当てを行う例は考えにくい。使用されるテンプレート：割当て、スケジュー
+155. flow-u0350-009 u0350-011→u0350-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN eduling. Control behavior: This inference may fail. It also can produce more than one → solution from the same input (e.g., room assignments with the same preferences). Comp
+JA ューリング。制御上の振る舞い：この推論は失敗することがある。また、同じ入力から複数の → 解を生成することもある（例えば、選好が同じ部屋割当て）。計算手法：単純な場合は、ルー
+156. flow-u0350-009 u0350-012→u0350-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN erences). Computational methods: In simple cases a rule-based approach can be chosen. → More complex problems may require the use of constraint-satisfaction algorithms. Rema
+JA 例えば、選好が同じ部屋割当て）。計算手法：単純な場合は、ルールに基づく方法を選べる。 → より複雑な問題では、制約充足アルゴリズムが必要になることがある。備考：assign推
+157. flow-u0350-009 u0350-013→u0350-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN action algorithms. Remarks: In some cases the “assign” inference comprises simply the → computation of a formula. In such a case we advise you to use the inference compute i
+JA な問題では、制約充足アルゴリズムが必要になることがある。備考：assign推論が単に → 数式の計算だけからなる場合がある。その場合は、代わりにcompute（計算）推論を使
+158. flow-u0351-004 u0351-004→u0351-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Associate an object description with a class it belongs to. → Example: Classify a discrepancy as being “minor” or “major.”
+JA 処理内容：対象の記述を、その対象が属するクラスと対応付ける。 → 例：逸脱を「軽微」または「重大」に分類する。
+159. flow-u0351-004 u0351-005→u0351-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Example: Classify a discrepancy as being “minor” or “major.” → Static knowledge: Class definitions, consisting of necessary and sufficient
+JA 例：逸脱を「軽微」または「重大」に分類する。 → 静的知識：必要十分な特徴からなる
+160. flow-u0351-004 u0351-006→u0351-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Static knowledge: Class definitions, consisting of necessary and sufficient → features. For example, a Grey Reinet apple should have a rusty surface (a necessary c
+JA 静的知識：必要十分な特徴からなる → クラスの定義。例えば、Grey Reinetというリンゴは、果皮にさびがなければなら
+161. flow-u0351-004 u0351-007→u0351-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN For example, a Grey Reinet apple should have a rusty surface (a necessary condition). → Typical task types: Although this inference is most common in analytic tasks,
+JA ば、Grey Reinetというリンゴは、果皮にさびがなければならない（必要条件）。 → 典型的なタスク型：この推論は分析型タスクに最もよく現れるが、
+162. flow-u0351-004 u0351-008→u0351-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Typical task types: Although this inference is most common in analytic tasks, → it can also be used in synthetic tasks, e.g., classifying a design to be of a certain
+JA 典型的なタスク型：この推論は分析型タスクに最もよく現れるが、 → 合成型タスクでも使える。例えば、設計を、ある種類に属するものとして分類する場合である
+163. flow-u0351-004 u0351-009→u0351-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  also be used in synthetic tasks, e.g., classifying a design to be of a certain type. → Used in templates: Monitoring.
+JA 成型タスクでも使える。例えば、設計を、ある種類に属するものとして分類する場合である。 → 使用されるテンプレート：監視。
+164. flow-u0351-004 u0351-010→u0351-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Used in templates: Monitoring. → Control behavior: This inference typically produces precisely one solution
+JA 使用されるテンプレート：監視。 → 制御上の振る舞い：この推論は通常、ちょうど1つの解を生成する
+165. flow-u0351-004 u0351-011→u0351-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Control behavior: This inference typically produces precisely one solution → (cf. its use in the monitoring template).
+JA 制御上の振る舞い：この推論は通常、ちょうど1つの解を生成する → （監視テンプレートでの使用を参照）。
+166. flow-u0351-004 u0351-012→u0351-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN (cf. its use in the monitoring template). → Computational methods: Mostly simple pattern matching.
+JA （監視テンプレートでの使用を参照）。 → 計算手法：ほとんどの場合、単純なパターン照合。
+167. flow-u0351-004 u0351-013→u0351-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: Mostly simple pattern matching. → Remarks: When a classify inference comes up in an application,
+JA 計算手法：ほとんどの場合、単純なパターン照合。 → 備考：アプリケーションにclassify推論が現れたときには、
+168. flow-u0351-004 u0351-014→u0351-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: When a classify inference comes up in an application, → one should always ask oneself: is this a full knowledge-intensive task in its own rig
+JA 備考：アプリケーションにclassify推論が現れたときには、 → それが、それ自体で独立した完全な知識集約型タスクなのか、それとも単純な推論にすぎない
+169. flow-u0351-017 u0351-017→u0351-018 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Input is two objects. The inference returns equal if the → two objects are the same. If this is not the case, the inference returns either not-e
+JA 処理内容：入力は2つの対象である。それらが → 同じであれば、推論はequalを返す。そうでなければ、not-equal（2つの記号
+170. flow-u0351-017 u0351-018→u0351-019 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ot-equal (in case of two symbols) or some numerical value, indicating the difference. → Example: Comparison of two findings: the one predicted by the sys-
+JA なければ、not-equal（2つの記号の場合）、または差を示す何らかの数値を返す。 → 例：システムが予測した所見と、
+171. flow-u0351-017 u0351-019→u0351-020 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Example: Comparison of two findings: the one predicted by the sys- → tem and the one actually observed.
+JA 例：システムが予測した所見と、 → 実際に観測された所見を比較する。
+172. flow-u0351-017 u0351-020→u0351-021 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN tem and the one actually observed. → Static knowledge: In simple cases, no domain knowledge is required, be-
+JA 実際に観測された所見を比較する。 → 静的知識：単純な場合は、比較が純粋に構文的なため、
+173. flow-u0351-017 u0351-021→u0351-022 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Static knowledge: In simple cases, no domain knowledge is required, be- → cause the comparison is purely syntactic. In other cases, domain knowledge may need t
+JA 静的知識：単純な場合は、比較が純粋に構文的なため、 → 領域知識は不要である。それ以外の場合は、比較のために領域知識が必要になることがある。
+174. flow-u0352-005 u0352-005→u0352-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Given some effect, derive a system state that could have → caused it. Example: Cover complaints about a car to derive potential faults. Static k
+JA 処理内容：ある結果が与えられたときに、それを → 引き起こした可能性のあるシステム状態を導く。例：自動車の不具合情報から、それを説明し
+175. flow-u0352-005 u0352-006→u0352-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN al faults. Static knowledge: This inference uses some sort of behavioral model of the → system being diagnosed. A causal network is the most common candidate. Typical task t
+JA の不具合情報から、それを説明しうる故障の候補を導く。静的知識：この推論は、診断対象の → システムの、何らかの振る舞いモデルを使う。最もよく使われる候補は因果ネットワークであ
+176. flow-u0352-005 u0352-007→u0352-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  Diagnosis. Control behavior: This inference produces multiple solutions for the same → input. Computational methods: Abductive methods are used here. These can range from
+JA は診断に固有である。使用されるテンプレート：診断。制御上の振る舞い：この推論は、同じ → 入力から複数の解を生成する。計算手法：ここではアブダクションの手法を使う。その複雑さ
+177. flow-u0352-005 u0352-008→u0352-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN input. Computational methods: Abductive methods are used here. These can range from → simple to complex, depending on the nature of the diagnostic method employed. Remarks
+JA から複数の解を生成する。計算手法：ここではアブダクションの手法を使う。その複雑さは、 → 採用する診断手法の性質に応じて、単純なものから複雑なものまでさまざまである。備考：こ
+178. flow-u0352-005 u0352-009→u0352-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN method employed. Remarks: This is an example of a task-specific inference. Its use is → much more restricted than, for example, the select inference.
+JA 雑なものまでさまざまである。備考：これは、タスク固有の推論の一例である。その用途は、 → 例えばselect推論よりも、はるかに限定されている。
+179. flow-u0352-012 u0352-012→u0352-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Given a proposed solution, generate one or more problems → with it. The purpose is usually to find ways of improving the solution. Example: Crit
+JA 処理内容：提案された解が与えられたときに、それに関する1つ以上の問題点を → 挙げる。通常、その目的は解を改善する方法を見つけることである。例：エレベータの設計に
+180. flow-u0352-012 u0352-013→u0352-014 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN n elevator. Static knowledge: The knowledge used by this inference is usually domain- → specific; there is hardly any general critiquing knowledge for design. Its character 
+JA レベータの設計について問題点を指摘する。静的知識：この推論で使う知識は、通常、領域に → 固有である。設計に関する問題点の指摘について、汎用的な知識はほとんどない。その性質は
+181. flow-u0352-012 u0352-014→u0352-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN design. Control behavior: In the configuration-design template, it succeeds precisely → once. However, one can think of situations where multiple outputs can be generated fo
+JA されるテンプレート：構成設計。制御上の振る舞い：構成設計のテンプレートでは、ちょうど → 1回成功する。ただし、同じ設計に対して複数の出力を生成できる状況も考えられる。
+182. flow-u0353-003 u0353-003→u0353-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: The computational methods tend to be domain-specific. → Remarks: The critique inference is an important step in the propose-
+JA 計算手法：計算手法は、領域固有のものとなる傾向がある。 → 備考：critique推論は、
+183. flow-u0353-003 u0353-004→u0353-005 EN[{'joiner': '', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: The critique inference is an important step in the propose- → critique-modify methods for design described by Chandrasekaran (1990).
+JA 備考：critique推論は、 → Chandrasekaran（1990）が述べた設計のための提案・問題点指摘・変更法
+184. flow-u0353-007 u0353-007→u0353-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Input is a set of data and a norm. Output is a truth value → indicating whether or not the data set complies with the norm. If the evaluation alwa
+JA 処理内容：入力はデータ集合と規準である。出力は、 → そのデータ集合が規準を満たすかどうかを示す真理値である。常に同じ規準を評価する場合は
+185. flow-u0353-007 u0353-008→u0353-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN housing case. Static knowledge: A norm is usually some symbol such as “enough money.” → The domain knowledge should indicate how the truth value can be derived from the data
+JA における基準の評価。静的知識：規準は通常、「十分な資金」のような何らかの記号である。 → 領域知識は、データ集合から真理値をどのように導くかを示すべきである。規準を満たすため
+186. flow-u0353-007 u0353-009→u0353-010 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN duling. Control behavior: The inference produces precisely one solution for a partic- → ular data set. Computational methods: Backward reasoning, using the norm as the goal.
+JA されるテンプレート：評価、スケジューリング。制御上の振る舞い：この推論は、ある特定の → データ集合に対して、ちょうど1つの解を生成する。計算手法：規準を目標とする後向き推論
+187. flow-u0353-012 u0353-012→u0353-013 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Given some input about the system (system features, re- → quirements), provide a possible solution. Example: Generate a possible rock class to 
+JA 処理内容：システムに関する入力（システムの特徴、 → 要求）が与えられたときに、解の候補を提供する。例：岩石試料が属する可能性のある岩石ク
+188. flow-u0353-012 u0353-013→u0353-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN possible solution. Example: Generate a possible rock class to which a rock sample may → belong. Static knowledge: When used for analytic tasks: knowledge about all the
+JA が与えられたときに、解の候補を提供する。例：岩石試料が属する可能性のある岩石クラスを → 生成する。静的知識：分析型タスクで使う場合は、
+189. flow-u0353-012 u0353-014→u0353-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN belong. Static knowledge: When used for analytic tasks: knowledge about all the → possible solutions (the solutions are enumerable for analytic tasks). When used for s
+JA 生成する。静的知識：分析型タスクで使う場合は、 → 可能なすべての解に関する知識（分析型タスクの解は列挙可能である）。合成型タスクで使う
+190. flow-u0353-012 u0353-015→u0353-016 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN llel). Typical task types: This inference can be used in all kinds of tasks. The out- → put therefore varies depending on the type of task in which it occurs. If used in dia
+JA 列）である。典型的なタスク型：この推論は、あらゆる種類のタスクで使える。したがって、 → 出力は、それが現れるタスクの種類に応じて異なる。診断で使う場合、generateは、
+191. flow-u0354-003 u0354-003→u0354-004 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Control behavior: Can produce multiple solutions for the same input. Some- → times, this inference is defined as producing a set. In that case, the inference succ
+JA 制御上の振る舞い：同じ入力から複数の解を生成できる。場合によっては、 → この推論を、集合を生成するものとして定義する。その場合、推論は、可能なすべての解の集
+192. flow-u0354-003 u0354-004→u0354-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  one time, namely with the set of all possible solutions. This is a stylistic matter. → Computational methods: In analytic tasks: simple look-up. In synthetic tasks: algo-
+JA 能なすべての解の集合を返して、ちょうど1回成功する。これは記述上の流儀の問題である。 → 計算手法：分析型タスクでは、単純な参照検索。合成型タスクでは、可能なすべての組合せを
+193. flow-u0354-003 u0354-005→u0354-006 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: In analytic tasks: simple look-up. In synthetic tasks: algo- → rithm for computing all possible combinations.
+JA ：分析型タスクでは、単純な参照検索。合成型タスクでは、可能なすべての組合せを計算する → アルゴリズム。
+194. flow-u0354-003 u0354-006→u0354-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN rithm for computing all possible combinations. → Remarks: This is a generic inference that occurs in many domains.
+JA アルゴリズム。 → 備考：これは、多くの領域に現れる汎用的な推論である。
+195. flow-u0354-003 u0354-007→u0354-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: This is a generic inference that occurs in many domains. → The inference is typically associated with a “generate & test” approach, in which the
+JA 備考：これは、多くの領域に現れる汎用的な推論である。 → 通常は、問題の解の候補をある程度「盲目的に」生成する、生成検査法（generate 
+196. flow-u0354-010 u0354-010→u0354-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Input is a set; output is a aggregate object containing two → or more elements of the input set
+JA 処理内容：入力は集合であり、出力は、その入力集合の → 2つ以上の要素を含む集約オブジェクトである。
+197. flow-u0354-010 u0354-011→u0354-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN or more elements of the input set → Example: Grouping of employees for joint assignment to an office.
+JA 2つ以上の要素を含む集約オブジェクトである。 → 例：同じ執務室へまとめて割り当てるために、従業員をグループ化する。
+198. flow-u0354-010 u0354-012→u0354-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Example: Grouping of employees for joint assignment to an office. → Static knowledge: Domain-specific knowledge about positive and negative
+JA 例：同じ執務室へまとめて割り当てるために、従業員をグループ化する。 → 静的知識：グループ化を促す選好と、妨げる選好についての
+199. flow-u0354-010 u0354-013→u0354-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Static knowledge: Domain-specific knowledge about positive and negative → preferences for grouping. For example, in the office-assignment application criteria 
+JA 静的知識：グループ化を促す選好と、妨げる選好についての → 領域固有の知識。例えば、執務室割当てアプリケーションでは、基準が肯定的または否定的な
+200. flow-u0354-010 u0354-014→u0354-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  certain solutions. The preferences are often ordered, but the ordering scale varies. → Typical task types: Mainly synthetic tasks.
+JA なされる。選好には順序が付けられることが多いが、その順序付けの尺度はさまざまである。 → 典型的なタスク型：主に合成型タスク。
+201. flow-u0354-010 u0354-015→u0354-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Typical task types: Mainly synthetic tasks. → Used in templates: Assignment.
+JA 典型的なタスク型：主に合成型タスク。 → 使用されるテンプレート：割当て。
+202. flow-u0354-010 u0354-016→u0354-017 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Used in templates: Assignment. → Control behavior: Can provide multiple solutions.
+JA 使用されるテンプレート：割当て。 → 制御上の振る舞い：複数の解を提供できる。
+203. flow-u0354-010 u0354-017→u0354-018 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Control behavior: Can provide multiple solutions. → Computational methods: Constraint satisfaction; generate full combination space
+JA 制御上の振る舞い：複数の解を提供できる。 → 計算手法：制約充足。すべての組合せからなる空間を生成し、
+204. flow-u0354-010 u0354-018→u0354-019 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: Constraint satisfaction; generate full combination space → and then use negative and positive preferences for repeated subset filtering (Schreib
+JA 計算手法：制約充足。すべての組合せからなる空間を生成し、 → 否定的・肯定的な選好を使って、繰り返し部分集合を絞り込む（Schreiber 199
+205. flow-u0354-010 u0354-019→u0354-020 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN use negative and positive preferences for repeated subset filtering (Schreiber 1994). → Remarks: In earlier descriptions of inference typologies the name
+JA ・肯定的な選好を使って、繰り返し部分集合を絞り込む（Schreiber 1994）。 → 備考：以前の推論類型の記述では、同様の推論に
+206. flow-u0354-010 u0354-020→u0354-021 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: In earlier descriptions of inference typologies the name → “assemble” was used for a similar inference.
+JA 備考：以前の推論類型の記述では、同様の推論に → assembleという名前が使われていた。
+207. flow-u0354-023 u0354-023→u0354-024 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Given a set of inputs, see whether these together lead to a → combined result.
+JA 処理内容：入力の集合が与えられたときに、それらを合わせて → 一つの結果が得られるかどうかを調べる。
+208. flow-u0354-023 u0354-024→u0354-025 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN combined result. → Example: Match the norms for which values have been established
+JA 一つの結果が得られるかどうかを調べる。 → 例：値を確定した規準を照合し、
+209. flow-u0354-023 u0354-025→u0354-026 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Example: Match the norms for which values have been established → to see whether it leads to a decision.
+JA 例：値を確定した規準を照合し、 → 決定を導けるかどうかを調べる。
+210. flow-u0355-003 u0355-003→u0355-004 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Static knowledge: Rules that indicate whether a combination of findings or → results leads to some joint conclusion. Typical task types: Mainly confined to analyt
+JA 静的知識：所見や → 結果の組合せが、一つの共通の結論を導くかどうかを示すルール。典型的なタスク型：主に分
+211. flow-u0355-003 u0355-004→u0355-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  Inference fails or succeeds a single time. Computational methods: Forward reasoning. → Remarks: This is a difficult one. The name “match” has several dif-
+JA ト：評価。制御上の振る舞い：推論は、失敗するか、1回成功する。計算手法：前向き推論。 → 備考：これは扱いが難しい。matchという名前には、複数の異なる
+212. flow-u0355-003 u0355-005→u0355-006 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: This is a difficult one. The name “match” has several dif- → ferent meanings. We have opted here for a quite specific definition, without actually
+JA 備考：これは扱いが難しい。matchという名前には、複数の異なる → 意味がある。ここでは、特定のタスクに限定することなく、意味をかなり絞った定義を選んだ
+213. flow-u0355-008 u0355-008→u0355-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: This inference takes a system description as both input and → output. An optional input is the actual modification action that needs to be carried 
+JA 処理内容：この推論は、入力にも → 出力にも、システムの記述を用いる。実行するべき具体的な変更行動を、任意の入力として与
+214. flow-u0355-008 u0355-009→u0355-010 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  to be carried out. Example: Modifying the design of an elevator by upgrading the ma- → chine model. Static knowledge: Knowledge about the action: one-time action or repeat-
+JA 体的な変更行動を、任意の入力として与えることもできる。例：エレベータの設計で、機械の → モデルを上位のものに変更する。静的知識：一度限りの行動か、繰り返せる
+215. flow-u0355-008 u0355-010→u0355-011 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN chine model. Static knowledge: Knowledge about the action: one-time action or repeat- → able action, e.g., upgrading a component or increasing a parameter value. Typical tas
+JA モデルを上位のものに変更する。静的知識：一度限りの行動か、繰り返せる → 行動かなど、行動に関する知識。例えば、構成要素を上位のものに変更することや、パラメー
+216. flow-u0355-008 u0355-011→u0355-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN eduling. Control behavior: Delivers one output. Computational methods: Simple update. → Remarks: It is possible to use this inference in diagnosis, e.g., in case
+JA 成設計、スケジューリング。制御上の振る舞い：1つの出力を返す。計算手法：単純な更新。 → 備考：例えば再構成テストの場合のように、この推論を診断で
+217. flow-u0355-008 u0355-012→u0355-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: It is possible to use this inference in diagnosis, e.g., in case → of a reconfiguration test.
+JA 備考：例えば再構成テストの場合のように、この推論を診断で → 使うこともできる。
+218. flow-u0355-015 u0355-015→u0355-016 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Given some requirements for a system, transform these re- → quirements into a format which can be used in a reasoning process. Example: Transform
+JA 処理内容：システムに対する要求が与えられたときに、それらの → 要求を、推論過程で使える形式に変換する。例：「高速なコンピュータ」のような要求を、
+219. flow-u0355-015 u0355-016→u0355-017 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  reasoning process. Example: Transform requirements like “fast computer” to parameter → values such as “at least Pentium processor of 266 hertz.” Static knowledge: This is a
+JA 要求を、推論過程で使える形式に変換する。例：「高速なコンピュータ」のような要求を、 → 「少なくとも266ヘルツのPentiumプロセッサ」のようなパラメータ値に変換する。
+220. flow-u0355-015 u0355-017→u0355-018 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  hertz.” Static knowledge: This is a tricky step in a design process. Knowledge tends → to be heuristic. The choices made here may need to be revisited during the design. Ty
+JA パラメータ値に変換する。静的知識：これは、設計過程における難しい段階である。知識は、 → ヒューリスティックなものとなる傾向がある。ここでの選択は、設計中に見直す必要が生じる
+221. flow-u0356-003 u0356-003→u0356-004 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Control behavior: It is preferable that this inference proposes several alterna- → tive operationalizations.
+JA 制御上の振る舞い：この推論は、複数の操作化の → 代替案を提案することが望ましい。
+222. flow-u0356-003 u0356-004→u0356-005 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN tive operationalizations. → Computational methods: Forward reasoning.
+JA 代替案を提案することが望ましい。 → 計算手法：前向き推論。
+223. flow-u0356-003 u0356-005→u0356-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: Forward reasoning. → Remarks: Most methods for synthetic tasks leave this step out, be-
+JA 計算手法：前向き推論。 → 備考：合成型タスクのほとんどの手法は、この段階を省いている。
+224. flow-u0356-003 u0356-006→u0356-007 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: Most methods for synthetic tasks leave this step out, be- → cause it is difficult to automize. Yet, it is a crucial (if not the most crucial) ste
+JA 備考：合成型タスクのほとんどの手法は、この段階を省いている。 → 自動化が難しいからである。それでも、人工物の設計では、最も重要とまではいわなくとも、
+225. flow-u0356-009 u0356-009→u0356-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Generate a new element to be added to the design. → Example: Propose a hard disk model for a PC configuration.
+JA 処理内容：設計に追加する新しい要素を生成する。 → 例：PCの構成に使うハードディスクのモデルを提案する。
+226. flow-u0356-009 u0356-010→u0356-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Example: Propose a hard disk model for a PC configuration. → Static knowledge: Dependencies between component choices; component
+JA 例：PCの構成に使うハードディスクのモデルを提案する。 → 静的知識：構成要素の選択間の依存関係、構成要素についての
+227. flow-u0356-009 u0356-011→u0356-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Static knowledge: Dependencies between component choices; component → preferences.
+JA 静的知識：構成要素の選択間の依存関係、構成要素についての → 選好。
+228. flow-u0356-009 u0356-012→u0356-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN preferences. → Typical task types: Synthetic tasks.
+JA 選好。 → 典型的なタスク型：合成型タスク。
+229. flow-u0356-009 u0356-013→u0356-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Typical task types: Synthetic tasks. → Used in templates: Configuration design.
+JA 典型的なタスク型：合成型タスク。 → 使用されるテンプレート：構成設計。
+230. flow-u0356-009 u0356-014→u0356-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Used in templates: Configuration design. → Control behavior: May succeed multiple times.
+JA 使用されるテンプレート：構成設計。 → 制御上の振る舞い：複数回成功することがある。
+231. flow-u0356-009 u0356-015→u0356-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Control behavior: May succeed multiple times. → Computational methods: Forward reasoning, preference algorithm.
+JA 制御上の振る舞い：複数回成功することがある。 → 計算手法：前向き推論、選好アルゴリズム。
+232. flow-u0356-009 u0356-016→u0356-017 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: Forward reasoning, preference algorithm. → Remarks: This inference is in some ways similar to generate. Here,
+JA 計算手法：前向き推論、選好アルゴリズム。 → 備考：この推論は、いくつかの点でgenerateと似ている。ここでは、
+233. flow-u0356-009 u0356-017→u0356-018 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: This inference is in some ways similar to generate. Here, → only part of the solution is generated. The inference may also use search-order knowl
+JA 備考：この推論は、いくつかの点でgenerateと似ている。ここでは、 → 解の一部分だけを生成する。この推論は、探索順序に関する知識を使って、提案の順序を導く
+234. flow-u0356-020 u0356-020→u0356-021 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Given a description of a system, generate a prediction of → the system state at some point in the future.
+JA 処理内容：システムの記述が与えられたときに、 → 将来のある時点におけるシステム状態の予測を生成する。
+235. flow-u0356-020 u0356-021→u0356-022 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN the system state at some point in the future. → Example: Predict the blood pressure of a patient.
+JA 将来のある時点におけるシステム状態の予測を生成する。 → 例：患者の血圧を予測する。
+236. flow-u0356-020 u0356-022→u0356-023 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Example: Predict the blood pressure of a patient. → Static knowledge: Requires a model of the system behavior. This model will
+JA 例：患者の血圧を予測する。 → 静的知識：システムの振る舞いのモデルが必要である。このモデルは、
+237. flow-u0356-020 u0356-023→u0356-024 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Static knowledge: Requires a model of the system behavior. This model will → be either quantitative or qualitative
+JA 静的知識：システムの振る舞いのモデルが必要である。このモデルは、 → 定量的なものか、定性的なもののいずれかである。
+238. flow-u0356-020 u0356-024→u0356-025 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN be either quantitative or qualitative → Typical task types: At the moment, mainly analytic tasks. The inference is
+JA 定量的なものか、定性的なもののいずれかである。 → 典型的なタスク型：現時点では、主に分析型タスク。この推論は、
+239. flow-u0356-020 u0356-025→u0356-026 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Typical task types: At the moment, mainly analytic tasks. The inference is → often used in model-based diagnosis.
+JA 典型的なタスク型：現時点では、主に分析型タスク。この推論は、 → モデルに基づく診断でよく使われる。
+240. flow-u0356-020 u0356-026→u0356-027 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN often used in model-based diagnosis. → Used in templates: Diagnosis.
+JA モデルに基づく診断でよく使われる。 → 使用されるテンプレート：診断。
+241. flow-u0356-020 u0356-027→u0356-028 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Used in templates: Diagnosis. → Control behavior: One time.
+JA 使用されるテンプレート：診断。 → 制御上の振る舞い：1回。
+242. flow-u0356-020 u0356-028→u0356-029 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Control behavior: One time. → Computational methods: Qualitative reasoning, mathematical algorithm.
+JA 制御上の振る舞い：1回。 → 計算手法：定性推論、数学的アルゴリズム。
+243. flow-u0356-020 u0356-029→u0356-030 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: Qualitative reasoning, mathematical algorithm. → Remarks: Prediction can be a knowledge-intensive task in its own
+JA 計算手法：定性推論、数学的アルゴリズム。 → 備考：予測は、それ自体で独立した知識集約型タスクと
+244. flow-u0356-020 u0356-030→u0356-031 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: Prediction can be a knowledge-intensive task in its own → right.
+JA 備考：予測は、それ自体で独立した知識集約型タスクと → なることがある。
+245. flow-u0357-004 u0357-004→u0357-005 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Input is a set or a list. Out is one element or a sub- → set/sublist.
+JA 処理内容：入力は集合またはリストであり、出力は1つの要素、または → 部分集合／部分リストである。
+246. flow-u0357-004 u0357-005→u0357-006 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN set/sublist. → Example: Select a diagnostic hypothesis from the disease differen-
+JA 部分集合／部分リストである。 → 例：疾患の鑑別候補群から、診断仮説を
+247. flow-u0357-004 u0357-006→u0357-007 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Example: Select a diagnostic hypothesis from the disease differen- → tial.
+JA 例：疾患の鑑別候補群から、診断仮説を → 選択する。
+248. flow-u0357-004 u0357-007→u0357-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN tial. → Static knowledge: Often, the domain knowledge provides selection criteria. Typical ta
+JA 選択する。 → 静的知識：領域知識が選択基準を提供することが多い。典型的なタスク型：すべてのタスクに
+249. flow-u0357-004 u0357-008→u0357-009 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  criteria. Typical task types: Found in all tasks. Some synthetic tasks can be formu- → lated almost completely as consisting of subset selection, namely when the design spa
+JA 提供することが多い。典型的なタスク型：すべてのタスクに現れる。合成型タスクの中には、 → 設計空間が比較的小さい場合に、ほぼ全体を部分集合の選択として定式化できるものもある。
+250. flow-u0357-004 u0357-009→u0357-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN  as consisting of subset selection, namely when the design space is relatively small. → Used in templates: All templates. Control behavior: Produces multiple solutions.
+JA 設計空間が比較的小さい場合に、ほぼ全体を部分集合の選択として定式化できるものもある。 → 使用されるテンプレート：すべてのテンプレート。制御上の振る舞い：複数の解を生成する。
+251. flow-u0357-004 u0357-010→u0357-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Used in templates: All templates. Control behavior: Produces multiple solutions. → Computational methods: Standard selection algorithms. If the selection is from a
+JA 使用されるテンプレート：すべてのテンプレート。制御上の振る舞い：複数の解を生成する。 → 計算手法：標準的な選択アルゴリズム。集合から
+252. flow-u0357-004 u0357-011→u0357-012 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: Standard selection algorithms. If the selection is from a → set, the inference should produce the output in a random order. Remarks: This is a ve
+JA 計算手法：標準的な選択アルゴリズム。集合から → 選択する場合、推論は無作為な順序で出力を生成するべきである。備考：これは非常に汎用的
+253. flow-u0357-004 u0357-012→u0357-013 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN t in a random order. Remarks: This is a very general and commonly used inference. The → inference can range in complexity from a simple, trivial selection to the application
+JA で出力を生成するべきである。備考：これは非常に汎用的で、よく使われる推論である。その → 複雑さは、単純で自明な選択から、複雑な選択基準の適用まで、幅がある。select推論
+254. flow-u0357-015 u0357-015→u0357-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Input is a set of elements. Output is a sorted list containing → the same elements Example: Sorting a set of valid designs based on the preferences
+JA 処理内容：入力は要素の集合であり、出力は、 → 同じ要素を含む整列済みのリストである。例：妥当な設計の集合を、選好に従って
+255. flow-u0357-015 u0357-016→u0357-017 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN the same elements Example: Sorting a set of valid designs based on the preferences → (e.g., cheapest first). Static knowledge: Comparison function that decides on the rel
+JA 同じ要素を含む整列済みのリストである。例：妥当な設計の集合を、選好に従って → 整列する（例えば、最も安価なものから順に並べる）。静的知識：2つの要素の相対的な順序
+256. flow-u0357-015 u0357-017→u0357-018 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN t first). Static knowledge: Comparison function that decides on the relative order of → two elements. Typical task types: This inference is most frequently encountered in sy
+JA 列する（例えば、最も安価なものから順に並べる）。静的知識：2つの要素の相対的な順序を → 決める比較関数。典型的なタスク型：この推論は、合成型
+257. flow-u0357-015 u0357-018→u0357-019 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ments. Typical task types: This inference is most frequently encountered in synthetic → tasks, where it is used to apply preferences to a set of possible designs. It can als
+JA 決める比較関数。典型的なタスク型：この推論は、合成型 → タスクで最もよく現れ、設計候補の集合に選好を適用するために使われる。分析型タスクでも
+258. flow-u0357-015 u0357-019→u0357-020 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ledge about the a priori likelihood of the hypothesis). Used in templates: Synthesis. → Computational methods: Use standard sorting methods.
+JA の事前のもっともらしさについての知識を使う場合など）。使用されるテンプレート：合成。 → 計算手法：標準的な整列手法を使う。
+259. flow-u0357-015 u0357-020→u0357-021 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Computational methods: Use standard sorting methods. → Control behavior: This inference succeeds precisely one time with one par-
+JA 計算手法：標準的な整列手法を使う。 → 制御上の振る舞い：この推論は、ある特定の
+260. flow-u0357-015 u0357-021→u0357-022 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Control behavior: This inference succeeds precisely one time with one par- → ticular input.
+JA 制御上の振る舞い：この推論は、ある特定の → 入力に対して、ちょうど1回成功する。
+261. flow-u0358-003 u0358-003→u0358-004 EN[{'joiner': '', 'remove_trailing_hyphen': True}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: The name of this inference has a very computational fla- → vor, but it is in fact an effective way of describing certain expert reasoning patter
+JA 備考：この推論の名前には計算処理的な響きが強いが、 → 実際には、専門家の特定の推論パターンを記述する効果的な方法である。専門家は、探索空間
+262. flow-u0358-006 u0358-006→u0358-007 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: This inference takes as input an object and produces as → output a new object that in some way is associated with the input object. Example: Sp
+JA 処理内容：この推論は、ある対象を入力とし、 → 入力された対象と何らかの形で関連する新しい対象を出力する。例：仮説についての観測項目
+263. flow-u0358-006 u0358-007→u0358-008 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN a hypothesis. Static knowledge: Domain-specific rules that make a direct association. → These rules can be either heuristic or be based on a domain theory. Typical task type
+JA 仮説についての観測項目を指定する。静的知識：直接的な対応付けを行う領域固有のルール。 → これらのルールは、ヒューリスティックなものでも、領域の理論に基づくものでもよい。典型
+264. flow-u0358-006 u0358-008→u0358-009 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN nt tasks. Used in templates: Assessment, diagnosis, monitoring, configuration design, → scheduling. Control behavior: Could fail and/or provide multiple solutions. Computati
+JA は、多くの異なるタスクに現れる。使用されるテンプレート：評価、診断、監視、構成設計、 → スケジューリング。制御上の振る舞い：失敗することも、複数の解を提供することもありうる
+265. flow-u0358-006 u0358-009→u0358-010 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN uld fail and/or provide multiple solutions. Computational methods: Forward reasoning. → Remarks: The inference is the “vaguest” one in this catalog. It is
+JA の振る舞い：失敗することも、複数の解を提供することもありうる。計算手法：前向き推論。 → 備考：この推論は、このカタログで最も「曖昧な」ものである。
+266. flow-u0358-006 u0358-010→u0358-011 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Remarks: The inference is the “vaguest” one in this catalog. It is → difficult to pinpoint its exact meaning. The output should be something “new.” Still,
+JA 備考：この推論は、このカタログで最も「曖昧な」ものである。 → 正確な意味を特定するのは難しい。出力は、何か「新しい」ものであるべきである。それでも
+267. flow-u0358-013 u0358-013→u0358-014 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN Operation: Input is a description of a system which is being tested. → Output is a truth value, indicating whether the system has passed the test. An option
+JA 処理内容：入力は、テスト対象となるシステムの記述である。 → 出力は、そのシステムがテストに合格したかどうかを示す真理値である。任意の出力として、
+268. flow-u0358-013 u0358-014→u0358-015 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN computer. Static knowledge: For analytic tasks: knowledge indicating consistency of a → hypothesis with a set of data. For synthetic tasks: internal and external constraints
+JA 場合のみ）。例：コンピュータの設計を検証する。静的知識：分析型タスクの場合は、仮説が → データ集合と整合することを示す知識。合成型タスクの場合は、内部と外部の制約（「ハード
+269. flow-u0358-013 u0358-015→u0358-016 EN[{'joiner': ' ', 'remove_trailing_hyphen': False}] JA[{'joiner': '', 'remove_trailing_hyphen': False}]
+EN ments”). Typical task types: This inference can occur in any type of task. It is most → often found in methods that apply a “generate & test” approach. Used in templates: Di
+JA （「ハード要求」）。典型的なタスク型：この推論は、どの種類のタスクにも現れうる。最も → よく見られるのは、生成検査法（generate & test）を適用する手法である。

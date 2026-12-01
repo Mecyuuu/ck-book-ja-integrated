@@ -1,0 +1,2214 @@
+[
+  {
+    "n": 0,
+    "from": "u0020-010",
+    "to": "u0020-011",
+    "pages": [
+      20,
+      20
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0020-010": "8a7708640c51225d9c14c9ec13d6f39e53186920b21f2846d45ff311e25d3110",
+      "u0020-011": "29febdcc7868d1e39eb3fb72785e99f88008830e9d3e579e10783d5257832248"
+    }
+  },
+  {
+    "n": 1,
+    "from": "u0040-009",
+    "to": "u0040-010",
+    "pages": [
+      40,
+      40
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0040-009": "e8f3d4889b8fd23e9b45f071e71a68c02242c6cd5001ba2601a400e215cf9c59",
+      "u0040-010": "fd790be33db5914e69c50f135cfcc00c2909bcf177c7c815cd708ca0e3228525"
+    }
+  },
+  {
+    "n": 2,
+    "from": "u0040-010",
+    "to": "u0040-011",
+    "pages": [
+      40,
+      40
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0040-010": "fd790be33db5914e69c50f135cfcc00c2909bcf177c7c815cd708ca0e3228525",
+      "u0040-011": "997f124cb681fcc4bcafa0b01259b7105b97bf88f8b8da471162cedeb68e56bb"
+    }
+  },
+  {
+    "n": 3,
+    "from": "u0097-005",
+    "to": "u0097-006",
+    "pages": [
+      97,
+      97
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0097-005": "c4ad008679caa9b15653bb5b1e3d3010cd3ff98772a7f6c3b03dab382ae61673",
+      "u0097-006": "d623f18c5828792dc9323e002cfdecc4931ca38f84a551db4e978867a431ebff"
+    }
+  },
+  {
+    "n": 4,
+    "from": "u0097-008",
+    "to": "u0097-009",
+    "pages": [
+      97,
+      97
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0097-008": "c854d4779170110864b2425e750a707e8a98b1c85a1f747e60322269556a7b34",
+      "u0097-009": "b5c7aed7cd2a308523e7d2847b7815909e864b2fd9c4ea88b00d35adb2ecdfd7"
+    }
+  },
+  {
+    "n": 5,
+    "from": "u0097-009",
+    "to": "u0097-010",
+    "pages": [
+      97,
+      97
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0097-009": "b5c7aed7cd2a308523e7d2847b7815909e864b2fd9c4ea88b00d35adb2ecdfd7",
+      "u0097-010": "07ac7d4085ba1a94916dd3cad76f0b95fa8e8dfc198e1dfd1a36e944ba2cb535"
+    }
+  },
+  {
+    "n": 6,
+    "from": "u0097-014",
+    "to": "u0097-015",
+    "pages": [
+      97,
+      97
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0097-014": "cd467812d00b05cc0770ea89eacb017506e20027a6fcbdd81a8947a2a7dca5fc",
+      "u0097-015": "dc4f63a95548974278e030535e7a0b9a977b547a14f085daef83a1213a27ad33"
+    }
+  },
+  {
+    "n": 7,
+    "from": "u0097-015",
+    "to": "u0097-016",
+    "pages": [
+      97,
+      97
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0097-015": "dc4f63a95548974278e030535e7a0b9a977b547a14f085daef83a1213a27ad33",
+      "u0097-016": "93d4f6bba4af81e13073c17ca4b5612d30759aabb2ed6b297b57ae625e2b61a8"
+    }
+  },
+  {
+    "n": 8,
+    "from": "u0138-004",
+    "to": "u0138-005",
+    "pages": [
+      138,
+      138
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0138-004": "5ce20ad3766e18b31d8a239ae825a7b33362267d147d51af3cf999143561a83a",
+      "u0138-005": "91733abb171aec36004b6d4c1d682d8ea626b6a114a22b48adbc868527511fc5"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "approaches",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 9,
+    "from": "u0138-005",
+    "to": "u0138-006",
+    "pages": [
+      138,
+      138
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0138-005": "91733abb171aec36004b6d4c1d682d8ea626b6a114a22b48adbc868527511fc5",
+      "u0138-006": "c51a7ab1b7e5a1bfebfaea2c7bf14b45f3810657729fd13d4795eacd7a118dee"
+    },
+    "joined_token": "Role-Limiting",
+    "join_reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。"
+  },
+  {
+    "n": 10,
+    "from": "u0188-004",
+    "to": "u0188-005",
+    "pages": [
+      188,
+      188
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0188-004": "fb47cb1e8abcc417bd5fd8d4a1de8e4c9bec09606e29e273c90f3895a1b6c292",
+      "u0188-005": "cd9738a0b8972df16f076906a85bb0258665ebf141201a3cf7732a25edbac574"
+    }
+  },
+  {
+    "n": 11,
+    "from": "u0188-005",
+    "to": "u0188-006",
+    "pages": [
+      188,
+      188
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0188-005": "cd9738a0b8972df16f076906a85bb0258665ebf141201a3cf7732a25edbac574",
+      "u0188-006": "54d1f455ae6e76f04a337c517b85ccc275039ea163444d252f11024edab311f3"
+    }
+  },
+  {
+    "n": 12,
+    "from": "u0188-008",
+    "to": "u0188-009",
+    "pages": [
+      188,
+      188
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0188-008": "59f26627e63d11fe73c1eb5338e60acaefc54fbf2449cbab27bfa8fc2f48b27a",
+      "u0188-009": "26a3c7bbaef1efad867400b12b9f4731cac6481818bded0cf06bfeb812c0c008"
+    }
+  },
+  {
+    "n": 13,
+    "from": "u0188-010",
+    "to": "u0188-011",
+    "pages": [
+      188,
+      188
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0188-010": "486161e5606da31db6abb586ba4589b1ffe662553f919bb3917980a1644a5037",
+      "u0188-011": "33cfcf0fab0d9186cfaf78e66fe2fce3c154083d2205166f68aac2c90e0b5566"
+    }
+  },
+  {
+    "n": 14,
+    "from": "u0188-011",
+    "to": "u0188-012",
+    "pages": [
+      188,
+      188
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0188-011": "33cfcf0fab0d9186cfaf78e66fe2fce3c154083d2205166f68aac2c90e0b5566",
+      "u0188-012": "5800504bd1620f71480fdd6e6300b5d28c3811e3088a97fc6920b8386dac94f6"
+    }
+  },
+  {
+    "n": 15,
+    "from": "u0189-010",
+    "to": "u0189-011",
+    "pages": [
+      189,
+      189
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0189-010": "df835e7fd22b210d341095b0973219ad32b3f5ed18f4a64cb2b60bbbe6df646a",
+      "u0189-011": "da9e355487ebd981430f15c24e04e7bd782d9f84e68afe601dd0fda9c5b7ee7c"
+    }
+  },
+  {
+    "n": 16,
+    "from": "u0190-018",
+    "to": "u0190-019",
+    "pages": [
+      190,
+      190
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0190-018": "c293f63c6b1e50f1cbe61c7b3fc7f3436721a5e2485ad10488ae12e259e3063e",
+      "u0190-019": "c731191c4a5e25bf82d107585742a01ac711b83a15da9a4da6912276f6c05fe4"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "CONSTRUCT",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 17,
+    "from": "u0190-019",
+    "to": "u0190-020",
+    "pages": [
+      190,
+      190
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0190-019": "c731191c4a5e25bf82d107585742a01ac711b83a15da9a4da6912276f6c05fe4",
+      "u0190-020": "ffe15bc2405f1bc9f1232de5ec90e53d2854dce0d5127461242e48a701ca2937"
+    }
+  },
+  {
+    "n": 18,
+    "from": "u0191-004",
+    "to": "u0191-005",
+    "pages": [
+      191,
+      191
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0191-004": "6d94daf5aa2f3a8b2d7594a78869af555f4c59e10c321595d171b13c5c2821b5",
+      "u0191-005": "c293089c5f1a00a741cb5bbf525e4b4f9e6c24ded42d2e1b2af783ac2565a493"
+    }
+  },
+  {
+    "n": 19,
+    "from": "u0191-013",
+    "to": "u0191-014",
+    "pages": [
+      191,
+      191
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0191-013": "5bdfacffd4afcb6245d2989fe5085c32b87ca3d59bc24f361784edc0600963a9",
+      "u0191-014": "3ecb1253c408e328094564cc68bb34f4dff1c949f0174ab470cfef45efdf1cd9"
+    }
+  },
+  {
+    "n": 20,
+    "from": "u0192-011",
+    "to": "u0192-012",
+    "pages": [
+      192,
+      192
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0192-011": "f5d309d546e2d19cd2b5535990bcbdbe9b36fc181f2317350eed8db15317052f",
+      "u0192-012": "018c2ea59ebe4bd133c22f389915b7caa7b9352824955a407677ea3b4575a6e9"
+    }
+  },
+  {
+    "n": 21,
+    "from": "u0193-015",
+    "to": "u0193-016",
+    "pages": [
+      193,
+      193
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0193-015": "c2f4ea8cb369b0acd58093283988f3a56a5699ada41f4d011e9463d474602578",
+      "u0193-016": "ca18a90f957f31c00fda650dfdcd328e1b2c0a630d745215e96e2d3eeceddbf2"
+    }
+  },
+  {
+    "n": 22,
+    "from": "u0195-005",
+    "to": "u0195-006",
+    "pages": [
+      195,
+      195
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0195-005": "30ff05923f221e446add1b34ed5dfc21f8aa5d308ef5b896366554d33096e6ea",
+      "u0195-006": "f999afda616a13ec8ed2dcdcc922cceceeb9730cfc343c8504090ba8cad1a30e"
+    }
+  },
+  {
+    "n": 23,
+    "from": "u0195-006",
+    "to": "u0195-007",
+    "pages": [
+      195,
+      195
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0195-006": "f999afda616a13ec8ed2dcdcc922cceceeb9730cfc343c8504090ba8cad1a30e",
+      "u0195-007": "a8496fff68e9c39c002a70cdf8d37c4e3d971dd4e5cfad8a5046eff0273d21f1"
+    }
+  },
+  {
+    "n": 24,
+    "from": "u0195-009",
+    "to": "u0195-010",
+    "pages": [
+      195,
+      195
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0195-009": "976bb9f0a7ea684b00aa9e423b01aa5217127e6a5cadadf9db3b6b73591ed399",
+      "u0195-010": "4eb0461b6c27b67135926b1ff20554878368b512830763972a62f7334efd48fa"
+    }
+  },
+  {
+    "n": 25,
+    "from": "u0195-012",
+    "to": "u0195-013",
+    "pages": [
+      195,
+      195
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0195-012": "9a1689caf837e2fba61eab72b36fe2bb17721daaff54df5be5bad08694380125",
+      "u0195-013": "cc466cd95d668034891ce29f773680513153335b6aab40f9379e8015adcb15a0"
+    }
+  },
+  {
+    "n": 26,
+    "from": "u0195-015",
+    "to": "u0195-016",
+    "pages": [
+      195,
+      195
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0195-015": "4dc3d9867e1dc3db4c7a7297a888b8bb8f35d5e24eee99a069b0c1a8df60e035",
+      "u0195-016": "0430a63c13290bc0bb62c575de83bd045bc1da4a448153cb987763c3c2a555ba"
+    }
+  },
+  {
+    "n": 27,
+    "from": "u0196-005",
+    "to": "u0196-006",
+    "pages": [
+      196,
+      196
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0196-005": "2b081bb7a224e0a930945b5e4a3004746897e44e3ecf322a787d909876be24f6",
+      "u0196-006": "b75a6a87eb1aa01070ffca1dc19eaefa14530433ba6deffea73d6a070753482a"
+    }
+  },
+  {
+    "n": 28,
+    "from": "u0196-006",
+    "to": "u0196-007",
+    "pages": [
+      196,
+      196
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0196-006": "b75a6a87eb1aa01070ffca1dc19eaefa14530433ba6deffea73d6a070753482a",
+      "u0196-007": "3377781600413c93dd54a39bf25ca9d588f1c6253c19f043c4891c12237fa4de"
+    }
+  },
+  {
+    "n": 29,
+    "from": "u0196-010",
+    "to": "u0196-011",
+    "pages": [
+      196,
+      196
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0196-010": "74fe1a73d497962a1b58c19c4f6751912060f4a6bd77de5ceca5dd2034acf59c",
+      "u0196-011": "74207ef8f591c6f091bbb82e72640d90311938b84d4d5bdb48fc1058ae8d2b20"
+    }
+  },
+  {
+    "n": 30,
+    "from": "u0196-011",
+    "to": "u0196-012",
+    "pages": [
+      196,
+      196
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0196-011": "74207ef8f591c6f091bbb82e72640d90311938b84d4d5bdb48fc1058ae8d2b20",
+      "u0196-012": "9a24f9a1f09c3decf20bce98da225f7eacacd1103702fd0fe47af4cd77915776"
+    }
+  },
+  {
+    "n": 31,
+    "from": "u0197-005",
+    "to": "u0197-006",
+    "pages": [
+      197,
+      197
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0197-005": "3830acf03d1437b3e505084194f8965d9bcc39304e3cd6903006184f26153d2c",
+      "u0197-006": "d4de1a6cc777145e4b35c7e4648344b374ddffcd31f65ab74b24a4945fe74398"
+    }
+  },
+  {
+    "n": 32,
+    "from": "u0197-007",
+    "to": "u0197-008",
+    "pages": [
+      197,
+      197
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0197-007": "0591b5a7b66aa530b6522c3a68b0431f6ed696883b03958eb966fe1a7f892b9b",
+      "u0197-008": "b085570e8f4d8f3c74511510be7824c03a223900997ae0827681311495bd7ba9"
+    }
+  },
+  {
+    "n": 33,
+    "from": "u0197-008",
+    "to": "u0197-009",
+    "pages": [
+      197,
+      197
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0197-008": "b085570e8f4d8f3c74511510be7824c03a223900997ae0827681311495bd7ba9",
+      "u0197-009": "88299622cea83746b20aaf60e305b0463ce93d3e3a6321c9c3cd5794b54560bc"
+    }
+  },
+  {
+    "n": 34,
+    "from": "u0197-012",
+    "to": "u0197-013",
+    "pages": [
+      197,
+      197
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0197-012": "ab129a50d3cc4936b0ce27b9c424494e40eb0e14ee7b7e398d273df6f37f453e",
+      "u0197-013": "cca90a7af09e1e99473ac770ba9b44bf42055b1d682fd03e2fdb06fcc9f1bf17"
+    }
+  },
+  {
+    "n": 35,
+    "from": "u0197-013",
+    "to": "u0197-014",
+    "pages": [
+      197,
+      197
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0197-013": "cca90a7af09e1e99473ac770ba9b44bf42055b1d682fd03e2fdb06fcc9f1bf17",
+      "u0197-014": "7604be8c4566ce156a22d374645348b8d38a021733f2ffeb84f6c881a7ba396f"
+    }
+  },
+  {
+    "n": 36,
+    "from": "u0198-004",
+    "to": "u0198-005",
+    "pages": [
+      198,
+      198
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0198-004": "2f1f1108b380e534fab2ad1c48c4c721ebf6fb6879238e3b37b5dc2465dcd0fa",
+      "u0198-005": "b3ee271ee70065cc1b8a4941ccbf3a7465bae66a58880940c2f0521dcee7be90"
+    }
+  },
+  {
+    "n": 37,
+    "from": "u0200-012",
+    "to": "u0200-013",
+    "pages": [
+      200,
+      200
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0200-012": "44b6a710d58b8c7cb6983adbe3adfdb8e2d2ede868ac89e37175ec998804c1e0",
+      "u0200-013": "63ba8c685a41e542cd94cba0c19f31e1d3a896633d59b45448b3a614ba9f5544"
+    }
+  },
+  {
+    "n": 38,
+    "from": "u0201-004",
+    "to": "u0201-005",
+    "pages": [
+      201,
+      201
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0201-004": "95832d038fbf7e6529e6969b4a52374ac92395cde5e732ce59bca9d74fdde6b3",
+      "u0201-005": "3572ba8a28d0f7b887981091f9db26521dc102f2980a8f90db83063fb3545be5"
+    }
+  },
+  {
+    "n": 39,
+    "from": "u0215-006",
+    "to": "u0215-007",
+    "pages": [
+      215,
+      215
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0215-006": "27a902d9373b42ebfbbaf9e1b259335bafb075a639cace941a29dd59ee6f1074",
+      "u0215-007": "9453b49885e3773f6d8635a6661f23d7c14579be4e2ff23f2ed285963111f8a1"
+    }
+  },
+  {
+    "n": 40,
+    "from": "u0255-005",
+    "to": "u0255-006",
+    "pages": [
+      255,
+      255
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0255-005": "0c940ce5efcac66c36d7114e2cc960660d293358598248a01577d8eb348c8c33",
+      "u0255-006": "b870baa076330e36ac21b325639e23df5e1141ea5b490395741376cfad9c5069"
+    }
+  },
+  {
+    "n": 41,
+    "from": "u0262-015",
+    "to": "u0262-016",
+    "pages": [
+      262,
+      262
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0262-015": "647d5d077e8a075d814887c8f13352946284b78b2750f66090f3894e29fc1dda",
+      "u0262-016": "98e511be3d0247b7762de2897cd7d58625a2efb7d8099a3ea453c7c332f75530"
+    }
+  },
+  {
+    "n": 42,
+    "from": "u0262-016",
+    "to": "u0262-017",
+    "pages": [
+      262,
+      262
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0262-016": "98e511be3d0247b7762de2897cd7d58625a2efb7d8099a3ea453c7c332f75530",
+      "u0262-017": "64f4d66a12e81718a44f8873c86d005ca1adb04bb47427dd680eb857211205be"
+    }
+  },
+  {
+    "n": 43,
+    "from": "u0279-005",
+    "to": "u0279-006",
+    "pages": [
+      279,
+      279
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0279-005": "ec46593df9bb4ec703c04202e79c4dd0f4cace9af06a9c1e9ca09210fec92a1f",
+      "u0279-006": "03b1668ff7a949cf833939526e66eb698a72571ed78e584b2dee55269f2ca50b"
+    }
+  },
+  {
+    "n": 44,
+    "from": "u0298-025",
+    "to": "u0298-026",
+    "pages": [
+      298,
+      298
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0298-025": "efa3b1c01e91b91c734b1df4d92174dae0e81c9b271de1cac7c2ca6c86a6abc9",
+      "u0298-026": "6c243c8dd5e499325a75cab3b52f8718414609f56ee336f86cab69e7068add4c"
+    }
+  },
+  {
+    "n": 45,
+    "from": "u0298-026",
+    "to": "u0298-027",
+    "pages": [
+      298,
+      298
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0298-026": "6c243c8dd5e499325a75cab3b52f8718414609f56ee336f86cab69e7068add4c",
+      "u0298-027": "7fe436706a69ff032a79bbf82c747b5bcb04885d075a9284ac5112ea1f5264c6"
+    }
+  },
+  {
+    "n": 46,
+    "from": "u0300-030",
+    "to": "u0300-031",
+    "pages": [
+      300,
+      300
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0300-030": "0b8a6501ed3d3db8687bb9dd844a85c79f4522fd887e926103e51aac2bfa831e",
+      "u0300-031": "6ca3cee25889c5637361b7bf44b770b5d0743698f4d7cc2e577a1f5773b890ac"
+    }
+  },
+  {
+    "n": 47,
+    "from": "u0342-005",
+    "to": "u0342-006",
+    "pages": [
+      342,
+      342
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0342-005": "ddf2e20ec90a9884cea24b413a7dd1828219bd6d647f6efe6995924d6f9b0878",
+      "u0342-006": "97551ae6a6d0cfff61a5edffc8950dc4008687d0107b340cb9b4cd7a3a0ff413"
+    }
+  },
+  {
+    "n": 48,
+    "from": "u0342-008",
+    "to": "u0342-009",
+    "pages": [
+      342,
+      342
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0342-008": "1ea05d448efbf315117dba527490a94a5fc7c55c1bdc0518b4bd8b7049d0650f",
+      "u0342-009": "16b44587e39dc015f7ed1ebf154649d15636aa7c44a6d8910cc60f88a50520e6"
+    }
+  },
+  {
+    "n": 49,
+    "from": "u0345-004",
+    "to": "u0345-005",
+    "pages": [
+      345,
+      345
+    ],
+    "decision": "separate",
+    "reason_ja": "指針の見出しが終わり、次の単位は明示的な「Rationale:」で始まる独立した根拠段落。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0345-004": "65c6cf93e7907c674bb156db0e1b289525d9d7ad3d8e636d771ff8665fdaf9b6",
+      "u0345-005": "ed7d9098da338d5c1c5de2c0210a2f1b55489d3d07815da9383f271cbfe6fee6"
+    }
+  },
+  {
+    "n": 50,
+    "from": "u0349-012",
+    "to": "u0349-013",
+    "pages": [
+      349,
+      349
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0349-012": "1bc147d10d26cefe763e04f4ed808bbb821d78585d60a825da02fa28d0da0f44",
+      "u0349-013": "0ef3acee75aee1ff2834b7e6550eb3f971899f5561683f45b3746cf29e66a42c"
+    },
+    "joined_token": "NEW-SOLUTION",
+    "join_reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。"
+  },
+  {
+    "n": 51,
+    "from": "u0458-004",
+    "to": "u0458-005",
+    "pages": [
+      458,
+      458
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0458-004": "77d0011d4ae70f4673206af30c1e8ec898796aa150764f6ebd7516d2f73ab767",
+      "u0458-005": "600f012cc3fa04cb8cf0fc5c4724c4d7cf0e0ee2ed65bb723c0dbc489b471fe2"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "Methodology",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。",
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 52,
+    "from": "u0461-005",
+    "to": "u0461-006",
+    "pages": [
+      461,
+      461
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0461-005": "4369fb1975dc3997dd695d77f1c5b0db251a224b8124092524faf4686e8e8e73",
+      "u0461-006": "215a657b9d10f5ecea4535a4b6f98130eae4a98729d7c9ee095c6e27227e6b5d"
+    },
+    "joined_token": "Springer-Verlag",
+    "join_reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。",
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 53,
+    "from": "u0461-029",
+    "to": "u0461-030",
+    "pages": [
+      461,
+      461
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": " ",
+    "source_en_sha256": {
+      "u0461-029": "33b86c2d6491f18f19ea3b7ffba7cd8c0826a41b8b76d1be6e81c7ced5c5de95",
+      "u0461-030": "2a4d6bb94dd777904149b2807d8f44ecce4e82174aa0d8a3b68411f426effb18"
+    },
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 54,
+    "from": "u0462-007",
+    "to": "u0462-008",
+    "pages": [
+      462,
+      462
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0462-007": "cacb28a40dfeecde669c739dee6f64fa702d92fffd1f86d04f8a8497203ca949",
+      "u0462-008": "c306c9ab5cbf2b77a9abf7548199c4a9002c984540e576837ed38e9334615bfc"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "Akkermans",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。",
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 55,
+    "from": "u0462-008",
+    "to": "u0462-009",
+    "pages": [
+      462,
+      462
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": " ",
+    "source_en_sha256": {
+      "u0462-008": "c306c9ab5cbf2b77a9abf7548199c4a9002c984540e576837ed38e9334615bfc",
+      "u0462-009": "a81fae9daddd41602ddef8b9d8fbab4149f36a5d49822308d67e1b44f968932c"
+    },
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 56,
+    "from": "u0462-012",
+    "to": "u0462-013",
+    "pages": [
+      462,
+      462
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0462-012": "cdc24e8e6d6740f62197b45334461f3e300a0032a7c8e3ff633051b761aa1fc7",
+      "u0462-013": "092fab9593efd0a71ebe0b7c1407695fc4a0bf5aa18f408ef1b61f74e50f9197"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "Esprit",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。",
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 57,
+    "from": "u0010-006",
+    "to": "u0011-003",
+    "pages": [
+      10,
+      11
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0010-006": "ce4efdd0e07c5bcf3c41ee93c768162c5bd5648597d19308ed30e6fe80d6710a",
+      "u0011-003": "42e789deed8315d53a91b3c15aeb9c57b743d88e4e80c2a99c7570572f9057af"
+    }
+  },
+  {
+    "n": 58,
+    "from": "u0012-049",
+    "to": "u0013-003",
+    "pages": [
+      12,
+      13
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0012-049": "e8a187a69d48ad1151c224dd73452df15cc565d279197b4fc87d4d7abefa00ac",
+      "u0013-003": "a627fb925df911a3f87c189ec32426f1bae0d01ecdad7fe726986e8cb7ff0057"
+    }
+  },
+  {
+    "n": 59,
+    "from": "u0013-007",
+    "to": "u0014-003",
+    "pages": [
+      13,
+      14
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0013-007": "b3025e56e691944e309ee03a657a4141b3969523f146e7b068e3298b9bdf8cf4",
+      "u0014-003": "26e5bee863ef03c736e5cacc8372f8cd0685eab3972a8924d2d0af1415330ef1"
+    }
+  },
+  {
+    "n": 60,
+    "from": "u0018-012",
+    "to": "u0019-003",
+    "pages": [
+      18,
+      19
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0018-012": "675ac4753251a0d8182724c97f40dbf0c8bb248b04432474cebafa03a1e73b9b",
+      "u0019-003": "72d4483b91a52b1250d74e0a7bfd205c65f79825b451f857f4599379c08aa33b"
+    }
+  },
+  {
+    "n": 61,
+    "from": "u0019-009",
+    "to": "u0020-003",
+    "pages": [
+      19,
+      20
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0019-009": "abb32d054bc6459bf1b2833a8d479f730a46ec0fa1b9387baaa0e040665ec811",
+      "u0020-003": "56d946e4d0d0be9b1476239c7a0357cb3e9d39fd5fe0c357a0fd6422bbf08b77"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "developments",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 62,
+    "from": "u0024-043",
+    "to": "u0025-003",
+    "pages": [
+      24,
+      25
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0024-043": "f464f7d234ba464eb333cebfcb2ebd1766459f1cd4d11544a9c4188a7212b210",
+      "u0025-003": "1c3488b68c51a21f9d13b11b9c73cc4e3addb59965e9ee9378494a8f8d096f27"
+    }
+  },
+  {
+    "n": 63,
+    "from": "u0025-008",
+    "to": "u0026-003",
+    "pages": [
+      25,
+      26
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0025-008": "7574d2fa6a632b0514af1dcf9cb38b0edc00a1420f89ba8301258c94763563dd",
+      "u0026-003": "90098ca1b9bced5b78807dcc70985beedfd3acd5e201ba5fee71bfcf95cef506"
+    }
+  },
+  {
+    "n": 64,
+    "from": "u0033-007",
+    "to": "u0034-003",
+    "pages": [
+      33,
+      34
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0033-007": "fa9e9243d71e3ec75a660d7d13e4ce50a9f83728a3a6f274643c77d0dc9706e8",
+      "u0034-003": "e1f6b897402ad2a38ad48adba4b5bf90010ef2f12e14002473fed70447fd9666"
+    }
+  },
+  {
+    "n": 65,
+    "from": "u0035-020",
+    "to": "u0036-003",
+    "pages": [
+      35,
+      36
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0035-020": "f1c3edaf4dc085a3c626cb0cc91d6fee321fa5c34b134cc879efa424a8d65d82",
+      "u0036-003": "bba8f26c2eea99ab8a4d4b8b4576de641452100bea768cd8714690a5a26ef767"
+    }
+  },
+  {
+    "n": 66,
+    "from": "u0036-011",
+    "to": "u0037-003",
+    "pages": [
+      36,
+      37
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0036-011": "3216d5fbee8ce3f1603655b998480f340f6ffc5ca743cd27c55933aab5c3404e",
+      "u0037-003": "82243bdcefc28ab08c9ffa00997877f03754598fbedc70866989a91b72b190f1"
+    }
+  },
+  {
+    "n": 67,
+    "from": "u0038-021",
+    "to": "u0039-003",
+    "pages": [
+      38,
+      39
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0038-021": "bda7b21df4f96029b9912c61e15e6f78f1145044d52ac4b6be602d653962df21",
+      "u0039-003": "a0a1927457f4cc0c158e41e48b5556c8e9568af02b2103c92b2ede2a8ea9d37e"
+    }
+  },
+  {
+    "n": 68,
+    "from": "u0039-010",
+    "to": "u0040-003",
+    "pages": [
+      39,
+      40
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0039-010": "3280e16128b902017cca1457496fa21c35de57e4ab2e6d97ad0fcd4e197c0a47",
+      "u0040-003": "68739ff072d72bc5e7670404599a0c6b14c6d9b177e80c57534c3f4eba83411c"
+    }
+  },
+  {
+    "n": 69,
+    "from": "u0042-011",
+    "to": "u0043-003",
+    "pages": [
+      42,
+      43
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0042-011": "9dc108ff1d06c0e40e3b4a2548dd7fb2c02e33d3a2f1bbefbbd61b344f635b6e",
+      "u0043-003": "421c80146df40f887c8326320f52ead457fb9c8d2f5dafe35a0d7fce3ba5475f"
+    }
+  },
+  {
+    "n": 70,
+    "from": "u0053-011",
+    "to": "u0054-003",
+    "pages": [
+      53,
+      54
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0053-011": "f96539f223460e1bf7ac66996bd44e3d2971c598c9d91f822f45add9beca3610",
+      "u0054-003": "97ca98c19250f19628335ca9a18009985003004371fc81db867b30e8622d5f44"
+    }
+  },
+  {
+    "n": 71,
+    "from": "u0059-015",
+    "to": "u0060-003",
+    "pages": [
+      59,
+      60
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0059-015": "dd9ad60a70d2df07ce2befaac23adb4c8b8834706535d1302f58d19182f56ae2",
+      "u0060-003": "958125967df7684721e8a64869af75154714a10de560b97ebd841d7b5deb96c7"
+    }
+  },
+  {
+    "n": 72,
+    "from": "u0081-033",
+    "to": "u0082-003",
+    "pages": [
+      81,
+      82
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0081-033": "6cae418817a679da7c74bd12927108d5934b5580f4e3f51e966050fa1c53bc0f",
+      "u0082-003": "88579b6c662c36b77f076fa0284f95afe23655e48c404fe0f004c78fc89abbb6"
+    }
+  },
+  {
+    "n": 73,
+    "from": "u0082-011",
+    "to": "u0083-003",
+    "pages": [
+      82,
+      83
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0082-011": "5f246cb086f6230d5ea6467e324c8d5f6adc9fd62d12064838ba93b9db347935",
+      "u0083-003": "eb76ecbe1ae01a4aef196cd6982e0469d32fff95f02a73fc6df262415a69ee5f"
+    }
+  },
+  {
+    "n": 74,
+    "from": "u0083-009",
+    "to": "u0084-003",
+    "pages": [
+      83,
+      84
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0083-009": "866733a23bf16d5402d6ed749acf3a21ba3208b5bbbee1d55d889a8c75e50ffd",
+      "u0084-003": "64aa9e56592d3e2dd9cb4912cdee939eaa23b39b428bbcd3b297ffe245d5ce84"
+    }
+  },
+  {
+    "n": 75,
+    "from": "u0090-013",
+    "to": "u0091-003",
+    "pages": [
+      90,
+      91
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0090-013": "273b35299e0b0698490f0cfe6b042c1b915c10f91892f04cac31d44cd4cf095c",
+      "u0091-003": "9cd957afdd3db64fbe57411d716ed5cd4320d470ea2fb6f944b86d15241a0923"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "locations",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 76,
+    "from": "u0091-009",
+    "to": "u0092-003",
+    "pages": [
+      91,
+      92
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0091-009": "0544d17fc9ccc7ae7fab7d1ba5679e6067ee82c5166b92a738f2d3da90b0a26a",
+      "u0092-003": "4173c479d092ba993b0a88aa77263251c8638903e575f1b8fbadbbce75774b8c"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "better",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 77,
+    "from": "u0105-013",
+    "to": "u0106-003",
+    "pages": [
+      105,
+      106
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0105-013": "9e73910015eaa17565dd48ddbc4afea017951ec51a8003aa1153fce7c939c118",
+      "u0106-003": "920fec07b9bc8b3007ba6dfc007ab2332bf4eb1a862c12e55fbd34007f2155eb"
+    }
+  },
+  {
+    "n": 78,
+    "from": "u0107-019",
+    "to": "u0108-003",
+    "pages": [
+      107,
+      108
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0107-019": "dfa8154b4556d11ecd196609e4080c82d79032cced90af4085bf581fdbfe9cd3",
+      "u0108-003": "a67a8f661cdcc6051df819cdbc463d8a10ba364a745606a38568d8ff812e8a8b"
+    },
+    "joined_token": "knowledge-model",
+    "join_reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。"
+  },
+  {
+    "n": 79,
+    "from": "u0112-019",
+    "to": "u0113-003",
+    "pages": [
+      112,
+      113
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0112-019": "03971680ff6460cadd675b18cdfb484c465028addb71cc49af42a3b676e726b6",
+      "u0113-003": "90d8fd6a29c6e3c3c13de947ffa08c44efe18ea9e76b2b732af3c15572cd56dc"
+    }
+  },
+  {
+    "n": 80,
+    "from": "u0116-033",
+    "to": "u0117-003",
+    "pages": [
+      116,
+      117
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0116-033": "6bee1c48ffebc7985e3e0666e7c1141262ea2ed7277dd6e40e691cd7f816a0e4",
+      "u0117-003": "7a498a48b9079ea06deb56adcbccc54a1f06d9260abfbc6269e639812c491786"
+    }
+  },
+  {
+    "n": 81,
+    "from": "u0117-009",
+    "to": "u0118-003",
+    "pages": [
+      117,
+      118
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0117-009": "9338dcce1448e61ef44bcfde01c6eaa90db0eba39df0b8727a57ac450f5d6dd3",
+      "u0118-003": "b591825164207728dab36eb54663bc62a0e2416b9e115d851498fadcd3280e35"
+    }
+  },
+  {
+    "n": 82,
+    "from": "u0121-012",
+    "to": "u0122-003",
+    "pages": [
+      121,
+      122
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0121-012": "35e6d61e118aeb232284741dc23c8b4103f3e01e1a50fda1037a7b82bc12c083",
+      "u0122-003": "c9401771f5283cf2aa812e08654a9500342758089d8532117393e94177d1f0d6"
+    }
+  },
+  {
+    "n": 83,
+    "from": "u0132-013",
+    "to": "u0133-003",
+    "pages": [
+      132,
+      133
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0132-013": "97481267c531b15b576daa4d4aaa8db6e8291193ba237ae3d5f31ede11b9eedf",
+      "u0133-003": "7515bc72bd5e2ca76f5e7b25667c2fc0054d210e5ba1f1a22873e319d2edf96b"
+    }
+  },
+  {
+    "n": 84,
+    "from": "u0140-011",
+    "to": "u0141-003",
+    "pages": [
+      140,
+      141
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0140-011": "a6dd61b79a77644ac103c92781d4e35e32ab01ac78938081050211517e632719",
+      "u0141-003": "d3e231a4fb49d62dd525aa031249e1e1c023f2ce7affbd30eda3e9f4351cd144"
+    }
+  },
+  {
+    "n": 85,
+    "from": "u0145-011",
+    "to": "u0146-003",
+    "pages": [
+      145,
+      146
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0145-011": "0f1269cd07339724fb115195b5d275c68af7b8f78a9540eabbdef1eb105ed233",
+      "u0146-003": "5a47aa01546e12efa067f486ed738c0c4f7cbd27af1008bb331bd18f6b885d0c"
+    }
+  },
+  {
+    "n": 86,
+    "from": "u0146-014",
+    "to": "u0147-003",
+    "pages": [
+      146,
+      147
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0146-014": "7d5a38b6b197bccef8ef8cfaed73383487be719a64584102219f00fc28ddd1c0",
+      "u0147-003": "4816db741b64e6b58ee1f8757b139f7b92e0e8b48abd796a9f1378a64bae70a0"
+    }
+  },
+  {
+    "n": 87,
+    "from": "u0157-020",
+    "to": "u0158-003",
+    "pages": [
+      157,
+      158
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0157-020": "82a563aa191f88d31eb10d187f6fee4f30cdc12a51047438fb0537a4425f8cb8",
+      "u0158-003": "9c7922be65915b1a225eac8010133ace0004e177d3165d9d1d5ff966fa562fa3"
+    }
+  },
+  {
+    "n": 88,
+    "from": "u0163-020",
+    "to": "u0164-003",
+    "pages": [
+      163,
+      164
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0163-020": "d6f1397d9903d7592d726734cf139c6e1411bc863b784288db67f3ebeb1a4b29",
+      "u0164-003": "4cb505d07d635e020d9435aa09c3a8e2d61760c9d629f1db8847fd9dd4f860fe"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "external",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 89,
+    "from": "u0171-031",
+    "to": "u0172-003",
+    "pages": [
+      171,
+      172
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0171-031": "f6ff4ec5b42b851832d762f56fe9a3e3d5f89bb90f03dee08106cd2e63d4801f",
+      "u0172-003": "fae123d5e8b6e60c6d8f39da9b51ffaaafdd82ff3e8c56e2a48f6417baf76e86"
+    }
+  },
+  {
+    "n": 90,
+    "from": "u0186-013",
+    "to": "u0187-003",
+    "pages": [
+      186,
+      187
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0186-013": "049a3fcc24226ff00100845969be3dc7102c342f78f72fb7cf96905e9c12da1e",
+      "u0187-003": "4428560b4601725be511929f692581b7b9c6eef2626bcd2534144ee4ba861565"
+    }
+  },
+  {
+    "n": 91,
+    "from": "u0187-014",
+    "to": "u0188-003",
+    "pages": [
+      187,
+      188
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0187-014": "d81581bc3ccdc014ebff1841eb33e380c5435a1f838dfb6033ed2aca55d0fe81",
+      "u0188-003": "f5292e86e0d2974e808b3a90768571e2425d8855eda020c567303482f2030098"
+    }
+  },
+  {
+    "n": 92,
+    "from": "u0194-017",
+    "to": "u0195-003",
+    "pages": [
+      194,
+      195
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0194-017": "896fe7dfaed299afd03c2e4476c8383a149d27e64b10a90fb414d433ccd24bf7",
+      "u0195-003": "dda783a70af16b5bcea065bc46bb3a8ea5ac1b90c29e74f8232addb6b224ef58"
+    }
+  },
+  {
+    "n": 93,
+    "from": "u0204-010",
+    "to": "u0205-003",
+    "pages": [
+      204,
+      205
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0204-010": "526eadf4c6a7349e0fbac88664bdbf8d30587eed2e0274e541c82adf3ad4ff36",
+      "u0205-003": "52c52eac5db604ad2affaaa0f890a801dae27976d9b53f768b86911450ceb422"
+    }
+  },
+  {
+    "n": 94,
+    "from": "u0205-011",
+    "to": "u0206-003",
+    "pages": [
+      205,
+      206
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0205-011": "b9c9c3842aa4da98f21bd6c2b3bdbc7f40478ccd2a087c86cd55c7a1b5144990",
+      "u0206-003": "4388dc13284f98563648914876779d109856e5c52c8f651f7ced236af8d82570"
+    }
+  },
+  {
+    "n": 95,
+    "from": "u0207-011",
+    "to": "u0208-003",
+    "pages": [
+      207,
+      208
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0207-011": "e8fa8d8780bc2045faba7a473b5e6ca20121350a7580a9cc358631604f6215d9",
+      "u0208-003": "102212c94d5ffe9999cffee8a546107f6e45a333f708f2214a22b7fd03de6e68"
+    }
+  },
+  {
+    "n": 96,
+    "from": "u0211-011",
+    "to": "u0212-003",
+    "pages": [
+      211,
+      212
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0211-011": "259a8b5e24428b787787930ea34810d0efa3f15c34e3b212e787b986fa2e7757",
+      "u0212-003": "ae391f344aa820b0139f24a0cc9d9bb2f4d84c2a49c9dc56272253fcd324a2b3"
+    }
+  },
+  {
+    "n": 97,
+    "from": "u0215-011",
+    "to": "u0216-003",
+    "pages": [
+      215,
+      216
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0215-011": "079f751aa99008764ab1cd0a1c77bff13b1a21b2f51b3c8524c9c8e6a3599f30",
+      "u0216-003": "6ee1668755e943c37ed7d20c3fa8221c82cb9d179be6106b400bb0f3f9607edf"
+    }
+  },
+  {
+    "n": 98,
+    "from": "u0216-012",
+    "to": "u0217-003",
+    "pages": [
+      216,
+      217
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0216-012": "e45c716b8a2934a53c03c5608b46e5c45da49770903d59854b8cb91e45702da5",
+      "u0217-003": "e9f8f5bd7076fc4f86063c8cbcc9fb005f632036469bcd2cab38452b2e55cb73"
+    }
+  },
+  {
+    "n": 99,
+    "from": "u0217-011",
+    "to": "u0218-003",
+    "pages": [
+      217,
+      218
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0217-011": "2d41d55fb839f80e1faf0d2adb37d0f7cc27006fb4ae4a52fc116b68355e908b",
+      "u0218-003": "279139130dccc7df8e4dd5f15f676f500f547715d07dc2c0f01cc2d224ecd937"
+    }
+  },
+  {
+    "n": 100,
+    "from": "u0233-025",
+    "to": "u0234-003",
+    "pages": [
+      233,
+      234
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0233-025": "72c4c2dceebcfcf82ca5f7bd56603c9fa14073a885d4190cb8e00b5798087539",
+      "u0234-003": "e6f5442e0a75212544d36aa5f20d046c7aafefa91bf6529243689498cf108b6b"
+    }
+  },
+  {
+    "n": 101,
+    "from": "u0245-020",
+    "to": "u0246-003",
+    "pages": [
+      245,
+      246
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0245-020": "0b09781f5d500792b484f0e75eb4508f65deb3d55ad8ffa57b1e4e2a723bc7dc",
+      "u0246-003": "4260e4261764308d6ddf2d45b2c1f86f62449505aab3b147a2963f41b65b9a82"
+    }
+  },
+  {
+    "n": 102,
+    "from": "u0247-025",
+    "to": "u0248-003",
+    "pages": [
+      247,
+      248
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0247-025": "82a4c14e3b16ad258d764aba886f044a012f756eb7bae86407a3396530f28c49",
+      "u0248-003": "65663d696340a808cbbe7b0fccf11271d06dfe40ce8270b69d55968ac6236724"
+    }
+  },
+  {
+    "n": 103,
+    "from": "u0254-011",
+    "to": "u0255-003",
+    "pages": [
+      254,
+      255
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0254-011": "50726d23e1660c91277d2f969cc2f27cf5307ecc1098a5d5d06908cc6e3ceedf",
+      "u0255-003": "73fe35061e958aa4633f68142e7a48801b65c9c61d5025d6392bc0047bb5b235"
+    }
+  },
+  {
+    "n": 104,
+    "from": "u0295-026",
+    "to": "u0296-003",
+    "pages": [
+      295,
+      296
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0295-026": "84eb0d2030560604322066d02f178385869d4ffd3bfc7db69c63a8202880fe15",
+      "u0296-003": "b5340927bbdb50bff835024b657c6b793ac55124fc4fe105af324b770a6d7cf9"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "contains",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 105,
+    "from": "u0302-010",
+    "to": "u0303-003",
+    "pages": [
+      302,
+      303
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0302-010": "5f686645b5e7ec6d205af7371e7a3c0906b421e967327eaf82fd94e4b9cc58a6",
+      "u0303-003": "8886fed42cda6c31a566fdfb24ebc411834a822900526aa4e2b09e66267364bf"
+    }
+  },
+  {
+    "n": 106,
+    "from": "u0303-017",
+    "to": "u0304-003",
+    "pages": [
+      303,
+      304
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0303-017": "2cd274c6d9fa16cd79d781c85a875cad46df8f93687c510c9a81a998094d27a5",
+      "u0304-003": "a71d13ab04e8dd9bd2f19e083982a92699d7fca66cbfc4e82e12811f6af760f9"
+    }
+  },
+  {
+    "n": 107,
+    "from": "u0310-013",
+    "to": "u0311-003",
+    "pages": [
+      310,
+      311
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0310-013": "a3ae7cb56edcce94704670b1004fafbde56d8f8164eb8f5ac67ac58d9a576943",
+      "u0311-003": "fda782cd2f6ff240ef978c4f62a29afe8c548e8ffaa5ec841f0641c2daf31418"
+    }
+  },
+  {
+    "n": 108,
+    "from": "u0325-042",
+    "to": "u0326-003",
+    "pages": [
+      325,
+      326
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0325-042": "8f180eab4dd0afd0579afcbec1bde2a25ab73bde6a77bb609082b65fae5f1236",
+      "u0326-003": "f45bb7358d3276909c835c058f2e68281cdce707c0164d6cf67d6b608c030af3"
+    }
+  },
+  {
+    "n": 109,
+    "from": "u0347-031",
+    "to": "u0348-003",
+    "pages": [
+      347,
+      348
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0347-031": "66e7f715f2a552b48065d5a0a4a5c2d44df1593f8d4bc99490178cdbed608945",
+      "u0348-003": "d94aeb05878c567f7ceb3dbdcfdfede71642e8b17a612ae6074a264f16c23001"
+    },
+    "joined_token": "domain-specific",
+    "join_reason_ja": "複合語・識別子・出版社名に属するハイフンを残し、空白を入れずに接続する。"
+  },
+  {
+    "n": 110,
+    "from": "u0349-020",
+    "to": "u0350-003",
+    "pages": [
+      349,
+      350
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0349-020": "063cf5014612a0ad1866c784111dbf400b879f34a11f5097ca2d5eece1d27bd2",
+      "u0350-003": "faed5f294c47fd994d3e143fb8df463399aaee1b79b8d9dd3b833c87cad9f667"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "temperature",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 111,
+    "from": "u0351-022",
+    "to": "u0352-003",
+    "pages": [
+      351,
+      352
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0351-022": "4299579eb35a4cc63fc7fa2de205093ddda1398b519d2f29a3233458cf4241a6",
+      "u0352-003": "94f22b296e3bc457b6453e997119d5148a3f8c24516675a62045e7bd0571be0a"
+    }
+  },
+  {
+    "n": 112,
+    "from": "u0359-010",
+    "to": "u0360-003",
+    "pages": [
+      359,
+      360
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0359-010": "6d092900336fa8751c0fe9442a8560b9646ffa8d221359a4a2f8feeb70343f82",
+      "u0360-003": "d5718665872e7394aed2ac2538cdbdce95c9a8ee94a0f72ea7746595a39bbe4a"
+    }
+  },
+  {
+    "n": 113,
+    "from": "u0364-010",
+    "to": "u0365-003",
+    "pages": [
+      364,
+      365
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0364-010": "906c13c6f083456f25566befee8da03e2524ba76c46101afcfe5bea472c43423",
+      "u0365-003": "3eeae24abe081971a0fc10f2eefc826c537e639bb81926bb23d6e7cc56ebf39c"
+    }
+  },
+  {
+    "n": 114,
+    "from": "u0370-013",
+    "to": "u0371-003",
+    "pages": [
+      370,
+      371
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0370-013": "498eda0f1ec9ce25ff4c85ab561bd5bee67303563cfc1deb95b98b37d4bfba1a",
+      "u0371-003": "f235468c3bff513cc23b249498aecf7cbab881f74ed2be3c903a1398ce021038"
+    }
+  },
+  {
+    "n": 115,
+    "from": "u0373-027",
+    "to": "u0374-003",
+    "pages": [
+      373,
+      374
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0373-027": "1240b54371ab408ca69620f28086c28eed145d8fd9d3955dfc47cf039effbbf4",
+      "u0374-003": "29c21557a4848523f1ad2538ad98879dc26fae7450b255146a994d33004ab519"
+    }
+  },
+  {
+    "n": 116,
+    "from": "u0377-027",
+    "to": "u0378-003",
+    "pages": [
+      377,
+      378
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": "",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0377-027": "d328c9fff152a812f2cc27be4ea8b975ff45b218edcf7fe303f524e52be0a2d8",
+      "u0378-003": "49b2128bcd526294702a786f18b76e159e0be418a4af45535cc3912e50dcc97e"
+    },
+    "left_en_drop_suffix": "-",
+    "joined_token": "association",
+    "join_reason_ja": "原版の行末・ページ末で単語が分割されているため、表示時のみ末尾ハイフンを除いて接続する。"
+  },
+  {
+    "n": 117,
+    "from": "u0397-013",
+    "to": "u0398-003",
+    "pages": [
+      397,
+      398
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0397-013": "b774b20cccc600cdcd4355b0bb8d4a1ba38315439074caed2ae89aa8d1fe6422",
+      "u0398-003": "0e7c0d1827abcce244049e14d13ae06bb0382f712c4295cf409adf6c3c34fa81"
+    }
+  },
+  {
+    "n": 118,
+    "from": "u0416-009",
+    "to": "u0417-003",
+    "pages": [
+      416,
+      417
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0416-009": "361b7085502694a71c05f82a704e511b458df82205aeab49c1b2cc0fee766898",
+      "u0417-003": "d106e39fbd5540bfc66cec2b07b5fa00a1b17f0a5338aac30cd4d9246019b9cb"
+    }
+  },
+  {
+    "n": 119,
+    "from": "u0417-010",
+    "to": "u0418-003",
+    "pages": [
+      417,
+      418
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0417-010": "237cf3d1d0bcaab4226848d9f3ef4cd96a84702e6bae08540fdcbea1d4e278eb",
+      "u0418-003": "a68471b28e87295901e577f72c161a51ad8b006bb5e0a6be88aaaa886ae251c9"
+    }
+  },
+  {
+    "n": 120,
+    "from": "u0460-028",
+    "to": "u0461-003",
+    "pages": [
+      460,
+      461
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": " ",
+    "source_en_sha256": {
+      "u0460-028": "5337f335ac688491f6cd09107a7c66aef787286f053d0bfb0d975b69cf54bf94",
+      "u0461-003": "7b1008ee712b43d54c258bf77d86e9045ce6610dd520dd4f7fd29de29b94ed57"
+    },
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 121,
+    "from": "u0461-030",
+    "to": "u0462-003",
+    "pages": [
+      461,
+      462
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": " ",
+    "source_en_sha256": {
+      "u0461-030": "2a4d6bb94dd777904149b2807d8f44ecce4e82174aa0d8a3b68411f426effb18",
+      "u0462-003": "e5e7ad1330af064c802bbb57b545fcb1d073769d4ff2529cb1c9bedb96a12e83"
+    },
+    "kind": "bibliography",
+    "ja_apply_same_boundary_transform": true,
+    "notes_policy": "Collect Japanese title notes in source order, deduplicate exact repeats, and render them visibly after the joined citation."
+  },
+  {
+    "n": 122,
+    "from": "u0020-011",
+    "to": "u0021-015",
+    "pages": [
+      20,
+      21
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0020-011": "29febdcc7868d1e39eb3fb72785e99f88008830e9d3e579e10783d5257832248",
+      "u0021-015": "10e5a5779936fa77ba334b4267307ace9f45fb69ae046b0a639073617b74b91c"
+    }
+  },
+  {
+    "n": 123,
+    "from": "u0033-004",
+    "to": "u0033-005",
+    "pages": [
+      33,
+      33
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0033-004": "1e7e7a50b4a6bf90fb58c1716f5199b2c8f9a256e0f79de42d19d6ec3e90639b",
+      "u0033-005": "e9d1dbfaa3fe313a1f9d941ebca67920dbdf764cbd8bdc7dba6df00d34c97d4c"
+    }
+  },
+  {
+    "n": 124,
+    "from": "u0045-010",
+    "to": "u0047-003",
+    "pages": [
+      45,
+      47
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0045-010": "9ea8c746cc2ff20b273e56bbfb3eb50df8e04353126fd2fa5c39bf5b29db95ef",
+      "u0047-003": "627cf6efdd9f1099100cbdc940f01ca02a8815125ae9a85eac3167b4c723d91a"
+    }
+  },
+  {
+    "n": 125,
+    "from": "u0071-014",
+    "to": "u0073-048",
+    "pages": [
+      71,
+      73
+    ],
+    "decision": "continue",
+    "reason_ja": "前後の原文と日本語訳を実読し、同じ段落または指針見出しの文の続きであることを確認。",
+    "en_joiner": " ",
+    "ja_joiner": "",
+    "source_en_sha256": {
+      "u0071-014": "97420fe13ae8f78bcf70bb44681077dcd10b522088b75fca28b3e1c58d1dba05",
+      "u0073-048": "852525eeea515ceaa2716aaba0f28f8ace09b8e43b9eb4e6f86ce4124d4ed6ad"
+    }
+  }
+]

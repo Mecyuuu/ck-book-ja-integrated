@@ -1,0 +1,12 @@
+[
+  {
+    "item_id": "p0318-flow-009",
+    "source_unit_order": ["u0318-011", "u0318-012"],
+    "unit_order": ["u0318-012", "u0318-011"],
+    "proposed_by": "/root/draft_027_028",
+    "status": "pending_independent_source_review",
+    "basis": "PDF318原画像を目視確認。番号3の一文（u0318-012、x=144.24088、y=567.61035）が左側から始まり、末尾のピリオド（u0318-011、x=382.44711、y=567.60938）が右側に続く。微小なy差により凍結corpusでは句点だけが先に現れる。",
+    "image_evidence": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0318.png",
+    "purpose": "表示時の本文読順だけを修正する提案。凍結corpus、source IDs、原SVGの座標・形状は変更しない。"
+  }
+]

@@ -1,0 +1,601 @@
+{
+  "agent": "/root/review_013_014",
+  "status": "independently_reviewed",
+  "basis": "凍結されたPDF145–168のcompact原文と全333翻訳単位を英日独立実読。図6.2〜6.16の全ラベルと原画像、両packetの前後contextおよび144・169の隣接訳を照合。",
+  "proposal_hash": "0210da3767ac259d26e166af4c25c9c6b345b4aace5cd48c51df3b7b88294819",
+  "source_hashes": {
+    "pages-145-156-compact.json": "0a2bcbe955d67e6d0d1f6b690fcb499fac67110c3e0c3040de62845f26af3d8b",
+    "pages-157-168-compact.json": "947c5c0ae2ff7eff7619dbe6cca171b9e257cd56822d9bc97a1117c65be81d0e"
+  },
+  "terms": [
+    {
+      "en": "default method",
+      "ja": "標準手法",
+      "definition_ja": "タスクテンプレートの説明において、変形を検討する出発点として示される基本的な手法。規格として標準化済みであるという意味ではない。",
+      "source_pdf_pages": [
+        145,
+        146,
+        147,
+        151,
+        155,
+        157,
+        158,
+        160,
+        164,
+        167
+      ],
+      "source_unit_ids": [
+        "u0145-011",
+        "u0146-004",
+        "u0147-004",
+        "u0151-015",
+        "u0155-014",
+        "u0157-014",
+        "u0158-008",
+        "u0160-012",
+        "u0164-005",
+        "u0167-009"
+      ],
+      "conceptual_category": "task_method_concept",
+      "decision": "accept",
+      "review_reason": "145の説明構成と各節のDefault method、続くMethod variationsを照合。標準化された規格ではなく、ここで採用する基本手法という意味の「標準手法」を維持する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "specify",
+      "ja": "指定",
+      "definition_ja": "次の推論や情報取得で扱う対象、またはそこで用いる規準を定める推論。分類では属性、評価では規準群、診断では観測項目、監視ではパラメータの規準値などを指定する。",
+      "source_pdf_pages": [
+        147,
+        149,
+        151,
+        153,
+        157,
+        161,
+        162
+      ],
+      "source_unit_ids": [
+        "u0147-012",
+        "u0149-003",
+        "u0151-017",
+        "u0153-007",
+        "u0157-018",
+        "u0161-008",
+        "u0162-009"
+      ],
+      "conceptual_category": "inference_name",
+      "draft_definition_ja": "分類の属性、評価の規準、診断の観測項目など、次の推論や情報取得で扱う対象を定める基本推論。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "分類・評価・診断に加え、161ではパラメータの規準値を指定する。「扱う対象を定める」だけに限定しない定義へ補足した。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "feature",
+      "ja": "特徴",
+      "definition_ja": "分類タスクの用語定義では、特定の対象について成り立つ属性と値の組。属性そのものとは区別する。診断のシステム特徴には観測項目と内部状態がある。",
+      "source_pdf_pages": [
+        146,
+        147,
+        148,
+        149,
+        159
+      ],
+      "source_unit_ids": [
+        "u0146-012",
+        "u0147-005",
+        "u0148-004",
+        "u0149-010",
+        "u0159-019"
+      ],
+      "conceptual_category": "information_construct",
+      "decision": "accept",
+      "review_reason": "146の明示定義は属性と値の組であり、属性そのものではない。159のsystem featureは観測可能なものと内部状態を区分する上位概念であることも保持する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "truth value",
+      "ja": "真理値",
+      "definition_ja": "命題、規準、整合性検査などの結果が真か偽かを示す値。監視におけるパラメータの正常値とは区別する。",
+      "source_pdf_pages": [
+        148,
+        149,
+        152,
+        154
+      ],
+      "source_unit_ids": [
+        "u0148-004",
+        "u0148-007",
+        "u0149-011",
+        "u0152-004",
+        "u0152-008",
+        "u0154-016"
+      ],
+      "conceptual_category": "value_concept",
+      "decision": "accept",
+      "review_reason": "148の整合性結果、152の規準値、および154のboolean属性を確認。監視の期待される正常値であるnormとの混同を避ける定義は妥当である。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "pruning method",
+      "ja": "候補絞込み手法",
+      "definition_ja": "候補集合を生成した後、取得した特徴と整合しない候補を除外して集合を絞り込む分類手法。",
+      "source_pdf_pages": [
+        147,
+        148,
+        149,
+        150
+      ],
+      "source_unit_ids": [
+        "u0147-005",
+        "u0147-006",
+        "u0148-005",
+        "u0149-012",
+        "u0150-006"
+      ],
+      "conceptual_category": "method_name",
+      "decision": "accept",
+      "review_reason": "147の全候補生成後の情報収集と不整合候補の除去、148・149のキャプション、150の階層利用を照合。探索木全般の枝刈りへ意味を広げず、この手法の候補集合の絞込みを表す。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "data-driven",
+      "ja": "データ駆動型",
+      "definition_ja": "初期特徴や新たに受信したデータを起点として推論を進める性質。分類では初期特徴から候補を生成し、監視では外部データの受信が起動を主導する。",
+      "source_pdf_pages": [
+        147,
+        149,
+        160,
+        161
+      ],
+      "source_unit_ids": [
+        "u0147-004",
+        "u0149-014",
+        "u0160-012",
+        "u0161-004",
+        "u0161-005"
+      ],
+      "conceptual_category": "reasoning_orientation",
+      "decision": "accept",
+      "review_reason": "147では初期特徴からの候補生成、149ではその限定的な導入、160・161では外部データ受信を契機とする監視を指す。両文脈を分けた定義を採用する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "solution-driven",
+      "ja": "解駆動型",
+      "definition_ja": "可能な解の集合全体から出発し、取得する情報に基づいて候補集合を絞り込む分類アプローチ。",
+      "source_pdf_pages": [
+        147
+      ],
+      "source_unit_ids": [
+        "u0147-004",
+        "u0147-005"
+      ],
+      "conceptual_category": "reasoning_orientation",
+      "decision": "accept",
+      "review_reason": "147の全候補集合から始め、入ってくる情報で集合を減らす記述に一致する。最初から唯一の解が分かっているという意味ではない。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "object type",
+      "ja": "対象型",
+      "definition_ja": "分類対象が属する全体的なカテゴリを表す型。リンゴや岩石などに相当し、複数の対象クラスとclass-of関係で結び付けられ、属性によって特徴付けられる。",
+      "source_pdf_pages": [
+        150,
+        151
+      ],
+      "source_unit_ids": [
+        "u0150-007",
+        "u0151-003",
+        "u0151-004",
+        "u0151-005",
+        "u0151-006",
+        "u0151-007"
+      ],
+      "conceptual_category": "domain_construct",
+      "draft_definition_ja": "分類する対象が属する全体的なカテゴリ。分類結果としての対象クラスを複数含み、属性によって特徴付けられる。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "150本文と図6.4を照合。対象クラスを「含む」だけでは部分全体や下位型の継承と読まれる余地があるため、図が示すclass-of関係として定義した。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "object class",
+      "ja": "対象クラス",
+      "definition_ja": "分類タスクの出力となるカテゴリ。リンゴという対象型に対する個別の品種などに当たる。",
+      "source_pdf_pages": [
+        150,
+        151
+      ],
+      "source_unit_ids": [
+        "u0150-007",
+        "u0151-008"
+      ],
+      "conceptual_category": "domain_construct",
+      "decision": "accept",
+      "review_reason": "150の分類出力カテゴリおよびリンゴ品種・花崗岩の例と一致する。対象型そのものと同一視しない。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "decision category",
+      "ja": "決定カテゴリ",
+      "definition_ja": "評価タスクがケースに対して出力する決定のカテゴリ。領域固有の規準に基づき、例えば融資適格性の「あり／なし」を定める。監視が出力する逸脱とは区別する。",
+      "source_pdf_pages": [
+        150,
+        151,
+        153,
+        154,
+        155
+      ],
+      "source_unit_ids": [
+        "u0150-010",
+        "u0150-011",
+        "u0150-013",
+        "u0150-014",
+        "u0151-014",
+        "u0153-015",
+        "u0154-013",
+        "u0155-006"
+      ],
+      "conceptual_category": "assessment_construct",
+      "draft_definition_ja": "評価タスクがケースを領域固有の規準に照らして出力する決定の分類先。隣接範囲のdecision class＝決定クラスと整合させた訳。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "150の目標・用語・出力および監視との対比を確認。定義から担当者間の調整という作業上の説明を除き、評価の出力カテゴリとして記述した。訳語は合意済みの決定／決定クラス／決定カテゴリと整合する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "causal covering",
+      "ja": "因果被覆",
+      "definition_ja": "不具合情報を起点に因果ネットワークを後向きに探索して故障仮説を生成し、観測と検証によって候補を絞り込む診断手法の名称。",
+      "source_pdf_pages": [
+        156,
+        157
+      ],
+      "source_unit_ids": [
+        "u0156-004",
+        "u0156-005",
+        "u0157-015",
+        "u0157-016"
+      ],
+      "conceptual_category": "method_name",
+      "decision": "accept",
+      "review_reason": "156の手法名・制御構造と157の因果ネットワークの後向き探索を確認。被覆推論単体と、観測・検証を含む診断手法全体を区別した定義を採用する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "model-based diagnosis",
+      "ja": "モデルに基づく診断",
+      "definition_ja": "システムの振る舞いに関するモデルを用いる診断。ここで示す標準診断手法は、その単純な形と位置付けられる。",
+      "source_pdf_pages": [
+        158
+      ],
+      "source_unit_ids": [
+        "u0158-008"
+      ],
+      "conceptual_category": "diagnostic_method",
+      "decision": "accept",
+      "review_reason": "158は標準手法をこの手法群の単純な形と明記する。155・157から続くシステム振る舞いのモデルという文脈も一致する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "set covering",
+      "ja": "集合被覆",
+      "definition_ja": "複数故障に対応するため、個別仮説の鑑別候補群を、候補となる故障集合の集まりへ変換する推論を実現する方法。",
+      "source_pdf_pages": [
+        158
+      ],
+      "source_unit_ids": [
+        "u0158-011"
+      ],
+      "conceptual_category": "reasoning_method",
+      "decision": "accept",
+      "review_reason": "158の複数故障への拡張において、個別仮説の集合を候補となる故障集合の集まりに変換する推論の実現手法として明示されている。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "prevalence",
+      "ja": "発生率",
+      "definition_ja": "診断領域スキーマで故障に付された、0から1の数値属性。文脈上は、故障の事前的な起こりやすさに関わる量と解される。",
+      "source_pdf_pages": [
+        157,
+        159
+      ],
+      "source_unit_ids": [
+        "u0157-017",
+        "u0159-013"
+      ],
+      "conceptual_category": "domain_attribute",
+      "draft_definition_ja": "診断領域スキーマの故障に付された0から1の数値属性。故障候補を選ぶ際の事前的な起こりやすさに関わる。医療に限定しないシステム診断の文脈で採用した訳。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "図6.10の属性名とnumber[0..1]を確認。157の事前確率による候補選択を踏まえた文脈上の解釈であり、本文はこの属性の算出法や観測期間を明示していない。非医療の故障も対象なので「発生率」を維持し、事前確率との関係を断定しない定義へ調整した。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "causal dependency",
+      "ja": "因果依存関係",
+      "definition_ja": "システムの内部状態が、別の状態または観測可能な値を引き起こしうるという関係を表すルール型。接続記号can-causeは因果遷移の不確実性を残す。",
+      "source_pdf_pages": [
+        159,
+        160
+      ],
+      "source_unit_ids": [
+        "u0159-005",
+        "u0159-009",
+        "u0160-003"
+      ],
+      "conceptual_category": "rule_type",
+      "decision": "accept",
+      "review_reason": "159の図と160本文は、内部状態の式から別の状態または観測可能な値の式へのルールを記述する。can-causeは未知要因に依存する不確実性を明示するため、確定的因果へ変更しない。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "discrepancy",
+      "ja": "逸脱",
+      "definition_ja": "監視が出力する、システムの異常な振る舞いの指標。原因や故障の同定ではなく、観測値と規準の差を分類した結果である。",
+      "source_pdf_pages": [
+        150,
+        160,
+        161,
+        162
+      ],
+      "source_unit_ids": [
+        "u0150-014",
+        "u0160-009",
+        "u0160-010",
+        "u0160-011",
+        "u0161-003",
+        "u0161-005",
+        "u0162-013",
+        "u0162-016"
+      ],
+      "conceptual_category": "knowledge_role",
+      "decision": "accept",
+      "review_reason": "150および160で決定カテゴリ・原因故障との区別が明記され、161・162で差の分類結果として出力される。訳語「逸脱」はその役割を保持する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "difference",
+      "ja": "差",
+      "definition_ja": "監視の比較推論が、観測した所見と規準を比較して生成する差の記述。分類後の逸脱とは異なる中間ロール。",
+      "source_pdf_pages": [
+        161,
+        162
+      ],
+      "source_unit_ids": [
+        "u0161-004",
+        "u0161-009",
+        "u0162-011",
+        "u0162-016"
+      ],
+      "conceptual_category": "knowledge_role",
+      "decision": "accept",
+      "review_reason": "161の比較推論が返す差の記述と、162の分類入力ロールを確認。逸脱クラスへ分類される前の中間結果である。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "historical data",
+      "ja": "過去のデータ",
+      "definition_ja": "以前の監視サイクルなどで収集され、新たな差を逸脱クラスへ分類する際に用いられるデータ。",
+      "source_pdf_pages": [
+        160,
+        161,
+        162
+      ],
+      "source_unit_ids": [
+        "u0160-009",
+        "u0160-010",
+        "u0161-003",
+        "u0161-004",
+        "u0162-014",
+        "u0162-016"
+      ],
+      "conceptual_category": "knowledge_role",
+      "decision": "accept",
+      "review_reason": "160のタスク入力定義、161の前回サイクルのデータという文字列、162の同一差と急減の比較例を確認。過去データを用いた判定という機能を保持する。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "model-driven monitoring",
+      "ja": "モデル駆動型監視",
+      "definition_ja": "システムが主導権をもち、選択したパラメータの値を能動的に取得し、予期される値と比較する監視手法。通常は定期的に実行する。",
+      "source_pdf_pages": [
+        162
+      ],
+      "source_unit_ids": [
+        "u0162-018"
+      ],
+      "conceptual_category": "method_name",
+      "draft_definition_ja": "システムが主導権をもち、規則的な時点で選択したパラメータの値を能動的に取得して検査する監視手法。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "162はシステム主導の取得と期待値の検査を定義し、定期実行はtypicallyと限定している。通常の実行形態を必須条件へ強めないよう「通常は」を加えた。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "hard requirement",
+      "ja": "ハード要求",
+      "definition_ja": "外部から与えられる要求のうち、満たす必要があるもの。操作化すると、通常はシステムに内在する限界を表す制約と同じ役割・表現をもつが、両者の出自は区別する。",
+      "source_pdf_pages": [
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "source_unit_ids": [
+        "u0163-009",
+        "u0163-011",
+        "u0163-020",
+        "u0164-003",
+        "u0164-006",
+        "u0164-008",
+        "u0165-004",
+        "u0166-008",
+        "u0167-003",
+        "u0168-004"
+      ],
+      "conceptual_category": "synthesis_construct",
+      "draft_definition_ja": "外部から与えられる要求のうち、満たす必要があるもの。操作化後は、システムに内在する限界を表す制約と同様の役割と表現をもつが、出自は区別する。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "163の外部要求と内部制約の区別、165の満たす必要がある要求という文字列を確認。同じ役割・表現であることはtypicallyなので「通常」を補った。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "soft requirement",
+      "ja": "ソフト要求",
+      "definition_ja": "外部から与えられる要求のうち、選好として扱うもの。要求の操作化によって、候補設計の望ましさを比較するための表現となる。",
+      "source_pdf_pages": [
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "source_unit_ids": [
+        "u0163-005",
+        "u0163-007",
+        "u0163-020",
+        "u0164-003",
+        "u0164-006",
+        "u0165-004",
+        "u0166-013",
+        "u0167-003",
+        "u0167-016",
+        "u0168-004"
+      ],
+      "conceptual_category": "synthesis_construct",
+      "decision": "accept",
+      "review_reason": "163・164の外部要求と内部選好の区別、165・168の選好として用いるという文字列に一致する。必須条件であるハード要求と混同しない。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "system structure",
+      "ja": "システム構造",
+      "definition_ja": "合成タスクで構成するシステムの構造。物理的な人工物、計画、スケジュール、割当ての集合などを指し、その記述がタスクの出力となる。",
+      "source_pdf_pages": [
+        163,
+        164,
+        165,
+        166
+      ],
+      "source_unit_ids": [
+        "u0163-017",
+        "u0163-018",
+        "u0163-019",
+        "u0163-020",
+        "u0164-003",
+        "u0164-004",
+        "u0164-007",
+        "u0165-003",
+        "u0165-004",
+        "u0166-007",
+        "u0166-011",
+        "u0166-016"
+      ],
+      "conceptual_category": "synthesis_construct",
+      "draft_definition_ja": "合成タスクが構成するシステムの記述。物理的人工物、計画、スケジュール、割当ての集合などを含む。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "163は合成されるシステムを列挙し、164・165はその記述を出力としている。システム構造そのものと出力される記述を無条件に同一視しない定義へ修正した。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "assembly",
+      "ja": "組立体",
+      "definition_ja": "構成要素を組み合わせた全体。構成設計では、あらかじめ定義された構成要素を用いて要求と制約を満たす組立体を求め、その出力は構成要素と具体化されたパラメータ値から成る。構成要素との関係は部分全体関係である。",
+      "source_pdf_pages": [
+        166,
+        167
+      ],
+      "source_unit_ids": [
+        "u0166-020",
+        "u0166-021",
+        "u0166-023",
+        "u0167-003",
+        "u0167-005",
+        "u0167-006"
+      ],
+      "conceptual_category": "configuration_construct",
+      "draft_definition_ja": "構成設計で、あらかじめ定義された構成要素を組み合わせ、パラメータに具体的な値を与えたもの。構成要素とは部分全体関係にある。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "166では構成要素からなる全体、167では具体化されたパラメータ値を含む出力として記述される。組立体一般の定義と完成出力の条件を区別し、部分全体関係を保持した。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "component",
+      "ja": "構成要素",
+      "definition_ja": "構成設計では、組立体を構成する部分。例えば、エレベータのかごやコンピュータのハードディスク。下位型ではない。",
+      "source_pdf_pages": [
+        163,
+        166,
+        167
+      ],
+      "source_unit_ids": [
+        "u0163-008",
+        "u0163-012",
+        "u0166-020",
+        "u0166-023",
+        "u0166-024",
+        "u0167-003",
+        "u0167-005"
+      ],
+      "conceptual_category": "configuration_construct",
+      "decision": "accept",
+      "review_reason": "166の明示定義は組立体の一部であり、エレベータのかごとハードディスクの例がある。上位型・下位型関係ではない。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "parameter",
+      "ja": "パラメータ",
+      "definition_ja": "監視では、現在値が異常検出に関わる実体。構成設計では、構成要素または組立体の特性を表す項目。",
+      "source_pdf_pages": [
+        160,
+        161,
+        162,
+        167
+      ],
+      "source_unit_ids": [
+        "u0160-008",
+        "u0160-009",
+        "u0161-004",
+        "u0161-007",
+        "u0161-008",
+        "u0162-007",
+        "u0162-018",
+        "u0167-003",
+        "u0167-005",
+        "u0167-006"
+      ],
+      "conceptual_category": "domain_construct",
+      "decision": "accept",
+      "review_reason": "160の監視定義と167の構成要素または組立体の特性という定義を照合。観測した具体値と、その値をもつ項目を混同しない。",
+      "translation_decision": "retain_draft_ja"
+    },
+    {
+      "en": "design extension",
+      "ja": "設計の拡張",
+      "definition_ja": "現在の設計に追加する、ある設計要素に対する一つの新たな値。構成設計の提案修正法で提案され、設計に加えた後で制約への適合が検証される。",
+      "source_pdf_pages": [
+        167,
+        168
+      ],
+      "source_unit_ids": [
+        "u0167-010",
+        "u0167-011",
+        "u0167-014",
+        "u0168-004"
+      ],
+      "conceptual_category": "design_extension_role",
+      "draft_definition_ja": "現在の設計に新たな設計要素の値を追加すること。構成設計の提案修正法で提案され、制約に照らして検証される。",
+      "decision": "accept_with_definition_revision",
+      "review_reason": "168のextensionはa single new value for a design elementであり、新たな設計要素そのものを必ず追加するという意味ではない。新しい値を表す出力ロールとして定義し、167の拡張提案・検証の手順と整合させた。",
+      "translation_decision": "retain_draft_ja"
+    }
+  ],
+  "decision_counts": {
+    "accept": 17,
+    "accept_with_definition_revision": 9,
+    "reject": 0
+  },
+  "unresolved": [],
+  "scope_note": "既存glossaryおよびcorpusは変更せず、採否と定義修正案のみを記録。",
+  "completed_at": "2026-11-30T09:46:42.135642+00:00"
+}

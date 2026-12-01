@@ -1,0 +1,2319 @@
+{
+  "packet_id": "pp241-252",
+  "page_start": 241,
+  "page_end": 252,
+  "source_words": 4548,
+  "target_ids": [
+    "u0241-001",
+    "u0241-002",
+    "u0241-003",
+    "u0241-004",
+    "u0241-005",
+    "u0241-006",
+    "u0241-007",
+    "u0242-001",
+    "u0242-002",
+    "u0242-003",
+    "u0242-004",
+    "u0242-005",
+    "u0242-006",
+    "u0242-007",
+    "u0242-008",
+    "u0242-009",
+    "u0242-010",
+    "u0242-011",
+    "u0242-012",
+    "u0242-013",
+    "u0242-014",
+    "u0242-015",
+    "u0242-016",
+    "u0242-017",
+    "u0242-018",
+    "u0242-019",
+    "u0242-020",
+    "u0242-021",
+    "u0243-001",
+    "u0243-002",
+    "u0243-003",
+    "u0243-004",
+    "u0243-005",
+    "u0243-006",
+    "u0243-007",
+    "u0243-008",
+    "u0243-009",
+    "u0243-010",
+    "u0243-011",
+    "u0243-012",
+    "u0243-013",
+    "u0243-014",
+    "u0243-015",
+    "u0243-016",
+    "u0243-017",
+    "u0243-018",
+    "u0243-019",
+    "u0244-001",
+    "u0244-002",
+    "u0244-003",
+    "u0244-004",
+    "u0244-005",
+    "u0244-006",
+    "u0244-007",
+    "u0244-008",
+    "u0244-009",
+    "u0244-010",
+    "u0244-011",
+    "u0244-012",
+    "u0244-013",
+    "u0244-014",
+    "u0244-015",
+    "u0244-016",
+    "u0245-001",
+    "u0245-002",
+    "u0245-003",
+    "u0245-004",
+    "u0245-005",
+    "u0245-006",
+    "u0245-007",
+    "u0245-008",
+    "u0245-009",
+    "u0245-010",
+    "u0245-011",
+    "u0245-012",
+    "u0245-013",
+    "u0245-014",
+    "u0245-015",
+    "u0245-016",
+    "u0245-017",
+    "u0245-018",
+    "u0245-019",
+    "u0245-020",
+    "u0246-001",
+    "u0246-002",
+    "u0246-003",
+    "u0246-004",
+    "u0246-005",
+    "u0246-006",
+    "u0246-007",
+    "u0246-008",
+    "u0247-001",
+    "u0247-002",
+    "u0247-003",
+    "u0247-004",
+    "u0247-005",
+    "u0247-006",
+    "u0247-007",
+    "u0247-008",
+    "u0247-009",
+    "u0247-010",
+    "u0247-011",
+    "u0247-012",
+    "u0247-013",
+    "u0247-014",
+    "u0247-015",
+    "u0247-016",
+    "u0247-017",
+    "u0247-018",
+    "u0247-019",
+    "u0247-020",
+    "u0247-021",
+    "u0247-022",
+    "u0247-023",
+    "u0247-024",
+    "u0247-025",
+    "u0248-001",
+    "u0248-002",
+    "u0248-003",
+    "u0248-004",
+    "u0248-005",
+    "u0248-006",
+    "u0248-007",
+    "u0248-008",
+    "u0248-009",
+    "u0249-001",
+    "u0249-002",
+    "u0249-003",
+    "u0249-004",
+    "u0249-005",
+    "u0249-006",
+    "u0249-007",
+    "u0249-008",
+    "u0249-009",
+    "u0249-010",
+    "u0249-011",
+    "u0249-012",
+    "u0249-013",
+    "u0249-014",
+    "u0249-015",
+    "u0249-016",
+    "u0249-017",
+    "u0249-018",
+    "u0249-019",
+    "u0249-020",
+    "u0249-021",
+    "u0249-022",
+    "u0249-023",
+    "u0249-024",
+    "u0249-025",
+    "u0249-026",
+    "u0249-027",
+    "u0249-028",
+    "u0249-029",
+    "u0250-001",
+    "u0250-002",
+    "u0250-003",
+    "u0250-004",
+    "u0250-005",
+    "u0250-006",
+    "u0250-007",
+    "u0250-008",
+    "u0250-009",
+    "u0250-010",
+    "u0250-011",
+    "u0250-012",
+    "u0250-013",
+    "u0250-014",
+    "u0250-015",
+    "u0250-016",
+    "u0250-017",
+    "u0250-018",
+    "u0250-019",
+    "u0250-020",
+    "u0250-021",
+    "u0250-022",
+    "u0250-023",
+    "u0250-024",
+    "u0250-025",
+    "u0250-026",
+    "u0250-027",
+    "u0250-028",
+    "u0250-029",
+    "u0250-030",
+    "u0250-031",
+    "u0250-032",
+    "u0250-033",
+    "u0250-034",
+    "u0250-035",
+    "u0250-036",
+    "u0250-037",
+    "u0251-001",
+    "u0251-002",
+    "u0251-003",
+    "u0251-004",
+    "u0251-005",
+    "u0251-006",
+    "u0251-007",
+    "u0251-008",
+    "u0251-009",
+    "u0251-010",
+    "u0251-011",
+    "u0251-012",
+    "u0251-013",
+    "u0251-014",
+    "u0251-015",
+    "u0251-016",
+    "u0251-017",
+    "u0251-018",
+    "u0251-019",
+    "u0251-020",
+    "u0252-001",
+    "u0252-002",
+    "u0252-003",
+    "u0252-004",
+    "u0252-005",
+    "u0252-006",
+    "u0252-007",
+    "u0252-008",
+    "u0252-009",
+    "u0252-010",
+    "u0252-011",
+    "u0252-012",
+    "u0252-013",
+    "u0252-014",
+    "u0252-015",
+    "u0252-016",
+    "u0252-017",
+    "u0252-018",
+    "u0252-019",
+    "u0252-020",
+    "u0252-021",
+    "u0252-022",
+    "u0252-023",
+    "u0252-024",
+    "u0252-025",
+    "u0252-026",
+    "u0252-027",
+    "u0252-028",
+    "u0252-029",
+    "u0252-030",
+    "u0252-031",
+    "u0252-032",
+    "u0252-033",
+    "u0252-034",
+    "u0252-035",
+    "u0252-036",
+    "u0252-037",
+    "u0252-038",
+    "u0252-039",
+    "u0252-040",
+    "u0252-041",
+    "u0252-042"
+  ],
+  "context_before": [
+    {
+      "id": "u0240-014",
+      "page": 240,
+      "en": "communicating devices to “talk to,” “negotiate,” “make decisions,” and “cooperate” with each other over the low-voltage grid and other media. This enables radically new approaches to utility applications. We use this concept to achieve distributed load management in a novel fashion: by a cooperating “society of intelligent devices.” Knowledge plus communication are the ingredients of intelligence in systems.",
+      "context_only": true
+    },
+    {
+      "id": "u0240-015",
+      "page": 240,
+      "en": "Every device or load, such as heaters, radiators, and boilers in a household, is represented by a software agent responsible for efficient and optimal use of energy, while taking the customer preferences into account. We call these agents Homebots. A key idea is that the communication and cooperation between devices for the purpose of load management takes the form of a computational market where they can buy and sell power demand. Individual equipment agents communicate and negotiate, in a free-market bidding-like manner, to achieve energy and cost savings for both the utility and the customer. The market models adapted from business, such as auctions, offer promising concepts to automatically manage large distributed technical systems. This is a decentralized way to reduce unwanted peak loads.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0241-001",
+      "page": 241,
+      "kind": "running_header",
+      "en": "Chapter 9",
+      "en_sha256": "dba9b2bebb6be0feabec62e8dfe834330ccc3acf9a6a3618ec659e00f43a8e28",
+      "protected": false
+    },
+    {
+      "id": "u0241-002",
+      "page": 241,
+      "kind": "page_number",
+      "en": "224",
+      "en_sha256": "84a5092e4a5b6fe968fd523fb2fc917dbffae44105f82b6b94c8ed5b9a800223",
+      "protected": true
+    },
+    {
+      "id": "u0241-003",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "Informally, the task distribution over agents is as follows. To begin with, a software agent representing the utility (say, at the level of a transformer station) announces the start of a load management action to the customer agents (which may represent a smart electricity meter in a household or plant, or equipment beyond that such as radiators). For example, if its goal is to reduce current energy consumption, it may offer a price or tariff different from the usual one. The customer agents then determine to what extent they are interested in participating in the load management action. This is based on the customer’s preferences and is, of course, also changeable and programmable by the customer. On this basis, the customer agents prepare bids to sell some power (that is: to postpone or reduce energy use) in return for a financial rebate as offered by the utility, cf. Figure 9.5.",
+      "en_sha256": "3d40fe32ad591f9bf430d3551774ace6db064cf586501e0b7b60360f219bda67",
+      "protected": false
+    },
+    {
+      "id": "u0241-004",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "The totality of bids is then assessed in an auction as in a free competitive market. The auction results in a reallocation of the available power. In our system, power is treated as any resource or commodity that is traded on a market. In a load management action there is a certain (limited) supply of it. Both the utility and the customer agents also have a certain demand for it, for which they are willing to pay a certain price. How much everyone gets, and at what price, is determined automatically in the auction.",
+      "en_sha256": "67ec6b39e83d6ed5d7b8ff01d82aae93e06118b7974b2289447827dc1ff3623c",
+      "protected": false
+    },
+    {
+      "id": "u0241-005",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "In realizing an auction on the computer, we employ long-established formal theory on the functioning of competitive markets, which is available from economic science (especially from the field known as micro-economic theory). Customer preferences are in this framework expressed in terms of so-called utility functions. They represent the value for the customer for getting a certain amount of power in a numerical way: the higher the number, the higher the demand. Due to its rigorous mathematical form, this theory is readily adaptable for implementation on a computer. The corresponding algorithms that calculate the market equilibrium have been adapted from numerical analysis and optimization (since market mechanisms can be reformulated as a kind of optimum search problems).",
+      "en_sha256": "447787949863d1ee3ced12ff7d24391eb45d0c2c7d25743bfeb5bf6edd119cd1",
+      "protected": false
+    },
+    {
+      "id": "u0241-006",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "Market negotiation and computation continues until a market equilibrium is established. This is the case when supply becomes equal to demand in the auction process. Then, each participating agent achieves the best possible deal in terms of obtaining power use versus spending financial budget. Economic market equilibrium can be shown to correspond to the optimum allocation of available power over all involved equipment agents. No agent will then gain any further by buying or selling power, and so the load management action as a market process is completed.",
+      "en_sha256": "4c4afbc19681a48cd10ef7675eb7db2f502d2b4d9f6a452f07c7309ab09635d9",
+      "protected": false
+    },
+    {
+      "id": "u0241-007",
+      "page": 241,
+      "kind": "paragraph",
+      "en": "After the auction has been completed, its outcomes — that is, the allocation of power corresponding to the market equilibrium — are awarded and communicated to all agents involved. Next, the loads are scheduled in accordance with the awarded power over some agreed period (say, the next hour). This is implemented through appropriate on/off switching of the involved loads, whereby telecommunication over the power line will play a role. Finally, agreed results as well as implemented outcomes are monitored by all parties, providing a database of the facts needed in the contracts between utility and customer. This whole process is carried out automatically.",
+      "en_sha256": "ffc05b16b2394f77c12b58a24729e63b1b0067003fb92f7c3655399b2e9c2adb",
+      "protected": false
+    },
+    {
+      "id": "u0242-001",
+      "page": 242,
+      "kind": "running_header",
+      "en": "Modelling Communication Aspects",
+      "en_sha256": "0da270e6ee60453e830d3327bf14ec8e1862feee39b795c5f3854a9bd822b52c",
+      "protected": false
+    },
+    {
+      "id": "u0242-002",
+      "page": 242,
+      "kind": "page_number",
+      "en": "225",
+      "en_sha256": "0e6523810856a138a75dec70a9cf3778a5c70b83ac915f22c33f05db97cb3e68",
+      "protected": true
+    },
+    {
+      "id": "u0242-003",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Utility",
+      "en_sha256": "9450d833fa7707c73e6a08d3631b14ae4023721b11475f1bda7afdfe9fc89649",
+      "protected": false
+    },
+    {
+      "id": "u0242-004",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Customer",
+      "en_sha256": "bf3763383aaf43069885db20b386631c6d5d8b8481df2a26769e9de5fe2f9c82",
+      "protected": false
+    },
+    {
+      "id": "u0242-005",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Announce",
+      "en_sha256": "2ab52f923e088d0b4600648681bc02ba7882976c53c6fd8ef086ff2af7251696",
+      "protected": false
+    },
+    {
+      "id": "u0242-006",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Express Preferences",
+      "en_sha256": "04ca49376c10c31948cff07f1e1e619305183f2a786496cb3b1febda4af7576a",
+      "protected": false
+    },
+    {
+      "id": "u0242-007",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "C O M M U N I C A T E",
+      "en_sha256": "072803d3dfe2f3db8ebd6798ff9aae634bf59c0e5db504dc45598b4f34bda0c8",
+      "protected": false
+    },
+    {
+      "id": "u0242-008",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Bid",
+      "en_sha256": "a30b5d49bea47f1e139adc5a21c524bf25ab23169e3ac8c8f0e8a302a3dd3de8",
+      "protected": false
+    },
+    {
+      "id": "u0242-009",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Assess",
+      "en_sha256": "b7629cecee74de732c203019eb744cbca8f67a67c4e39575063e2e5c282094cf",
+      "protected": false
+    },
+    {
+      "id": "u0242-010",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Award",
+      "en_sha256": "857cb84b487c70fbc1805def19851cb2f62e68fed4481045277aa4f974840ded",
+      "protected": false
+    },
+    {
+      "id": "u0242-011",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Schedule",
+      "en_sha256": "f4830a1dae2980447c716bd4b5779b7013575ef09f70ef4731457218792487b3",
+      "protected": false
+    },
+    {
+      "id": "u0242-012",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Implement",
+      "en_sha256": "c7a2b3bc051ae2eff75f6ed2dc13bdd9afbe8d9b6c3f0c86d3ae7cb2496256d3",
+      "protected": false
+    },
+    {
+      "id": "u0242-013",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Monitor",
+      "en_sha256": "4c2e1df4570bebd69829cce149ba6421d1589b3d7cfab3c833e921b9da0798f2",
+      "protected": false
+    },
+    {
+      "id": "u0242-014",
+      "page": 242,
+      "kind": "figure_label",
+      "en": "Monitor",
+      "en_sha256": "4c2e1df4570bebd69829cce149ba6421d1589b3d7cfab3c833e921b9da0798f2",
+      "protected": false
+    },
+    {
+      "id": "u0242-015",
+      "page": 242,
+      "kind": "caption",
+      "en": "Figure 9.6 Dialogue diagram of the Homebots system: tasks in the power auction for electricity load management, with their communication links.",
+      "en_sha256": "80eb24fe5a4ce702afd1e2b6611fef17ef3a08276f13420fbc431ea99bcd0b4e",
+      "protected": false
+    },
+    {
+      "id": "u0242-016",
+      "page": 242,
+      "kind": "heading",
+      "en": "9.3.3 Homebots Agent Communication Plan",
+      "en_sha256": "059dfbdef5b5a0b048b2ac5ca52f43a877392227be10e8b7e8d0336043a95e1a",
+      "protected": false
+    },
+    {
+      "id": "u0242-017",
+      "page": 242,
+      "kind": "paragraph",
+      "en": "This informal task description leads us to a top view of the communication plan in the Homebots system in a straightforward way, as seen in the dialogue diagram of Figure 9.6. The important transactions, with their input/output information objects, in this announce-bid-award computational market scheme are the following:",
+      "en_sha256": "b479cc72d9c088d9fb43396078b1168e986abcbfbd8d341c08099c89694ce3a1",
+      "protected": false
+    },
+    {
+      "id": "u0242-018",
+      "page": 242,
+      "kind": "paragraph",
+      "en": "1. kickoff the auction: sends a trigger signal to the customer agents to commence a load management action;",
+      "en_sha256": "4e55d89e42dcec6d0ff9208a1aa4a578f4e3a6f9e3032cd40ca55fc5c393cc9c",
+      "protected": false
+    },
+    {
+      "id": "u0242-019",
+      "page": 242,
+      "kind": "paragraph",
+      "en": "2. submit the bids: transmits the bids from the customer agents to the auctioneer for further processing;",
+      "en_sha256": "5aa14f97f16310d22f855149900dc0bef5361799079aede542b337c457a4db0e",
+      "protected": false
+    },
+    {
+      "id": "u0242-020",
+      "page": 242,
+      "kind": "paragraph",
+      "en": "3. present the awarded power allocation: informs the customer agents about the results of the auction;",
+      "en_sha256": "25796b766de9fde7a393c99f5890d2bfa549bd870dd180a56aab55890ce76ac7",
+      "protected": false
+    },
+    {
+      "id": "u0242-021",
+      "page": 242,
+      "kind": "paragraph",
+      "en": "4. present the associated real-time schedule: provides the customer agents with the calculated schedule that implements the awarded allocation;",
+      "en_sha256": "4047e90110cb321a96685d0461fc8e51ac367af53432231719bf821135a860de",
+      "protected": false
+    },
+    {
+      "id": "u0243-001",
+      "page": 243,
+      "kind": "running_header",
+      "en": "Chapter 9",
+      "en_sha256": "dba9b2bebb6be0feabec62e8dfe834330ccc3acf9a6a3618ec659e00f43a8e28",
+      "protected": false
+    },
+    {
+      "id": "u0243-002",
+      "page": 243,
+      "kind": "page_number",
+      "en": "226",
+      "en_sha256": "8f1f64db81c40ea10e1e9080c9ae60a7acb8925968c431ee16784dea9841c66f",
+      "protected": true
+    },
+    {
+      "id": "u0243-003",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "Auction Completed & Awards Communicated",
+      "en_sha256": "638f1e3e74f1aed649edcac4dbac5522da835ac6a5513f733d648db2d5d545d0",
+      "protected": false
+    },
+    {
+      "id": "u0243-004",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "Auction Running",
+      "en_sha256": "0748e1c2888d1f04d42a45525c59d7c6bfc850f43ab9fccc501a93923b52320d",
+      "protected": false
+    },
+    {
+      "id": "u0243-005",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "[Reduction need? Yes] /Announce & Kick-off",
+      "en_sha256": "3d9f3e19e7976d95f44b50c99d5bcbec68e6e35cc2ee93d3943160b72ede68ff",
+      "protected": false
+    },
+    {
+      "id": "u0243-006",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "[Convergence? No] /Next Round",
+      "en_sha256": "3c82c3403a7ff59cb768d6141b367bfcfa115455f399d990d34f41cb66b57d82",
+      "protected": false
+    },
+    {
+      "id": "u0243-007",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "[Convergence? Yes] /Award & Present",
+      "en_sha256": "121a184172a9dcab0e5040e32671e17fc1b8b17252534b27f83bf576216ded41",
+      "protected": false
+    },
+    {
+      "id": "u0243-008",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "[Interested? Yes] /Express Preferences",
+      "en_sha256": "0ed783babffa4a2bbf7c3e679495d5a0b33e9d122eeb77103c1dc61604780eb7",
+      "protected": false
+    },
+    {
+      "id": "u0243-009",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "[Interested? No] /Opt out",
+      "en_sha256": "2f5dde00c0c2fbd9e2cebab862bc4d6462a32e7866a6fb5dae819448be67b503",
+      "protected": false
+    },
+    {
+      "id": "u0243-010",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "Resource Allocation Computed",
+      "en_sha256": "97d77cae3938617c3583a155f44580540e80d4a042e4636799ecc6733fa9ec48",
+      "protected": false
+    },
+    {
+      "id": "u0243-011",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "Preferences Calculated",
+      "en_sha256": "c27f769177dfed667c645bd810ce6d93349873bc2e0357bf08f87b1f5c13c116",
+      "protected": false
+    },
+    {
+      "id": "u0243-012",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "Opted Out",
+      "en_sha256": "21fc40ed535118b30f7875dfe02121d714570fc2cc2d67a58c3e49555c2d0618",
+      "protected": false
+    },
+    {
+      "id": "u0243-013",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "[Power Need?] /Bid & Submit",
+      "en_sha256": "b9f89fd66ef9562fff9039170d745b11b1c40f75fb5b43e692eefee9ac3214c4",
+      "protected": false
+    },
+    {
+      "id": "u0243-014",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "[Bids Received?] /Assess",
+      "en_sha256": "82132c7c21ca5ff7afe945c52d48bf98d35b899e672dcfa8a63fccbab31d66b3",
+      "protected": false
+    },
+    {
+      "id": "u0243-015",
+      "page": 243,
+      "kind": "figure_label",
+      "en": "Bid Submitted",
+      "en_sha256": "9f88d902bcdc9199e8f5b3080ec7cc27808e0c216227bed97f090ef73762d5fd",
+      "protected": false
+    },
+    {
+      "id": "u0243-016",
+      "page": 243,
+      "kind": "caption",
+      "en": "Figure 9.7 Communication plan control in the auction process of the Homebots system in state diagram form. The UML state-diagram notation has been used here.",
+      "en_sha256": "0287a14cfc4ffa8b2cf207f4238df1b6f3896d2473001470bde19ee648442d57",
+      "protected": false
+    },
+    {
+      "id": "u0243-017",
+      "page": 243,
+      "kind": "paragraph",
+      "en": "5. receive the resulting real-time implementation data: transmits the actual metering data. This is needed for billing as well as for assessment of the need for further load management actions.",
+      "en_sha256": "3dd550834a3e00a2feda81e127d900b396791b8e1084580feac885d5b4c7ac04",
+      "protected": false
+    },
+    {
+      "id": "u0243-018",
+      "page": 243,
+      "kind": "paragraph",
+      "en": "For simplicity, we have given the simplest possible task distribution and agent architecture. Other architectures and scenarios are very well possible. For example, it is probably preferable to separate the utility agent (representing the interests of the utility) from the actual auctioneer agent supervising the bidding process. In large-scale applications, customer agents will be hierarchically ordered. The initiative of various tasks can also be different. In so-called direct load management, the initiative to an auction lies with the utility agent, but in indirect load management the customer may take the initiative, though within a pre-set contractual framework. Also, the scheduling task can be allocated to agents in different ways. The computational market approach is very flexible in this respect. Figure 9.6 thus only intends to show the basics of a power load management scenario.",
+      "en_sha256": "a1c19b5921e46682c242c26b3a42f56fe9950a98606d21241f8f58c8c3543ee8",
+      "protected": false
+    },
+    {
+      "id": "u0243-019",
+      "page": 243,
+      "kind": "paragraph",
+      "en": "In this basic scenario, control within the communication plan is straightforward, as it follows the information flow from the subtasks. The top-level control is shown in Figure 9.7 with the help of a state diagram. Information about the UML state diagrams can be found in Section 14.3. As an notational extension, agent task-transaction pairs are indicated by an ampersand (Announce & Kick-off, Bid & Submit, Award & Present). Only the auction part of the load management action has been given in the figure. Generally, a state-based representation is convenient, as the formal semantics of agent communication languages such as KQML and FIPA-ACL is based upon agent states.",
+      "en_sha256": "a45370267474f65964ba4453f81ea1f605d08d6bbe4a8a8626ba680b3a00224d",
+      "protected": false
+    },
+    {
+      "id": "u0244-001",
+      "page": 244,
+      "kind": "running_header",
+      "en": "Modelling Communication Aspects",
+      "en_sha256": "0da270e6ee60453e830d3327bf14ec8e1862feee39b795c5f3854a9bd822b52c",
+      "protected": false
+    },
+    {
+      "id": "u0244-002",
+      "page": 244,
+      "kind": "page_number",
+      "en": "227",
+      "en_sha256": "dfe62e836a0a6f2633422230c81287700a56e2639652c73f264e6562220c207a",
+      "protected": true
+    },
+    {
+      "id": "u0244-003",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "identifier & name",
+      "en_sha256": "30fc05acf8efe1b0b26f011efdf9480366f7666d2d8f917b8e6f8a05e82e8015",
+      "protected": false
+    },
+    {
+      "id": "u0244-004",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "communication plan",
+      "en_sha256": "12e67542b614d4782338d879a0661bc5c2632e0a2b042042bbde29596bd1c3e1",
+      "protected": false
+    },
+    {
+      "id": "u0244-005",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "agents involved",
+      "en_sha256": "48e76fb6682c2db2ddfaffae2926b980b8c60f37ca84a3d553225cbfe296934d",
+      "protected": false
+    },
+    {
+      "id": "u0244-006",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "TRANSACTION",
+      "en_sha256": "8dadb567dfbbd7cd6b2b77cb6d2328b3a290a3db38099b805ecdc924a2a7427d",
+      "protected": false
+    },
+    {
+      "id": "u0244-007",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "constraints",
+      "en_sha256": "e225063b944e4b1d9f7de7e824d9a757bb24aafb2b76187af8cebd0ca2e94929",
+      "protected": false
+    },
+    {
+      "id": "u0244-008",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "information objects",
+      "en_sha256": "c9902112654069777ea6b39d70d43757da792faa229444dd7112aab96e48df8b",
+      "protected": false
+    },
+    {
+      "id": "u0244-009",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "information exchange specification",
+      "en_sha256": "68804da363c378364823a3f0bc37905f80296424eefd5eabab1b149a066bfb66",
+      "protected": false
+    },
+    {
+      "id": "u0244-010",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "Figure 9.8 The components that together specify a transaction in the CommonKADS communication model.",
+      "en_sha256": "7e73dc102c8a0e52365bc01b369f5c7405bc0c436a39a2fc1ef0caac8e3d3dfb",
+      "protected": false
+    },
+    {
+      "id": "u0244-011",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "9.4",
+      "en_sha256": "2b640621567d2a99502a5360c501dabf48c83144bda7829b9f7378f357b452fb",
+      "protected": true
+    },
+    {
+      "id": "u0244-012",
+      "page": 244,
+      "kind": "figure_label",
+      "en": "Transactions between Agents",
+      "en_sha256": "e20355ab95e34ccf7521ecaba25e5d72ac62c7ccb9328480b1c9cc888a34287e",
+      "protected": false
+    },
+    {
+      "id": "u0244-013",
+      "page": 244,
+      "kind": "paragraph",
+      "en": "When we have finished the communication plan, we have the agent-to-agent dialogue, in terms of the transactions that form the communicative go-betweens linking two tasks. At this point, we do have the set of transactions, the related communication flow of information objects, and the control over the transactions. However, we have not yet specified much about the individual transactions themselves, other than that they have an identifier and name stating what their communicative purpose is. Hence, the second layer of the communication model contains a description of the properties of individual transactions.",
+      "en_sha256": "3f3ad2afb26b53fab41ad67eaf09eebc96a4b50a335b922f46909757e437b725",
+      "protected": false
+    },
+    {
+      "id": "u0244-014",
+      "page": 244,
+      "kind": "heading",
+      "en": "9.4.1 Specification of Individual Transactions",
+      "en_sha256": "b77fa77fb8cb75b190f0dc61b93fccaed9ab7cb27f7c8bc5f9248329347b4192",
+      "protected": false
+    },
+    {
+      "id": "u0244-015",
+      "page": 244,
+      "kind": "paragraph",
+      "en": "The elements needed to specify an individual transaction are shown in Figure 9.8. For the specification itself we can use the transaction description (worksheet CM-1) displayed in Table 9.2. Most of it is rather self-explanatory. Collecting all this information within a single worksheet helps to make the transaction description self-contained, and thus more suitable for inspection and review.",
+      "en_sha256": "57cb64c1492d781c4fc08a79f72146a05b10fe65710e970d289c300082014d15",
+      "protected": false
+    },
+    {
+      "id": "u0244-016",
+      "page": 244,
+      "kind": "paragraph",
+      "en": "If the communication plan has been properly constructed, some components of the transaction description easily follow from the dialogue diagram: in particular the name of the transaction, and the agents and tasks it links. In addition to a name, it is helpful to give a brief explanation of purpose and context of the transaction. The heart of a transaction, of course, is transmitting some information object, and this is noted in the worksheet as the core information object (as we shall see later on, there may also be auxiliary, noncore",
+      "en_sha256": "9c63288eb5c76aba169da2955252719753583854096eb163e659873f1c3be293",
+      "protected": false
+    },
+    {
+      "id": "u0245-001",
+      "page": 245,
+      "kind": "running_header",
+      "en": "Chapter 9",
+      "en_sha256": "dba9b2bebb6be0feabec62e8dfe834330ccc3acf9a6a3618ec659e00f43a8e28",
+      "protected": false
+    },
+    {
+      "id": "u0245-002",
+      "page": 245,
+      "kind": "page_number",
+      "en": "228",
+      "en_sha256": "9d693eeee1d1899cbc50b6d45df953d3835acf28ee869879b45565fccc814765",
+      "protected": true
+    },
+    {
+      "id": "u0245-003",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "Communication model",
+      "en_sha256": "dd8ca5965fe9a49e8bc7802d44bf517725d996ee093210ef2d9fe328f39908b7",
+      "protected": false
+    },
+    {
+      "id": "u0245-004",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "Transaction Description Worksheet CM-1",
+      "en_sha256": "a9ae02e89b0f6bd26c38b71dd3c3063eea4f536b920bfff7dcead8414fcc47da",
+      "protected": false
+    },
+    {
+      "id": "u0245-005",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "TRANSACTION IDENTIFIER/NAME",
+      "en_sha256": "a2236873012b83c7109e39bb0575d3d73578255dee17a01f590421e6f7a437bb",
+      "protected": false
+    },
+    {
+      "id": "u0245-006",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "A transaction is to be defined for each information object that is output from some leaf task in the task model or in the knowledge model (i.e., a transfer function), and that must be communicated to another agent for use in its own tasks. The name must reflect, in a user-understandable way, what is done with this information object by the transaction. In addition to the name, give a brief explanation here of the purpose of the transaction.",
+      "en_sha256": "e51f979092f3b82c5b63e43f9b1c6d511dd886d60ee592166cc72df39c833208",
+      "protected": false
+    },
+    {
+      "id": "u0245-007",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "INFORMATION OBJECT",
+      "en_sha256": "12ad750b53a76bd554897c62dcf3a1630da4b3745d52f97f48ec0bf6e0fdb107",
+      "protected": false
+    },
+    {
+      "id": "u0245-008",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "Indicate the (core) information object, and between which two tasks it is to be transmitted.",
+      "en_sha256": "6c103b93a1716b0dc2445e8c28a3356cfe338a42e0ab5179e0ef8e8245fafed0",
+      "protected": false
+    },
+    {
+      "id": "u0245-009",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "AGENTS INVOLVED",
+      "en_sha256": "afd8aa88f3d49174e1c9c7b007c162b4708a6612e73f216860bc3dda808b1c74",
+      "protected": false
+    },
+    {
+      "id": "u0245-010",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "Indicate the agent that is sender of the information object, and the agent that is receiving it.",
+      "en_sha256": "4cc112a4d00ea721918255b00ae042b2aadbc14e9e0f02d3f29de8a0261aa475",
+      "protected": false
+    },
+    {
+      "id": "u0245-011",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "COMMUNICATION PLAN",
+      "en_sha256": "eaf319bce0565875f798a282e539e9d14afea197d3f2ff2476ab52677be238ac",
+      "protected": false
+    },
+    {
+      "id": "u0245-012",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "Indicate the communication plan of which this transaction is a component.",
+      "en_sha256": "0643e974b12fb996e71ef0c78f86d4dba54a3101b90451dbae36b1bc9afcfafb",
+      "protected": false
+    },
+    {
+      "id": "u0245-013",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "CONSTRAINTS",
+      "en_sha256": "7ceec0f95c2109feedc7ecdcca984a2e1c0b833a2bf015bab79c32c525b3c116",
+      "protected": false
+    },
+    {
+      "id": "u0245-014",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "Specify the requirements and (pre)conditions that must be fulfilled so that the transaction can be carried out. Sometimes, it is also useful to state post-conditions that are assumed to be valid after the transaction.",
+      "en_sha256": "24ce08f885d3cff9128be5907b6cc0a5043e34fd2d08eb292484b3078577ef00",
+      "protected": false
+    },
+    {
+      "id": "u0245-015",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "INFORMATION EXCHANGE SPECIFICATION",
+      "en_sha256": "77512739a9b1aedbf4e7e6de16325d8f594e6fa164869bd7017a28adbf2d31ee",
+      "protected": false
+    },
+    {
+      "id": "u0245-016",
+      "page": 245,
+      "kind": "figure_label",
+      "en": "Transactions can have an internal structure, in that they consist of several messages of different types, and/or handle additional supporting information objects such as explanation or help items. This is detailed in worksheet CM-2. At this point, only a reference or pointer needs to be given to a later info exchange spec.",
+      "en_sha256": "b102c9e26808911a1ecef3112b3bb4645fe78045ba7414c17795237c4c2ee725",
+      "protected": false
+    },
+    {
+      "id": "u0245-017",
+      "page": 245,
+      "kind": "caption",
+      "en": "Table 9.2 Worksheet CM-1: Specifying the transactions that make up the dialogue between two agents in the communication model.",
+      "en_sha256": "1915b82412e818ada495c35cd09062d718301f210db89c9e35b80107b4bd36e5",
+      "protected": false
+    },
+    {
+      "id": "u0245-018",
+      "page": 245,
+      "kind": "paragraph",
+      "en": "information items that have a facilitating role). Furthermore, we indicate the communication plan of which this transaction is a component. Note that this is of course trivial when there is only one communication plan. However, in multiagent systems, for example, there might be several communication plans covering different groups and types of agents.",
+      "en_sha256": "d827bfc38dec0dc5633d2f9d5921e898956df1fd1bd09691c5c7910d1382308a",
+      "protected": false
+    },
+    {
+      "id": "u0245-019",
+      "page": 245,
+      "kind": "paragraph",
+      "en": "The worksheet component concerning constraints is used to specify the preconditions that must be fulfilled before the transaction can be carried out. This might be various things, such as the availability of certain data measurements needed as input, a needed agent capability (e.g., sensory capabilities related to sound or vision) when relevant information comes in a certain form or medium, or the occurrence of an outside triggering event as is often the case in real-time embedded systems. Sometimes, it is also useful to state postconditions that are assumed to be valid after the transaction. In state administration and legal matters, it is usually assumed that “every citizen knows the law” in all its often intricate detail, whether this is actually true or not. Likewise, a transaction may simply suppose that a transmitted information object is correctly received and processed by the receiving agent, without actually asking for an acknowledgment. That this is a non-trivial postcondition, and therefore worth reflecting about in communication modelling, is something we all are familiar with from lost letters in both regular and electronic mail.",
+      "en_sha256": "577f5bd9cec81d1cb31cafe06862af5c7b6c6ca2945dee94fe58be86028e5aa6",
+      "protected": false
+    },
+    {
+      "id": "u0245-020",
+      "page": 245,
+      "kind": "paragraph",
+      "en": "The final component of a transaction description is called the information exchange specification. Basically, it gives the type, content and form of the message that “packages” the information object that is transmitted. In very simple cases, e.g., when only data strings",
+      "en_sha256": "0b09781f5d500792b484f0e75eb4508f65deb3d55ad8ffa57b1e4e2a723bc7dc",
+      "protected": false,
+      "continuation_to": "u0246-003"
+    },
+    {
+      "id": "u0246-001",
+      "page": 246,
+      "kind": "running_header",
+      "en": "Modelling Communication Aspects",
+      "en_sha256": "0da270e6ee60453e830d3327bf14ec8e1862feee39b795c5f3854a9bd822b52c",
+      "protected": false
+    },
+    {
+      "id": "u0246-002",
+      "page": 246,
+      "kind": "page_number",
+      "en": "229",
+      "en_sha256": "08490295488a1189099751ebeddb5992313dd2a831e07a92e66d196ddc261777",
+      "protected": true
+    },
+    {
+      "id": "u0246-003",
+      "page": 246,
+      "kind": "paragraph",
+      "en": "are exchanged between two systems, it can be sufficient to give the content of the message as a proposition or predicate statement here. However, it is well possible that a single transaction contains more than one message. For example, this occurs in a buying/selling negotiation task running between two parties. Then there is one transaction linking the buy and sell tasks, but this transaction has an internal structure consisting of a bid-react-rebid pattern of messages. Moreover, it is sometimes necessary to be able to state in what form or through which medium information in a transaction is conveyed. For all these reasons, the information exchange specification is usually not given directly as a basic component in worksheet CM-1, but a reference is given instead to a separate (worksheet) description. How to describe this detailed information exchange specification is discussed in the next section.",
+      "en_sha256": "4260e4261764308d6ddf2d45b2c1f86f62449505aab3b147a2963f41b65b9a82",
+      "protected": false,
+      "continuation_from": "u0245-020"
+    },
+    {
+      "id": "u0246-004",
+      "page": 246,
+      "kind": "heading",
+      "en": "9.5 Detailing the Information Exchange",
+      "en_sha256": "ee87954a481b2726f7816768d8549146b5d2b25bb9fb7c3dd8edfef806d7001f",
+      "protected": false
+    },
+    {
+      "id": "u0246-005",
+      "page": 246,
+      "kind": "paragraph",
+      "en": "After the communication plan and the transaction description, the information exchange specification constitutes the third layer of the communication model. It contains the lowest level of detail. As such, it provides several important inputs for the design model and associated knowledge system implementation, concerning agent communication protocols, messages, and human-computer interaction and interfacing.",
+      "en_sha256": "5c617a72b71769a1e2c7ddfd9e2120ccbcbfa6861de1da78b7ba6e2cc84eed63",
+      "protected": false
+    },
+    {
+      "id": "u0246-006",
+      "page": 246,
+      "kind": "heading",
+      "en": "9.5.1 Information Exchange Specification",
+      "en_sha256": "e0b7f248e124c61ca54297b46b92f9f539530a5ea0a74f26ba5afbbc35a0b46e",
+      "protected": false
+    },
+    {
+      "id": "u0246-007",
+      "page": 246,
+      "kind": "paragraph",
+      "en": "An information exchange specification refines the transaction description discussed previously, in two ways. First, it gives the internal message typing and structure of the transaction. Second, it gives syntactic form and medium information about the messages. This is done by means of a separate information exchange specification (worksheet CM-2), given in Table 9.3.",
+      "en_sha256": "effb9690115a758359649ba966d27c6e7be75f19fc05b1d893cee043e90c232c",
+      "protected": false
+    },
+    {
+      "id": "u0246-008",
+      "page": 246,
+      "kind": "paragraph",
+      "en": "Some of the information in this worksheet is already available in the transaction description, such as transaction name and involved agents. It is mainly incorporated to make the specification self-contained, and easier for review and inspection. Also, the core information object that is to be transferred is already found in the transaction description. This is, however, not the case with the so-called supporting information items. In many cases it is helpful to not only transmit the core information object that is needed in the agents’ task structure but also to facilitate better understanding of the transaction. This can be achieved by means of additional explanations, help texts, and the like. This covers, for example, traces of how reasoning conclusions were reached by a knowledge system, explanatory texts related to complex domain-knowledge items, wizard-like help in answering posed questions and retrieving information from other agent sources (e.g., a connected database), or system notifications or warnings to the user who is manipulating system information. These are all supporting information items, and they are specified as such, including the",
+      "en_sha256": "3a5758af63c4b21a995c91b006b7b60eedb4ad6208041bb8ec03d2ba57ed519e",
+      "protected": false
+    },
+    {
+      "id": "u0247-001",
+      "page": 247,
+      "kind": "running_header",
+      "en": "Chapter 9",
+      "en_sha256": "dba9b2bebb6be0feabec62e8dfe834330ccc3acf9a6a3618ec659e00f43a8e28",
+      "protected": false
+    },
+    {
+      "id": "u0247-002",
+      "page": 247,
+      "kind": "page_number",
+      "en": "230",
+      "en_sha256": "a0eaec5a55dc2f5b2ba523018adc485ff620b9d83509b9f37186a7716e438d21",
+      "protected": true
+    },
+    {
+      "id": "u0247-003",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "Communication model",
+      "en_sha256": "dd8ca5965fe9a49e8bc7802d44bf517725d996ee093210ef2d9fe328f39908b7",
+      "protected": false
+    },
+    {
+      "id": "u0247-004",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "Information Exchange Specification Worksheet CM-2",
+      "en_sha256": "bb140ed5d56ffc8a7196ab49b33c2487c21802d232e286e9bc9fb26c15bbcb42",
+      "protected": false
+    },
+    {
+      "id": "u0247-005",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "TRANSACTION",
+      "en_sha256": "8dadb567dfbbd7cd6b2b77cb6d2328b3a290a3db38099b805ecdc924a2a7427d",
+      "protected": false
+    },
+    {
+      "id": "u0247-006",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "Give the transaction identifier and the name of which this information exchange specification is a part.",
+      "en_sha256": "106863ab4bed7c7e702cde3b4c781f2f9f0bf6fcbd12fecf012a7fad8b602bd6",
+      "protected": false
+    },
+    {
+      "id": "u0247-007",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "AGENTS INVOLVED",
+      "en_sha256": "afd8aa88f3d49174e1c9c7b007c162b4708a6612e73f216860bc3dda808b1c74",
+      "protected": false
+    },
+    {
+      "id": "u0247-008",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "1. Sender; agent sending the information item(s) 2. Receiver: agent receiving the information item(s)",
+      "en_sha256": "740380145d2efa0517e10ffdf5eb7f6557d793a45f6f3843006d73966acac0fc",
+      "protected": false
+    },
+    {
+      "id": "u0247-009",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "INFORMATION ITEMS",
+      "en_sha256": "ac0382f8f30d9e69d105c1d4c437dec9cb0f0de91b47cfe76b8aab360aa50a6a",
+      "protected": false
+    },
+    {
+      "id": "u0247-010",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "List all information items that are to be transmitted in this transaction. This includes the (‘core’) information object the transfer of which is the purpose of the transaction. However, it may contain other, supporting, information items, that, for example, provide help or explanation. For each information item, describe the following:",
+      "en_sha256": "bbdd3d8134eb94b311e1c42da3f4f7f12a89f45e2872b2b9ce28f5660f4773b1",
+      "protected": false
+    },
+    {
+      "id": "u0247-011",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "1. Role: whether it is a core object, or a support item.",
+      "en_sha256": "da030400ce98a7cd4f46dc090e71e72b1c8e3227aaa0afc8b5e9dae2ca34e836",
+      "protected": false
+    },
+    {
+      "id": "u0247-012",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "2. Form: the syntactic form in which it transmitted to another agent , e.g., data string, canned text, a certain type of diagram, 2D or 3D plot.",
+      "en_sha256": "029108806792194114b0b4fc869590e9678e96f1fdbf9a9f4abd66ff31fa0b07",
+      "protected": false
+    },
+    {
+      "id": "u0247-013",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "3. Medium: the medium through which it is handled in the agent-agent interaction, e.g., a pop-up window, navigation and selection within a menu, command-line interface, human intervention.",
+      "en_sha256": "943d1915dc58fb042ccd26976c07115bcdc25eb5a03f8f076fe3c9a0762f33ff",
+      "protected": false
+    },
+    {
+      "id": "u0247-014",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "MESSAGE SPECIFICATIONS",
+      "en_sha256": "fdebf758e469ce928b1b9549b337d9cd15a5ffe25887574c7b5a808c32d406e1",
+      "protected": false
+    },
+    {
+      "id": "u0247-015",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "Describe all messages that make up the transaction. For each individual message describe:",
+      "en_sha256": "bd11dc774bcacbd17cb8679733fc42cc4e603fe8f8ae1c79c630ce6e523c57bc",
+      "protected": false
+    },
+    {
+      "id": "u0247-016",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "1. Communication type: the communication type of the message describing its intention (“illocutionary force,” in speech-act terminology), according to Table 9.4 and Figure 9.9.",
+      "en_sha256": "ad799bcf2f9af6a7e85ee88cc83056f1aee189a06700c517ff50b21565324290",
+      "protected": false
+    },
+    {
+      "id": "u0247-017",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "2. Content: the statement or proposition contained in the message.",
+      "en_sha256": "d9f43eead5dae39ece8083c7447f78ebe253e18e063d769560001b41f71b3c69",
+      "protected": false
+    },
+    {
+      "id": "u0247-018",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "3. Reference: in certain cases, it may be useful to add a reference to, for example, what domain knowledge model or agent capability is required to be able to send or process the message.",
+      "en_sha256": "a1fa3f027771705da7908562cdda686c18b66f726387c12e68ff47225ef3d2ba",
+      "protected": false
+    },
+    {
+      "id": "u0247-019",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "CONTROL OVER MESSAGES",
+      "en_sha256": "80619236aa99aafe20546908d65ee4bb25b162d0396fab8c114c8d819650b3c3",
+      "protected": false
+    },
+    {
+      "id": "u0247-020",
+      "page": 247,
+      "kind": "figure_label",
+      "en": "Give, if necessary, a control specification over the messages within the transaction. This can be done in pseudocode format or in a state-transition diagram, similar to how the control over transaction within the communication plan is specified. See for this Figure 9.7 and Table 9.1. The difference is just the level of detail.",
+      "en_sha256": "841334b60618cef9858a6bcf68e2d767e42e5e5c3bc38b2d4f422aec09d3697b",
+      "protected": false
+    },
+    {
+      "id": "u0247-021",
+      "page": 247,
+      "kind": "caption",
+      "en": "Table 9.3 Worksheet CM-2: Specifying the messages and information items that make up an individual transaction within the communication model.",
+      "en_sha256": "3dad6c42f001d3b62fdaa286dbd44c6e42ffb6363a4c6a1f31457a0ccaf4e02f",
+      "protected": false
+    },
+    {
+      "id": "u0247-022",
+      "page": 247,
+      "kind": "paragraph",
+      "en": "syntactic form and medium through which they are conveyed. Evidently, this is crucial information directly related and input to design model, system implementation and user-interface issues.",
+      "en_sha256": "3111b99c13803bad817aeb971571b0fc6c0e947c3de5d9562554f0a2f6444060",
+      "protected": false
+    },
+    {
+      "id": "u0247-023",
+      "page": 247,
+      "kind": "heading",
+      "en": "9.5.2 Typing the Intention of Messages and Transactions",
+      "en_sha256": "74f984b08af960093e755e61d3749348b468c816c5bc224e05d1258a9a44f030",
+      "protected": false
+    },
+    {
+      "id": "u0247-024",
+      "page": 247,
+      "kind": "paragraph",
+      "en": "The most characteristic element of our information exchange specification, however, is the way in which the messages that make up the transaction are described. The reason is that transaction sentences are often composite and convey, in one shot, different types of information.",
+      "en_sha256": "9b4f87b16b06418ecece0b110ba7fb51d93e663e2aacf1bb2c171799a8db22c5",
+      "protected": false
+    },
+    {
+      "id": "u0247-025",
+      "page": 247,
+      "kind": "paragraph",
+      "en": "As an everyday example, let us consider the following sentence, viewed as a transaction between two agents: “I’m getting cold, so could you please shut the window?” If we",
+      "en_sha256": "82a4c14e3b16ad258d764aba886f044a012f756eb7bae86407a3396530f28c49",
+      "protected": false,
+      "continuation_to": "u0248-003"
+    },
+    {
+      "id": "u0248-001",
+      "page": 248,
+      "kind": "running_header",
+      "en": "Modelling Communication Aspects",
+      "en_sha256": "0da270e6ee60453e830d3327bf14ec8e1862feee39b795c5f3854a9bd822b52c",
+      "protected": false
+    },
+    {
+      "id": "u0248-002",
+      "page": 248,
+      "kind": "page_number",
+      "en": "231",
+      "en_sha256": "138d9e809e386a7b800791d1f664f56d1c55f3d1ba411b950862729bc486c5ce",
+      "protected": true
+    },
+    {
+      "id": "u0248-003",
+      "page": 248,
+      "kind": "paragraph",
+      "en": "think about it, it becomes clear that this sentence actually consists of several messages that, moreover, have a different intent. Specifically:",
+      "en_sha256": "65663d696340a808cbbe7b0fccf11271d06dfe40ce8270b69d55968ac6236724",
+      "protected": false,
+      "continuation_from": "u0247-025"
+    },
+    {
+      "id": "u0248-004",
+      "page": 248,
+      "kind": "paragraph",
+      "en": "1. The first part, “I’m getting cold,” is, strictly speaking, no more than a bare information or notification message, stating that the speaking agent apparently does not find the current temperature comfortable anymore. Note that this notification message does not necessarily imply any action on the part of either agent.",
+      "en_sha256": "60f22acdfa1daca50896a3651cd8458bf4617d58a6035328f24bca96008d534e",
+      "protected": false
+    },
+    {
+      "id": "u0248-005",
+      "page": 248,
+      "kind": "paragraph",
+      "en": "2. In contrast, the second part, “Could you please shut the window?,” is directly aimed at eliciting activity by the other agent, here in the form of a request for action.",
+      "en_sha256": "6ac8e722f992937cdc077da9040d46579777a34c71b7cc8e4f0acb0d092597ef",
+      "protected": false
+    },
+    {
+      "id": "u0248-006",
+      "page": 248,
+      "kind": "paragraph",
+      "en": "So, within one transaction sentence, we have two messages here, differing in content as well as intent. That this is a rather general situation will be clear upon reflecting about variations of the sketched transaction. Take, for example, the alternative sentence: “I’m getting cold, why were you so stupid to open the window?” Or consider alternative answers to the original question such as “Of course, dear” vs. “I’m watching this world champion football match on TV, so why don’t you do it yourself?” Note also that in all these cases the connective “so” has nothing to do with any form of logical deduction. This is why such statements have to be broken down into more than one message. To do otherwise even feels very artificial. It is easy to come up with other illustrations that are quite interesting from a communication model viewpoint. As an example, we leave it as an exercise to the reader to make a communication analysis of the following message: “It’s the economy, stupid!”",
+      "en_sha256": "7caf720b65b3bf5da6f3eba706d7f675230129d44d8fdf5bafee13997e6485fb",
+      "protected": false
+    },
+    {
+      "id": "u0248-007",
+      "page": 248,
+      "kind": "paragraph",
+      "en": "It goes without saying that the pragmatics of human communication is often quite delicate. We believe, however, that considerations like those above are also relevant in the modelling of communication where information and knowledge systems are concerned. Nowadays, systems that involve multiagent communication, such as information systems based on the Internet or the World Wide Web, have to confront such issues. In such systems, agent communication is often inspired by the so-called speech act theory, which distinguishes between the actual content (“locutionary nature”) of a speech act or message — what is actually being said — and its intended effect (“illocutionary force”) upon the other agent.",
+      "en_sha256": "7fb1957b688199d591cd29152e3a33b00c33bf8a27f8b4aca6e2b4a69c497188",
+      "protected": false
+    },
+    {
+      "id": "u0248-008",
+      "page": 248,
+      "kind": "paragraph",
+      "en": "This distinction is employed in many agent communication models and languages, and also in CommonKADS. This can be practically done by associating each message with a set of predefined communication types, which must be filled in as indicated in worksheet CM-2, cf. Table 9.3.",
+      "en_sha256": "514caa4bbff5178302a2eff39617bdbb3b17cefaf9765ac793ee541b4fadb9ba",
+      "protected": false
+    },
+    {
+      "id": "u0248-009",
+      "page": 248,
+      "kind": "paragraph",
+      "en": "A possible set of communication types is presented in Table 9.4. We do not pretend any originality here: this set is a basic and simplified version of communication types found in various agent communication languages, a currently very active and still changing research area. In organizing the communication types, we use two dimensions: the first dimension is the purpose of a message — task delegation, task adoption, or pure information exchange —, whereas the second dimension indicates the degree of commitment or strength one is exerting this purpose. So, in a nutshell one may say that for typing the intention of a",
+      "en_sha256": "cfff48b4bf1cd9d0fbcb3b324ba53b5a89e9fa62d939cc56ec8a17bd4ff39908",
+      "protected": false
+    },
+    {
+      "id": "u0249-001",
+      "page": 249,
+      "kind": "running_header",
+      "en": "Chapter 9",
+      "en_sha256": "dba9b2bebb6be0feabec62e8dfe834330ccc3acf9a6a3618ec659e00f43a8e28",
+      "protected": false
+    },
+    {
+      "id": "u0249-002",
+      "page": 249,
+      "kind": "page_number",
+      "en": "232",
+      "en_sha256": "835d5e8314340ab852a2f979ab4cd53e994dbe38366afb6eed84fe4957b980c8",
+      "protected": true
+    },
+    {
+      "id": "u0249-003",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Communication model",
+      "en_sha256": "dd8ca5965fe9a49e8bc7802d44bf517725d996ee093210ef2d9fe328f39908b7",
+      "protected": false
+    },
+    {
+      "id": "u0249-004",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Predefined communication types",
+      "en_sha256": "66f12715d6187e72fa8d05f67f34a2f9a5d043bba4fbd8522b106baef43ecd21",
+      "protected": false
+    },
+    {
+      "id": "u0249-005",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Task delegation",
+      "en_sha256": "45579a3202e14bb2d08e269658bc4917222e0244483ed994f0739fc992442b9d",
+      "protected": false
+    },
+    {
+      "id": "u0249-006",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Request",
+      "en_sha256": "59f03d642b41e22f4575061e817f9e87c3ced5a0e77d5c92364bd45b7f90d0c9",
+      "protected": false
+    },
+    {
+      "id": "u0249-007",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Require",
+      "en_sha256": "c93d34f3176d65652d6265daef9c7f30b5d2f743da06b0aea83d708278e27e6d",
+      "protected": false
+    },
+    {
+      "id": "u0249-008",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Order",
+      "en_sha256": "6be090825c9971035aee21d9ac0fc9c32f279b921e956026460e4cc1eb611dd6",
+      "protected": false
+    },
+    {
+      "id": "u0249-009",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Reject-td",
+      "en_sha256": "e35351bf0a273b7f7d007d2c374f9d8b74ba44e917f6ab2abea97cd9313e577a",
+      "protected": false
+    },
+    {
+      "id": "u0249-010",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Task adoption",
+      "en_sha256": "093bce567c0acee3e778a44fd5291febc37d55c8b8aaf8d2c49d12970fbc1bbf",
+      "protected": false
+    },
+    {
+      "id": "u0249-011",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Propose",
+      "en_sha256": "1cbd9e713d937baddd2cce6efa50f11875c188af81de970766cdf5b2ed73d4bb",
+      "protected": false
+    },
+    {
+      "id": "u0249-012",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Offer",
+      "en_sha256": "0cf57c63eb976556a273198f34e8816a586471aefa434f80dab8b77667c0a981",
+      "protected": false
+    },
+    {
+      "id": "u0249-013",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Agree",
+      "en_sha256": "da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63",
+      "protected": false
+    },
+    {
+      "id": "u0249-014",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Reject-ta",
+      "en_sha256": "36671417e6be77c5d5dd81d706bc6d2ddad96b457621c4d23561444d4699e3cd",
+      "protected": false
+    },
+    {
+      "id": "u0249-015",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Pure information exchange",
+      "en_sha256": "c479d3601df4b5cbc73917b2181ebd49e92966ed0f221cccbce0501c8c7c1bad",
+      "protected": false
+    },
+    {
+      "id": "u0249-016",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Ask",
+      "en_sha256": "b8c209cdead61a095ec097b7a13c4fc9264c04b3e3bd0fca42ec8dbaeebeeafe",
+      "protected": false
+    },
+    {
+      "id": "u0249-017",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Reply",
+      "en_sha256": "c253f451bdd56431ff15f638498d0003c36aabd5b07e5d21aaa7f1391410747c",
+      "protected": false
+    },
+    {
+      "id": "u0249-018",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Report",
+      "en_sha256": "b6ce788d9786917c9d19adaa0d904213365607c7f683d7277f508dcf142b4cc2",
+      "protected": false
+    },
+    {
+      "id": "u0249-019",
+      "page": 249,
+      "kind": "figure_label",
+      "en": "Inform",
+      "en_sha256": "a96d5616a9df36605463d0d9d6a627ecd336bf06904680c63d143fd80f79a516",
+      "protected": false
+    },
+    {
+      "id": "u0249-020",
+      "page": 249,
+      "kind": "caption",
+      "en": "Table 9.4 Predefined communication types, used in specifying the intention (intended effect on the receiving agent) with which a message is sent.",
+      "en_sha256": "440614c2941760c73408771021ffb70f4935cb261b88c0d084c5a103539a7663",
+      "protected": false
+    },
+    {
+      "id": "u0249-021",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "message, we have that intention = purpose × commitment. In the table, this leads to 3 × 4 = 12 predefined basic communication types. The semantics of the communication types in Table 9.4 is as follows:",
+      "en_sha256": "7dc0313990fd764ba2d5d316511d67fa6a7e7a5aecfd9368910090b484d537f0",
+      "protected": false
+    },
+    {
+      "id": "u0249-022",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "• Request/Propose: refer to a message sent by an agent that sees a potential for cooperation, but wishes to negotiate on the terms of this cooperation. Loosely: “I have an interest, but not yet a commitment.”",
+      "en_sha256": "77d96f45a852da1c95c8925407e01627a24c6de19e00e3608fa48d0bb66f680f",
+      "protected": false
+    },
+    {
+      "id": "u0249-023",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "• Require/Offer: refer to a message indicating that the sending agent already has made a precommitment, and intending to prompt the receiving agent for its commitment. This type thus denotes a conditional commitment.",
+      "en_sha256": "cf041d99081b0a171d234793d7ba30b489ef3cd497a0d6fb423345a315330735",
+      "protected": false
+    },
+    {
+      "id": "u0249-024",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "• Order/Agree: the message types indicating that the agent has made a commitment, and thus will act accordingly in carrying out its tasks.",
+      "en_sha256": "739e8f14330937a2db4536728919e6b1c7a6eb35a033d1f94b3ecca0ed6c9054",
+      "protected": false
+    },
+    {
+      "id": "u0249-025",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "• Reject-td/ta: denote that the agent does not want to commit or cooperate in task delegation (td) or adoption (ta).",
+      "en_sha256": "0fe06893a9c61616d112bc7abaf50f78824ab8f0bc73d86618edd66b9d311d43",
+      "protected": false
+    },
+    {
+      "id": "u0249-026",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "• Ask/Reply: evidently refer to messages that have as intent a query for information from another agent, and delivery of such information in return.",
+      "en_sha256": "ae13ba1cf9d6c9bacddaaa011ff039c526fd62703e8f554afb38ea565123bb0e",
+      "protected": false
+    },
+    {
+      "id": "u0249-027",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "• Report: types a message sent after an agent has acted toward a (previously) agreed-upon task goal, with the intention of letting the other agent know the status of achievement (e.g., success, failure, outcome of the action).",
+      "en_sha256": "31a54d6a9457087e85d234dffe6b3d30b2b0fa9ca20b55bea61641e642016ef2",
+      "protected": false
+    },
+    {
+      "id": "u0249-028",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "• Inform: refers to a message type that just delivers, provides or presents information objects to another agent. It indicates an independent informative action, where no previous request or agreement is involved (in contrast to reply or report messages).",
+      "en_sha256": "2808df753b5059c4f722e1d841ab0c33dce9d095a84b95fdcf8e7f0e6600256c",
+      "protected": false
+    },
+    {
+      "id": "u0249-029",
+      "page": 249,
+      "kind": "paragraph",
+      "en": "We see that we now have at our disposal a rather rich vocabulary to specify the intention of messages. (Other, and richer proposals exist in the agent software literature, but the present one does cover a wide range of practical knowledge systems.) It is also seen that only giving the (propositional) content of messages is very limited, and that additional, explicit specification of intention greatly improves the understanding of communicative acts. And this is what the communication model aims at. This is further magnified by realizing that the above communication types are not only suitable for characterizing sep-",
+      "en_sha256": "5f64a22ff06342b291e282dea9f73339c443131853f60c1fffe296da87eef522",
+      "protected": false
+    },
+    {
+      "id": "u0250-001",
+      "page": 250,
+      "kind": "running_header",
+      "en": "Modelling Communication Aspects",
+      "en_sha256": "0da270e6ee60453e830d3327bf14ec8e1862feee39b795c5f3854a9bd822b52c",
+      "protected": false
+    },
+    {
+      "id": "u0250-002",
+      "page": 250,
+      "kind": "page_number",
+      "en": "233",
+      "en_sha256": "c0509a487a18b003ba05e505419ebb63e57a29158073e381f57160b5c5b86426",
+      "protected": true
+    },
+    {
+      "id": "u0250-003",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "Communication type patterns",
+      "en_sha256": "3c19c5355e17672b878e0e88a2f9d534395c480e09c165dc9cef9e80cb9164d2",
+      "protected": false
+    },
+    {
+      "id": "u0250-004",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "ORDER",
+      "en_sha256": "05d3799e8d57826848dafee94fadf9f5c9ff5a3939aa76cf77307fca530ffed7",
+      "protected": false
+    },
+    {
+      "id": "u0250-005",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "INFORM",
+      "en_sha256": "74bd560fa263826abb09aa59a86daa8d7d86bdaa90a7e5a52c9e76e825152d27",
+      "protected": false
+    },
+    {
+      "id": "u0250-006",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REQUIRE",
+      "en_sha256": "3bbde4c44b6330bf9cb177e64becce9df136056df45c2a4100aaf6867f5ec92b",
+      "protected": false
+    },
+    {
+      "id": "u0250-007",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REQUEST",
+      "en_sha256": "041569db9df57e50ef344a033267abd8e60ac37c3afd3eac3c658b434ea311eb",
+      "protected": false
+    },
+    {
+      "id": "u0250-008",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "AGREE",
+      "en_sha256": "04b7bc89ad244127a27735997fdcaacadc190c66fdd27a2535f48e108d4a2ba3",
+      "protected": false
+    },
+    {
+      "id": "u0250-009",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REJECT-ta",
+      "en_sha256": "450d28aa52a4e87f86bdb5833add51347e06b696315ba2f1f628cada1506180f",
+      "protected": false
+    },
+    {
+      "id": "u0250-010",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "PROPOSE",
+      "en_sha256": "54164dc4425c7b6153f139bb1ad079a6fdfbc3cdf70655827087cdd176314b95",
+      "protected": false
+    },
+    {
+      "id": "u0250-011",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "OFFER",
+      "en_sha256": "ad7f23aceee7fd791abfc9371d384886b63cf7db14bf295c9207f4c37716fdbd",
+      "protected": false
+    },
+    {
+      "id": "u0250-012",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REJECT-ta",
+      "en_sha256": "450d28aa52a4e87f86bdb5833add51347e06b696315ba2f1f628cada1506180f",
+      "protected": false
+    },
+    {
+      "id": "u0250-013",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REPORT",
+      "en_sha256": "255633313f2c2771dd5bbd4f2e2bb425d9c216f1df713db6ef123275db8b900f",
+      "protected": false
+    },
+    {
+      "id": "u0250-014",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "1)",
+      "en_sha256": "d1f47e5a47cb4cb2f0639dabef187d1ed63dab221280869d910c9f60be38df47",
+      "protected": true
+    },
+    {
+      "id": "u0250-015",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "5)",
+      "en_sha256": "6d2e493279dd15fce4c54c4f97b329691d6ce83d724997ecaceba4902c9c67cc",
+      "protected": true
+    },
+    {
+      "id": "u0250-016",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "7)",
+      "en_sha256": "59eae0f8092612cfb7f84f33c7c0e6806cee47fa789fb1a80b47fd92990899d7",
+      "protected": true
+    },
+    {
+      "id": "u0250-017",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "3)",
+      "en_sha256": "6180669a9fb9d0e8d30055aa57b3ba6c43646a98d88caf1b2f906b8119f7a55b",
+      "protected": true
+    },
+    {
+      "id": "u0250-018",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "OFFER",
+      "en_sha256": "ad7f23aceee7fd791abfc9371d384886b63cf7db14bf295c9207f4c37716fdbd",
+      "protected": false
+    },
+    {
+      "id": "u0250-019",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "ASK",
+      "en_sha256": "6d6125cc4538aaec9dbef490ab1091a6cb4af5348f96a5cb0bfeeeda6edfebbe",
+      "protected": false
+    },
+    {
+      "id": "u0250-020",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "AGREE",
+      "en_sha256": "04b7bc89ad244127a27735997fdcaacadc190c66fdd27a2535f48e108d4a2ba3",
+      "protected": false
+    },
+    {
+      "id": "u0250-021",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "PROPOSE",
+      "en_sha256": "54164dc4425c7b6153f139bb1ad079a6fdfbc3cdf70655827087cdd176314b95",
+      "protected": false
+    },
+    {
+      "id": "u0250-022",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "ORDER",
+      "en_sha256": "05d3799e8d57826848dafee94fadf9f5c9ff5a3939aa76cf77307fca530ffed7",
+      "protected": false
+    },
+    {
+      "id": "u0250-023",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REJECT-td",
+      "en_sha256": "6c75512d0585a4c2a7699ecd7fa7b697c185080ab2dcfd5897565b1d3f017fdc",
+      "protected": false
+    },
+    {
+      "id": "u0250-024",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REQUEST",
+      "en_sha256": "041569db9df57e50ef344a033267abd8e60ac37c3afd3eac3c658b434ea311eb",
+      "protected": false
+    },
+    {
+      "id": "u0250-025",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REQUIRE",
+      "en_sha256": "3bbde4c44b6330bf9cb177e64becce9df136056df45c2a4100aaf6867f5ec92b",
+      "protected": false
+    },
+    {
+      "id": "u0250-026",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REJECT-td",
+      "en_sha256": "6c75512d0585a4c2a7699ecd7fa7b697c185080ab2dcfd5897565b1d3f017fdc",
+      "protected": false
+    },
+    {
+      "id": "u0250-027",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REPLY",
+      "en_sha256": "62302617f488f75aff8c812b9a52bc0e3e543939a67c1e870e505a75365fb602",
+      "protected": false
+    },
+    {
+      "id": "u0250-028",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "REPORT",
+      "en_sha256": "255633313f2c2771dd5bbd4f2e2bb425d9c216f1df713db6ef123275db8b900f",
+      "protected": false
+    },
+    {
+      "id": "u0250-029",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "8)",
+      "en_sha256": "9e0ad272780de7aa1dbdfbc99058bb81152f623d3b95b5dfb0a036badfcc9055",
+      "protected": true
+    },
+    {
+      "id": "u0250-030",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "2)",
+      "en_sha256": "4ddcdc3195dacd1e53e11029a707abeb4d797912220af1b51f5c2af6e6eb925b",
+      "protected": true
+    },
+    {
+      "id": "u0250-031",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "4)",
+      "en_sha256": "2ad75c4c49eb98f340f9287d58069cfec60a90aecd3b9f13ffe411febfe8b187",
+      "protected": true
+    },
+    {
+      "id": "u0250-032",
+      "page": 250,
+      "kind": "figure_label",
+      "en": "6)",
+      "en_sha256": "0dc603ce6f05b39e1bd0ddaf9178c9f7380f124e593f7c078807b9fc66d2b324",
+      "protected": true
+    },
+    {
+      "id": "u0250-033",
+      "page": 250,
+      "kind": "caption",
+      "en": "Figure 9.9 Library of message patterns, built from the predefined communication types. Branching arrows indicate (exclusive) alternatives.",
+      "en_sha256": "bde6f4933eaa6850d371e00ec99cd5504bd77aa9bb4c73d2dd64e0b56c60abf8",
+      "protected": false
+    },
+    {
+      "id": "u0250-034",
+      "page": 250,
+      "kind": "paragraph",
+      "en": "arate messages. The communication types lend themselves very well to construct typed patterns or chains of messages that naturally belong together. A possible library of such patterns, adapted on software agent work done at Daimler-Chrysler, is presented in Figure 9.9. These communication patterns also constitute a currently very active and open agent research area; they are sometimes known as conversation policies.",
+      "en_sha256": "1e3781e8a2f03930ed03e7be319c27efc38b331cb747d8ef570e37655298ed61",
+      "protected": false
+    },
+    {
+      "id": "u0250-035",
+      "page": 250,
+      "kind": "paragraph",
+      "en": "Question/answer patterns are a straightforward example occurring in many knowledge systems. Negotiation tasks and associated bidding protocols provide another, more complex, pattern. In the following section we show an example of this, relating to our market-based program for energy management.",
+      "en_sha256": "557714d3482eb13c504e6f3a4663a6323edf63af52c50c8c2a671fdc79c97893",
+      "protected": false
+    },
+    {
+      "id": "u0250-036",
+      "page": 250,
+      "kind": "heading",
+      "en": "9.6 The Homebots System Example Continued",
+      "en_sha256": "f262f318c5e8e59d6492f1d1c16aa06f5667987238c516e82db35b281917c166",
+      "protected": false
+    },
+    {
+      "id": "u0250-037",
+      "page": 250,
+      "kind": "paragraph",
+      "en": "The Homebots system contains several transactions, as discussed above. Some are rather simple, especially the transaction linked to the announce task serving to kickoff the auction (cf. Figures 9.6 and 9.7). The second transaction, whereby the bids are calculated (bid task carried out by the customer agents) and subsequently submitted to the auctioneer, is much more interesting. For reasons of space, we only treat this transaction in some detail, see Table 9.5.",
+      "en_sha256": "ba2e86e1666ab8883eb89060349183e3f78db9bbb52d625da419ada614a198fc",
+      "protected": false
+    },
+    {
+      "id": "u0251-001",
+      "page": 251,
+      "kind": "running_header",
+      "en": "Chapter 9",
+      "en_sha256": "dba9b2bebb6be0feabec62e8dfe834330ccc3acf9a6a3618ec659e00f43a8e28",
+      "protected": false
+    },
+    {
+      "id": "u0251-002",
+      "page": 251,
+      "kind": "page_number",
+      "en": "234",
+      "en_sha256": "114bd151f8fb0c58642d2170da4ae7d7c57977260ac2cc8905306cab6b2acabc",
+      "protected": true
+    },
+    {
+      "id": "u0251-003",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "Communication model",
+      "en_sha256": "dd8ca5965fe9a49e8bc7802d44bf517725d996ee093210ef2d9fe328f39908b7",
+      "protected": false
+    },
+    {
+      "id": "u0251-004",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "Transaction Description Worksheet CM-1: Homebots System",
+      "en_sha256": "16c1918bcb6074c0cc81f3558f8151ef21d82988604bf29fce8a0d7cb30d6353",
+      "protected": false
+    },
+    {
+      "id": "u0251-005",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "TRANSACTION IDENTIFIER/NAME",
+      "en_sha256": "a2236873012b83c7109e39bb0575d3d73578255dee17a01f590421e6f7a437bb",
+      "protected": false
+    },
+    {
+      "id": "u0251-006",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "Transaction 2: Submit-the-bid: transmits the bids from the customer agents to the auctioneer for further processing. The auctioneer then does intermediate calculations (of the going price and/or the going allocation), and in its turn transmits these to the customer agents to enable bid revision.",
+      "en_sha256": "06923fcc48f40f33e23386bfa177239d57984ec912516b525ff5b331636789f1",
+      "protected": false
+    },
+    {
+      "id": "u0251-007",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "INFORMATION OBJECT",
+      "en_sha256": "12ad750b53a76bd554897c62dcf3a1630da4b3745d52f97f48ec0bf6e0fdb107",
+      "protected": false
+    },
+    {
+      "id": "u0251-008",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "Linking the bid and assess tasks: (1) customer bids; (2) intermediate auctioneer calculations (going price or going allocation).",
+      "en_sha256": "ec0b5b96c8a7b17a47043b8c9561bd3c8fb477517fe22be0c66166b9f4fbdde6",
+      "protected": false
+    },
+    {
+      "id": "u0251-009",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "AGENTS INVOLVED",
+      "en_sha256": "afd8aa88f3d49174e1c9c7b007c162b4708a6612e73f216860bc3dda808b1c74",
+      "protected": false
+    },
+    {
+      "id": "u0251-010",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "Customer agents, sending bids and receiving the going market data; the auctioneer agent (in base version identified with the utility agent) receiving bids and sending out the going market data.",
+      "en_sha256": "c67ec1bbf11a15183ebc723d5396e6cfbd92b398395361782913762becb76b4f",
+      "protected": false
+    },
+    {
+      "id": "u0251-011",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "COMMUNICATION PLAN",
+      "en_sha256": "eaf319bce0565875f798a282e539e9d14afea197d3f2ff2476ab52677be238ac",
+      "protected": false
+    },
+    {
+      "id": "u0251-012",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "Homebots (base version).",
+      "en_sha256": "89f59bad84a2af3bf4379ba45c1f065b598041ff0f3e920c6281dd8cdf0c019d",
+      "protected": false
+    },
+    {
+      "id": "u0251-013",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "CONSTRAINTS",
+      "en_sha256": "7ceec0f95c2109feedc7ecdcca984a2e1c0b833a2bf015bab79c32c525b3c116",
+      "protected": false
+    },
+    {
+      "id": "u0251-014",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "During the transaction a decision procedure (e.g., how often to retry and how long to wait) is needed telling what to do when agents do not submit bids, as this might be due to a communication failure. A post-condition derives from the convergence condition for market equilibrium (e.g., all agent bid prices must have become the same).",
+      "en_sha256": "82468f62a1bd9502f7079238724529b14fe6c1c96740324d55caf0bafb4d074f",
+      "protected": false
+    },
+    {
+      "id": "u0251-015",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "INFORMATION EXCHANGE SPECIFICATION",
+      "en_sha256": "77512739a9b1aedbf4e7e6de16325d8f594e6fa164869bd7017a28adbf2d31ee",
+      "protected": false
+    },
+    {
+      "id": "u0251-016",
+      "page": 251,
+      "kind": "figure_label",
+      "en": "see the worksheet CM-2 below.",
+      "en_sha256": "397b5740df32dabab9fcf46a86499915596e379ccf4946f5b793e07c93c31bf5",
+      "protected": false
+    },
+    {
+      "id": "u0251-017",
+      "page": 251,
+      "kind": "caption",
+      "en": "Table 9.5 Worksheet CM-1: The submit-the-bid transaction in the Homebots system.",
+      "en_sha256": "d1f1f5e347ba4580df3ee7af8ab6f55ad9ae1224ebaaf7220caa91b0efd6e78d",
+      "protected": false
+    },
+    {
+      "id": "u0251-018",
+      "page": 251,
+      "kind": "paragraph",
+      "en": "We thus see that the submit-the-bid transaction is composite. It is a single transaction because it is an exchange link between two tasks, but it handles more than one core information object. Both types of agents are problem-solving and reasoning agents, both are acting as sender and receiver in this transaction, and both hold part of the overall initiative. This is a typical multiagent situation that contrasts with the one usually encountered in conventional knowledge systems. A more detailed specification of the information exchange is given in Table 9.6.",
+      "en_sha256": "ae02b7ca47b9d4fb3d05ab09c50a83aa975694b7113e4a6662d8141e9ceac4ac",
+      "protected": false
+    },
+    {
+      "id": "u0251-019",
+      "page": 251,
+      "kind": "paragraph",
+      "en": "For the control specification of the submit-the-bid transaction in worksheet CM-2, we now use the pseudocode format as presented in Table 9.1. The specification is shown in Figure 9.10.",
+      "en_sha256": "5c51a8f77e09cc410badbb6b426b5bee8095ab1a45d71ca16673a09b368afcad",
+      "protected": false
+    },
+    {
+      "id": "u0251-020",
+      "page": 251,
+      "kind": "paragraph",
+      "en": "In multiagent systems, transactions related to task adoption and delegation come into play. In contrast, conventional knowledge systems that have an advisory function (e.g., assessment of housing applications, or diagnosis of technical systems) are characterized by the fact that most communication refers to basic information exchange. Core information objects are either simply provided or delivered (INFORM message type), or exchanged through a question-and-answer pattern (ASK/REPLY communication types). Supporting information items such as help and explanation texts belong to a different type, however. Since such items are only presented as an open option to the user, the related support item messages are typically of the OFFER communication type. Hence, for intelligent multiagent systems we indeed need a richer repertoire in communication modelling.",
+      "en_sha256": "aa1ff166f460f67967b742caaedebc6496b24ff01e06e675520959d22cd3769a",
+      "protected": false
+    },
+    {
+      "id": "u0252-001",
+      "page": 252,
+      "kind": "running_header",
+      "en": "Modelling Communication Aspects",
+      "en_sha256": "0da270e6ee60453e830d3327bf14ec8e1862feee39b795c5f3854a9bd822b52c",
+      "protected": false
+    },
+    {
+      "id": "u0252-002",
+      "page": 252,
+      "kind": "page_number",
+      "en": "235",
+      "en_sha256": "0a2d643bfd24a028cd236e76575d828424ccffbfa47392bd09d8ca9dc85e2f8d",
+      "protected": true
+    },
+    {
+      "id": "u0252-003",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Communication Model",
+      "en_sha256": "a3d008cf42a297e1ab7a04d3501a2fa449d4718ff5ddf07049a04b00f225998d",
+      "protected": false
+    },
+    {
+      "id": "u0252-004",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Information Exchange Specification Worksheet CM-2: Homebots system",
+      "en_sha256": "96898c8519e49dd579b89c44fd7993a287e70a7299d229d945c0b38d5f5f9d82",
+      "protected": false
+    },
+    {
+      "id": "u0252-005",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "TRANSACTION",
+      "en_sha256": "8dadb567dfbbd7cd6b2b77cb6d2328b3a290a3db38099b805ecdc924a2a7427d",
+      "protected": false
+    },
+    {
+      "id": "u0252-006",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Transaction 2: Submit-the-bid",
+      "en_sha256": "3f4a9a2f306027827f374807993683d0e3fa887baee6d805379ffa5ab0083639",
+      "protected": false
+    },
+    {
+      "id": "u0252-007",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "AGENTS INVOLVED",
+      "en_sha256": "afd8aa88f3d49174e1c9c7b007c162b4708a6612e73f216860bc3dda808b1c74",
+      "protected": false
+    },
+    {
+      "id": "u0252-008",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "1. Sender (customer): bid.",
+      "en_sha256": "befe7a1ea8c5614a83fff246e83d63efb698d3bc1d093549224088525f88db50",
+      "protected": false
+    },
+    {
+      "id": "u0252-009",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "2. Receiver (auctioneer): bid.",
+      "en_sha256": "1476f589ebd41962a866ea1db01552ed12a9710d8af46f3177626e7ecc5ac15e",
+      "protected": false
+    },
+    {
+      "id": "u0252-010",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "3. Sender (auctioneer): going market data.",
+      "en_sha256": "0133b45fcd63c1594518aaafcc1456cee91e4672408fd6ac64bd75b40dc4a573",
+      "protected": false
+    },
+    {
+      "id": "u0252-011",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "4. Receiver (customer): going market data.",
+      "en_sha256": "3a663ab80712d51486d6dcd51e2c0847dd8ff323842ffae1d4f79dc9f09f27e5",
+      "protected": false
+    },
+    {
+      "id": "u0252-012",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "INFORMATION ITEMS",
+      "en_sha256": "ac0382f8f30d9e69d105c1d4c437dec9cb0f0de91b47cfe76b8aab360aa50a6a",
+      "protected": false
+    },
+    {
+      "id": "u0252-013",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "We have for bids as well as for going market data (price and/or allocation):",
+      "en_sha256": "4d3fcb25f387962f105c3d055bf85dc859ea6e878dcd88426b5e58ac259e718e",
+      "protected": false
+    },
+    {
+      "id": "u0252-014",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "1. Role: both are core information objects. No support items are defined in this transaction.",
+      "en_sha256": "3852a2ca9fbbb12b798ed2e8d1a8665d44b7d9576e6516f3c22edeaf6f40b177",
+      "protected": false
+    },
+    {
+      "id": "u0252-015",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "2. Form: both are normally numerical data strings (real). Depending on the problem-solving method chosen, they might be scalar, or a pair of reals. Several variants are possible, and this has an impact on computational efficiency and communication speed.",
+      "en_sha256": "66725742a3e05d6084485f76bcc5237a73f9ff6253207b573dc97ea9c72b5ae2",
+      "protected": false
+    },
+    {
+      "id": "u0252-016",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "3. Medium: not of interest here, as the agent-agent interaction is fully electronic within a standard software environment and communication protocol.",
+      "en_sha256": "4e0ae7da336ae929e2d308a2df6088e67bae3a694845bc97af64c317d046a356",
+      "protected": false
+    },
+    {
+      "id": "u0252-017",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "MESSAGE SPECIFICATIONS:",
+      "en_sha256": "80e269aaf8b03ed8002932a70827b26a005220fe6193760ecf2aa91a30b74450",
+      "protected": false
+    },
+    {
+      "id": "u0252-018",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "1. BID-MESSAGE",
+      "en_sha256": "80ecf122bdfd6005da2ed3e0518e551d99fba93848b1b4f8eed7c3789b474179",
+      "protected": false
+    },
+    {
+      "id": "u0252-019",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Type: PROPOSE",
+      "en_sha256": "b9a68e58fc84c0458e49ea88b0e4111d9b320968e905d6d441921bac1368af1b",
+      "protected": false
+    },
+    {
+      "id": "u0252-020",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Content: bid (structure depends on reference theory)",
+      "en_sha256": "6f433ec73ba9b2d7eb069bfdb05509b2d8b706d14eca92204ff10b2d9a062924",
+      "protected": false
+    },
+    {
+      "id": "u0252-021",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Reference: market theory.",
+      "en_sha256": "3fadf73f2ec7f98dbb1c6d2af3def938839c89fa2c68036dddf2ab6a1aa6cf4d",
+      "protected": false
+    },
+    {
+      "id": "u0252-022",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "From: customer agents",
+      "en_sha256": "47eaf7d29cc46915fa7d3683c8c1820eab77812b6fe22c317c31186bfeab905a",
+      "protected": false
+    },
+    {
+      "id": "u0252-023",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "To: auctioneer",
+      "en_sha256": "c57426a392a7df46885eab051c8f597c2e47e0e6b83dcccc77ce5f559937072e",
+      "protected": false
+    },
+    {
+      "id": "u0252-024",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "2. OPT-OUT-MESSAGE",
+      "en_sha256": "2c9f4e636b16cf7ccdcf26561bdfa347fd7b097a670edbef0a7895d378b5bb17",
+      "protected": false
+    },
+    {
+      "id": "u0252-025",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Type: REJECT-ta",
+      "en_sha256": "84c40291a98847a151f3b3510f0979d80e4461650649ea97b5c17e51bbabe7f0",
+      "protected": false
+    },
+    {
+      "id": "u0252-026",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Content: no further participation in bidding",
+      "en_sha256": "9792a5deb87be9f4aec385f828971194ecc8fd55a5c16226603d2ee5bdd0e02a",
+      "protected": false
+    },
+    {
+      "id": "u0252-027",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "From: customer agents",
+      "en_sha256": "47eaf7d29cc46915fa7d3683c8c1820eab77812b6fe22c317c31186bfeab905a",
+      "protected": false
+    },
+    {
+      "id": "u0252-028",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "To: auctioneer",
+      "en_sha256": "c57426a392a7df46885eab051c8f597c2e47e0e6b83dcccc77ce5f559937072e",
+      "protected": false
+    },
+    {
+      "id": "u0252-029",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "3. AUCTION-DATA-MESSAGE",
+      "en_sha256": "5fe941ba95bea7a48e035e18cc6a7c0ffb0263e7820256eb777d281e8d11a5da",
+      "protected": false
+    },
+    {
+      "id": "u0252-030",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Type: INFORM",
+      "en_sha256": "594623332f3ce28b4253571069cc92f0be6d704b4bdc1677cca97f3c4bf40995",
+      "protected": false
+    },
+    {
+      "id": "u0252-031",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Content: going market data (see reference theory)",
+      "en_sha256": "269980ef2cbcf4001470ef84fa4defaf51104eb695c6c93a2cdda5b6acbc3032",
+      "protected": false
+    },
+    {
+      "id": "u0252-032",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Reference: theory underlying market protocol",
+      "en_sha256": "7b99039a3981c12c32cd0a9ccae78bbf2f17d6e5aaeb2c9ef02c62d54bf49c97",
+      "protected": false
+    },
+    {
+      "id": "u0252-033",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "From: auctioneer",
+      "en_sha256": "e3ba03f5ae64a4997531d7e198c9a0af0a061c9edca6fd08b5a4ce008d935298",
+      "protected": false
+    },
+    {
+      "id": "u0252-034",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "To: customer agents",
+      "en_sha256": "146df5cfaceef06ac6fbe53c6b6cb547c59bf8f45ec51f943500fe13cc5074bd",
+      "protected": false
+    },
+    {
+      "id": "u0252-035",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "4. NEXT-ROUND-MESSAGE",
+      "en_sha256": "0186a77cf41f61ccccb6616772e6857258e856f8531180e200864335d544a727",
+      "protected": false
+    },
+    {
+      "id": "u0252-036",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Type: REQUEST",
+      "en_sha256": "c00db365de1d5a6f8384e05dff58fc4d2493c917d6a39a3a4f181e5b6465b160",
+      "protected": false
+    },
+    {
+      "id": "u0252-037",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Content: trigger signal for new round of the auction",
+      "en_sha256": "b04915ee6ff876d029027bc7899ed16d4d79d5a0221eeed23891f99aaa6dd1c5",
+      "protected": false
+    },
+    {
+      "id": "u0252-038",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "From: auctioneer",
+      "en_sha256": "e3ba03f5ae64a4997531d7e198c9a0af0a061c9edca6fd08b5a4ce008d935298",
+      "protected": false
+    },
+    {
+      "id": "u0252-039",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "To: customer agents",
+      "en_sha256": "146df5cfaceef06ac6fbe53c6b6cb547c59bf8f45ec51f943500fe13cc5074bd",
+      "protected": false
+    },
+    {
+      "id": "u0252-040",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "Control over messages",
+      "en_sha256": "9542d563b195595ea5ae7e054089fbd2fd805655f51f428cc1ce8bcce5c60b45",
+      "protected": false
+    },
+    {
+      "id": "u0252-041",
+      "page": 252,
+      "kind": "figure_label",
+      "en": "See pseudo-code specification given in main text.",
+      "en_sha256": "8c064a3ab3ab038dc3452d38a9fd38206aa72a634414cc8208125828a4b5017b",
+      "protected": false
+    },
+    {
+      "id": "u0252-042",
+      "page": 252,
+      "kind": "caption",
+      "en": "Table 9.6 Worksheet CM-2: The submit-the-bid messages and their communication types in the Homebots system.",
+      "en_sha256": "0265db71dfcbc6a181110231278dcc66db321966284bc61df664460b1780a947",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0253-003",
+      "page": 253,
+      "en": "REPEAT\nWHILE <market convergence condition not satisfied>\nIF <interest in load management>\nTHEN PROCESS(bid-task);\nSEND(BID-MESSAGE)\nELSE SEND(OPT-OUT-MESSAGE)\nEND-IF\nIF <bids received>\nTHEN PROCESS(assess-task)\nELSE PROCESS(decision sub-procedure [e.g. WAIT...])\nEND-IF\nSEND(AUCTION-DATA-MESSAGE)\n&\nSEND(NEXT-ROUND-MESSAGE)\nEND-REPEAT",
+      "context_only": true
+    },
+    {
+      "id": "u0253-004",
+      "page": 253,
+      "en": "PROCESS(award-task)\n(et cetera).",
+      "context_only": true
+    }
+  ]
+}

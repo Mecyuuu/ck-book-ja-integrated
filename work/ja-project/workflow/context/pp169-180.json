@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp169-180",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0167-015",
+      "page": 167,
+      "kind": "paragraph",
+      "en": "We discuss each of the functions mentioned in Figure 6.16 in some detail.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0167-016",
+      "page": 167,
+      "kind": "paragraph",
+      "en": "• Operationalize requirements The needs and desires of the user have to be translated into operational constraints and preferences that the method can work on. For example, the “soft” requirement fast system is translated into the preference “maximize the",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0168-005",
+      "page": 168,
+      "kind": "caption",
+      "en": "Figure 6.16 Propose-and-revise method for configuration design.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0181-017",
+      "page": 181,
+      "kind": "caption",
+      "en": "Figure 6.24 Typical domain schema for scheduling problems.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0181-018",
+      "page": 181,
+      "kind": "paragraph",
+      "en": "method, and a repair method is interleaved at the end of the main iteration loop. However, it is possible to put the repair method outside the main loop. Scheduling under unreliable environments often requires dynamic repairs in response to variable conditions. In such cases, repair methods play a more important role, and are devoted to local repairs rather than (re)scheduling from scratch.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0181-019",
+      "page": 181,
+      "kind": "paragraph",
+      "en": "It must be noted here that the inference structure in Figure 6.23 captures a high-level inference flow regardless of ways of composing the constructive and repair methods. Some other variations in scheduling methods are found in Hori et al. (1995) with examples of components elicited from existing scheduling systems. A broader collection of scheduling problems and methods is included in Zweben and Fox (1994).",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

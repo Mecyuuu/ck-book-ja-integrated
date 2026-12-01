@@ -1,0 +1,2155 @@
+{
+  "packet_id": "pp397-408",
+  "page_start": 397,
+  "page_end": 408,
+  "source_words": 3971,
+  "target_ids": [
+    "u0397-001",
+    "u0397-002",
+    "u0397-003",
+    "u0397-004",
+    "u0397-005",
+    "u0397-006",
+    "u0397-007",
+    "u0397-008",
+    "u0397-009",
+    "u0397-010",
+    "u0397-011",
+    "u0397-012",
+    "u0397-013",
+    "u0398-001",
+    "u0398-002",
+    "u0398-003",
+    "u0398-004",
+    "u0398-005",
+    "u0398-006",
+    "u0398-007",
+    "u0398-008",
+    "u0398-009",
+    "u0398-010",
+    "u0398-011",
+    "u0398-012",
+    "u0399-001",
+    "u0399-002",
+    "u0399-003",
+    "u0399-004",
+    "u0399-005",
+    "u0399-006",
+    "u0399-007",
+    "u0399-008",
+    "u0399-009",
+    "u0399-010",
+    "u0399-011",
+    "u0399-012",
+    "u0399-013",
+    "u0399-014",
+    "u0399-015",
+    "u0400-001",
+    "u0400-002",
+    "u0400-003",
+    "u0400-004",
+    "u0400-005",
+    "u0400-006",
+    "u0400-007",
+    "u0400-008",
+    "u0400-009",
+    "u0400-010",
+    "u0400-011",
+    "u0400-012",
+    "u0400-013",
+    "u0400-014",
+    "u0400-015",
+    "u0400-016",
+    "u0400-017",
+    "u0400-018",
+    "u0400-019",
+    "u0400-020",
+    "u0400-021",
+    "u0401-001",
+    "u0401-002",
+    "u0401-003",
+    "u0401-004",
+    "u0401-005",
+    "u0401-006",
+    "u0401-007",
+    "u0401-008",
+    "u0401-009",
+    "u0401-010",
+    "u0401-011",
+    "u0401-012",
+    "u0401-013",
+    "u0401-014",
+    "u0401-015",
+    "u0401-016",
+    "u0401-017",
+    "u0401-018",
+    "u0401-019",
+    "u0401-020",
+    "u0401-021",
+    "u0401-022",
+    "u0401-023",
+    "u0401-024",
+    "u0401-025",
+    "u0401-026",
+    "u0402-001",
+    "u0402-002",
+    "u0402-003",
+    "u0402-004",
+    "u0402-005",
+    "u0402-006",
+    "u0402-007",
+    "u0402-008",
+    "u0402-009",
+    "u0402-010",
+    "u0402-011",
+    "u0402-012",
+    "u0402-013",
+    "u0402-014",
+    "u0402-015",
+    "u0402-016",
+    "u0402-017",
+    "u0402-018",
+    "u0402-019",
+    "u0402-020",
+    "u0402-021",
+    "u0402-022",
+    "u0402-023",
+    "u0402-024",
+    "u0402-025",
+    "u0402-026",
+    "u0402-027",
+    "u0402-028",
+    "u0403-001",
+    "u0403-002",
+    "u0403-003",
+    "u0403-004",
+    "u0403-005",
+    "u0403-006",
+    "u0403-007",
+    "u0403-008",
+    "u0404-001",
+    "u0404-002",
+    "u0404-003",
+    "u0404-004",
+    "u0404-005",
+    "u0404-006",
+    "u0404-007",
+    "u0404-008",
+    "u0404-009",
+    "u0404-010",
+    "u0404-011",
+    "u0404-012",
+    "u0404-013",
+    "u0404-014",
+    "u0404-015",
+    "u0404-016",
+    "u0404-017",
+    "u0404-018",
+    "u0404-019",
+    "u0404-020",
+    "u0405-001",
+    "u0405-002",
+    "u0405-003",
+    "u0405-004",
+    "u0405-005",
+    "u0405-006",
+    "u0405-007",
+    "u0405-008",
+    "u0405-009",
+    "u0406-001",
+    "u0406-002",
+    "u0406-003",
+    "u0406-004",
+    "u0406-005",
+    "u0406-006",
+    "u0406-007",
+    "u0407-001",
+    "u0407-002",
+    "u0407-003",
+    "u0407-004",
+    "u0407-005",
+    "u0407-006",
+    "u0407-007",
+    "u0408-001",
+    "u0408-002",
+    "u0408-003",
+    "u0408-004",
+    "u0408-005",
+    "u0408-006",
+    "u0408-007",
+    "u0408-008",
+    "u0408-009",
+    "u0408-010",
+    "u0408-011",
+    "u0408-012",
+    "u0408-013",
+    "u0408-014",
+    "u0408-015",
+    "u0408-016",
+    "u0408-017",
+    "u0408-018",
+    "u0408-019",
+    "u0408-020",
+    "u0408-021",
+    "u0408-022",
+    "u0408-023",
+    "u0408-024",
+    "u0408-025",
+    "u0408-026",
+    "u0408-027",
+    "u0408-028",
+    "u0408-029",
+    "u0408-030",
+    "u0408-031",
+    "u0408-032",
+    "u0408-033",
+    "u0408-034",
+    "u0408-035",
+    "u0408-036",
+    "u0408-037",
+    "u0408-038",
+    "u0408-039",
+    "u0408-040",
+    "u0408-041",
+    "u0408-042",
+    "u0408-043",
+    "u0408-044",
+    "u0408-045",
+    "u0408-046",
+    "u0408-047",
+    "u0408-048",
+    "u0408-049",
+    "u0408-050",
+    "u0408-051",
+    "u0408-052",
+    "u0408-053",
+    "u0408-054",
+    "u0408-055",
+    "u0408-056",
+    "u0408-057",
+    "u0408-058",
+    "u0408-059",
+    "u0408-060",
+    "u0408-061",
+    "u0408-062",
+    "u0408-063",
+    "u0408-064",
+    "u0408-065",
+    "u0408-066",
+    "u0408-067",
+    "u0408-068",
+    "u0408-069"
+  ],
+  "context_before": [
+    {
+      "id": "u0396-010",
+      "page": 396,
+      "en": "• Prefixed phases make changes during the project — owing to changed external circumstances, new insights gained from ongoing work in the project, changing needs and requirements — very difficult and costly. So, the waterfall model is very rigid. It is adequate for applications for which the road to go is clear well in advance, for example, yet another database or spreadsheet application that is based on many similar previous experiences within the organization. It does not work for advanced information systems or innovative projects where uncertainty or change plays a role. Therefore, it is also not very well suited for knowledge-intensive systems projects.",
+      "context_only": true
+    },
+    {
+      "id": "u0396-011",
+      "page": 396,
+      "en": "Other models for the software process have therefore been developed that produce useful results at an earlier stage and are more flexible in dealing with uncertainty and change. One such model, called an evolutionary or prototyping approach, is shown in Figure 15.2. It may be considered as the extreme opposite of the waterfall model: it aims to produce practical results quickly in a number of iterative improvements based on learning from the previous cycle. So it is highly adaptable and experimental. This is its strong",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0397-001",
+      "page": 397,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0397-002",
+      "page": 397,
+      "kind": "page_number",
+      "en": "380",
+      "en_sha256": "2af4dd48399a5cf64c23fc7933e11aaf6171d80001b4b1377498ae6056b1acbf",
+      "protected": true
+    },
+    {
+      "id": "u0397-003",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "MONITOR",
+      "en_sha256": "90a94cc5f296be2851beddc2e0c8c3924c9c2138ef72b56cb5902db17c7ef439",
+      "protected": false
+    },
+    {
+      "id": "u0397-004",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "REVIEW",
+      "en_sha256": "182e499256bea391f0891e85aa5d782074934150b986e530eb4a4170f073312e",
+      "protected": false
+    },
+    {
+      "id": "u0397-005",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "cycle-3",
+      "en_sha256": "739338a1bab900805d62046148718f51a113e321edcbd4b1e69b46859ad0cb3a",
+      "protected": false
+    },
+    {
+      "id": "u0397-006",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "cycle-2",
+      "en_sha256": "ac39e9ddefdcc004745699081a60f5cabd3e5dff6e27258496b62eb4efcbe558",
+      "protected": false
+    },
+    {
+      "id": "u0397-007",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "cycle-1",
+      "en_sha256": "cade40e403036f757e33e2199eaf6d7fd1dc329011776616f32c729f4e39127c",
+      "protected": false
+    },
+    {
+      "id": "u0397-008",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "cycle-0",
+      "en_sha256": "62dd3527b15bb1eb96c7e5e52c0d5a5eb55f0e8ac0879c3197c734b9ec0941ec",
+      "protected": false
+    },
+    {
+      "id": "u0397-009",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "RISK",
+      "en_sha256": "0021ec158a497012ff8389a0e916be861158f8a0974a6c1db75b66b6a69dfe4e",
+      "protected": false
+    },
+    {
+      "id": "u0397-010",
+      "page": 397,
+      "kind": "figure_label",
+      "en": "PLAN",
+      "en_sha256": "0ff15403106fefdaa7a0816f2c17f1fd4e4e1c065feb6194a07df811dc03d188",
+      "protected": false
+    },
+    {
+      "id": "u0397-011",
+      "page": 397,
+      "kind": "caption",
+      "en": "Figure 15.3 The spiral model for the software life cycle.",
+      "en_sha256": "9164a6a2e837fec7c9413ec9ddcc53c2c5163f600cfd91647af70d588a0a29fb",
+      "protected": false
+    },
+    {
+      "id": "u0397-012",
+      "page": 397,
+      "kind": "paragraph",
+      "en": "point as well as its weak spot: due to its lack of structure it is not really possible to come up with sound project goals and plans in advance. The prototyping approach has been en vogue for quite some time in the childhood years of expert systems, but experience has shown that it is hard to keep managerial control over such projects. Rather than being planned and controlled, they emerge and unfold organically over time. But, as with the waterfall approach, this is not what you really want for projects that aim at industry-quality knowledge systems. Neither extreme rigidity nor extreme flexibility yields the solution for knowledge projects.",
+      "en_sha256": "2b2743dcd749568cf504416ec6fb1d4859e3777f938719ee3db85fe68d50e4af",
+      "protected": false
+    },
+    {
+      "id": "u0397-013",
+      "page": 397,
+      "kind": "paragraph",
+      "en": "A model for software development that attempts to combine the good features of both the waterfall and prototyping approaches has been proposed by Barry Boehm (1988). It stems from the area of complex large-scale information systems, as found in large government software projects, and in defense and high-tech industries such as aerospace and so on. As the straight line symbolizes the waterfall approach and the circle represents the prototyping approach, this intermediate approach is known as the spiral model, as depicted in Figure 15.3. The four quadrants indicate recurring and structured steps of project management activity. Through this, the aim is to achieve progress by means of subsequent cycles",
+      "en_sha256": "b774b20cccc600cdcd4355b0bb8d4a1ba38315439074caed2ae89aa8d1fe6422",
+      "protected": false,
+      "continuation_to": "u0398-003"
+    },
+    {
+      "id": "u0398-001",
+      "page": 398,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0398-002",
+      "page": 398,
+      "kind": "page_number",
+      "en": "381",
+      "en_sha256": "392a52e4f77c40bf3321dc2feac356fac2a906a80c961748170af4ce2bce1e6a",
+      "protected": true
+    },
+    {
+      "id": "u0398-003",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "that may be adapted on the basis of experience from previous cycles. Depending on the situation, one may decide for analysis and design documents as in the waterfall model, but also for prototyping activities if these are judged to be more illuminating or useful. In this way, the spiral model aims at striking a balance between structured control and flexibility. The CommonKADS approach to the management of knowledge projects has grown out of this idea of a spiral development.",
+      "en_sha256": "0e7c0d1827abcce244049e14d13ae06bb0382f712c4295cf409adf6c3c34fa81",
+      "protected": false,
+      "continuation_from": "u0397-013"
+    },
+    {
+      "id": "u0398-004",
+      "page": 398,
+      "kind": "heading",
+      "en": "15.2 Project Planning: The CommonKADS Life-Cycle Model",
+      "en_sha256": "b8d21e777cc83ade228f8d6244e40b1d1b457a2bb40ff3f5574b6a8a2f8e93ce",
+      "protected": false
+    },
+    {
+      "id": "u0398-005",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "The CommonKADS life-cycle approach is based on the following principles:",
+      "en_sha256": "fd32989eef0515d19c14528fb9a3aefe9a5c27ae9ac067369b32c6f35e657b0a",
+      "protected": false
+    },
+    {
+      "id": "u0398-006",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "• Project planning concentrates first of all on products and outputs to be delivered, rather than on activities or phases.",
+      "en_sha256": "78f7e6c4fa1ce6c5b448f6d33a28bd2e831e58faa0932b9222675931dcf027ef",
+      "protected": false
+    },
+    {
+      "id": "u0398-007",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "• Project planning is done in a configurable and adaptive manner in terms of spiral-like cycles, which are driven by a systematic assessment of the risks to the project.",
+      "en_sha256": "952e6cf4be262a03bad39f31f107ed8b877dbe88738c8adac24f1ae1929f6eda",
+      "protected": false
+    },
+    {
+      "id": "u0398-008",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "• Quality assurance is an integrated part of project management, due to the fact that quality is “engineered into” knowledge-system development through the CommonKADS methodology.",
+      "en_sha256": "308613b6ae8734088e855d367c91e85fb72433d7472bc16e7778eea86ea7ad57",
+      "protected": false
+    },
+    {
+      "id": "u0398-009",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "These principles are practically supported by two important elements of the CommonKADS methodology: (1) the model suite, as discussed in the previous chapters, and (2) the project management cycle, as displayed in Figure 15.4. The project management cycle consists of four activities — review, risk, plan, and monitor — that recur in every cycle of the project:",
+      "en_sha256": "607fbc41b3a9cfc8200b3ce4cb20372813221d868ab2d5711e0dfdc6ed85471e",
+      "protected": false
+    },
+    {
+      "id": "u0398-010",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "1. Review This is the first stage in the project management at each cycle. The current status of the project is reviewed, and the main objectives for the upcoming cycle are established. For the initial round, cycle-0, an overall project plan, including a quality plan, is developed. Internal and external constraints on the project are reviewed and alternatives are investigated by the project manager. An important task to close off the review stage is to ensure the commitment of the various stakeholders of the project, which may include managers and decision-makers involved, customers, prospective users, experts.",
+      "en_sha256": "22278d728ce2610821fe9bfa47a9df6a0247d7f718c67cfacc8626692596d73f",
+      "protected": false
+    },
+    {
+      "id": "u0398-011",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "2. Risk The general directions for the project as set at the review stage constitutes the input for the second project management stage: risk assessment. The obstacles that are potentially in the way of success of the project are identified, and their significance is assessed. How to do this is discussed in detail in the next section. Needed counter-actions are decided upon by the project manager, and fed into the subsequent stage: planning.",
+      "en_sha256": "64799b0e1e6a3a50e1cf7827793251c5bd0769cad2d721acfbb6404118eab697",
+      "protected": false
+    },
+    {
+      "id": "u0398-012",
+      "page": 398,
+      "kind": "paragraph",
+      "en": "3. Plan Given a clear view obtained in the previous two stages on objectives, existing risks, and associated actions to be undertaken, the next step is to make a detailed plan for the next cycle. This covers the standard planning activities in project management,",
+      "en_sha256": "d9b73bab07d60bca4da817f24081823c1f1dd6e48ea7c374f7b4c803f9496b76",
+      "protected": false
+    },
+    {
+      "id": "u0399-001",
+      "page": 399,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0399-002",
+      "page": 399,
+      "kind": "page_number",
+      "en": "382",
+      "en_sha256": "f65ccfbfec288565c1d414275985547799fde0ed286c85a50bd0ec5faa01d1ac",
+      "protected": true
+    },
+    {
+      "id": "u0399-003",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "MONITOR",
+      "en_sha256": "90a94cc5f296be2851beddc2e0c8c3924c9c2138ef72b56cb5902db17c7ef439",
+      "protected": false
+    },
+    {
+      "id": "u0399-004",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "REVIEW",
+      "en_sha256": "182e499256bea391f0891e85aa5d782074934150b986e530eb4a4170f073312e",
+      "protected": false
+    },
+    {
+      "id": "u0399-005",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "- review progress -set cycle objectives - consider constraints - investigate alternatives - commit",
+      "en_sha256": "adca8a358cf19fab35d48169c96aeba2393ecd1663dc22f48f420a538f5f20f8",
+      "protected": false
+    },
+    {
+      "id": "u0399-006",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "- monitor development work - prepare acceptance assessment - evaluate cycle results",
+      "en_sha256": "77f03646528064dc95e628e48043ee4c83c16e1dfab8ec60145f6317ed1b7688",
+      "protected": false
+    },
+    {
+      "id": "u0399-007",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "- plan cycle tasks - allocate resources - agree acceptance criteria",
+      "en_sha256": "018b651c60c98d81a2f93d2fbbb7fda839646c7f223299f1b73c4a1339fb51fd",
+      "protected": false
+    },
+    {
+      "id": "u0399-008",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "- identify risks - carry out risk assessment - decide on development steps",
+      "en_sha256": "4cb40e28dadb21c9cfee419dae503833c606d40de04896c5f88a531b1c49f6aa",
+      "protected": false
+    },
+    {
+      "id": "u0399-009",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "RISK",
+      "en_sha256": "0021ec158a497012ff8389a0e916be861158f8a0974a6c1db75b66b6a69dfe4e",
+      "protected": false
+    },
+    {
+      "id": "u0399-010",
+      "page": 399,
+      "kind": "figure_label",
+      "en": "PLAN",
+      "en_sha256": "0ff15403106fefdaa7a0816f2c17f1fd4e4e1c065feb6194a07df811dc03d188",
+      "protected": false
+    },
+    {
+      "id": "u0399-011",
+      "page": 399,
+      "kind": "caption",
+      "en": "Figure 15.4 The CommonKADS configurable life cycle, based on the spiral model, for knowledge system projects. The four quadrants indicate the stages and activities to be carried out in project management.",
+      "en_sha256": "3220a3eb915c3d95389aa2c66abd1a4037de308df10a6f987a98de143a04ad0d",
+      "protected": false
+    },
+    {
+      "id": "u0399-012",
+      "page": 399,
+      "kind": "paragraph",
+      "en": "including establishing a work breakdown structure in terms of tasks, a schedule of these tasks, e.g., with the help of a Gantt chart, allocating the needed resources and personnel to these tasks, and agreeing on the acceptance criteria for the work to be carried out.",
+      "en_sha256": "02ed89bd71b16bcf693596e000e790d041a0cccde8df2cca42850271b73d8c79",
+      "protected": false
+    },
+    {
+      "id": "u0399-013",
+      "page": 399,
+      "kind": "paragraph",
+      "en": "4. Monitor After this, the next cycle of development work commences. The progress of this work is being monitored and, where needed, steered by the project manager. The meetings with stakeholders relating to the acceptance of the work in the current cycle are being prepared, and the produced outputs are evaluated. The results of this evaluation are then fed into the next stage, the review part of the next cycle.",
+      "en_sha256": "4cd3af8aa6530a6dc89ef0b2e08bb3d92b865c825950c2eb12409228f7316e71",
+      "protected": false
+    },
+    {
+      "id": "u0399-014",
+      "page": 399,
+      "kind": "heading",
+      "en": "15.3 Assessing Risks",
+      "en_sha256": "9d2e4566f96209e0f17c0408fb34044844a6e1694d2fbc0eeee91edf7bca872e",
+      "protected": false
+    },
+    {
+      "id": "u0399-015",
+      "page": 399,
+      "kind": "paragraph",
+      "en": "A salient feature of the CommonKADS life cycle is that project planning is based on a systematic consideration of the risks to the project. Therefore, before detailed planning of the next cycle begins, a stage of risk assessment takes place (see the second, lower-right quadrant in Figure 15.4). This is the second stage in the project management cycle. Here,",
+      "en_sha256": "9a29d32c8769fd64e0bc31b29f2b8e7d8ab9405724bd5b35a86c75482e0cba03",
+      "protected": false
+    },
+    {
+      "id": "u0400-001",
+      "page": 400,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0400-002",
+      "page": 400,
+      "kind": "page_number",
+      "en": "383",
+      "en_sha256": "48b361d46638bfa4eee090c158a750a69c7beec3a62e703e2801125551b1b157",
+      "protected": true
+    },
+    {
+      "id": "u0400-003",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0400-004",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Risk Assessment Worksheet PM-1",
+      "en_sha256": "619de955a6f0682375dfac0c78936c0d71664c8ae2d898b9a699bd95d9b047d4",
+      "protected": false
+    },
+    {
+      "id": "u0400-005",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "RISK",
+      "en_sha256": "0021ec158a497012ff8389a0e916be861158f8a0974a6c1db75b66b6a69dfe4e",
+      "protected": false
+    },
+    {
+      "id": "u0400-006",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "AFFECTED QUALITY FEATURE",
+      "en_sha256": "0b3e269966744efe48d7ab4e09d0abf2c5221221645e0da191ba7b8e77e0e1f9",
+      "protected": false
+    },
+    {
+      "id": "u0400-007",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "LIKELIHOOD OF OCCURRENCE",
+      "en_sha256": "34768653c3ad0e6f7455ce5eb067bbb3548b3117b5322071d544c3f456fbecda",
+      "protected": false
+    },
+    {
+      "id": "u0400-008",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "SEVERITY OF EFFECT ON PROJECT",
+      "en_sha256": "ddfad2ace3e0cee185186a7cda248c008dc9e14968a3c7dcc46f22114ef0157c",
+      "protected": false
+    },
+    {
+      "id": "u0400-009",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "RANK OF RISK",
+      "en_sha256": "3844ee83d7afa3cff45219d42b768431b17de29d642cd9fa389647e02af24c25",
+      "protected": false
+    },
+    {
+      "id": "u0400-010",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "COUNTERMEASURE",
+      "en_sha256": "8e0b02b246fb9fd05632636526041ce48dfd37006f3e869719d091f722e59cf4",
+      "protected": false
+    },
+    {
+      "id": "u0400-011",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Risk identifier and nature",
+      "en_sha256": "401ff871f683ef5a7ff8bb75db61bde46f6cd06affedecb6a00a39b89e6ded76",
+      "protected": false
+    },
+    {
+      "id": "u0400-012",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Quality feature at stake due to risk",
+      "en_sha256": "7639a9d0a5593056359a3953b5bdad2159ac31b0fba89252c80d79dd6000f4e7",
+      "protected": false
+    },
+    {
+      "id": "u0400-013",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Very low, low, medium, high, very high",
+      "en_sha256": "fba97a83dffac71b2fa0dd0f9145f30e3e33658eabb5767468b784d277e2b653",
+      "protected": false
+    },
+    {
+      "id": "u0400-014",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Very low, low, medium, high, very high",
+      "en_sha256": "fba97a83dffac71b2fa0dd0f9145f30e3e33658eabb5767468b784d277e2b653",
+      "protected": false
+    },
+    {
+      "id": "u0400-015",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Ranking number, based on product of likelihood and effect",
+      "en_sha256": "e22c6e7e92c4806a5719599ca2b0e1ff45a2ccedc457334e6fa5b1d4ade3daf4",
+      "protected": false
+    },
+    {
+      "id": "u0400-016",
+      "page": 400,
+      "kind": "figure_label",
+      "en": "Action to be taken against risk",
+      "en_sha256": "36ff11ed5de51ea7ef7d385b7d61cb8d046df340e6eb71314ea187bc8002a95e",
+      "protected": false
+    },
+    {
+      "id": "u0400-017",
+      "page": 400,
+      "kind": "caption",
+      "en": "Table 15.1 Worksheet PM-1: Worksheet for carrying out project risk identification and assessment.",
+      "en_sha256": "38295cac9d263c2a77a2d5b4f84fad6f4bb121707984f06c97cd52448b7619e1",
+      "protected": false
+    },
+    {
+      "id": "u0400-018",
+      "page": 400,
+      "kind": "paragraph",
+      "en": "the aim is to identify what kind of risks exist that may hamper the progress of the project, to estimate how likely they are to occur, and, if so, how severe they impact the project as a whole, in order to design adequate countermeasures against the important risks. The analysis of project risks can be conveniently done with the aid of the worksheet given in Table 15.1. A list of risks commonly encountered in knowledge projects is given can be found at the CommonKADS website. This list can be used as a checklist by the project manager.",
+      "en_sha256": "b2b096771bc2814c93c19c029c6ff80e8b3fd45224dd51c149c177af65a4fbc4",
+      "protected": false
+    },
+    {
+      "id": "u0400-019",
+      "page": 400,
+      "kind": "paragraph",
+      "en": "As an example, a commonly occurring risk is that the expert is difficult to get access to and has not much time available. This will endanger the intended functionality of the system (see the quality feature tree of Figure 15.6). In many situations, the probability that this risk actually will occur is quite high, and so is the severity of its impact on the overall project. Thus, this kind of risk will be ranked with a high priority, and high-level management action may be needed as a countermeasure to reduce this risk. Another example of risk is that during knowledge modelling end users of the future system have no clear idea of what exactly is going on and wonder about the usability of the system. Such a risk might be countered by deciding to develop and demonstrate a prototype for the graphical user-interface. Thus, the actions following from such a risk assessment will help to shape project planning for the next cycle.",
+      "en_sha256": "47200c4764e2fee0ea2f850efd67eb92c9b806d7db02e523b684ab2c03b4abda",
+      "protected": false
+    },
+    {
+      "id": "u0400-020",
+      "page": 400,
+      "kind": "heading",
+      "en": "15.4 Plan: Setting Objectives through Model States",
+      "en_sha256": "7534d0052b9a85e3e6c5e63b1bfcdaa4ec6e352bded25ddbefe2b5ff99323040",
+      "protected": false
+    },
+    {
+      "id": "u0400-021",
+      "page": 400,
+      "kind": "paragraph",
+      "en": "We pointed out that the CommonKADS life-cycle approach concentrates first of all on setting objectives in terms of outputs to be delivered, rather than activities or phases. Here, the model suite plays a key role. Project objectives for a cycle are expressed and measured",
+      "en_sha256": "60e4b70e6a41e03b842a787180dcf35e23004a8b1e55d11c227777228bdc1434",
+      "protected": false
+    },
+    {
+      "id": "u0401-001",
+      "page": 401,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0401-002",
+      "page": 401,
+      "kind": "page_number",
+      "en": "384",
+      "en_sha256": "37b73510175057c633ebe4beb0a34917fa2a0696432db43a4eeb2c3ff83a4c3b",
+      "protected": true
+    },
+    {
+      "id": "u0401-003",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0401-004",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "Model State Planning Worksheet PM-2",
+      "en_sha256": "11fa781e676b2af2575449129a36fe943ebb0c5f959bf85dd217dccb9f565046",
+      "protected": false
+    },
+    {
+      "id": "u0401-005",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "Attribute",
+      "en_sha256": "1d289028b79437ae34b23d1191aded02f2c2ce0cb0a0cc7a6b368e3ba357fe68",
+      "protected": false
+    },
+    {
+      "id": "u0401-006",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "Description",
+      "en_sha256": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+      "protected": false
+    },
+    {
+      "id": "u0401-007",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "MODEL NAME",
+      "en_sha256": "c197c583fadd9b8d9fc52e51bfab9a1430742719879b1f8b5c8125fdde704509",
+      "protected": false
+    },
+    {
+      "id": "u0401-008",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "One of the CommonKADS models: organization, task, agent, knowledge, communication, design model.",
+      "en_sha256": "c2199537a451f72d575ac339d569cd52eb379abd0fd29e4d54dd1be216b15e2d",
+      "protected": false
+    },
+    {
+      "id": "u0401-009",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "STATE VARIABLE",
+      "en_sha256": "73d6f197108ecff47f54d76f67204cc3d3d65ff6ce703ccf7c3d7278815966a7",
+      "protected": false
+    },
+    {
+      "id": "u0401-010",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "A part or component(s) of the selected model on which project work is to done (e.g., the inference layer of the knowledge model).",
+      "en_sha256": "57c130b690b5745f5140b13e481f0bb924ee32eda03254bf0eaf068ecfcf4d94",
+      "protected": false
+    },
+    {
+      "id": "u0401-011",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "STATE VALUE",
+      "en_sha256": "22b44e66ededf62d8fb7af6f3250c14bc9c54063e8ae3e1a488a955b769c8d9f",
+      "protected": false
+    },
+    {
+      "id": "u0401-012",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "An indicator of the degree of completion to be achieved by the work on the selected model component(s). The following qualitative five-point range is useful:",
+      "en_sha256": "408d1c4c5cf48bd5365ea127cf5677bc8ff24e1c7fccaa8748364198ccbb9d20",
+      "protected": false
+    },
+    {
+      "id": "u0401-013",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "1. Empty: The starting state value, indicating that no work has been done yet.",
+      "en_sha256": "79e15f7d2d65ba2d7308417d084039bf48b580f57b66eb1747934106f8ebb0ec",
+      "protected": false
+    },
+    {
+      "id": "u0401-014",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "2. Identified: Basic features relating to the selected model component(s) have been listed. These may refer to essential characteristics of the model component (e.g., the task decomposition shows the typical features of an assessment type of task), identifying external requirements and inputs (e.g., listing the information sources that will be used for the work on the model).",
+      "en_sha256": "7f4a11e776a7bf51395d73cda01c0332c6ec0004e0526d89120bb92584ed9925",
+      "protected": false
+    },
+    {
+      "id": "u0401-015",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "3. Described: The modelling or implementation work has been fully carried out. This is the level of a complete first version or draft.",
+      "en_sha256": "934b3a80fdce477fd3d4a1b2af565383935e51b6d4e975c3d0233046e6b26d66",
+      "protected": false
+    },
+    {
+      "id": "u0401-016",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "4. Validated: The work done is tested, verified, and validated with respect to outside criteria or sources (e.g., against given quality measures, external requirements, or by checking the correctness of developed models with relevant experts).",
+      "en_sha256": "6a18998553b1554c384de408c2cc3efc72a9bfd0da6b8a39877ac3fe5342ab44",
+      "protected": false
+    },
+    {
+      "id": "u0401-017",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "5. Completed: The work on the model component is finished according to the established acceptance criteria (e.g., being accepted and signed off after a review with the client).",
+      "en_sha256": "0b534d24696dcf1a583712cfce5dee5460f0ba45d81b879feddc104a581f22e3",
+      "protected": false
+    },
+    {
+      "id": "u0401-018",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "QUALITY METRICS",
+      "en_sha256": "0ca1faa287e22d27357691f24793c2496fc2f246f46cf1a6feea40905569021d",
+      "protected": false
+    },
+    {
+      "id": "u0401-019",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "The quality metrics according to the quality plan that will be used to measure whether the desired model state has indeed been achieved. Also, the procedure to establish this is to be indicated here.",
+      "en_sha256": "f5b198f6972ac7e38b423fabd7b2d6871f4dff8ea83a841baa2b6ad494e56f30",
+      "protected": false
+    },
+    {
+      "id": "u0401-020",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "ROLE",
+      "en_sha256": "688783f5f0940e2ac246e4cced5187a8c5d700abc05d9021d061238fee7a27f4",
+      "protected": false
+    },
+    {
+      "id": "u0401-021",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "This is an optional attribute of a model state. It can be used to indicate that a model state plays a specific role in a project, e.g., as a milestone at which a go/no-go decision is to be taken.",
+      "en_sha256": "f5829281063b6e738b0cc31271bcfaa4efa1c8c45e58be29ecc3e6c8f5ea5a10",
+      "protected": false
+    },
+    {
+      "id": "u0401-022",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "DEPENDENCIES",
+      "en_sha256": "61bf096785eee9146e2f0c81f24e6fa49dd91e0712d8a86e7e654588c104fa1c",
+      "protected": false
+    },
+    {
+      "id": "u0401-023",
+      "page": 401,
+      "kind": "figure_label",
+      "en": "This is an optional attribute: sometimes it is useful to indicate that achievement of a model state critically depends on certain external inputs (e.g., a management decision to be taken, equipment to be available, or results from another part of the project to be finished).",
+      "en_sha256": "446e8b51af6736c9e692fefbe390c2668688b2083b66e970a6c07a1a6637e0c4",
+      "protected": false
+    },
+    {
+      "id": "u0401-024",
+      "page": 401,
+      "kind": "caption",
+      "en": "Table 15.2 Worksheet PM-2: How to describe a model state, as an objective to be achieved by the project.",
+      "en_sha256": "51980331a1bd64971ce3fcf2b247ca4d6056f2de76d93f54737ecce7d7cb301e",
+      "protected": false
+    },
+    {
+      "id": "u0401-025",
+      "page": 401,
+      "kind": "paragraph",
+      "en": "in terms of a certain degree of completion of one or more models, to be achieved as an output by the work in the upcoming cycle. This concept reflecting the degree of completion of a CommonKADS model is called the model state. How a model state is described is indicated in Table 15.2.",
+      "en_sha256": "87fccd17a239994ac0eb8bc92ffd9a0ceeecec50a52c277de6e01b99df738f7f",
+      "protected": false
+    },
+    {
+      "id": "u0401-026",
+      "page": 401,
+      "kind": "paragraph",
+      "en": "Project planning (the third, lower-left quadrant in Figure 15.4) is thus based on setting objectives for the next project cycle in terms of the model states, following the approach given in Table 15.2. In essence it is quite simple, as the project manager has to go over the following checklist of questions:",
+      "en_sha256": "9ffa0e3a21a2bc27d358953d41740c093c2c679ebe1c06a6a431e08d3e254239",
+      "protected": false
+    },
+    {
+      "id": "u0402-001",
+      "page": 402,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0402-002",
+      "page": 402,
+      "kind": "page_number",
+      "en": "385",
+      "en_sha256": "131b0c35e2d7edef9dd63f48eff39341ef0a5f770538aa4e0017f41b9cdb135d",
+      "protected": true
+    },
+    {
+      "id": "u0402-003",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0402-004",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Set objectives",
+      "en_sha256": "2c8ab85b2214979c3485135f893d5c2d71cf1bb36a53881e6153a591101a0bb6",
+      "protected": false
+    },
+    {
+      "id": "u0402-005",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "- understand current situation",
+      "en_sha256": "c97ff035921979b0ff017bbb2feee4bc678c1b31f705008b46af0a27d9808733",
+      "protected": false
+    },
+    {
+      "id": "u0402-006",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Define target model states",
+      "en_sha256": "7cefa4543bfcc61af95bbb438c8083d40472b129e2ae6a2e479f91c9c16f54ed",
+      "protected": false
+    },
+    {
+      "id": "u0402-007",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "OM: problem description = validated",
+      "en_sha256": "76975ac5b7d46c731b5a0c27975b2db278cea5eccbdbbeacf8b403f00472a0cd",
+      "protected": false
+    },
+    {
+      "id": "u0402-008",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Identify risks",
+      "en_sha256": "d2ddab4a0a5841409e6f29d985d6d04453ce19dc41fcd9296a13cff6d5a712c7",
+      "protected": false
+    },
+    {
+      "id": "u0402-009",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "- problem description incomplete",
+      "en_sha256": "91e886df2c36ad4e73191491aaf00b94460715f70d50fd9fc1b384efed139e98",
+      "protected": false
+    },
+    {
+      "id": "u0402-010",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Plan development activities",
+      "en_sha256": "82c13e7c480e1766ca378c166e17ed59705010973fedd6d2d923b38308e9cf82",
+      "protected": false
+    },
+    {
+      "id": "u0402-011",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Review objectives",
+      "en_sha256": "3930b6b3a428ceae2fe2794619627f7e5ec3a0d35ae3910dd3075929c9735fc1",
+      "protected": false
+    },
+    {
+      "id": "u0402-012",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Development",
+      "en_sha256": "21b6a798321a49f75b9c3827fa3cfdb7efe2c4e05c3d13aefe1c825b9774a158",
+      "protected": false
+    },
+    {
+      "id": "u0402-013",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "current model => new model description",
+      "en_sha256": "e13b4a514588bc4e8e9683a6ab00536d78b9ee04c6239a53464244dec25214b6",
+      "protected": false
+    },
+    {
+      "id": "u0402-014",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "OM: process = described",
+      "en_sha256": "bce3bf1b951b6e24d21da885d1107243b72b9aeb5bef06e3989002d3d8513e96",
+      "protected": false
+    },
+    {
+      "id": "u0402-015",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "OM: structure = described",
+      "en_sha256": "a9661a2f27add18ac6d39afc2de59ac8e8712b88e1815fae055f9b94d7158c8a",
+      "protected": false
+    },
+    {
+      "id": "u0402-016",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "Quality Control",
+      "en_sha256": "da5685ac3f26b04926c98498f17a4bbad41b021a65a2a61230e9c88f4959f294",
+      "protected": false
+    },
+    {
+      "id": "u0402-017",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "OM: problem = described",
+      "en_sha256": "2003e4b76fdc34edf1fa8fe53c3de8ba7af2a5d661d9e8a7b77ceabce4ac01f4",
+      "protected": false
+    },
+    {
+      "id": "u0402-018",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "OM: problem = validated",
+      "en_sha256": "a324eae5a5693b97ffcfcbd332779411c6e2e27c403ad43546b920264234f792",
+      "protected": false
+    },
+    {
+      "id": "u0402-019",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "TM: time load = described",
+      "en_sha256": "ae62de2badd2b924cd1c4e3c8da159ff66ad3cc28e5260f7e941b108567cebf5",
+      "protected": false
+    },
+    {
+      "id": "u0402-020",
+      "page": 402,
+      "kind": "figure_label",
+      "en": "TM: decomposition = described",
+      "en_sha256": "8334836c38036a24f9ade8f8f4fef051efc3da3c155cc03b43a1d17bb46cf2ac",
+      "protected": false
+    },
+    {
+      "id": "u0402-021",
+      "page": 402,
+      "kind": "caption",
+      "en": "Figure 15.5 Example project management cycle with associated development activities. The arrows indicate the sequencing of activities. OM, organization model; TM, task model.",
+      "en_sha256": "a55a8cad2810ef15b5dfd9b1901396bedb2565d6dcd3b0730bb8838a0bd45d3a",
+      "protected": false
+    },
+    {
+      "id": "u0402-022",
+      "page": 402,
+      "kind": "paragraph",
+      "en": "1. What model(s) are to be worked on in the next cycle?",
+      "en_sha256": "37bd468b0d5ca0692aa763bfbb0ecb825151110e562bb2bdcb676e3767f107c2",
+      "protected": false
+    },
+    {
+      "id": "u0402-023",
+      "page": 402,
+      "kind": "paragraph",
+      "en": "2. On which component(s) of this model should the development work focus?",
+      "en_sha256": "01ac5a3254ed90fe1462c92b94d58f6ee0f6b52923e4764d8d5d6450dbc15dc3",
+      "protected": false
+    },
+    {
+      "id": "u0402-024",
+      "page": 402,
+      "kind": "paragraph",
+      "en": "3. To what degree or extent must this be carried out in the upcoming cycle?",
+      "en_sha256": "76d4c936f823ce63a84c88397e74b3bf2705aae112cac32b00375de4c49cb02a",
+      "protected": false
+    },
+    {
+      "id": "u0402-025",
+      "page": 402,
+      "kind": "paragraph",
+      "en": "4. By what means, resources, development method, or technique?",
+      "en_sha256": "af565f98a5a228f648e24a4cc6c3183cfdec7edb01419f85e744a945b7df8ba8",
+      "protected": false
+    },
+    {
+      "id": "u0402-026",
+      "page": 402,
+      "kind": "paragraph",
+      "en": "5. How do we establish that the desired end state has been reached?",
+      "en_sha256": "58854081e0752ebad0ba14e56fcdffc4e1f0b9d676dcc74f2788b064c6bd441d",
+      "protected": false
+    },
+    {
+      "id": "u0402-027",
+      "page": 402,
+      "kind": "paragraph",
+      "en": "6. How do we measure that its quality is satisfactory?",
+      "en_sha256": "1652d6ad584ba694c9c95a062b46c706cf3d80ed356f6caa886ca4af011807e7",
+      "protected": false
+    },
+    {
+      "id": "u0402-028",
+      "page": 402,
+      "kind": "paragraph",
+      "en": "It is important to note that the first three questions make the project life cycle configurable and scalable. It is at the discretion of the project manager to decide on which model, model components, and/or software modules the project will work on in the next cycle. This is based on the outcomes of previous cycles, so that the project is able to learn from experience, and can adapt to changing needs or circumstances in a flexible way.",
+      "en_sha256": "4c7215ce458b798d1fc0bb006f30880b618bdd0d479869855773c10a63e4fb87",
+      "protected": false
+    },
+    {
+      "id": "u0403-001",
+      "page": 403,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0403-002",
+      "page": 403,
+      "kind": "page_number",
+      "en": "386",
+      "en_sha256": "15a26c6fa5151c712acc7ee45a1fd525ab85b801f096847c7d5fdf49efeabb4d",
+      "protected": true
+    },
+    {
+      "id": "u0403-003",
+      "page": 403,
+      "kind": "paragraph",
+      "en": "An example of a project management cycle is depicted in Figure 15.5. Suppose we are at the very beginning of a knowledge project. Then, it is often necessary to gather relevant information from the different parties involved to understand the current situation better (review stage, upper left). A major risk may be that the problem to be solved, as it is perceived by the various parties in the organization, is not really fully clear for the project team (risk stage, middle upper left). For example, the project team may in part come from another part of the organization, as is often the case with separate IT development departments. Thus, in planning the first cycle of the project (plan stage, upper right), it is important to achieve a state whereby the problem description has been validated by the relevant outside parties to the project (e.g., the key decision-makers at the management level). Development activities are planned accordingly, for example, by scheduling meetings or interviews with those decision-makers. The bottom part indicates the monitor stage of the project management cycle, where the actual development activities are carried out. Here we see example components from organization and task modelling, as treated in Chapter 3. The results of the development work are then evaluated against the project and quality plan, after which a new project cycle begins with a new review stage (middle left). The next round of the spiral commences.",
+      "en_sha256": "5496a6f38401e1d5ee8d14673142ca98a82af1069dbafcf1fce35c6f91b87041",
+      "protected": false
+    },
+    {
+      "id": "u0403-004",
+      "page": 403,
+      "kind": "heading",
+      "en": "15.5 Notes on Quality and Project Documentation",
+      "en_sha256": "e42d8b38e33c221386c0cae053f6a4ff81eab223d6e365f86fc0f5a5100841eb",
+      "protected": false
+    },
+    {
+      "id": "u0403-005",
+      "page": 403,
+      "kind": "paragraph",
+      "en": "Acting as a project manager requires active involvement in a wide, even disparate, variety of tasks. To summarize what a project manager should take care of it is helpful to give a concise overview of the project management documentation that is typically produced in the course of a knowledge project. We will do that in this section, along with some supporting checklists.",
+      "en_sha256": "deaa1a7fc4b0bf061bc3f1a1f932fd39be6ef1f407bb9dfdfd5936e3d2409777",
+      "protected": false
+    },
+    {
+      "id": "u0403-006",
+      "page": 403,
+      "kind": "paragraph",
+      "en": "CommonKADS project documentation is listed in Table 15.3. The documentation of each cycle is outlined in Table 15.4.",
+      "en_sha256": "30a8ada8b2c773264b8e23555e977a28c2b8cf161ac9cd732d7f2f4ab3f89da9",
+      "protected": false
+    },
+    {
+      "id": "u0403-007",
+      "page": 403,
+      "kind": "paragraph",
+      "en": "As we may expect, much of the documentation applies generally to any project. The cycle reports constitute the project management documentation that is most specific for knowledge projects, as it follows from the CommonKADS life-cycle model. But note that similar documentation will occur in other areas of information-system development, where a spiral approach is employed as the model for project management.",
+      "en_sha256": "41b4ac011d62809141e100144b79432685378bc6231426d281a69bc52ac3db8b",
+      "protected": false
+    },
+    {
+      "id": "u0403-008",
+      "page": 403,
+      "kind": "paragraph",
+      "en": "The quality plan, as indicated above, is an important part of any project plan as it is developed in the initial cycle (cycle-0). Quality attributes relevant to knowledge system projects are presented in Figure 15.6. The lower part is representative of information systems in general. The upper two branches of the tree are characteristic for knowledge-oriented projects. The branch indicated as knowledge capture refers to the quality features of the activities of knowledge acquisition, modelling and validation as carried out by the knowledge engineers in the project team. The knowledge usability branch denotes the quality features of the knowledge as it will be embedded in the prospective system. Thus, this",
+      "en_sha256": "07f2e856476d5afe9aad450aad04bb6ac8d1a7d71a5af789627660174d1a7754",
+      "protected": false
+    },
+    {
+      "id": "u0404-001",
+      "page": 404,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0404-002",
+      "page": 404,
+      "kind": "page_number",
+      "en": "387",
+      "en_sha256": "25dac95b8f595046bc435139636b0e2f1ff6e0ea31a54f3c19e7e726fb98738b",
+      "protected": true
+    },
+    {
+      "id": "u0404-003",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "adequacy structuredness validity coverage testability",
+      "en_sha256": "7f5a7f60a3e7fc4a9136110dcdafa855d7127b8a2235df94deb4cff355baf055",
+      "protected": false
+    },
+    {
+      "id": "u0404-004",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Knowledge Capture",
+      "en_sha256": "c516e46b814b9faad62b3f19d6bed165caa67a6d61d071c08813b033888d23e4",
+      "protected": false
+    },
+    {
+      "id": "u0404-005",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "effectiveness completeness reliability certainty accessibility transferability",
+      "en_sha256": "a41a85aa8fa6a45206fb0d37267368ace6c789f5266325f4303ece64a8c788a7",
+      "protected": false
+    },
+    {
+      "id": "u0404-006",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Knowledge Usability",
+      "en_sha256": "baf212c3a7f370b6edcc36a22f20c41824130500c80a40224a41cc3874a391b1",
+      "protected": false
+    },
+    {
+      "id": "u0404-007",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "suitability interoperability accuracy compliance security",
+      "en_sha256": "3f8f72f7d8c06ea88f91c9a6a2737e843ec42f1fd445790c9dcd125a891f5f7e",
+      "protected": false
+    },
+    {
+      "id": "u0404-008",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Functionality",
+      "en_sha256": "d1da0752dbaac64d35e9da3c041304623c7b53d034c62e969f30c58e96b55605",
+      "protected": false
+    },
+    {
+      "id": "u0404-009",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "maturity fault tolerance recoverability",
+      "en_sha256": "dfbad9fad54740af402b1122199072e3c75a4e61eced3d9b5ba6dc02c0b491f2",
+      "protected": false
+    },
+    {
+      "id": "u0404-010",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Reliability",
+      "en_sha256": "71d0acd46556424657f3866a5dc46d45d66b0849904e0a66d712764f95fa16bb",
+      "protected": false
+    },
+    {
+      "id": "u0404-011",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "understandability learnability operability",
+      "en_sha256": "11505a0e4d26f053dba62aa205f88115ef2898deb6a793ddfc3a2236a0c33be4",
+      "protected": false
+    },
+    {
+      "id": "u0404-012",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Usability",
+      "en_sha256": "0f550d7d3470b65142eaa839477ed7b87d33d9ae82673b5d5a4e51e8389fc06c",
+      "protected": false
+    },
+    {
+      "id": "u0404-013",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Quality Feature",
+      "en_sha256": "8e814adadf1b2180840156a78bb95e941745a767368e2f00aa90838294dbe403",
+      "protected": false
+    },
+    {
+      "id": "u0404-014",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "time behavior resource behavior",
+      "en_sha256": "3b55bae1dc4ec07a5493cf117a30721fc6d47868e5d7637e39977d1b8c9a32d8",
+      "protected": false
+    },
+    {
+      "id": "u0404-015",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Efficiency",
+      "en_sha256": "87b180c8f2042d97ae03bb27b19b110a05c3bdff94ad48133633e73a5c82cc1e",
+      "protected": false
+    },
+    {
+      "id": "u0404-016",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "analyzability changeability stability testability",
+      "en_sha256": "238b5384f3ad9025666adbed3993d8970ea60c395a5b3b3080fe43cbbc2cfa4c",
+      "protected": false
+    },
+    {
+      "id": "u0404-017",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Maintainability",
+      "en_sha256": "cd09306995f80952e8fa7cc52cb829aa7066592bb87854ef66f0c8c5ed338e8b",
+      "protected": false
+    },
+    {
+      "id": "u0404-018",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "adaptability installability conformance replaceability",
+      "en_sha256": "014bc84564a35856bc8d73e9e8f7a9bc4d037ad47a66620895a2dbf5e4a7f849",
+      "protected": false
+    },
+    {
+      "id": "u0404-019",
+      "page": 404,
+      "kind": "figure_label",
+      "en": "Portability",
+      "en_sha256": "ce0790d2311205c45d889a954278687bcf82eef9b823cd58fe9655eb9defeddd",
+      "protected": false
+    },
+    {
+      "id": "u0404-020",
+      "page": 404,
+      "kind": "caption",
+      "en": "Figure 15.6 Tree of quality features.",
+      "en_sha256": "0c5554e45cef416fd16756fd483c6fe159e0d4ca0f882f251b935eeeb40800c7",
+      "protected": false
+    },
+    {
+      "id": "u0405-001",
+      "page": 405,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0405-002",
+      "page": 405,
+      "kind": "page_number",
+      "en": "388",
+      "en_sha256": "ab5e292db6495899871d889aaab28308f7da8dfc3693a477ee73de9ad894ce44",
+      "protected": true
+    },
+    {
+      "id": "u0405-003",
+      "page": 405,
+      "kind": "paragraph",
+      "en": "Knowledge Project Documentation",
+      "en_sha256": "b6419aa0b92d27c0cd3282b0c7aaa53bae9e6742fd926e578029862efa590bdb",
+      "protected": false
+    },
+    {
+      "id": "u0405-004",
+      "page": 405,
+      "kind": "text_fragment",
+      "en": "Project plan At the initiating cycle of the project (cycle 0) an overall project plan is developed. It is updated as necessary as the project progresses. This overall project plan will typically cover the following topics: • Project motivation, background, scope, goals. • Project deliverables. • An overall work breakdown, covering the list of project cycles and an associated description of project tasks and schedule. A more detailed description for each cycle is given in the cycle documentation (see below). • Overall resources available to the project within any established budget. • Project organization, personnel, external dependencies, reporting relationships, training, and experience. • References to the contract and other relevant external or background material. Quality plan This plan is also produced at the initiating cycle of the project (cycle 0), in conjunction with the above overall project plan. The important elements of the quality are treated separately later on in in this section. Cycle documentation For each cycle, a more detailed management document is produced. Its structure and content is discussed in the separate box immediately below. Project close down report At the end of a project, it is worthwhile to produce a document that evaluates the project as a whole. Such a report will cover the lessons learned for the organization from the project, and indicate recommendations and proposed guidelines for the future. This may refer to different areas, e.g., follow-up work, improvements to the quality system, intercompany and client cooperation, or staffing, resourcing, and training issues.",
+      "en_sha256": "b46e745fc6f5a260f87450f88a395385052feb90144db7e1c134472008537ab0",
+      "protected": false
+    },
+    {
+      "id": "u0405-005",
+      "page": 405,
+      "kind": "caption",
+      "en": "Table 15.3 Overview of project documentation.",
+      "en_sha256": "8b10da6581a5c36d30aa5679801027fd8caa5d1a651848d13b86c88ef6a20bbf",
+      "protected": false
+    },
+    {
+      "id": "u0405-006",
+      "page": 405,
+      "kind": "paragraph",
+      "en": "branch represents the view of future users and beneficiaries of the knowledge, which often are mainly outside the project.",
+      "en_sha256": "4f75ee989aaa06c9734a3b65821d02e2745ebfef5deb20525b79760500f692e8",
+      "protected": false
+    },
+    {
+      "id": "u0405-007",
+      "page": 405,
+      "kind": "paragraph",
+      "en": "For the most part, therefore, the quality plan for knowledge projects has the same structure and covers the same topics as is the case for other information systems. Table 15.5 provides a checklist of the main elements in a quality plan.",
+      "en_sha256": "c458a45575cb5c06c596b9ee3fffa1472d72d82ec911e4168f0d3e682a89f819",
+      "protected": false
+    },
+    {
+      "id": "u0405-008",
+      "page": 405,
+      "kind": "paragraph",
+      "en": "A key element in the contract and the project plan will always be the set of deliverables that the project is required to produce. A default list is given in Table 15.6.",
+      "en_sha256": "735b16a8f0d59022e65c2f36b3cf00bb62ebd6ff9150ff43810bad5015361eb4",
+      "protected": false
+    },
+    {
+      "id": "u0405-009",
+      "page": 405,
+      "kind": "paragraph",
+      "en": "Note that this standard list is only to be used as a general guideline. Depending on the size and nature of the project, changes in the list will have to be made by the project manager. For example, in exploratory projects it may be that only the first two deliverables are needed. In small projects it might be useful to combine deliverables (for example, on knowledge modelling, communication, design, and test), while in large projects it may be wise to split up deliverables (for example, split up the knowledge-model document into parts regarding task structure, domain knowledge, and problem-solving methods). This possibility of breaking up or combining deliverables is precisely the idea behind a spiral",
+      "en_sha256": "2f42285ed3ef237816a368c9bdac6e18b149d84b0b6bc2809c32df31cb784cac",
+      "protected": false
+    },
+    {
+      "id": "u0406-001",
+      "page": 406,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0406-002",
+      "page": 406,
+      "kind": "page_number",
+      "en": "389",
+      "en_sha256": "b98880883fd8d975260f1807fa46a5156fcc4cc82bf6d657a417d8bb4e42cd55",
+      "protected": true
+    },
+    {
+      "id": "u0406-003",
+      "page": 406,
+      "kind": "paragraph",
+      "en": "Project Cycle Documentation",
+      "en_sha256": "85d83dead7745d9ffd08dbab0f6d494be2838a777946011ca91d0aceb73c560d",
+      "protected": false
+    },
+    {
+      "id": "u0406-004",
+      "page": 406,
+      "kind": "text_fragment",
+      "en": "At each cycle of the project, a specific cycle document is created at the start, and completed as the cycle progresses. In its structure, it follows the review-risk-plan-monitor project management activities, as we have discussed them above (cf. Figure 15.4). Hence, cycle documents will typically cover the following topics: • Review – Position and purpose of the cycle within the overall project plan – Summary of the outcome of the previous cycle, defining the starting point of the current cycle – Cycle objectives and outline plan – Constraints, considered alternatives, choices made for the cycle • Risk – List and explanation of identified risks – Risk assessment according to the worksheet PM-2 given in Table 15.2 – Resulting conclusions for the cycle plan and development approach • Plan – Cycle plan, covering task breakdown, resource allocation, cycle outputs, accounting for the risk assessment and detailing the overall project plan – The cycle outputs are based on the concept and definition of CommonKADS model states, according to the worksheet PM-1 given in Table 15.2 – A description of the (agreed) acceptance criteria, on the basis of which the planned cycle outputs will be evaluated • Monitor – Periodic progress reports, as standardly required by the organization – Records of acceptance assessment meetings evaluating the cycle outputs – Concluding review of the actual results measured against the expected project progress, as an input to the next cycle",
+      "en_sha256": "3a875243043724a4de2fd08b02645cc9a945d3aaf2521842fdc4279bf46690da",
+      "protected": false
+    },
+    {
+      "id": "u0406-005",
+      "page": 406,
+      "kind": "caption",
+      "en": "Table 15.4 Overview of project cycle documentation.",
+      "en_sha256": "f7c69d1ff1a184727dbf572eafc19acd87acdb4aa173900ce0a0e3f6e997c89e",
+      "protected": false
+    },
+    {
+      "id": "u0406-006",
+      "page": 406,
+      "kind": "paragraph",
+      "en": "development approach. The decision on this rests with the project manager, in agreement of course with the outside decision-makers that are involved. This is an important element in the configurability and scalability of the CommonKADS life cycle.",
+      "en_sha256": "5fda30bcc193e45b81f948afb360d5fa07e45d421ad9fcd64a7f5cd9305b87e1",
+      "protected": false
+    },
+    {
+      "id": "u0406-007",
+      "page": 406,
+      "kind": "paragraph",
+      "en": "In the development of conventional information systems, usually a requirements document is produced that defines what the purpose and content of the system is supposed to be from the viewpoint of the client and user. In CommonKADS, essentially the model suite as a whole plays a role equivalent to that of a requirements document. Because the requirements document is such a major element in many conventional development methodologies, we show how it maps onto the CommonKADS model suite components in Table 15.7. The indicated structure of a requirements document has been adopted from standards such as the IEEE Guide to Requirements Specification.",
+      "en_sha256": "fe315303ef08949becf91a77f15d4b773a6568e70d16650ff5c42f991b0667b5",
+      "protected": false
+    },
+    {
+      "id": "u0407-001",
+      "page": 407,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0407-002",
+      "page": 407,
+      "kind": "page_number",
+      "en": "390",
+      "en_sha256": "48a1a756f2d83f1dc57bbf14052b70a6f40d0fceed6662812e34903a9fe90924",
+      "protected": true
+    },
+    {
+      "id": "u0407-003",
+      "page": 407,
+      "kind": "text_fragment",
+      "en": "1. Introduction and scope 2. Organization and responsibilities 3. Deliverables 4. Requirements tracking 5. Documentation plan 6. Standards, procedures, conventions 7. Methodology, techniques, tools 8. Subcontracting and purchasing 9. Quality features and metrics (cf. Figure 15.6) 10. Reviews of project work and management 11. Quality system and quality assurance records 12. Configuration management and change control 13. Verification and validation plan 14. Model development plan",
+      "en_sha256": "3006337f8d10afb0d5438f33fcf199ad084c6370ec813717e619497a957f1ec2",
+      "protected": false
+    },
+    {
+      "id": "u0407-004",
+      "page": 407,
+      "kind": "caption",
+      "en": "Table 15.5 Topics covered in a quality plan.",
+      "en_sha256": "8a06f2b3c7783c6c946a2c8a90df44ec7547aa6a33182cbdb283c97fc6f2e430",
+      "protected": false
+    },
+    {
+      "id": "u0407-005",
+      "page": 407,
+      "kind": "text_fragment",
+      "en": "1. Scoping and feasibility study (organization model) 2. Impact and improvement study (task/agent model) 3. Knowledge model report 4. Design report (including design and communication models) 5. Software deliverables 6. System documentation (including user manual, installation and maintenance guide) 7. Test report on knowledge verification and validation",
+      "en_sha256": "4998ad7798d3dfbd5c2b11c2ad4b20fd29c2527f5ea77c59444fa0d9f43287b4",
+      "protected": false
+    },
+    {
+      "id": "u0407-006",
+      "page": 407,
+      "kind": "caption",
+      "en": "Table 15.6 Default list of project deliverables.",
+      "en_sha256": "981890e62f9e6554789547ce40f1570397f4dfbb40b4e3d612a398d5400b78e4",
+      "protected": false
+    },
+    {
+      "id": "u0407-007",
+      "page": 407,
+      "kind": "paragraph",
+      "en": "As a final note, a major concern for project managers is always to keep control over the budget and human effort spent on the road toward achieving the project goal. In planning and managing a knowledge project, it is therefore necessary to have an advance estimate of the effort needed to carry out different activities, such as knowledge modelling, organizational analysis, design and implementation. Actual data on these aspects are currently limited, however. As in software-engineering economy in general, every organization should gather its own specific data to get a grip on the costs incurred by knowledge projects. Data that are available suggest that the economy of knowledge projects is similar to that of other advanced complex information systems. Typical, but rough, indicators are given in Table 15.8. The more knowledge intensive an application is, the more effort has to be relatively spent to knowledge acquisition, modelling, and validation. This is analogous to information systems in general, where a global rule is that information analysis and design take a greater portion of the total effort with increasing complexity of the application.",
+      "en_sha256": "a4759d13cea25203d08dd0404a19f61a9be713ee9bb5e5439777ae9a68dc4e7d",
+      "protected": false
+    },
+    {
+      "id": "u0408-001",
+      "page": 408,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0408-002",
+      "page": 408,
+      "kind": "page_number",
+      "en": "391",
+      "en_sha256": "a934c244755c66aebb0d6f9f5687038ffae8f00b00b28b4e17521016393f38b9",
+      "protected": true
+    },
+    {
+      "id": "u0408-003",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "CommonKADS equivalent",
+      "en_sha256": "13157f9d4aa5e663626071736bf875ac0bdec8a7641663ee4eda5113bd0e5a9f",
+      "protected": false
+    },
+    {
+      "id": "u0408-004",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Requirements document section",
+      "en_sha256": "0ff7347bd2ca5ce25541bcf30757228afd3fa4fa7efcffe21426d79e2d116545",
+      "protected": false
+    },
+    {
+      "id": "u0408-005",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Introduction",
+      "en_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+      "protected": false
+    },
+    {
+      "id": "u0408-006",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Scope",
+      "en_sha256": "b073f6c68ef8721107fd9815b19b2c35ec111d526b75c2123d1111ba64424000",
+      "protected": false
+    },
+    {
+      "id": "u0408-007",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Project plan; scoping and feasibility report",
+      "en_sha256": "1a655fac78c976170f9551a17f14682f927981940a97a9824815b793e3fefa1b",
+      "protected": false
+    },
+    {
+      "id": "u0408-008",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "General description",
+      "en_sha256": "0952b6788bcae46ee365e3b4c5c820b2093c1986ba80f42e0fe1b74dc9747aee",
+      "protected": false
+    },
+    {
+      "id": "u0408-009",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Objectives",
+      "en_sha256": "eba92953899468e3f79c084370cc455f39c256e77b5277ff480e3384ff9ecc27",
+      "protected": false
+    },
+    {
+      "id": "u0408-010",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Contract; project plan",
+      "en_sha256": "ef2a7abfd2bde1053a22bd0d1a7e23bfe00227174b6632bff740ba2446d7c4da",
+      "protected": false
+    },
+    {
+      "id": "u0408-011",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Expected future enhancements",
+      "en_sha256": "57cf4810f7b1971949dc09ced0ea3645b67485663168365143476335cec41061",
+      "protected": false
+    },
+    {
+      "id": "u0408-012",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Impact and improvement report",
+      "en_sha256": "1127eb28993fac4a57169953f7964fb1fa21377273bd433c8bc8b57bbf336cd0",
+      "protected": false
+    },
+    {
+      "id": "u0408-013",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Organizational requirements",
+      "en_sha256": "90dcd5bff26f7d551eaee294534123f4130a9c524e5965e61362e0d4396d0858",
+      "protected": false
+    },
+    {
+      "id": "u0408-014",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Impact and improvement report",
+      "en_sha256": "1127eb28993fac4a57169953f7964fb1fa21377273bd433c8bc8b57bbf336cd0",
+      "protected": false
+    },
+    {
+      "id": "u0408-015",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Functional requirements",
+      "en_sha256": "7151f2138940a5d3eaee8551eca2eda6dcad1e9f01aa94a8daebcf31e30df53e",
+      "protected": false
+    },
+    {
+      "id": "u0408-016",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Task model",
+      "en_sha256": "abc6a552d68ed989687944da6b66ce23d992880727d12cc55ed7acedc133e285",
+      "protected": false
+    },
+    {
+      "id": "u0408-017",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Interface requirements",
+      "en_sha256": "d4231f257134035ac59c24813df8b29c1ae8c86afd1aaa160fd5b6c615f19e17",
+      "protected": false
+    },
+    {
+      "id": "u0408-018",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Human factors and human-computer interaction",
+      "en_sha256": "aa05f123c9b88e55088950d2385531947d01c118f2239b13d0253d2e75e64ed9",
+      "protected": false
+    },
+    {
+      "id": "u0408-019",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Agent model; communication model",
+      "en_sha256": "86522c319608dec614161a9d5e5558e377931658571a33e6679abf30d822c023",
+      "protected": false
+    },
+    {
+      "id": "u0408-020",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Explanatory requirements",
+      "en_sha256": "bd534c99edcfef70504d330ce89cc8bbfc6b6959fd90cfaf864e170b9c8c1f5a",
+      "protected": false
+    },
+    {
+      "id": "u0408-021",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Communication model",
+      "en_sha256": "dd8ca5965fe9a49e8bc7802d44bf517725d996ee093210ef2d9fe328f39908b7",
+      "protected": false
+    },
+    {
+      "id": "u0408-022",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Hardware and software interfaces",
+      "en_sha256": "771a1467827b23ecd236c5cf3ffdb02838c4221ae58003464ff23fbff2f858ec",
+      "protected": false
+    },
+    {
+      "id": "u0408-023",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Organization model (computing resources); communication model; design model",
+      "en_sha256": "d64110dc799a4f73eae4e4222f707a56f781b78320f4cb8199725b1c10a47802",
+      "protected": false
+    },
+    {
+      "id": "u0408-024",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Information requirements",
+      "en_sha256": "a9720fecb0c28dd1c55e7bd9858a1f6bee23d7e52303902352dfc9e2767d575a",
+      "protected": false
+    },
+    {
+      "id": "u0408-025",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Knowledge model",
+      "en_sha256": "120e77548b28679e455afbfecbb01111f52494df355fa78ae62a476f6158cf24",
+      "protected": false
+    },
+    {
+      "id": "u0408-026",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Performance requirements",
+      "en_sha256": "cb988cece487f2aeee6d930513ebcc06a7bf25dd6180bf727b48e67a1dcc8ca9",
+      "protected": false
+    },
+    {
+      "id": "u0408-027",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Design model",
+      "en_sha256": "ce8c23ebde7ca2226539bc3eb63119b8cfdb681b2cc83f37ac2cdbce39401ccb",
+      "protected": false
+    },
+    {
+      "id": "u0408-028",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Information storage requirements",
+      "en_sha256": "452e0c18cbf470cfcddcc16bcae96cb6c671698f6d2265ad6de26f3bed8d9767",
+      "protected": false
+    },
+    {
+      "id": "u0408-029",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Knowledge model (domain knowledge); design model",
+      "en_sha256": "17ce7ad537be4979e19c7482575df90541bc5bf67e88dd0408105915355787ea",
+      "protected": false
+    },
+    {
+      "id": "u0408-030",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Design constraints",
+      "en_sha256": "a62baaa328a286c23136b0e7e41cc6eb461a5370dbfc30470ee4f35134225c9b",
+      "protected": false
+    },
+    {
+      "id": "u0408-031",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Development environment constraints",
+      "en_sha256": "d6e87bfe6440fa5c7b9b4d809dab25a13271fc01eae820a409a80155e264440e",
+      "protected": false
+    },
+    {
+      "id": "u0408-032",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Design model",
+      "en_sha256": "ce8c23ebde7ca2226539bc3eb63119b8cfdb681b2cc83f37ac2cdbce39401ccb",
+      "protected": false
+    },
+    {
+      "id": "u0408-033",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Operational environment constraints",
+      "en_sha256": "7cb87e0006eeb99b7ed9614ec7ef44f8dd3e7b3743b8606f29f2483dd04afc4d",
+      "protected": false
+    },
+    {
+      "id": "u0408-034",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Organization model (target); design model",
+      "en_sha256": "9e9206dda8f4f42ca4926b164ef513a803c445f9d3e1311fffa3e01d1eccdf46",
+      "protected": false
+    },
+    {
+      "id": "u0408-035",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Resource constraints",
+      "en_sha256": "83850a5c8776e55709e410cb90de1f657b4fac1e7bf29953b5f14db357aecd4d",
+      "protected": false
+    },
+    {
+      "id": "u0408-036",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Contract; project plan",
+      "en_sha256": "ef2a7abfd2bde1053a22bd0d1a7e23bfe00227174b6632bff740ba2446d7c4da",
+      "protected": false
+    },
+    {
+      "id": "u0408-037",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Quality constraints",
+      "en_sha256": "a860932f912908e4e9c0eaed72f639ae35bc034371600eda7f9c838a7720066f",
+      "protected": false
+    },
+    {
+      "id": "u0408-038",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Verification requirements",
+      "en_sha256": "20b3bba05127fed27f763e0935e7ea3d0f020296dbe8f313f259cc673ad4453c",
+      "protected": false
+    },
+    {
+      "id": "u0408-039",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Quality plan (verification and validation plan)",
+      "en_sha256": "01bab0cc6f6f398d66cf0e3d5998b6d6929e76f5b06c2add10753dc9f3b1bcc8",
+      "protected": false
+    },
+    {
+      "id": "u0408-040",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Attributes",
+      "en_sha256": "4b0ed88f7d99420fb3ba2c68e20992280f6dcac4afaf32da17bee89c656c2ccf",
+      "protected": false
+    },
+    {
+      "id": "u0408-041",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Contract; quality plan",
+      "en_sha256": "82b77b2ead622a95e1aef3e40d1bd8a7b6f3629c979f7456c34887363c44681b",
+      "protected": false
+    },
+    {
+      "id": "u0408-042",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Acceptance testing requirements",
+      "en_sha256": "c8fbf84558ac8b71e557f5e953ffa18e68cea634dec661e682c68be63a077b6a",
+      "protected": false
+    },
+    {
+      "id": "u0408-043",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Contract; quality plan (standards)",
+      "en_sha256": "b7f629a510c158639d7f8d8b9cd6752064d9d12f9ff9b87144b0ddc63582eaee",
+      "protected": false
+    },
+    {
+      "id": "u0408-044",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Other requirements",
+      "en_sha256": "b4bee15f744a958aeaf97dd14f78dc3f77612d9e283a0a7636f3c4fd4e2fa9cd",
+      "protected": false
+    },
+    {
+      "id": "u0408-045",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Installation requirements",
+      "en_sha256": "7c683b2237f175931abd66706fd91f11557b7ce8e6e0adb21e16da74ee483787",
+      "protected": false
+    },
+    {
+      "id": "u0408-046",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Organization model; design model",
+      "en_sha256": "d8400e81a43c8fb287b89a0020aab1af6c6e333ef2abb1b5347432a7babe2ce9",
+      "protected": false
+    },
+    {
+      "id": "u0408-047",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Documentation requirements",
+      "en_sha256": "0f31109bb40d107b2f22cf1b60ca6b6a610e8656f6d92d253a66ad3a39ff1b4e",
+      "protected": false
+    },
+    {
+      "id": "u0408-048",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Contract; project plan",
+      "en_sha256": "ef2a7abfd2bde1053a22bd0d1a7e23bfe00227174b6632bff740ba2446d7c4da",
+      "protected": false
+    },
+    {
+      "id": "u0408-049",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Glossary",
+      "en_sha256": "4c4e436f9a453c776dbf011f98d932d615988bb08bddec6051625340e88d012f",
+      "protected": false
+    },
+    {
+      "id": "u0408-050",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "identical",
+      "en_sha256": "319e2ba078f51cfad133ae161e413fb38dcfdd3b5348907aa82d909f8d86d800",
+      "protected": false
+    },
+    {
+      "id": "u0408-051",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "References",
+      "en_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "protected": false
+    },
+    {
+      "id": "u0408-052",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "identical",
+      "en_sha256": "319e2ba078f51cfad133ae161e413fb38dcfdd3b5348907aa82d909f8d86d800",
+      "protected": false
+    },
+    {
+      "id": "u0408-053",
+      "page": 408,
+      "kind": "caption",
+      "en": "Table 15.7 A conventional requirements document and how it maps onto the CommonKADS model suite.",
+      "en_sha256": "baf89d54978a4d21a9306d9da12f9c783fb1efec4bfa12aa8bbd2e49aeb300e1",
+      "protected": false
+    },
+    {
+      "id": "u0408-054",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Effort Distribution in Knowledge-System Development",
+      "en_sha256": "b4f4f5aa134b477b0e423fb65382e01932daaeace66caf61873df8a8d2342bce",
+      "protected": false
+    },
+    {
+      "id": "u0408-055",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Activity",
+      "en_sha256": "38da1505ca8373288489495101b14f24ac95078f520ad64df18272aa6054f750",
+      "protected": false
+    },
+    {
+      "id": "u0408-056",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Percentage",
+      "en_sha256": "379db318f5b44fcd9880981049b2d3988232e52d9efaf01676e7acb2c0298d15",
+      "protected": false
+    },
+    {
+      "id": "u0408-057",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Project management",
+      "en_sha256": "329b3c4622ceca563324d35b682171e5a4c8fc30a405532ef21a01605fc2d6d8",
+      "protected": false
+    },
+    {
+      "id": "u0408-058",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "10%",
+      "en_sha256": "3ccce1f4da948035fd36a399576a50a5248ddc02dd008f3c3668df57c0aa75b5",
+      "protected": true
+    },
+    {
+      "id": "u0408-059",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Organization-task-agent models",
+      "en_sha256": "78fd7a6683abc45a01cb95a29d4ab4e7f2ea596c51c78809ad3cbb8d15ba8270",
+      "protected": false
+    },
+    {
+      "id": "u0408-060",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "10%",
+      "en_sha256": "3ccce1f4da948035fd36a399576a50a5248ddc02dd008f3c3668df57c0aa75b5",
+      "protected": true
+    },
+    {
+      "id": "u0408-061",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Knowledge modelling",
+      "en_sha256": "d79bd5e85c914cf9f661c71c89ffeb4dd33e9215b378eb0e9f5cbde1702c5dbd",
+      "protected": false
+    },
+    {
+      "id": "u0408-062",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "30%",
+      "en_sha256": "aa57740dea175294695951dfdc3a6b799de0c698d41c96ae16c5dc47e3976b86",
+      "protected": true
+    },
+    {
+      "id": "u0408-063",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Design and communication models",
+      "en_sha256": "0a2486a11c9e01597b49265159d683f46fab11d0c476b93308f1de61a401cc2a",
+      "protected": false
+    },
+    {
+      "id": "u0408-064",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "20%",
+      "en_sha256": "dc934fe30a942bca07b4c288b4b3e48aa79a717d6db2b586553cd2416dc8b9b8",
+      "protected": true
+    },
+    {
+      "id": "u0408-065",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Implementation and testing",
+      "en_sha256": "603c91c29e0f4849127eae42434e3c00a019ca2120166e5a23876503d6ecc401",
+      "protected": false
+    },
+    {
+      "id": "u0408-066",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "25%",
+      "en_sha256": "72da55d317fd997b93138b8646a2238e806a4c4566d1e854277b5a583d8aef23",
+      "protected": true
+    },
+    {
+      "id": "u0408-067",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "Quality assurance",
+      "en_sha256": "d276b9a2f1a7bd9bc3ee3eedc1af7774b5e5ad282c609efd4b8605a5599aef1d",
+      "protected": false
+    },
+    {
+      "id": "u0408-068",
+      "page": 408,
+      "kind": "figure_label",
+      "en": "5%",
+      "en_sha256": "d1ce334b6a7f364b1e97ebb9e661f6d4cf6e20aa741aba4b8f198417aea18326",
+      "protected": true
+    },
+    {
+      "id": "u0408-069",
+      "page": 408,
+      "kind": "caption",
+      "en": "Table 15.8 Rough distribution of efforts spent in the various activities in a typical knowledge system project.",
+      "en_sha256": "43ea7073a9a5878314c386a7b3add3d2ea609c3a496fe2ea21c06d9565a60377",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0409-003",
+      "page": 409,
+      "en": "steam generator",
+      "context_only": true
+    },
+    {
+      "id": "u0409-004",
+      "page": 409,
+      "en": "reactor vessel",
+      "context_only": true
+    }
+  ]
+}

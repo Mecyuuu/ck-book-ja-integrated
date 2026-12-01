@@ -1,0 +1,365 @@
+[
+  {
+    "en": "strategic reasoning",
+    "ja": "戦略的推論",
+    "definition_ja": "目標達成のためにタスクをどう組み合わせるかについての推論。タスクや手法を扱うメタレベルのタスクであり、手法の動的構成もこの推論とみなせる。",
+    "source_unit_ids": [
+      "u0361-015",
+      "u0361-016",
+      "u0362-006"
+    ],
+    "source_pdf_pages": [
+      361,
+      362
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "related_to",
+        "target_en": "method configuration"
+      }
+    ]
+  },
+  {
+    "en": "activity state",
+    "ja": "アクティビティ状態",
+    "definition_ja": "活動やタスクを実行する状態。作業の完了によって終了する点で、通常は外部イベントによって終了する状態図の状態と区別する。",
+    "source_unit_ids": [
+      "u0366-009",
+      "u0366-010"
+    ],
+    "source_pdf_pages": [
+      366
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "part_of",
+        "target_en": "activity diagram"
+      }
+    ]
+  },
+  {
+    "en": "activity (UML)",
+    "ja": "アクティビティ",
+    "definition_ja": "UMLの状態内で実行する、時間を要し、状態遷移を引き起こすイベントによって中断されうる処理。瞬時かつ中断不可と仮定するアクションと区別する。",
+    "source_unit_ids": [
+      "u0371-010",
+      "u0371-014"
+    ],
+    "source_pdf_pages": [
+      371
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "contrasts_with",
+        "target_en": "action (UML)"
+      }
+    ]
+  },
+  {
+    "en": "action (UML)",
+    "ja": "アクション",
+    "definition_ja": "UMLのモデリング上、瞬時に行われ、中断できないと仮定する処理。状態内にはentry、exit、イベントに基づくアクションを定義でき、状態遷移にもアクションを付けられる。",
+    "source_unit_ids": [
+      "u0371-010",
+      "u0371-011",
+      "u0371-012",
+      "u0371-013",
+      "u0372-022"
+    ],
+    "source_pdf_pages": [
+      371,
+      372
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "contrasts_with",
+        "target_en": "activity (UML)"
+      }
+    ]
+  },
+  {
+    "en": "guard",
+    "ja": "ガード",
+    "definition_ja": "状態遷移に付く条件。この条件が真の場合に限り遷移できる。通常は状態変数を参照し、状態内の処理結果に応じた分岐を表す。アクティビティ図の決定にも使う。",
+    "source_unit_ids": [
+      "u0366-013",
+      "u0367-014",
+      "u0372-021"
+    ],
+    "source_pdf_pages": [
+      366,
+      367,
+      372
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "related_to",
+        "target_en": "state transition"
+      }
+    ]
+  },
+  {
+    "en": "decision (UML)",
+    "ja": "決定",
+    "definition_ja": "アクティビティ図で制御の選択をモデル化する要素。一つの入力遷移と二つ以上の出力遷移を持ち、出力のガード条件によって分岐が決まる。",
+    "source_unit_ids": [
+      "u0366-012",
+      "u0366-013",
+      "u0367-014"
+    ],
+    "source_pdf_pages": [
+      366,
+      367
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "part_of",
+        "target_en": "activity diagram"
+      },
+      {
+        "type": "uses",
+        "target_en": "guard"
+      }
+    ]
+  },
+  {
+    "en": "swim lane",
+    "ja": "スイムレーン",
+    "definition_ja": "アクティビティ図の副プロセスを、担当エージェントや組織単位ごとの長方形の領域に分ける表記。一つのアクティビティ状態は一つの領域に属し、状態遷移は領域を横断できる。",
+    "source_unit_ids": [
+      "u0368-012",
+      "u0368-013",
+      "u0369-019"
+    ],
+    "source_pdf_pages": [
+      368,
+      369
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "part_of",
+        "target_en": "activity diagram"
+      }
+    ]
+  },
+  {
+    "en": "object flow",
+    "ja": "オブジェクトフロー",
+    "definition_ja": "アクティビティ図で情報オブジェクトの生成や入力依存関係を表すフロー。破線で状態遷移へ接続し、特定の場合には状態間の遷移を中間オブジェクトの入出力で置き換える。",
+    "source_unit_ids": [
+      "u0369-018",
+      "u0369-023",
+      "u0370-009",
+      "u0370-010"
+    ],
+    "source_pdf_pages": [
+      369,
+      370
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "part_of",
+        "target_en": "activity diagram"
+      }
+    ]
+  },
+  {
+    "en": "sending signal",
+    "ja": "送信シグナル",
+    "definition_ja": "アクティビティ図に外部との相互作用を取り入れるシグナルの送信側。状態遷移の副作用として示し、凸六角形を使う。対応する受信側を持つべきである。",
+    "source_unit_ids": [
+      "u0370-013"
+    ],
+    "source_pdf_pages": [
+      370
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "paired_with",
+        "target_en": "receiving signal"
+      }
+    ]
+  },
+  {
+    "en": "receiving signal",
+    "ja": "受信シグナル",
+    "definition_ja": "アクティビティ図におけるシグナルの受信側。凹六角形を使う。送信シグナルと対をなし、外部イベントがプロセス制御に及ぼす影響を表せる。",
+    "source_unit_ids": [
+      "u0370-013",
+      "u0371-003",
+      "u0371-004"
+    ],
+    "source_pdf_pages": [
+      370,
+      371
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "paired_with",
+        "target_en": "sending signal"
+      }
+    ]
+  },
+  {
+    "en": "association class",
+    "ja": "関連クラス",
+    "definition_ja": "関連を独立した情報オブジェクトとして扱い、属性や操作など通常のクラスと同様の特性を持たせる構成。属性を関連の引数へ適切に置けない場合などに必要になる。",
+    "source_unit_ids": [
+      "u0378-008",
+      "u0378-009",
+      "u0379-027",
+      "u0379-028",
+      "u0380-024"
+    ],
+    "source_pdf_pages": [
+      378,
+      379,
+      380
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "related_to",
+        "target_en": "association"
+      },
+      {
+        "type": "related_to",
+        "target_en": "class"
+      }
+    ]
+  },
+  {
+    "en": "cardinality",
+    "ja": "多重度",
+    "definition_ja": "関連の引数クラスのオブジェクトが、その関連に何回参加できるかを示す指定。本文ではmultiplicityとも呼び、省略時はちょうど一つと仮定する。",
+    "source_unit_ids": [
+      "u0378-005",
+      "u0381-017"
+    ],
+    "source_pdf_pages": [
+      378,
+      381
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "property_of",
+        "target_en": "association"
+      }
+    ]
+  },
+  {
+    "en": "argument role",
+    "ja": "引数ロール",
+    "definition_ja": "ある関連の中で、参加するオブジェクトが担う役割。married-toにおけるhusbandとwife、works-forにおけるemployerとemployeeなどを指す。知識ロールとは文脈が異なる。",
+    "source_unit_ids": [
+      "u0378-006"
+    ],
+    "source_pdf_pages": [
+      378
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "related_to",
+        "target_en": "association"
+      }
+    ]
+  },
+  {
+    "en": "composition",
+    "ja": "コンポジション",
+    "definition_ja": "集約の強い形で、部分の存在が全体に依存し、全体の削除によって部分も存在しなくなるとする構成。黒い菱形で示す。この依存関係はアプリケーションの観点による。",
+    "source_unit_ids": [
+      "u0383-010",
+      "u0383-011"
+    ],
+    "source_pdf_pages": [
+      383
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "specialization_of",
+        "target_en": "aggregation"
+      }
+    ]
+  },
+  {
+    "en": "mereology",
+    "ja": "メレオロジー",
+    "definition_ja": "部分全体関係を扱う学問。本書ではコンポジションの存在依存性について触れる際に言及するが、詳細は扱わない。",
+    "source_unit_ids": [
+      "u0383-011"
+    ],
+    "source_pdf_pages": [
+      383
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "related_to",
+        "target_en": "composition"
+      }
+    ]
+  },
+  {
+    "en": "object class (UML)",
+    "ja": "オブジェクトクラス",
+    "definition_ja": "UMLのクラス図で、似た情報構造を共有するオブジェクトの集まりを表すクラス。分類タスクで分類先を指すobject classの用法とは文脈を区別する。",
+    "source_unit_ids": [
+      "u0376-012",
+      "u0376-014",
+      "u0377-026",
+      "u0378-003"
+    ],
+    "source_pdf_pages": [
+      376,
+      377,
+      378
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "related_to",
+        "target_en": "class"
+      },
+      {
+        "type": "contrasts_with",
+        "target_en": "object class"
+      }
+    ]
+  },
+  {
+    "en": "float (document model)",
+    "ja": "フロート",
+    "definition_ja": "文書モデルの段落型の一つ。図14.17ではキャプションと番号を属性に持ち、tableとfigureのスーパークラスとして示される。",
+    "source_unit_ids": [
+      "u0382-008",
+      "u0382-011",
+      "u0382-012",
+      "u0382-013",
+      "u0382-015"
+    ],
+    "source_pdf_pages": [
+      382
+    ],
+    "conceptual_category": "technical_term",
+    "relations": [
+      {
+        "type": "related_to",
+        "target_en": "generalization"
+      }
+    ]
+  }
+]

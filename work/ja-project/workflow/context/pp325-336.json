@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp325-336",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0324-015",
+      "page": 324,
+      "kind": "paragraph",
+      "en": "have to be “instantiated” for a particular application. For this application the assessment template has been implemented. Other templates can be added at will. Each template is implemented as a separate Aion library (in this case the assessmentlib).",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0324-016",
+      "page": 324,
+      "kind": "paragraph",
+      "en": "4. Application layer The uppermost layer contains the actual application-specific code for the system. Each application is implemented as a separate Aion library. Because the need for class specialization is avoided (see further), task templates can be connected to empty applications. The source code at the website contains the library file for the housing application (the housinglib).",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0324-017",
+      "page": 324,
+      "kind": "paragraph",
+      "en": "Compared with the Prolog implementation, the Aion implementation has one additional layer: the “task-template” layer. The Aion system is in this respect more sophisticated, as it supports more refined forms of reuse. The Aion implementation splits the “model” subsystem of the MVC architecture into two subparts: a domain-independent, task-specific part (i.e., the implemented task template) and a part containing the model elements that represent knowledge specific to the application domain. This makes it easier",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0337-017",
+      "page": 337,
+      "kind": "caption",
+      "en": "Figure 13.2 A fragment of two alternative subtype hierarchies.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0337-018",
+      "page": 337,
+      "kind": "paragraph",
+      "en": "that neither tree is satisfactory. For example, in the tree on the left we cannot talk about acute pneumonia; the same is true for viral pneumonia in the tree on the right.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0337-019",
+      "page": 337,
+      "kind": "paragraph",
+      "en": "The problem lies in the fact that levels in a subtype tree are often not really subordinate to each other. For example, the distinction between “acute” and “chronic” infections has an equal standing when compared to “viral” and “bacterial” infections. Both can be seen as dimensions along which subtypes are defined. In fact, each level in Figure 13.2 can be viewed as such a dimension:",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "page": 458,
+  "translations": [
+    {
+      "id": "u0458-001",
+      "ja": "参考文献"
+    },
+    {
+      "id": "u0458-002",
+      "ja": "Aben, M. (1995). Formal Methods in Knowledge Engineering. Ph.D. thesis, University of Amsterdam, Faculty of Psychology. ［訳題：知識工学における形式手法］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-003",
+      "ja": "Akkermans, J. M., Gustavsson, R., and Ygge, F. (1998). An integrated structured analysis approach to intelligent agent communication. In Cuena, J., editor, Proceedings IFIP 1998 World Computer Congress, IT&KNOWS Conference, London. Chapman & Hall. ［訳題：知的エージェントの通信に対する統合的な構造化分析アプローチ／収録論文集：IFIP 1998世界コンピュータ会議・IT&KNOWS会議論文集］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-004",
+      "ja": "Akkermans, J. M., Ygge, F., and Gustavsson, R. (1996). Homebots: Intelligent decentralized services for energy management. In Schreinemakers, J., editor, Knowledge Management – Organization, Competence and Method- ［訳題：Homebots：エネルギー管理のための知的な分散サービス］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。",
+      "notes": [
+        "収録書名は次の単位u0458-005のologyまで続く。収録書の訳題をその単位に付した。"
+      ]
+    },
+    {
+      "id": "u0458-005",
+      "ja": "ology, pp. 128–142. Würzburg, Germany, Ergon Verlag. ［訳題：収録書『Knowledge Management – Organization, Competence and Methodology』：知識管理―組織、能力、方法論］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。",
+      "notes": [
+        "冒頭のologyは前単位末尾のMethod-と連続し、Methodologyをなす。原文の単位境界を保持した。"
+      ]
+    },
+    {
+      "id": "u0458-006",
+      "ja": "Angele, J., Fensel, D., Landes, D., and Studer, R. (1998). Developing knowledge-based systems with MIKE. Journal of Automated Software Engineering. ［訳題：MIKEによる知識ベースシステムの開発］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-007",
+      "ja": "Argyris, C. (1993). Knowledge for Action. San Francisco, Jossey-Bass. ［訳題：行動のための知識］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-008",
+      "ja": "Ben-Natan, R. (1995). CORBA: A Guide to Common Object Request Broker Architecture. New York, McGraw-Hill. ［訳題：CORBA：共通オブジェクト要求ブローカ・アーキテクチャの手引き］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-009",
+      "ja": "Benjamins, V. R. (1993). Problem Solving Methods for Diagnosis. Ph.D. thesis, University of Amsterdam, Amsterdam. ［訳題：診断のための問題解決手法］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-010",
+      "ja": "Benjamins, V. R. and Fensel, D. (1998). Editorial. International Journal of Human-Computer Studies, 49(5). ［訳題：巻頭言］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-011",
+      "ja": "Benus, B. and de Hoog, R. (1994). Knowledge management with CommonKADS models. In Liebowitz, J., editor, Moving Towards Expert Systems Globally in the 21st Century, pp. 193–200. ［訳題：CommonKADSモデルによる知識管理／収録書：21世紀におけるエキスパートシステムの世界的展開に向けて］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。",
+      "notes": [
+        "再読時に、収録書の題名でin the 21st Centuryが展開の時期を修飾することを明確にした。"
+      ]
+    },
+    {
+      "id": "u0458-012",
+      "ja": "Boehm, B. (1981). Software Engineering Economics. Englewood Cliffs, NJ, Prentice-Hall. ［訳題：ソフトウェア工学の経済学］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-013",
+      "ja": "Boehm, B. (1988). A spiral model of software development and enhancement. Computer, May:61–72. ［訳題：ソフトウェア開発と拡張のスパイラルモデル］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-014",
+      "ja": "Booch, G. (1994). Object-Oriented Analysis and Design with Applications. Redwood City, CA, Benjamin Cummings. ［訳題：オブジェクト指向分析と設計、およびその応用］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-015",
+      "ja": "Booch, G., Rumbaugh, J., and Jacobson, I. (1998). The Unified Modelling Language User Guide. Reading, MA, Addison-Wesley. ［訳題：統一モデリング言語ユーザーガイド］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-016",
+      "ja": "Bradshaw, J. (1997). Software Agents. Cambridge, MA, MIT Press. ［訳題：ソフトウェアエージェント］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-017",
+      "ja": "Brazier, F., van Lange, P. H., Treur, J., Wijgaards, N. J. E., and Willems, M. (1996). Modelling an elevator design task in DESIRE: the VT example. International Journal of Human-Computer Studies, 44(3/4):469–520. ［訳題：DESIREによるエレベータ設計タスクのモデリング：VTの例］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-018",
+      "ja": "Breuker, J. A. and Van de Velde, W., editors (1994). The CommonKADS Library for Expertise Modelling. Amsterdam, IOS Press. ［訳題：専門知識モデリングのためのCommonKADSライブラリ］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-019",
+      "ja": "Breuker, J. A., Wielinga, B. J., van Someren, M. W., de Hoog, R., Schreiber, A. Th., de Greef, P., Bredeweg, B., Wielemaker, J., Billault, J. P., Davoodi, M., and Hayward, S. A. (1987). Model Driven Knowledge Acquisition: Interpretation Models. ESPRIT Project P1098 Deliverable D1 (task A1), University of Amsterdam and STL Ltd. ［訳題：モデル駆動型知識獲得：解釈モデル］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-020",
+      "ja": "Carbonell, J. G., editor (1989). Machine Learning: Paradigms and Methods. Cambridge, MA, MIT Press. ［訳題：機械学習：パラダイムと手法］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-021",
+      "ja": "Chandrasekaran, B. (1988). Generic tasks as building blocks for knowledge-based systems: The diagnosis and routine design examples. The Knowledge Engineering Review, 3(3):183–210. ［訳題：知識ベースシステムの構成単位としての汎用タスク：診断と定型的設計の例］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    },
+    {
+      "id": "u0458-022",
+      "ja": "Chandrasekaran, B. (1990). Design problem solving: A task analysis. AI Magazine, 11:59–71. ［訳題：設計問題の解決：タスク分析］",
+      "preserved_reason": "文献を同定・検索できるよう、著者名、年、原題、誌名・出版社・機関名・地名、巻号頁、URL等の原書誌情報を保持し、日本語の訳題を併記した。"
+    }
+  ],
+  "self_check": true
+}

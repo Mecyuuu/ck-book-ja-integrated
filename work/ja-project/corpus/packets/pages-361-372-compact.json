@@ -1,0 +1,1518 @@
+{
+  "packet_id": "pp361-372",
+  "page_start": 361,
+  "page_end": 372,
+  "source_words": 3004,
+  "target_ids": [
+    "u0361-001",
+    "u0361-002",
+    "u0361-003",
+    "u0361-004",
+    "u0361-005",
+    "u0361-006",
+    "u0361-007",
+    "u0361-008",
+    "u0361-009",
+    "u0361-010",
+    "u0361-011",
+    "u0361-012",
+    "u0361-013",
+    "u0361-014",
+    "u0361-015",
+    "u0361-016",
+    "u0362-001",
+    "u0362-002",
+    "u0362-003",
+    "u0362-004",
+    "u0362-005",
+    "u0362-006",
+    "u0364-001",
+    "u0364-002",
+    "u0364-003",
+    "u0364-004",
+    "u0364-005",
+    "u0364-006",
+    "u0364-007",
+    "u0364-008",
+    "u0364-009",
+    "u0364-010",
+    "u0365-001",
+    "u0365-002",
+    "u0365-003",
+    "u0365-004",
+    "u0365-005",
+    "u0365-006",
+    "u0365-007",
+    "u0365-008",
+    "u0365-009",
+    "u0365-010",
+    "u0365-011",
+    "u0365-012",
+    "u0365-013",
+    "u0365-014",
+    "u0365-015",
+    "u0365-016",
+    "u0366-001",
+    "u0366-002",
+    "u0366-003",
+    "u0366-004",
+    "u0366-005",
+    "u0366-006",
+    "u0366-007",
+    "u0366-008",
+    "u0366-009",
+    "u0366-010",
+    "u0366-011",
+    "u0366-012",
+    "u0366-013",
+    "u0367-001",
+    "u0367-002",
+    "u0367-003",
+    "u0367-004",
+    "u0367-005",
+    "u0367-006",
+    "u0367-007",
+    "u0367-008",
+    "u0367-009",
+    "u0367-010",
+    "u0367-011",
+    "u0367-012",
+    "u0367-013",
+    "u0367-014",
+    "u0367-015",
+    "u0367-016",
+    "u0367-017",
+    "u0368-001",
+    "u0368-002",
+    "u0368-003",
+    "u0368-004",
+    "u0368-005",
+    "u0368-006",
+    "u0368-007",
+    "u0368-008",
+    "u0368-009",
+    "u0368-010",
+    "u0368-011",
+    "u0368-012",
+    "u0368-013",
+    "u0369-001",
+    "u0369-002",
+    "u0369-003",
+    "u0369-004",
+    "u0369-005",
+    "u0369-006",
+    "u0369-007",
+    "u0369-008",
+    "u0369-009",
+    "u0369-010",
+    "u0369-011",
+    "u0369-012",
+    "u0369-013",
+    "u0369-014",
+    "u0369-015",
+    "u0369-016",
+    "u0369-017",
+    "u0369-018",
+    "u0369-019",
+    "u0369-020",
+    "u0369-021",
+    "u0369-022",
+    "u0369-023",
+    "u0370-001",
+    "u0370-002",
+    "u0370-003",
+    "u0370-004",
+    "u0370-005",
+    "u0370-006",
+    "u0370-007",
+    "u0370-008",
+    "u0370-009",
+    "u0370-010",
+    "u0370-011",
+    "u0370-012",
+    "u0370-013",
+    "u0371-001",
+    "u0371-002",
+    "u0371-003",
+    "u0371-004",
+    "u0371-005",
+    "u0371-006",
+    "u0371-007",
+    "u0371-008",
+    "u0371-009",
+    "u0371-010",
+    "u0371-011",
+    "u0371-012",
+    "u0371-013",
+    "u0371-014",
+    "u0371-015",
+    "u0372-001",
+    "u0372-002",
+    "u0372-003",
+    "u0372-004",
+    "u0372-005",
+    "u0372-006",
+    "u0372-007",
+    "u0372-008",
+    "u0372-009",
+    "u0372-010",
+    "u0372-011",
+    "u0372-012",
+    "u0372-013",
+    "u0372-014",
+    "u0372-015",
+    "u0372-016",
+    "u0372-017",
+    "u0372-018",
+    "u0372-019",
+    "u0372-020",
+    "u0372-021",
+    "u0372-022"
+  ],
+  "context_before": [
+    {
+      "id": "u0360-012",
+      "page": 360,
+      "en": "In Chapter 6 we saw that application tasks often consist of a number of task types. Table 6.3 lists typical task combinations. But in Chapter 5 we suggested that a knowledge model concerns one particular knowledge-intensive task. The question therefore arises: how can we combine several task types and define how these together solve the application task?",
+      "context_only": true
+    },
+    {
+      "id": "u0360-013",
+      "page": 360,
+      "en": "We can use a similar work-around as mentioned for the problem of multiple methods: defining the application task as a supertask of the tasks corresponding to one task type.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0361-001",
+      "page": 361,
+      "kind": "running_header",
+      "en": "Chapter 13",
+      "en_sha256": "0b14bb3312fde351e48fc5c99cfc9fab38bc590de410162b9380295754021aaf",
+      "protected": false
+    },
+    {
+      "id": "u0361-002",
+      "page": 361,
+      "kind": "page_number",
+      "en": "344",
+      "en_sha256": "02e6295d8f522840f09b5194b3f023799ad6ed3306d9296005787e792224df20",
+      "protected": true
+    },
+    {
+      "id": "u0361-003",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "work-around for multiple methods for the same task",
+      "en_sha256": "533ab1104f1357f89555c49c2da5f1295f0eff350e9120a5eb662f721983eee8",
+      "protected": false
+    },
+    {
+      "id": "u0361-004",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "single method for hypothesis generation",
+      "en_sha256": "fb29ac768a941145c1912faf2770b189bc8087d8a3357f539f0202ec97ba8949",
+      "protected": false
+    },
+    {
+      "id": "u0361-005",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "generate hypothesis",
+      "en_sha256": "efc9308adf0028b6927d4d01ebb55efeeec2348586d5bcb2899fe5e08723a77a",
+      "protected": false
+    },
+    {
+      "id": "u0361-006",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "generate hypothesis",
+      "en_sha256": "efc9308adf0028b6927d4d01ebb55efeeec2348586d5bcb2899fe5e08723a77a",
+      "protected": false
+    },
+    {
+      "id": "u0361-007",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "generation strategy",
+      "en_sha256": "04c9935d2ac67001d50470e4460d594336f8856c6b78557df5f9fc6bbc2c06b7",
+      "protected": false
+    },
+    {
+      "id": "u0361-008",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "causal covering",
+      "en_sha256": "de6a586129072c1aec9a68870dfae71b44cb5f06cf72fa0f7b8048389fa93ec6",
+      "protected": false
+    },
+    {
+      "id": "u0361-009",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "obtain nature of data",
+      "en_sha256": "2b4f109e577cea694c653c66561e52b26848270f1144b5dd42b949e3aac913c8",
+      "protected": false
+    },
+    {
+      "id": "u0361-010",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "associative generation",
+      "en_sha256": "e5972ce3748babd66a836889f49c502b398730843fdc437bcbfda9595d97fca7",
+      "protected": false
+    },
+    {
+      "id": "u0361-011",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "model-based generation",
+      "en_sha256": "e083c0a398b6a4530e645b031f9bd11346d9a9b7620cdb041c7dcb43ff1321b7",
+      "protected": false
+    },
+    {
+      "id": "u0361-012",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "heuristic match",
+      "en_sha256": "ce31bcbe6cf655b81f2b88c095cc4f5adc44f39fb8533ab62cdddc0c3c657e91",
+      "protected": false
+    },
+    {
+      "id": "u0361-013",
+      "page": 361,
+      "kind": "figure_label",
+      "en": "causal covering",
+      "en_sha256": "de6a586129072c1aec9a68870dfae71b44cb5f06cf72fa0f7b8048389fa93ec6",
+      "protected": false
+    },
+    {
+      "id": "u0361-014",
+      "page": 361,
+      "kind": "caption",
+      "en": "Figure 13.10 Example for the work-around when you want to be able to handle multiple methods for a task. A separate decision task is used as an “in-between.” The example concerns the introduction of multiple “hypothesis generation” methods. The method “generation-strategy” has two subtasks and one transfer function of the “obtain” type. The idea is to ask an external agent (who that is, is defined in the communication model) what the grain size is of the data. Based on this information, the system will opt for one of the two generation methods.",
+      "en_sha256": "4539f785a60ac6c5f46c70ea0a814715ddba689be55a7531b80503495c4bf9c5",
+      "protected": false
+    },
+    {
+      "id": "u0361-015",
+      "page": 361,
+      "kind": "paragraph",
+      "en": "The task method of this supertask then defines how the tasks need to be combined to solve the overall problem.",
+      "en_sha256": "ff624e01a37899bcf03c549009a6c2f6416144105dfa24187b324afdecd7b739",
+      "protected": false
+    },
+    {
+      "id": "u0361-016",
+      "page": 361,
+      "kind": "paragraph",
+      "en": "This approach works. However, you will sometimes find it is not optimal. You may discover that the reasoning process about how to combine tasks is a full knowledge-intensive task in its own right. It is a task with a metalevel flavor. Reasoning about combining tasks to achieve a goal is called “strategic reasoning.” The reader is referred to the literature for references to work on strategic reasoning. Dynamic method configuration can also be seen as strategic reasoning. This is certainly an area for further development.",
+      "en_sha256": "d134249ca437478150562d190750f2951f5df13359c018dd22d7a42da4a66d69",
+      "protected": false
+    },
+    {
+      "id": "u0362-001",
+      "page": 362,
+      "kind": "running_header",
+      "en": "Advanced Knowledge Modelling",
+      "en_sha256": "703f69cc7b5ec4d94b6c0ba673fc996d5b6e971959892ae2bf9544aa856cc148",
+      "protected": false
+    },
+    {
+      "id": "u0362-002",
+      "page": 362,
+      "kind": "page_number",
+      "en": "345",
+      "en_sha256": "da70dfa4d9f95ac979f921e8e623358236313f334afcd06cddf8a5621cf6a1e9",
+      "protected": true
+    },
+    {
+      "id": "u0362-003",
+      "page": 362,
+      "kind": "heading",
+      "en": "13.5 Bibliographical Notes and Further Reading",
+      "en_sha256": "0a02f085cef6641e4d65be00051d703f00719eba9da1f86ceb1c97346019cae2",
+      "protected": false
+    },
+    {
+      "id": "u0362-004",
+      "page": 362,
+      "kind": "paragraph",
+      "en": "The work of Gruber (1993, 1994) provides a good introduction to ontology research. Also, two special issues of the International Journal of Human-Computer Studies (Guarino 1995, Gaines 1997) provide useful sources of information.",
+      "en_sha256": "cd6054797289f434fb1d9c6c9795a56971353b049e4b9b662ec24c0d9d295194",
+      "protected": false
+    },
+    {
+      "id": "u0362-005",
+      "page": 362,
+      "kind": "paragraph",
+      "en": "Catalogs of inferences have been proposed at a number of places. The first KADS project published a generic set of inferences (Breuker et al. 1987). In the context of the work on Role-Limiting Methods, work on a catalog of “mechanisms” has been undertaken (Klinker et al. 1991). The notion of “mechanism” is similar to that of inference. As mentioned in this chapter, Aben (1995) gives a good overview of formal methods for inference characterization.",
+      "en_sha256": "a95d48df9ff272dd594a01f552fc4567367ee957b71ff2e2563f2160526c69d6",
+      "protected": false
+    },
+    {
+      "id": "u0362-006",
+      "page": 362,
+      "kind": "paragraph",
+      "en": "A recent special issue of the International Journal of Human-Computer Studies (Benjamins and Fensel 1998) gives a good overview of work on problem-solving methods. The use of multiple methods was already part of early work on the Components of Expertise approach to knowledge modelling (Vanwelkenhuysen and Rademakers 1990). “Strategic knowledge” was viewed as a fourth knowledge category in early versions of KADS, in addition to task, inference and domain knowledge. Work in the context of the REFLECT project (van Harmelen et al. 1992) approached strategic reasoning as a separate knowledge-intensive task, which reasons at a metalevel. This work has recently been followed up in work on dynamic method selection and configuration (ten Teije et al. 1998).",
+      "en_sha256": "16bd87bd5b3f339ab685a4ade0e7c8399e4a21ffc5b74dfe98aba97613d5b736",
+      "protected": false
+    },
+    {
+      "id": "u0364-001",
+      "page": 364,
+      "kind": "heading",
+      "en": "14",
+      "en_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+      "protected": true
+    },
+    {
+      "id": "u0364-002",
+      "page": 364,
+      "kind": "heading",
+      "en": "UML Notations Used in CommonKADS",
+      "en_sha256": "cc730dba56ae02763049fcab9173ea0db7769686b33d63b53536ae5a705be92b",
+      "protected": false
+    },
+    {
+      "id": "u0364-003",
+      "page": 364,
+      "kind": "figure_label",
+      "en": "Key points of this chapter:",
+      "en_sha256": "90ca6ab8ed946a7275ae91192b50b234c1172195040ed8b806471c8137b2eda7",
+      "protected": false
+    },
+    {
+      "id": "u0364-004",
+      "page": 364,
+      "kind": "figure_label",
+      "en": "• UML is a set of standard notations for methodology developers, originated from an object-oriented viewpoint.",
+      "en_sha256": "edf54f75df7732154270a77935a6146d937b95a3bcabc1f4c08cebeacf29a772",
+      "protected": false
+    },
+    {
+      "id": "u0364-005",
+      "page": 364,
+      "kind": "figure_label",
+      "en": "• The UML subset used within CommonKADS comprises activity diagrams, state diagrams, class diagrams (in adapted form) and, to a lesser extent, use-case diagrams.",
+      "en_sha256": "711aaee22ca18cb901cfc31074570a6be33be3a27a69f63a4a33ced9bd82fe7c",
+      "protected": false
+    },
+    {
+      "id": "u0364-006",
+      "page": 364,
+      "kind": "figure_label",
+      "en": "• This chapter provides background information on these four UML notations.",
+      "en_sha256": "3bdc32ec3249fa536175d2b85463b18ace81d542a00f19bc7fdc5b5cbdd0e555",
+      "protected": false
+    },
+    {
+      "id": "u0364-007",
+      "page": 364,
+      "kind": "figure_label",
+      "en": "• The chapter can be used as a reference each time a notation is used in a previous chapter.",
+      "en_sha256": "9d5897df154694ad600af371aeb35f1799dbaacb6b5b9e9e7ed75099817dc8cb",
+      "protected": false
+    },
+    {
+      "id": "u0364-008",
+      "page": 364,
+      "kind": "heading",
+      "en": "14.1 UML Background",
+      "en_sha256": "9b108d605a4a3b919de111ef7587896d4c39e3913b44bec12646ba74a2c23290",
+      "protected": false
+    },
+    {
+      "id": "u0364-009",
+      "page": 364,
+      "kind": "paragraph",
+      "en": "During the 1990s a number of object-oriented analysis approaches have become popular, particularly the methods of Booch (1994), Rumbaugh et al. (1991), and Jacobson et al. (1992). Although there were many commonalities, there were also many differences in both coverage and notation used. This led leading researchers in this field to work on a joint notation for O-O analysis and design models. The idea was to set a standard for object-oriented analysis and design. The result is the UML notation, which has already gone through a number of versions. UML stands for “Unified Modelling Language” (not “Universal,” which would have been a bit presumptuous).",
+      "en_sha256": "1a79db4f8acd9440a37f5128e116a1a8eb4b9fa5a3619da5b2e9a388688d642e",
+      "protected": false
+    },
+    {
+      "id": "u0364-010",
+      "page": 364,
+      "kind": "paragraph",
+      "en": "UML has received worldwide attention. It is being supported by a large number of companies in the software industry. It is important to realize that UML is in itself not a methodology. For example, UML does not provide a life cycle of software-development activities. UML can best be viewed as a proposal for a set of standard notations that have",
+      "en_sha256": "906c13c6f083456f25566befee8da03e2524ba76c46101afcfe5bea472c43423",
+      "protected": false,
+      "continuation_to": "u0365-003"
+    },
+    {
+      "id": "u0365-001",
+      "page": 365,
+      "kind": "running_header",
+      "en": "Chapter 14",
+      "en_sha256": "1df92a1b3f416c14d6508197ab494a7f5ae057c523dd7f5037fe8dce4e1fb3a1",
+      "protected": false
+    },
+    {
+      "id": "u0365-002",
+      "page": 365,
+      "kind": "page_number",
+      "en": "348",
+      "en_sha256": "06b2d82840e43ed8432b3f444de18b57dbe60637c99379c708aa8e66de83dbc1",
+      "protected": true
+    },
+    {
+      "id": "u0365-003",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "turned out to be useful in software modelling and design. The UML notations should typically be imported into software development methodologies. An example of such a methodology is Catalysis (D’Souza and Wills 1998), which uses a subset of the UML analysis notations.",
+      "en_sha256": "3eeae24abe081971a0fc10f2eefc826c537e639bb81926bb23d6e7cc56ebf39c",
+      "protected": false,
+      "continuation_from": "u0364-010"
+    },
+    {
+      "id": "u0365-004",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "CommonKADS follows a similar approach. In this chapter we describe the UML notations used within CommonKADS. These notations have already been mentioned at various places in this book:",
+      "en_sha256": "1498f5c2a4a54418dc715a22fef85a3e3fbaf089bb2f1917524dc2d64f69f09a",
+      "protected": false
+    },
+    {
+      "id": "u0365-005",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "1. Activity diagram",
+      "en_sha256": "9666cb61d082d4647e366198b5850a3469e837bcca4a108a0217afda6589b531",
+      "protected": false
+    },
+    {
+      "id": "u0365-006",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "2. State diagram",
+      "en_sha256": "c782a797cfd6f736771d6b7f5c3300789d8aae53f0a13828235c916050e13c86",
+      "protected": false
+    },
+    {
+      "id": "u0365-007",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "3. Class diagram",
+      "en_sha256": "a89dde6116e933860a62f3bf2bb8d9a069a534709388ef895cb8a2e64fc08d55",
+      "protected": false
+    },
+    {
+      "id": "u0365-008",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "4. Use-case diagram",
+      "en_sha256": "0167b64772a7b2cbe2447fc92a481efb676df8d36f871b44387038b8c80dc6cf",
+      "protected": false
+    },
+    {
+      "id": "u0365-009",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "For each diagram we describe the basic elements, their notation, and for what purposes the diagram can be used within CommonKADS. We have not striven for a full coverage of the UML diagrams. In particular, some detailed notations for class diagrams have been left out.",
+      "en_sha256": "59bfec2fd3cf4a55f0eb61cc54be5c453d02f542227b72deef836aedc4786cfd",
+      "protected": false
+    },
+    {
+      "id": "u0365-010",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "This chapter has been written as a reference text for the UML notations. For this reason we have made the text more or less self-contained, and therefore the description of the class diagram overlaps at some points with the domain-schema description in Chapter 5. The glossary at the end of this book provides a quick reference to the UML notations used.",
+      "en_sha256": "113972dadadd1ee70bd01dc1b133fc1470d134724f0dea500fc411d9aa39620a",
+      "protected": false
+    },
+    {
+      "id": "u0365-011",
+      "page": 365,
+      "kind": "heading",
+      "en": "14.2 Activity Diagram",
+      "en_sha256": "f0436c72776ab88dfe95b095ec2dff48c0262ceab1bc906f6df9e57b0034fdc9",
+      "protected": false
+    },
+    {
+      "id": "u0365-012",
+      "page": 365,
+      "kind": "heading",
+      "en": "14.2.1 Purpose",
+      "en_sha256": "5e841d496a7004a9739bafa4ff60e870e92d167aef7d96fcb1bed7a6dacc3d41",
+      "protected": false
+    },
+    {
+      "id": "u0365-013",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "An activity diagram models the control flow and information flow of a procedure or process. Activity diagrams are best used if the procedure is not, or only to a limited extent, influenced by external events. This means that the control flow should be largely synchronous. If external events dominate and create asynchronous control, a state diagram is a more appropriate modelling technique.",
+      "en_sha256": "342b77cc0b944c796dafb46700a7138b308fb62c148f6f78565a55d2269dd366",
+      "protected": false
+    },
+    {
+      "id": "u0365-014",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "Activity diagrams can be used at various levels of abstraction. For example, one can use an activity diagram to model the main tasks or activities in a business process. Alternatively, they can be used to model an algorithm.",
+      "en_sha256": "9b7bade5a3de12472289f42140dc3931773af3922a3bb2758e6af07adf05e627",
+      "protected": false
+    },
+    {
+      "id": "u0365-015",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "Activity diagrams are a useful diagramming technique in the context of CommonKADS. Two model components are most likely to benefit from this notation:",
+      "en_sha256": "e84ab86777f4942ca45f346db74916d28f74d6abd31fdd4ddc1c760abdfa4ce6",
+      "protected": false
+    },
+    {
+      "id": "u0365-016",
+      "page": 365,
+      "kind": "paragraph",
+      "en": "1. Modelling the organization process (worksheet OM-2) Activity diagrams are well suited for modelling the business process at a high level of abstraction. The notation is flexible because it can model both control flow and information flow, and also the “location” where the process takes place. The business process drawn up for the housing case (see Figure 10.2 in Chapter 10) is a good example of the use of an activity diagram.",
+      "en_sha256": "3dccc7ae32a07d211a663d7a30ff131d88499d2d70b06b04669941a4647050f9",
+      "protected": false
+    },
+    {
+      "id": "u0366-001",
+      "page": 366,
+      "kind": "running_header",
+      "en": "UML Notations Used in CommonKADS",
+      "en_sha256": "cc730dba56ae02763049fcab9173ea0db7769686b33d63b53536ae5a705be92b",
+      "protected": false
+    },
+    {
+      "id": "u0366-002",
+      "page": 366,
+      "kind": "page_number",
+      "en": "349",
+      "en_sha256": "72ba187b05e705de2dced5824d716a71872dedccf21f0c179bd2d5f2c7c974b1",
+      "protected": true
+    },
+    {
+      "id": "u0366-003",
+      "page": 366,
+      "kind": "figure_label",
+      "en": "data entry",
+      "en_sha256": "9659cb6d00b692a962ff31f60394ee8b8527ee63e1600dc608e2bea652b70a6c",
+      "protected": false
+    },
+    {
+      "id": "u0366-004",
+      "page": 366,
+      "kind": "figure_label",
+      "en": "processing",
+      "en_sha256": "0a63dd9aa0a90420bef07f7cd5411b183caca9cb3150cf19733a0316f5335858",
+      "protected": false
+    },
+    {
+      "id": "u0366-005",
+      "page": 366,
+      "kind": "figure_label",
+      "en": "generate output",
+      "en_sha256": "4fdfbff7d24d879de0836735fdd63492c5aca5e5067930bc7eaf26287ca54cec",
+      "protected": false
+    },
+    {
+      "id": "u0366-006",
+      "page": 366,
+      "kind": "caption",
+      "en": "Figure 14.1 Notation for activity states and activity-state transitions.",
+      "en_sha256": "740b6e9ba5ae09f7eee5f2e36258327bc98a480e3396570f8ded14ce6ed8d749",
+      "protected": false
+    },
+    {
+      "id": "u0366-007",
+      "page": 366,
+      "kind": "paragraph",
+      "en": "2. Modelling the control structure of a task method In CommonKADS it is common practice to use a form of limited pseudocode to model the control and information flow within a method. This is done in the control structure of a task method. The activity diagram provides an alternative graphical notation for describing this control structure. An example of using activity diagrams for method control modelling is given in Figure 5.24. This activity diagram models the control flow described for the simple diagnostic method diagnose-through-generate-and-test (see the car-diagnosis example in Chapter 5).",
+      "en_sha256": "c97e3fd38badc446e38a545afacdf398dc8dc80c70674d18af3909b00159f752",
+      "protected": false
+    },
+    {
+      "id": "u0366-008",
+      "page": 366,
+      "kind": "heading",
+      "en": "14.2.2 Activity States and State Transitions",
+      "en_sha256": "930335744381874363db43710a7efc2aa968bb5a1e65f6bacfdfb7686f8e03c6",
+      "protected": false
+    },
+    {
+      "id": "u0366-009",
+      "page": 366,
+      "kind": "paragraph",
+      "en": "The basic ingredient of an activity diagram is an activity state. An activity state is a state in which some work (activity, task) is carried out. The state terminates when the work is finished. This is the main difference with states in a state diagram: these typically terminate when certain (external) events take place. An activity is modelled graphically as a rounded box. The name of the activity state should be indicative of the activity or task being carried out in the state. Examples of activity states are shown in Figure 14.1.",
+      "en_sha256": "bd926e3f999772e573668a949ab43b99f0eb250682a94a542741237780905978",
+      "protected": false
+    },
+    {
+      "id": "u0366-010",
+      "page": 366,
+      "kind": "paragraph",
+      "en": "After termination an activity state can lead to another activity state. This is modelled through an activity-state transition. The graphical notation is a solid line with an open arrow. Two special circular symbols are used to model the start and stop states of the procedure. If no stop state is present, the process is cyclic (e.g., an indefinite loop).",
+      "en_sha256": "e6285fc906258f90b6e016530e5a7f9f601533c10ce1a32440da7002d25ead60",
+      "protected": false
+    },
+    {
+      "id": "u0366-011",
+      "page": 366,
+      "kind": "heading",
+      "en": "14.2.3 Decision",
+      "en_sha256": "a2f64d16779de2c314ab7e9a7a56a39bbf5e132ae56ae013fb47ca315ec253fa",
+      "protected": false
+    },
+    {
+      "id": "u0366-012",
+      "page": 366,
+      "kind": "paragraph",
+      "en": "State transitions are not always deterministic. It may be the case that control is transferred to one state or another depending on the outcome of the previous state. We can model this selection process with a decision. Figure 14.2 shows an example decision.",
+      "en_sha256": "48e916466fd7c6e38bbdcda6ce4736abf26de5619e6fd370a389f68204b364c4",
+      "protected": false
+    },
+    {
+      "id": "u0366-013",
+      "page": 366,
+      "kind": "paragraph",
+      "en": "A decision has an incoming state transition and two or more outgoing state transitions. A condition (or “guard”) on the outgoing arrow defines the situations in which this",
+      "en_sha256": "e1bf6293012b494df4b9139c333dae69915813b474978f1ab62d4c5892de936d",
+      "protected": false
+    },
+    {
+      "id": "u0367-001",
+      "page": 367,
+      "kind": "running_header",
+      "en": "Chapter 14",
+      "en_sha256": "1df92a1b3f416c14d6508197ab494a7f5ae057c523dd7f5037fe8dce4e1fb3a1",
+      "protected": false
+    },
+    {
+      "id": "u0367-002",
+      "page": 367,
+      "kind": "page_number",
+      "en": "350",
+      "en_sha256": "deeeb5df3f2cee6bf4e597a8a3a878a6ce49b932b9e90b416922d4499f54fae6",
+      "protected": true
+    },
+    {
+      "id": "u0367-003",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "[data correct]",
+      "en_sha256": "51a61afc2a6b9d20cb05829eb28298de2f8d053da9e4312bfb5061926471c71b",
+      "protected": false
+    },
+    {
+      "id": "u0367-004",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "further processing",
+      "en_sha256": "50cfaee2fb62543fb23d46d494674a0bad215d5a0c2200018915dce256e2dcda",
+      "protected": false
+    },
+    {
+      "id": "u0367-005",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "data entry",
+      "en_sha256": "9659cb6d00b692a962ff31f60394ee8b8527ee63e1600dc608e2bea652b70a6c",
+      "protected": false
+    },
+    {
+      "id": "u0367-006",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "[data incorrect]",
+      "en_sha256": "56903c2f21b5581830d777d38db28d5f591e72e4cad5389bcda9c87a97af4e92",
+      "protected": false
+    },
+    {
+      "id": "u0367-007",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "dump in waste basket",
+      "en_sha256": "6b09fdf7d3d003eddd41e74b6946f56ba5536a5760d50ee5e03c213f2f900df7",
+      "protected": false
+    },
+    {
+      "id": "u0367-008",
+      "page": 367,
+      "kind": "caption",
+      "en": "Figure 14.2 Notation for a decision.",
+      "en_sha256": "38364d1fd8148e686984fb241341f8eca42b09c06b75718eac4149882986d450",
+      "protected": false
+    },
+    {
+      "id": "u0367-009",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "buy food and drinks",
+      "en_sha256": "96a000b4b65cd31191ca6a134b8858bcc143a5841bc4d6168de84c01adb27770",
+      "protected": false
+    },
+    {
+      "id": "u0367-010",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "cook dinner",
+      "en_sha256": "e055bd785cb81e97762d102722453f4d80498077cf826a106e017ec76e08cfae",
+      "protected": false
+    },
+    {
+      "id": "u0367-011",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "open wine bottle",
+      "en_sha256": "b2a4edf6a7ac49060f5b755d13c583ca5da2131fc203ad758f844512fe9d9576",
+      "protected": false
+    },
+    {
+      "id": "u0367-012",
+      "page": 367,
+      "kind": "figure_label",
+      "en": "have dinner",
+      "en_sha256": "dba25c88b0cb2c59411b61860e5bb3fcfbdab5c9ca41f5d5e45c6403a941d32e",
+      "protected": false
+    },
+    {
+      "id": "u0367-013",
+      "page": 367,
+      "kind": "caption",
+      "en": "Figure 14.3 Notation for concurrent activity states.",
+      "en_sha256": "fcb04cc20bbd852f8493a04664de798986c8d6af462e470682286b36ff74d252",
+      "protected": false
+    },
+    {
+      "id": "u0367-014",
+      "page": 367,
+      "kind": "paragraph",
+      "en": "branch is taken. The data involved in the condition should involve some piece of internal information.",
+      "en_sha256": "be310808fac7fe2f7637b125ffc3dea12ce1f1c5bb1ee86449f601dea448d39c",
+      "protected": false
+    },
+    {
+      "id": "u0367-015",
+      "page": 367,
+      "kind": "heading",
+      "en": "14.2.4 Concurrency",
+      "en_sha256": "87d46e9a70c1d4ba3f8c33b7a37a6c521a343924d0daa8a6d6f7ed41a7a85ed0",
+      "protected": false
+    },
+    {
+      "id": "u0367-016",
+      "page": 367,
+      "kind": "paragraph",
+      "en": "In some cases activity states can be active in parallel. This type of concurrent activity can be specified with the split/join notation for control. An example is shown in Figure 14.3.",
+      "en_sha256": "c9ae7fabe3adb0e6807cea12ee92ecca093b50825795e2ec5da16e57f871d2d8",
+      "protected": false
+    },
+    {
+      "id": "u0367-017",
+      "page": 367,
+      "kind": "paragraph",
+      "en": "The horizontal bar is used for splitting and joining control threads. In the example of Figure 14.3 we see four activity states related to having a dinner. We see that the activities of cooking dinner and choosing and opening an appropriate bottle of wine can be carried",
+      "en_sha256": "c0b3e5536b49c7cd44fb7b27273b38ca92d39413cfccd0672535a80bdb9b79ae",
+      "protected": false
+    },
+    {
+      "id": "u0368-001",
+      "page": 368,
+      "kind": "running_header",
+      "en": "UML Notations Used in CommonKADS",
+      "en_sha256": "cc730dba56ae02763049fcab9173ea0db7769686b33d63b53536ae5a705be92b",
+      "protected": false
+    },
+    {
+      "id": "u0368-002",
+      "page": 368,
+      "kind": "page_number",
+      "en": "351",
+      "en_sha256": "04a8708c3a481ced13845a30de522486895de0592222c29326d9139ec2b9df25",
+      "protected": true
+    },
+    {
+      "id": "u0368-003",
+      "page": 368,
+      "kind": "figure_label",
+      "en": "SALES DEPARTMENT",
+      "en_sha256": "86c1ab1ff888901298a139ff84308b20be41de5499aa7de1d681c01fe26b6866",
+      "protected": false
+    },
+    {
+      "id": "u0368-004",
+      "page": 368,
+      "kind": "figure_label",
+      "en": "DESIGN DEPARTMENT",
+      "en_sha256": "d1346afc025a7c8cfd00da5211f53329a119d3525937c17d0735919678bca0cc",
+      "protected": false
+    },
+    {
+      "id": "u0368-005",
+      "page": 368,
+      "kind": "figure_label",
+      "en": "get customer information",
+      "en_sha256": "be9df2e0e2c4a5947806c0f22e6b6b306329905fbfd14a6dcaf23941fb59ebb5",
+      "protected": false
+    },
+    {
+      "id": "u0368-006",
+      "page": 368,
+      "kind": "figure_label",
+      "en": "design elevator",
+      "en_sha256": "e96d037e3212aeb427bf10abe8ed25c4739f33340aa969dc64acdb1293a86240",
+      "protected": false
+    },
+    {
+      "id": "u0368-007",
+      "page": 368,
+      "kind": "figure_label",
+      "en": "calculate cost",
+      "en_sha256": "c58f39ad9c21a0536aea30f80f4830860dea874ff9535dbd4a9e948e50e214b2",
+      "protected": false
+    },
+    {
+      "id": "u0368-008",
+      "page": 368,
+      "kind": "figure_label",
+      "en": "write tender",
+      "en_sha256": "e4e260885fdf5f6c266d6460114665edcbae61a0c3fb5767cb96dcdf40a206ba",
+      "protected": false
+    },
+    {
+      "id": "u0368-009",
+      "page": 368,
+      "kind": "caption",
+      "en": "Figure 14.4 Notation for swim lanes in an activity diagram. The example concerns part of a business process of a company selling elevators.",
+      "en_sha256": "d2a21d15a41b14e8d05c7354341911d5a06081e38a7fb555dd4337518578b7ad",
+      "protected": false
+    },
+    {
+      "id": "u0368-010",
+      "page": 368,
+      "kind": "paragraph",
+      "en": "out in parallel. Only when both activities have been completed successfully can we enjoy our dinner.",
+      "en_sha256": "ffcb35f43b737406326a5b71e1e8cb6ccd548e01368a9eb2f080c9d58233fe4a",
+      "protected": false
+    },
+    {
+      "id": "u0368-011",
+      "page": 368,
+      "kind": "heading",
+      "en": "14.2.5 Swim Lanes",
+      "en_sha256": "10d40e0881fccbfc0c3fd692667ee63da1d6eaba3295d360ff7f71066c67d0e9",
+      "protected": false
+    },
+    {
+      "id": "u0368-012",
+      "page": 368,
+      "kind": "paragraph",
+      "en": "In modelling a process in an organization it is sometimes useful to split the process into a number of areas. For example, when we want to model the process within a library it could be useful to separate the subprocesses concerning lenders from those in which the library staff is involved. For this purpose “swim lanes” are used in activity diagrams. Swim lanes are simply represented as rectangular boxes in which activity states are placed that belong to a particular subprocess. The agent or organizational unit to which the subprocesses belong is placed as a text label at the top of the box. State transitions can cross box borders. One activity state always belongs to one swim lane.",
+      "en_sha256": "37f9d4a56c6354399bc8a995eb329a5fe55cdbc658ab89784ffb82a17d70bb3a",
+      "protected": false
+    },
+    {
+      "id": "u0368-013",
+      "page": 368,
+      "kind": "paragraph",
+      "en": "Figure 14.4 shows an activity diagram in which two swim lanes are used to model part of the business process of a company selling elevators. The first swim lane describes",
+      "en_sha256": "b2748f543adcba76ce927e52e98fe7d5951b139866a7b43d10d120261b055974",
+      "protected": false
+    },
+    {
+      "id": "u0369-001",
+      "page": 369,
+      "kind": "running_header",
+      "en": "Chapter 14",
+      "en_sha256": "1df92a1b3f416c14d6508197ab494a7f5ae057c523dd7f5037fe8dce4e1fb3a1",
+      "protected": false
+    },
+    {
+      "id": "u0369-002",
+      "page": 369,
+      "kind": "page_number",
+      "en": "352",
+      "en_sha256": "9a72c24f2fd76561729110d804c69f38a7088f2ec41fdf8fbfea20d07e8bcff8",
+      "protected": true
+    },
+    {
+      "id": "u0369-003",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "SALES DEPARTMENT",
+      "en_sha256": "86c1ab1ff888901298a139ff84308b20be41de5499aa7de1d681c01fe26b6866",
+      "protected": false
+    },
+    {
+      "id": "u0369-004",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "DESIGN DEPARTMENT",
+      "en_sha256": "d1346afc025a7c8cfd00da5211f53329a119d3525937c17d0735919678bca0cc",
+      "protected": false
+    },
+    {
+      "id": "u0369-005",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "CUSTOMER",
+      "en_sha256": "8df6bc3f93a218ee4cb31427312f62d4498cabd22742e5dea3561e16b3e5b260",
+      "protected": false
+    },
+    {
+      "id": "u0369-006",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "get customer information",
+      "en_sha256": "be9df2e0e2c4a5947806c0f22e6b6b306329905fbfd14a6dcaf23941fb59ebb5",
+      "protected": false
+    },
+    {
+      "id": "u0369-007",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "decide  about design type",
+      "en_sha256": "d3d0f3b36614fd82e4e4ee3008ccdcad95518eb1a9a6b2471e50042543607628",
+      "protected": false
+    },
+    {
+      "id": "u0369-008",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "customer information",
+      "en_sha256": "9376d3053b82937ba58145da7ec6efd62eaa2bcac214343d68c8d007d9fbb023",
+      "protected": false
+    },
+    {
+      "id": "u0369-009",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "non-standard",
+      "en_sha256": "da6bc6699e499dc910264ec10c2a8f162b3fe88e60a9adea363649d3328c1c79",
+      "protected": false
+    },
+    {
+      "id": "u0369-010",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "standard",
+      "en_sha256": "fe6d3468cf5c74d8ec2a95b40f2e05338c37a4202f8fad692d2b64a9cf9b468a",
+      "protected": false
+    },
+    {
+      "id": "u0369-011",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "standard design",
+      "en_sha256": "62ae5170fee7e77982ccc40dc52651fbab7cddcdbdaf83683a54625482ddc66f",
+      "protected": false
+    },
+    {
+      "id": "u0369-012",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "write tender",
+      "en_sha256": "e4e260885fdf5f6c266d6460114665edcbae61a0c3fb5767cb96dcdf40a206ba",
+      "protected": false
+    },
+    {
+      "id": "u0369-013",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "custom design",
+      "en_sha256": "5394f5d9158195c5f17f9b4d2ac179121e36ba26d695e95c3275c5b17bfdd20a",
+      "protected": false
+    },
+    {
+      "id": "u0369-014",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "tender",
+      "en_sha256": "a9eba7c405ea67a1992992d7464ad4f04b7e8dffa39e249c6b26aaa54cc853de",
+      "protected": false
+    },
+    {
+      "id": "u0369-015",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "cost calculation",
+      "en_sha256": "cf43b1b82cfd7857a1bf310d08ec080b6f74aca9d581b3ef1f3900bd69a46bee",
+      "protected": false
+    },
+    {
+      "id": "u0369-016",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "elevator",
+      "en_sha256": "41762bcf88c5e7148181df374b2e9ecff9bc9e64d67e032ebeea1a6d5a26eda8",
+      "protected": false
+    },
+    {
+      "id": "u0369-017",
+      "page": 369,
+      "kind": "figure_label",
+      "en": "design",
+      "en_sha256": "a77de8a6daa1129516b14c8ca1e233a51a8414b202eac7c8acfbb9b485046ad4",
+      "protected": false
+    },
+    {
+      "id": "u0369-018",
+      "page": 369,
+      "kind": "caption",
+      "en": "Figure 14.5 Notation for object flow. Object flows are attached to transitions between activity states. The flow itself is shown as a dashed line extending from or leading to a state transition.",
+      "en_sha256": "e0b8b58d3b70bcdbc77864a16414f66dc5c6ad835af7c6d7ee7a3cfe9659b8aa",
+      "protected": false
+    },
+    {
+      "id": "u0369-019",
+      "page": 369,
+      "kind": "paragraph",
+      "en": "activities related to the sales department of the company; the second swim lane concerns the design department of the company.",
+      "en_sha256": "3b7cd359986c19d56b5afdfe3327691ffc6243b9b84f8aef49c04c2ad7a5fd8a",
+      "protected": false
+    },
+    {
+      "id": "u0369-020",
+      "page": 369,
+      "kind": "heading",
+      "en": "14.2.6 Object Input/Output",
+      "en_sha256": "8b84577fc38361ba720b4b61186bd8efd820dfc62c9a2c0d81de3bf72de45b74",
+      "protected": false
+    },
+    {
+      "id": "u0369-021",
+      "page": 369,
+      "kind": "paragraph",
+      "en": "Modelling information input/output is not required in activity diagrams, but it is often useful to include this type of information. Because UML does not support (unlike its predecessor OMT) the traditional data-flow diagram (DFD) notation, this is in fact the only way in UML to show data dependencies between related processes.",
+      "en_sha256": "5c6f1b7af4726df8ff3d3c74db6f43202e283d6772a793146f1fb55d562643ad",
+      "protected": false
+    },
+    {
+      "id": "u0369-022",
+      "page": 369,
+      "kind": "paragraph",
+      "en": "Figure 14.5 shows the notation for object flows. It was already included in Chapter 3, but is repeated here for convenience. This figure is a refined representation of the process modelled in Figure 14.4. We added an additional swim lane for the customer and included the major information objects involved in the process.",
+      "en_sha256": "d6c35b0f95c0314e474d635132bbbe199a3882ae14e7f1d85404a54190501dbb",
+      "protected": false
+    },
+    {
+      "id": "u0369-023",
+      "page": 369,
+      "kind": "paragraph",
+      "en": "As we see, object flows are attached to transitions between activity states. The flow itself is shown as a dashed line extending from or leading to a state transition. The notation :class-name stands for an anonymous object of the specified class (for details see the",
+      "en_sha256": "4387e2e4665b7dfebea35d122cbea7a8563e4348a34cd98dedcaa2cac7d5da7d",
+      "protected": false
+    },
+    {
+      "id": "u0370-001",
+      "page": 370,
+      "kind": "running_header",
+      "en": "UML Notations Used in CommonKADS",
+      "en_sha256": "cc730dba56ae02763049fcab9173ea0db7769686b33d63b53536ae5a705be92b",
+      "protected": false
+    },
+    {
+      "id": "u0370-002",
+      "page": 370,
+      "kind": "page_number",
+      "en": "353",
+      "en_sha256": "459535faa370a3b5f8b87203b089623c7aeb9325abf241ec8a685b9c325047a3",
+      "protected": true
+    },
+    {
+      "id": "u0370-003",
+      "page": 370,
+      "kind": "figure_label",
+      "en": "receive request",
+      "en_sha256": "c66f5c64c93e19dc83897944bdffe4636564ea200c5171d4a41ed9e01063ff38",
+      "protected": false
+    },
+    {
+      "id": "u0370-004",
+      "page": 370,
+      "kind": "figure_label",
+      "en": "archive (request)",
+      "en_sha256": "98fb1ba41773501e38aa3c89aef614325d084d9396bf780dc3abd7d64f89c86a",
+      "protected": false
+    },
+    {
+      "id": "u0370-005",
+      "page": 370,
+      "kind": "figure_label",
+      "en": "archive (request)",
+      "en_sha256": "98fb1ba41773501e38aa3c89aef614325d084d9396bf780dc3abd7d64f89c86a",
+      "protected": false
+    },
+    {
+      "id": "u0370-006",
+      "page": 370,
+      "kind": "figure_label",
+      "en": "process request",
+      "en_sha256": "36646bf586a5f0a9754460b4b8dfb283ead00c3da0c95970574384e8c1d96cd3",
+      "protected": false
+    },
+    {
+      "id": "u0370-007",
+      "page": 370,
+      "kind": "figure_label",
+      "en": "archive",
+      "en_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+      "protected": false
+    },
+    {
+      "id": "u0370-008",
+      "page": 370,
+      "kind": "caption",
+      "en": "Figure 14.6 Sending and receiving signals in an activity diagram. Signals typically introduce the notion of external control into an activity diagram.",
+      "en_sha256": "54fdf40a5f11f0c406d3a54d8a6e55babec2edbe7b5c20a24bf77006729b12b4",
+      "protected": false
+    },
+    {
+      "id": "u0370-009",
+      "page": 370,
+      "kind": "paragraph",
+      "en": "section on class diagrams). It is common in activity diagrams to add an additional status label to an object (such as “entered” or “placed”) if the object occurs more than once in an activity diagram. An object flow starting from a transition indicates that the object is created as a result of the activity state. An example is the object :tender, which is created as a result of the write tender activity. If one attaches an object input flow to a state transition (e.g., :customer-information in Figure 14.5) this means that the transition is dependent on the existence of this object.",
+      "en_sha256": "abac3cbb5498bd540cce7e13e3c0a6d6ca537bc7cd25258ce2141d05941839df",
+      "protected": false
+    },
+    {
+      "id": "u0370-010",
+      "page": 370,
+      "kind": "paragraph",
+      "en": "If the transition from one activity state to another is completely determined by the production of a certain object, the state transition can be replaced by introducing the object as an intermediate input-output flow between two activity states. An example of this is the placement of the :elevator-design object between two activities in Figure 14.5.",
+      "en_sha256": "fb252414de23e3fc36688322ac8673612177bb4e51cafe648bad93ce63868c69",
+      "protected": false
+    },
+    {
+      "id": "u0370-011",
+      "page": 370,
+      "kind": "heading",
+      "en": "14.2.7 Signals",
+      "en_sha256": "7d7cbc3d6de6d454fcb3ef942e6944e88df4d83fc67397e9f76e80870ff22607",
+      "protected": false
+    },
+    {
+      "id": "u0370-012",
+      "page": 370,
+      "kind": "paragraph",
+      "en": "Activity diagrams typically show control within a certain process or procedure, without any limitations posed by the “outside world” (which is effectively everything outside the scope of the activity diagram). Interaction with the external world can be included in an activity diagram through the use of signals.",
+      "en_sha256": "be03ff3a9da34ebe5c042835147a4fe40d02c64f3b5a559fecfdeedf55b2c3cf",
+      "protected": false
+    },
+    {
+      "id": "u0370-013",
+      "page": 370,
+      "kind": "paragraph",
+      "en": "UML distinguishes two kinds of signals: sending signals and receiving signals. A sending signal is shown as a side effect of an activity-state transition. The notion used for a sending signal is a convex hexagon; for a receiving signal it is a concave hexagon (see Figure 14.6). Signals come in pairs: sending signals should have receiving counterparts. If in the transition from one activity state to another a signal is sent or received, this is shown through two sequential state-transition lines. The intended meaning is that there is in fact",
+      "en_sha256": "498eda0f1ec9ce25ff4c85ab561bd5bee67303563cfc1deb95b98b37d4bfba1a",
+      "protected": false,
+      "continuation_to": "u0371-003"
+    },
+    {
+      "id": "u0371-001",
+      "page": 371,
+      "kind": "running_header",
+      "en": "Chapter 14",
+      "en_sha256": "1df92a1b3f416c14d6508197ab494a7f5ae057c523dd7f5037fe8dce4e1fb3a1",
+      "protected": false
+    },
+    {
+      "id": "u0371-002",
+      "page": 371,
+      "kind": "page_number",
+      "en": "354",
+      "en_sha256": "09a1b036b82baba3177d83c27c1f7d0beacaac6de1c5fdcc9680c49f638c5fb9",
+      "protected": true
+    },
+    {
+      "id": "u0371-003",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "a direct transition between the two states with the signal as an explicit side effect of the transition.",
+      "en_sha256": "f235468c3bff513cc23b249498aecf7cbab881f74ed2be3c903a1398ce021038",
+      "protected": false,
+      "continuation_from": "u0370-013"
+    },
+    {
+      "id": "u0371-004",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "Signals are a way of showing how events influence the control of a process. If extensive use is made of signals, then consider changing the diagram format into a state diagram. State diagrams are the prime modelling method if external events govern process control.",
+      "en_sha256": "faea9dc687f847fa8f868bab616ef5f4a6ee1984e9d0e8be04b4d8ea97a07c5a",
+      "protected": false
+    },
+    {
+      "id": "u0371-005",
+      "page": 371,
+      "kind": "heading",
+      "en": "14.3 State Diagram",
+      "en_sha256": "7d9ab435bcce92b90942f0c6ba2b3dda0611b0e0bad3e4a22f58d538063859b4",
+      "protected": false
+    },
+    {
+      "id": "u0371-006",
+      "page": 371,
+      "kind": "heading",
+      "en": "14.3.1 Purpose",
+      "en_sha256": "8ccfdc770ed30900bb074d468844cc6f20c17e23da4d3208ce9e2a196ce8367b",
+      "protected": false
+    },
+    {
+      "id": "u0371-007",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "A state diagram is a technique which helps to model the dynamic behavior of a system that is influenced by external events. The UML state-diagram notation is used in the communication model to specify the communication plan control. In addition, state diagrams can be used in the task model to describe task control, in particular asynchronous control.",
+      "en_sha256": "41c7c1c66279d0891742224e85ff5ecc9572cc8fe99f5dac956ec0645be7e280",
+      "protected": false
+    },
+    {
+      "id": "u0371-008",
+      "page": 371,
+      "kind": "heading",
+      "en": "14.3.2 State",
+      "en_sha256": "db5637650518a3e9cc42a4211d927b2dfd9273454a1590f2ffbc8d83ccd1a4d3",
+      "protected": false
+    },
+    {
+      "id": "u0371-009",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "A state models the state a system is in over a period of time. In object-oriented analysis one usually assumes that a state is always a state of some object class. Not all objects have “interesting” states. A good guideline is to develop state diagrams for all object classes with significant dynamic behavior.",
+      "en_sha256": "d6f4205c0832d05b72112a849a3fecda21c78c710c7f21160574b62615db93b0",
+      "protected": false
+    },
+    {
+      "id": "u0371-010",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "During a state activities and actions can be performed. An activity takes time, and can be interrupted by events that cause a state transition. An action, on the other hand, is assumed to be instantaneous from our modelling point of view. Actions, in contrast to activities, cannot be interrupted. Within states we can define three types of actions:",
+      "en_sha256": "3756aede5d7b2273e77d5865b1badf30b92b4a50f78cbb286c046203da944707",
+      "protected": false
+    },
+    {
+      "id": "u0371-011",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "1. entry actions, which are always carried out when a state is entered;",
+      "en_sha256": "251ac19aaf2f294c213405ddea92947d9ab828cb63dcf68175e3204a4fc77ccf",
+      "protected": false
+    },
+    {
+      "id": "u0371-012",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "2. exit actions, which are done whenever the state is terminated;",
+      "en_sha256": "b8a0cd1ef0f803234d58de4130773a6d9eb717cc0cb21ea2339aff39dd392c44",
+      "protected": false
+    },
+    {
+      "id": "u0371-013",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "3. event-based actions: some event occurs which does not trigger a state transition, but only the execution of an action. An example is the insert(coin) event in Figure 14.9.",
+      "en_sha256": "5ff9d1eacbe8b6ecbb9796c725cd7c835b37c34c73e1abbb61a4b32494f5efc7",
+      "protected": false
+    },
+    {
+      "id": "u0371-014",
+      "page": 371,
+      "kind": "paragraph",
+      "en": "Figure 14.7 shows the UML notation for states: a rectangle with rounded corners. The first compartment contains the state name. This name should typically be a verbal form that indicates a time duration (usually ending with “-ing” such as “waiting” or “checking”). The second compartment contains any state variable you may want to introduce. A timer is a frequently encountered state variable in state diagrams. The third compartment contains the actions and activities connected to the state. The following syntax is used:",
+      "en_sha256": "2cea35a176ae45fe45c8b0566d5edc7313db3ba49f230c9721ff722932fa9601",
+      "protected": false
+    },
+    {
+      "id": "u0371-015",
+      "page": 371,
+      "kind": "code",
+      "en": "entry\n/ <action>\n<event> / <action>\ndo\n/ <activity>\nexit\n/ <action>",
+      "en_sha256": "83f299d6332c4fdbe49be8cacc26d32b217fb92ad3894c1df5b4289c2a56efa0",
+      "protected": true
+    },
+    {
+      "id": "u0372-001",
+      "page": 372,
+      "kind": "running_header",
+      "en": "UML Notations Used in CommonKADS",
+      "en_sha256": "cc730dba56ae02763049fcab9173ea0db7769686b33d63b53536ae5a705be92b",
+      "protected": false
+    },
+    {
+      "id": "u0372-002",
+      "page": 372,
+      "kind": "page_number",
+      "en": "355",
+      "en_sha256": "355d8c0ee4e5698eaed38b96aab64dbf0ad72eca3e352183be6e957e9d9230a7",
+      "protected": true
+    },
+    {
+      "id": "u0372-003",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "watching football match",
+      "en_sha256": "18e5ef0e9955fae6f92e58ff66166509270f7619bc94416c95267abc837af651",
+      "protected": false
+    },
+    {
+      "id": "u0372-004",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "state name",
+      "en_sha256": "8d4b5e272e42b0254e5be0c7a0f154e652db5710449a01288a7ddb4417c23ea6",
+      "protected": false
+    },
+    {
+      "id": "u0372-005",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "duration",
+      "en_sha256": "caa79af4db67695cce51988cda2f98423bb7420fbaee8968cd4aca151f55d3a2",
+      "protected": false
+    },
+    {
+      "id": "u0372-006",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "state variables",
+      "en_sha256": "d328784f4006392d919e29b66e68abb06898f0389f3185fce6b718b47944d6c6",
+      "protected": false
+    },
+    {
+      "id": "u0372-007",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "entry/switch on TV do/watch exit/turn off TV",
+      "en_sha256": "c0b88d142a63023773fe27061e6e345b1ea7cbd45429959babeba4335385ba65",
+      "protected": false
+    },
+    {
+      "id": "u0372-008",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "state actions & activities",
+      "en_sha256": "1d12cb00e40fa6c4859061d4d4738ec0db800495aecbbd9a62e585a891568032",
+      "protected": false
+    },
+    {
+      "id": "u0372-009",
+      "page": 372,
+      "kind": "caption",
+      "en": "Figure 14.7 Notation for a state.",
+      "en_sha256": "f2f3cb4b5a41c340922af47db4c3bf99da49d4eb12ad295ada5c0fa34d34ed38",
+      "protected": false
+    },
+    {
+      "id": "u0372-010",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "permission-from-control-tower [check -= OK] / take-off ^control-tower.confirm-takeoff(flightID)",
+      "en_sha256": "29c3568a36b6ce9e82dc72bccac70db689ed6f1d9e828757897ee4dc39857a6f",
+      "protected": false
+    },
+    {
+      "id": "u0372-011",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "ready for take off",
+      "en_sha256": "41a320daa47e6cf4894a94990074a30a68654f4344ea5fdfffa4ca71eb803e6a",
+      "protected": false
+    },
+    {
+      "id": "u0372-012",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "airborne",
+      "en_sha256": "018cc3e8b4c3be5cc91f05ebb741aecc787e03aeb45a41fc9f7c8114dff5f542",
+      "protected": false
+    },
+    {
+      "id": "u0372-013",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "check: boolean",
+      "en_sha256": "361369910be81a661c5590169d7b72c5b71202a4ff9f7898e391c2f9ed5b8211",
+      "protected": false
+    },
+    {
+      "id": "u0372-014",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "do/fly",
+      "en_sha256": "3cbb6c8a23eeb01d88e4c730a5472584b3aef95f2221ba1be88c7c597a7c2783",
+      "protected": false
+    },
+    {
+      "id": "u0372-015",
+      "page": 372,
+      "kind": "figure_label",
+      "en": "entry/final check",
+      "en_sha256": "c5be33e0591f70ee6178a2d432b05ba8a8c87057b701cb6b0f49257367abbae3",
+      "protected": false
+    },
+    {
+      "id": "u0372-016",
+      "page": 372,
+      "kind": "caption",
+      "en": "Figure 14.8 Notation for a state transition. The state diagram describes an airplane departing from an airport.",
+      "en_sha256": "818d54619acae2931653d52e86c12d9bcead3a92ee9ca4ae40885ade2cd19ead",
+      "protected": false
+    },
+    {
+      "id": "u0372-017",
+      "page": 372,
+      "kind": "heading",
+      "en": "14.3.3 State Transition",
+      "en_sha256": "2a9e32e8abf0a9be64907286936434bb76439c21d67642f5b37d388dd9202888",
+      "protected": false
+    },
+    {
+      "id": "u0372-018",
+      "page": 372,
+      "kind": "paragraph",
+      "en": "Over time, system objects can go from one state to another. This is modelled with a state transition link between states. The nature of the state transition can be described with a textual annotation of the transition. The syntax of this text string is:",
+      "en_sha256": "26640153d3b7481cc2ebc3e2bee16f73f46c05173493955f0391ad908447c0a2",
+      "protected": false
+    },
+    {
+      "id": "u0372-019",
+      "page": 372,
+      "kind": "code",
+      "en": "<event> [ <guard> ] / <action> ˆsend-message(<class>)",
+      "en_sha256": "d26ef63dcfff6424168bc338a9e1c1ac191877689224e479bd817f9d9e99ada8",
+      "protected": true
+    },
+    {
+      "id": "u0372-020",
+      "page": 372,
+      "kind": "paragraph",
+      "en": "An event causes a state transition to occur. If no event is specified, the state transition occurs once the activities carried out within the state are completed. A state without outgoing events is thus the same as an activity state in an activity diagram. Events come from “outside the diagram,” e.g., from other objects or from external agents.",
+      "en_sha256": "3b5d9ba93b3023a43654883163c2a9973988a100dfec5235f0bd0f73dd9b5a22",
+      "protected": false
+    },
+    {
+      "id": "u0372-021",
+      "page": 372,
+      "kind": "paragraph",
+      "en": "A guard is a condition on the transition. Only if this condition is true, does the transition take place. Guards typically refer to state variables and represent different outcomes of processing performed within a state.",
+      "en_sha256": "9932481626aa035bddaf23effdbf22a1342f888252af3895a0f97ae3f840072f",
+      "protected": false
+    },
+    {
+      "id": "u0372-022",
+      "page": 372,
+      "kind": "paragraph",
+      "en": "An action is some process that always occurs when the state transition takes place. If all actions going out of a state have the same associated action, this action can also be placed as an exit action within this state (see earlier). Vice versa, if all incoming actions",
+      "en_sha256": "31cd903ffd76979715b5e76ef64e9405eadd8f2f552a8002f551d6a56cf7446d",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0373-003",
+      "page": 373,
+      "en": "insert(coin)/new balance",
+      "context_only": true
+    },
+    {
+      "id": "u0373-004",
+      "page": 373,
+      "en": "idle",
+      "context_only": true
+    }
+  ]
+}

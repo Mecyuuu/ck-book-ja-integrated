@@ -1,0 +1,1234 @@
+{
+  "agent": "/root/review_021_022",
+  "status": "independently_reviewed",
+  "basis": "凍結されたPDF241–264のcompact原文とdraft全456単位を実読・個別照合。図9.6–9.10、表9.2–9.8、表10.1–10.4、図10.1–10.2を原画像でも確認。draft提案37語について採用訳・定義・上下位／部分全体／支援関係・固有概念を独立に確認した。",
+  "proposal_hash": "f754988c5862b331fbd66911851fe8a1d84f1ffa7f879e5608c6b12db6d40039",
+  "source_hashes": {
+    "pp241-252": "0340c95b954edfe8d5fed544dacba74e9c3c702bc85dfc4c9211fc4fa672eec8",
+    "pp253-264": "32d47d39f0633e1bc12e6a1b525a00f3bcda806e2cb643e3e80a1add20588659"
+  },
+  "terms": [
+    {
+      "en": "core information object",
+      "ja": "中核情報オブジェクト",
+      "definition_ja": "その転送自体がトランザクションの目的となり、エージェントのタスク構造で必要とされる情報オブジェクト。CM-2では中核か補助かを情報項目のロールとして記述するため、領域型の下位型を意味しない。",
+      "conceptual_category": "information_item_role",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "information object"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "supporting information item"
+        }
+      ],
+      "source_pdf_pages": [
+        244,
+        245,
+        246,
+        247,
+        252
+      ],
+      "source_unit_ids": [
+        "u0244-016",
+        "u0245-018",
+        "u0246-008",
+        "u0247-010",
+        "u0247-011",
+        "u0252-014"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF244–247では転送がトランザクションの目的となる情報オブジェクトを指し、CM-2のRole欄で中核か補助かを区別する。領域型の下位型でなく、情報項目の役割としての定義と関係を採用。"
+    },
+    {
+      "en": "supporting information item",
+      "ja": "補助情報項目",
+      "definition_ja": "トランザクションの理解やユーザーのタスク遂行を助ける追加の情報項目。説明、ヘルプ、推論の追跡記録、通知などを含む。導入するかどうかは通信モデルで決め、実装の問題と区別する。",
+      "conceptual_category": "information_item_role",
+      "relations": [
+        {
+          "type": "distinct_from",
+          "target_en": "core information object"
+        },
+        {
+          "type": "related_to",
+          "target_en": "communication model"
+        }
+      ],
+      "source_pdf_pages": [
+        246,
+        247,
+        251,
+        256
+      ],
+      "source_unit_ids": [
+        "u0246-008",
+        "u0247-010",
+        "u0247-011",
+        "u0251-020",
+        "u0256-005"
+      ],
+      "alternatives": [
+        "補助項目"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF246の追跡記録・説明・ヘルプ・通知等の例とPDF256の導入判断の所属基準を確認。中核情報オブジェクトの送信を補助する情報項目であり、導入判断を設計モデルへ移していない定義を採用。"
+    },
+    {
+      "en": "message",
+      "ja": "メッセージ",
+      "definition_ja": "トランザクションを構成する個々の通信の単位。1つのトランザクションに複数含まれる場合があり、実際の内容と受信側に対して意図する効果を区別して記述する。",
+      "conceptual_category": "communication_construct",
+      "relations": [
+        {
+          "type": "component_of",
+          "target_en": "transaction"
+        }
+      ],
+      "source_pdf_pages": [
+        246,
+        247,
+        248,
+        256
+      ],
+      "source_unit_ids": [
+        "u0246-003",
+        "u0247-015",
+        "u0248-004",
+        "u0248-005",
+        "u0256-007"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF246の単一トランザクション内の入札・応答・再入札、PDF248の1文からの複数メッセージ分解、PDF256の1つ以上のメッセージという記述を確認。transactionとの関係は構成要素であり、下位型ではない。"
+    },
+    {
+      "en": "information exchange specification",
+      "ja": "情報交換仕様",
+      "definition_ja": "通信モデルの第3の層であり、トランザクションの内部メッセージのタイプ・構造、および情報項目の構文形式・媒体を詳述する仕様。CM-2で中核／補助のロール、メッセージの意図・内容・参照、必要な制御を記述する。通信計画やトランザクションと型継承の関係にはない。",
+      "conceptual_category": "communication_specification",
+      "relations": [
+        {
+          "type": "component_of",
+          "target_en": "communication model"
+        },
+        {
+          "type": "describes",
+          "target_en": "transaction"
+        }
+      ],
+      "source_pdf_pages": [
+        246,
+        247
+      ],
+      "source_unit_ids": [
+        "u0246-005",
+        "u0246-007",
+        "u0247-004",
+        "u0247-010",
+        "u0247-016",
+        "u0247-020"
+      ],
+      "proposal_note": "前packetの同名提案を、本範囲の詳細な定義と構成関係で補強する。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF246–247で第3層、内部のメッセージのタイプと構造、構文形式と媒体という2つの精緻化軸を確認。CM-2は仕様を記述する様式であり、トランザクションそのものや通信計画との型継承を意味しない。前範囲の同名概念への定義補強として採用。"
+    },
+    {
+      "en": "communication type",
+      "ja": "通信タイプ",
+      "definition_ja": "メッセージの意図、すなわち受信側エージェントに対して意図する効果を表す定義済みの種類。本章では、目的の3区分とコミットメントの度合いによる4区分を組み合わせ、12の基本タイプを示す。タスク型やメッセージ内容そのものとは異なる。",
+      "conceptual_category": "communication_construct",
+      "relations": [
+        {
+          "type": "applies_to",
+          "target_en": "message"
+        },
+        {
+          "type": "related_to",
+          "target_en": "commitment"
+        }
+      ],
+      "source_pdf_pages": [
+        247,
+        248,
+        249
+      ],
+      "source_unit_ids": [
+        "u0247-016",
+        "u0248-007",
+        "u0248-009",
+        "u0249-020",
+        "u0249-021"
+      ],
+      "proposal_note": "前packetの同名提案を、本範囲の意図・分類軸の定義で補強する。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF248–249の意図＝目的×コミットメントと表9.4の3区分各4タイプを確認。受信側への意図する効果を表す分類であり、命題内容やタスク型との区別を保持している。前範囲の同名概念への補強として採用。"
+    },
+    {
+      "en": "task delegation",
+      "ja": "タスクの委任",
+      "definition_ja": "メッセージの目的を分類する3つの区分の1つで、他方のエージェントへタスクの遂行を求める側の目的。通信タイプ表ではRequest、Require、Order、Reject-tdをこの目的の下にまとめる。知識モデルのタスク型ではない。",
+      "conceptual_category": "communication_purpose",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "communication type"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "task adoption"
+        }
+      ],
+      "source_pdf_pages": [
+        248,
+        249
+      ],
+      "source_unit_ids": [
+        "u0248-009",
+        "u0249-005",
+        "u0249-006",
+        "u0249-007",
+        "u0249-008",
+        "u0249-009"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4の委任側の区分にRequest、Require、Order、Reject-tdが入ることを原画像と照合。task adoptionとは目的の区分が異なり、分析型／合成型などのタスク型分類には属さない。"
+    },
+    {
+      "en": "task adoption",
+      "ja": "タスクの引受け",
+      "definition_ja": "メッセージの目的を分類する3つの区分の1つで、タスクを引き受ける側の目的。通信タイプ表ではPropose、Offer、Agree、Reject-taをこの目的の下にまとめる。知識モデルのタスク型ではない。",
+      "conceptual_category": "communication_purpose",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "communication type"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "task delegation"
+        }
+      ],
+      "source_pdf_pages": [
+        248,
+        249
+      ],
+      "source_unit_ids": [
+        "u0248-009",
+        "u0249-010",
+        "u0249-011",
+        "u0249-012",
+        "u0249-013",
+        "u0249-014"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4の引受け側の区分にPropose、Offer、Agree、Reject-taが入ることを原画像と照合。知識モデルのタスク型やタスク分解ではなく、メッセージの目的の分類として採用。"
+    },
+    {
+      "en": "pure information exchange",
+      "ja": "純粋な情報交換",
+      "definition_ja": "メッセージの目的の分類において、タスクの委任・引受けと区別される情報交換。表9.4ではAsk、Reply、Report、Informをこの区分にまとめる。",
+      "conceptual_category": "communication_purpose",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "information exchange"
+        },
+        {
+          "type": "related_to",
+          "target_en": "communication type"
+        }
+      ],
+      "source_pdf_pages": [
+        248,
+        249
+      ],
+      "source_unit_ids": [
+        "u0248-009",
+        "u0249-015",
+        "u0249-016",
+        "u0249-017",
+        "u0249-018",
+        "u0249-019"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4の第3区分のAsk、Reply、Report、Informを確認。タスクの委任・引受けに対置される目的の分類であり、communication model全体の情報交換と範囲を混同しない定義を採用。"
+    },
+    {
+      "en": "commitment",
+      "ja": "コミットメント",
+      "definition_ja": "エージェントが協力やタスク遂行をどの程度確約しているかを示す、メッセージの意図を分類する軸。未確約、相手の確約を条件とする確約、確約済み、確約の拒否という相違が通信タイプの意味に関わる。",
+      "conceptual_category": "communication_intention_dimension",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "communication type"
+        }
+      ],
+      "source_pdf_pages": [
+        248,
+        249
+      ],
+      "source_unit_ids": [
+        "u0248-009",
+        "u0249-021",
+        "u0249-022",
+        "u0249-023",
+        "u0249-024",
+        "u0249-025"
+      ],
+      "alternatives": [
+        "確約（引用文などの自然な表現）"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF248–249で目的をどの程度の強さで追求するかという第2軸を確認。Request/Proposeの未確約、Require/Offerの条件付き確約、Order/Agreeの確約済み、Rejectの拒否という差異に基づく。"
+    },
+    {
+      "en": "illocutionary force",
+      "ja": "発語内の力",
+      "definition_ja": "発話行為またはメッセージによって、他方のエージェントに対して意図する効果。実際に何が述べられているかという内容とは区別する。通信タイプはこの意図を明示する。",
+      "conceptual_category": "speech_act_property",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "speech act"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "locutionary nature"
+        },
+        {
+          "type": "related_to",
+          "target_en": "communication type"
+        }
+      ],
+      "source_pdf_pages": [
+        247,
+        248
+      ],
+      "source_unit_ids": [
+        "u0247-016",
+        "u0248-007"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF247のCM-2とPDF248の明示的対比で、他方のエージェントに対して意図する効果を確認。実際に達成された効果や命題の内容に置き換えず、発話行為の側面として採用。"
+    },
+    {
+      "en": "locutionary nature",
+      "ja": "発語的性質",
+      "definition_ja": "発話行為またはメッセージの実際の内容、すなわち実際に何が述べられているかという側面。他方のエージェントに意図する効果とは区別する。",
+      "conceptual_category": "speech_act_property",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "speech act"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "illocutionary force"
+        }
+      ],
+      "source_pdf_pages": [
+        248
+      ],
+      "source_unit_ids": [
+        "u0248-007"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF248のactual contentとwhat is actually being saidに対応する。発話行為・メッセージの内容の側面であり、意図する効果であるillocutionary forceと対置する定義を採用。"
+    },
+    {
+      "en": "conversation policy",
+      "ja": "会話方針",
+      "definition_ja": "定義済みの通信タイプから構成する、自然にまとまりをなすメッセージのパターンや連鎖を指して用いられる名称。本章では通信パターンがこの名で呼ばれることもあると説明される。",
+      "conceptual_category": "communication_pattern",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "message"
+        },
+        {
+          "type": "related_to",
+          "target_en": "communication type"
+        }
+      ],
+      "source_pdf_pages": [
+        250
+      ],
+      "source_unit_ids": [
+        "u0250-033",
+        "u0250-034"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF250本文で通信パターンがsometimes known as conversation policiesと呼ばれることを確認。図9.9は排他的分岐を含むメッセージパターン集であり、一般的な会話マナーや組織方針の意味にはしない。"
+    },
+    {
+      "en": "walk-through",
+      "ja": "ウォークスルー",
+      "definition_ja": "担当者の同僚が通信計画のトランザクションの流れを頭の中でシミュレーションし、構造の適切さ、情報オブジェクトの網羅性、補助項目の必要性などを検討する、同僚グループによるレビューの技法。",
+      "conceptual_category": "validation_technique",
+      "relations": [
+        {
+          "type": "supports",
+          "target_en": "validation"
+        },
+        {
+          "type": "applies_to",
+          "target_en": "communication plan"
+        }
+      ],
+      "source_pdf_pages": [
+        253,
+        254
+      ],
+      "source_unit_ids": [
+        "u0253-008",
+        "u0253-009",
+        "u0253-010",
+        "u0253-011",
+        "u0253-012",
+        "u0253-013",
+        "u0254-005"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF253–254で同僚によるレビュー、通信計画の頭の中でのシミュレーション、構造・網羅性・ヘルプ等の検査を確認。通信モデルの妥当性確認技法として採用。"
+    },
+    {
+      "en": "Wizard of Oz",
+      "ja": "オズの魔法使い法",
+      "definition_ja": "人間が予定される知識システムの役を演じ、別室のエンドユーザーとコンピュータ端末だけを通じて通信して、システムとの通信の妥当性を調べる実験的な技法。典型的には専門家が演じるが、Homebotsの事例では非専門家でも試せるとされる。システム開発前にも利用できる。",
+      "conceptual_category": "validation_technique",
+      "relations": [
+        {
+          "type": "supports",
+          "target_en": "validation"
+        },
+        {
+          "type": "applies_to",
+          "target_en": "communication model"
+        }
+      ],
+      "source_pdf_pages": [
+        254
+      ],
+      "source_unit_ids": [
+        "u0254-007",
+        "u0254-008",
+        "u0254-009"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revise_definition_to_include_explicit_nonexpert_variant",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF254では人間の専門家が予定システムを演じる基本形に加え、Homebotsの例では非専門家でも試せると明記。専門家が必須条件に見えないよう定義を補正し、別室・端末だけの通信・開発前の利用という特徴を保持。"
+    },
+    {
+      "en": "heuristic evaluation",
+      "ja": "ヒューリスティック評価",
+      "definition_ja": "Nielsenが示す、対話の自然さ、用語の一貫性、フィードバック、ヘルプ、エラーの防止などの指針を評価基準として用いる、ユーザビリティの評価手法。評価タスク型assessmentや基本推論evaluateと同一視しない。",
+      "conceptual_category": "usability_evaluation_method",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "validation"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "assessment"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "evaluate"
+        }
+      ],
+      "source_pdf_pages": [
+        254,
+        255
+      ],
+      "source_unit_ids": [
+        "u0254-003",
+        "u0254-004",
+        "u0254-010",
+        "u0255-003"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF254の10指針とPDF255のNielsenの手法名を確認。ユーザビリティの評価手法であり、CommonKADSのassessmentタスク型およびevaluate基本推論とは別概念として採用。"
+    },
+    {
+      "en": "balancing (models)",
+      "ja": "整合性調整",
+      "definition_ja": "モデル間の境界とつながり、および制約・能力・組織的条件などの整合を確かめ、必要なモデルの修正を行うこと。本章では通信モデルとタスク・知識・エージェント・組織・設計の各モデルの整合を扱う。市場均衡や電力負荷の均衡化とは別概念。",
+      "conceptual_category": "model_consistency_activity",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "communication model"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "market equilibrium"
+        }
+      ],
+      "source_pdf_pages": [
+        253,
+        255,
+        256
+      ],
+      "source_unit_ids": [
+        "u0253-006",
+        "u0255-004",
+        "u0255-007",
+        "u0255-008",
+        "u0255-009",
+        "u0255-010",
+        "u0255-011",
+        "u0256-005"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF255–256の他モデルとの境界・つながり、エージェント能力の追加、組織的整合、構造保存型設計、形式・媒体・補助情報の所属基準を確認。市場均衡や負荷平衡とは異なるモデル間整合性の活動として採用。"
+    },
+    {
+      "en": "application assessment",
+      "ja": "申請の評価",
+      "definition_ja": "住宅事例において、個々の申請者と希望住宅のデータを基準に照らし、その申請が適合しているかを判断する知識集約型タスク。適合した申請の中から住宅の受け手を決める割当てとは別のタスク。",
+      "conceptual_category": "application_task",
+      "relations": [
+        {
+          "type": "specialization_of",
+          "target_en": "assessment"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "residence assignment"
+        }
+      ],
+      "source_pdf_pages": [
+        259,
+        261,
+        262,
+        264
+      ],
+      "source_unit_ids": [
+        "u0259-027",
+        "u0261-014",
+        "u0262-014",
+        "u0264-025"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF259の入力が申請者と住宅のデータ、出力が基準適合の可否という説明、およびPDF262・264の第3タスクを確認。assessmentの住宅事例での具体化であり、適合した候補から受け手を決めるresidence assignmentと区別。"
+    },
+    {
+      "en": "residence assignment",
+      "ja": "住宅の割当て",
+      "definition_ja": "住宅事例の主プロセスでは、利用可能な住宅ごとに、適合している申請の中から割当て先を決めるタスク。同じ語句が組織構造や場所の欄に現れる場合には、その業務を行う住宅割当て部門を指す。",
+      "conceptual_category": "application_task",
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "business process"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "application assessment"
+        }
+      ],
+      "source_pdf_pages": [
+        261,
+        262,
+        263,
+        264
+      ],
+      "source_unit_ids": [
+        "u0261-019",
+        "u0262-007",
+        "u0262-014",
+        "u0263-010",
+        "u0264-021",
+        "u0264-032"
+      ],
+      "alternatives": [
+        "住宅割当て部門（部門名としての用法）"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF261本文、PDF262組織図、PDF263活動図、PDF264表のTASK列とWHERE列を照合。同一語句がタスクと組織部門を指すため、「住宅の割当て」と「住宅割当て部門」を文脈で区別する定義と代替訳を採用。"
+    },
+    {
+      "en": "assigner",
+      "ja": "割当て担当者",
+      "definition_ja": "住宅割当て部門で、申請の評価と住宅の割当てを担当する職種・エージェントのロール。組織上の人の役割であり、知識ロールとは異なる。",
+      "conceptual_category": "person_role",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "agent"
+        },
+        {
+          "type": "related_to",
+          "target_en": "application assessment"
+        },
+        {
+          "type": "related_to",
+          "target_en": "residence assignment"
+        }
+      ],
+      "source_pdf_pages": [
+        260,
+        262,
+        264
+      ],
+      "source_unit_ids": [
+        "u0260-010",
+        "u0262-010",
+        "u0264-026",
+        "u0264-033"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF262の部門内の職種とPDF264の申請評価・住宅割当ての実行者を確認。人の組織的役割であり、推論入出力の知識ロールとは異なるためperson_roleとして採用。"
+    },
+    {
+      "en": "priority calculator",
+      "ja": "優先順位計算プログラム",
+      "definition_ja": "ある住宅に対する申請者の優先順位一覧を計算する既存プログラム。組織モデルでは資源として記載される。",
+      "conceptual_category": "software_resource",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "resource"
+        },
+        {
+          "type": "related_to",
+          "target_en": "residence assignment"
+        }
+      ],
+      "source_pdf_pages": [
+        259,
+        261
+      ],
+      "source_unit_ids": [
+        "u0259-027",
+        "u0261-012"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF259とPDF261の既存プログラムについて、住宅ごとに申請者の優先順位一覧を計算すると確認。OM-2の資源欄に含まれるソフトウェア資源であり、知識資産としての割当てルール自体とは区別。"
+    },
+    {
+      "en": "urgency handling",
+      "ja": "緊急案件の処理",
+      "definition_ja": "住宅事例で、特別な規則や規制が適用される緊急案件を扱う業務。通常案件の評価の自動化だけで技能面の問題まで解決すると想定せず、担当者の専門研修も解決策に含める。",
+      "conceptual_category": "business_activity",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "urgency rules"
+        },
+        {
+          "type": "related_to",
+          "target_en": "assigner"
+        }
+      ],
+      "source_pdf_pages": [
+        259,
+        260
+      ],
+      "source_unit_ids": [
+        "u0259-032",
+        "u0260-006",
+        "u0260-010",
+        "u0260-012"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF259の特別な規則・規制が適用される緊急案件と、PDF260の自動化＋担当者の専門研修という解決策を確認。人員の余力と技能の確保を区別する定義を採用。"
+    },
+    {
+      "en": "assignment rules",
+      "ja": "割当てルール",
+      "definition_ja": "住宅事例で、特定の住宅について申請者を選ぶために用いる知識。申請が基準に適合しているかを調べる評価基準とは区別する。",
+      "conceptual_category": "domain_knowledge_asset",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "knowledge asset"
+        },
+        {
+          "type": "related_to",
+          "target_en": "residence assignment"
+        }
+      ],
+      "source_pdf_pages": [
+        261,
+        264
+      ],
+      "source_unit_ids": [
+        "u0261-014",
+        "u0264-035",
+        "u0264-041"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF261の特定住宅の申請者を選ぶ知識、PDF264の割当てタスクの知識資産とプログラムが保有する説明を確認。評価基準や緊急案件ルールとの区別を保ち、知識資産の一種として採用。"
+    },
+    {
+      "en": "urgency rules",
+      "ja": "緊急案件のルール",
+      "definition_ja": "住宅の緊急案件に適用する特別な規則や規制からなる知識。異なる時期と情報源に由来し、基準や定義に解釈の余地があるため、通常の割当てルールと別の知識資産として扱う。",
+      "conceptual_category": "domain_knowledge_asset",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "knowledge asset"
+        },
+        {
+          "type": "related_to",
+          "target_en": "urgency handling"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "assignment rules"
+        }
+      ],
+      "source_pdf_pages": [
+        261,
+        264
+      ],
+      "source_unit_ids": [
+        "u0261-014",
+        "u0264-035",
+        "u0264-042"
+      ],
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF261の緊急案件に適用する特別な規則・規制とPDF264の異なる時期・情報源、解釈の余地を確認。通常の割当てルールと別の知識資産として挙げられていることに基づく定義を採用。"
+    },
+    {
+      "en": "primary process",
+      "ja": "主プロセス",
+      "definition_ja": "組織が製品やサービスを提供する主たる業務プロセス。住宅事例では情報誌制作、申請入力、申請評価、住宅割当ての4つの手順からなる。業務プロセス分解における構成部分であり、型継承を意味しない。",
+      "conceptual_category": "business_process_component",
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "business process"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "secondary process"
+        }
+      ],
+      "source_pdf_pages": [
+        261,
+        262,
+        263
+      ],
+      "source_unit_ids": [
+        "u0261-020",
+        "u0261-021",
+        "u0262-014",
+        "u0262-015",
+        "u0262-016",
+        "u0263-003"
+      ],
+      "proposal_note": "採用訳は既訳PDF58 u0058-003にも合わせた。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF261の製品を提供するプロセスという定義、PDF262の業務プロセスを少なくとも2サブプロセスに分ける指針、PDF263の活動図を確認。主プロセスと副次プロセスは業務分解の関係であり、型継承にはしない。"
+    },
+    {
+      "en": "secondary process",
+      "ja": "副次プロセス",
+      "definition_ja": "主プロセスを支援する活動を記述する業務プロセス。研修、評価などが例示される。業務プロセスを分解した構成部分であり、主プロセスの下位型ではない。",
+      "conceptual_category": "business_process_component",
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "business process"
+        },
+        {
+          "type": "supports",
+          "target_en": "primary process"
+        }
+      ],
+      "source_pdf_pages": [
+        261,
+        262,
+        263
+      ],
+      "source_unit_ids": [
+        "u0261-020",
+        "u0262-016",
+        "u0262-017",
+        "u0263-004"
+      ],
+      "proposal_note": "採用訳は既訳PDF58 u0058-004にも合わせた。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "PDF261–263で主プロセスを支える活動を記述し、研修・評価などが例示されることを確認。主プロセスの下位型ではなく、支援関係と業務分解の構成部分として採用。"
+    },
+    {
+      "en": "REQUEST (communication type)",
+      "ja": "依頼",
+      "definition_ja": "協力の可能性はあるが、協力条件について交渉したい段階の、タスク委任側の通信タイプ。関心はあるが、まだコミットメントを行っていない。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task delegation"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-006",
+        "u0249-022"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "REQUEST",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4のTask delegation分類とPDF249のRequest/Propose定義を確認。協力条件を交渉したいが未確約の段階を表す。通信タイプ内の目的による分類であり、形式的なクラス継承は主張しない。"
+    },
+    {
+      "en": "REQUIRE (communication type)",
+      "ja": "要求",
+      "definition_ja": "送信側が事前のコミットメントを行い、受信側にもコミットメントを促す、タスク委任側の通信タイプ。条件付きのコミットメントを表す。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task delegation"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-007",
+        "u0249-023"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "REQUIRE",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4のTask delegation分類とPDF249のRequire/Offer定義を確認。送信側の事前の確約と受信側の確約を求める条件付き確約が、REQUESTとの相違である。"
+    },
+    {
+      "en": "ORDER (communication type)",
+      "ja": "命令",
+      "definition_ja": "送信側がコミットメントを行っており、それに従って行動することを示す、タスク委任側の通信タイプ。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task delegation"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-008",
+        "u0249-024"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "ORDER",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4のTask delegation分類とPDF249のOrder/Agree定義を確認。原文どおりエージェントが確約し、それに従ってタスクを遂行することを示す。一般語の命令から意味を増補しない。"
+    },
+    {
+      "en": "REJECT-td (communication type)",
+      "ja": "委任の拒否",
+      "definition_ja": "タスクの委任において、コミットメントや協力を望まないことを示す通信タイプ。接尾辞tdはtask delegationを表す。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task delegation"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-009",
+        "u0249-025"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "REJECT-td",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4とPDF249のReject-td/ta定義で、tdはtask delegationを表すことを確認。委任における確約・協力の拒否であり、REJECT-taとは目的の区分が異なる。"
+    },
+    {
+      "en": "PROPOSE (communication type)",
+      "ja": "提案",
+      "definition_ja": "協力の可能性はあるが、協力条件について交渉したい段階の、タスク引受け側の通信タイプ。推論カタログのproposeとは別概念。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task adoption"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "propose"
+        }
+      ],
+      "source_pdf_pages": [
+        249,
+        252
+      ],
+      "source_unit_ids": [
+        "u0249-011",
+        "u0249-022",
+        "u0252-019"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "PROPOSE",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4のTask adoption分類、PDF249の未確約の協力交渉、PDF252のBID-MESSAGEのタイプを確認。基本推論proposeは新しい設計要素を生成する機能であり、本語とは別概念として明示。"
+    },
+    {
+      "en": "OFFER (communication type)",
+      "ja": "申し出",
+      "definition_ja": "送信側が事前のコミットメントを行い、受信側にもコミットメントを促す、タスク引受け側の通信タイプ。ユーザーが自由に選べるヘルプなどの提示にも用いる。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task adoption"
+        }
+      ],
+      "source_pdf_pages": [
+        249,
+        251
+      ],
+      "source_unit_ids": [
+        "u0249-012",
+        "u0249-023",
+        "u0251-020"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "OFFER",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4のTask adoption分類とPDF249の条件付き確約を確認。PDF251ではユーザーに自由な選択肢として提示するヘルプ・説明も通常OFFERとなると述べるため、その用法を併記する定義を採用。"
+    },
+    {
+      "en": "AGREE (communication type)",
+      "ja": "同意",
+      "definition_ja": "送信側がコミットメントを行っており、それに従って行動することを示す、タスク引受け側の通信タイプ。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task adoption"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-013",
+        "u0249-024"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "AGREE",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4のTask adoption分類とPDF249のOrder/Agree定義を確認。確約を行ってそれに従って行動する段階を表す引受け側の通信タイプとして採用。"
+    },
+    {
+      "en": "REJECT-ta (communication type)",
+      "ja": "引受けの拒否",
+      "definition_ja": "タスクの引受けにおいて、コミットメントや協力を望まないことを示す通信タイプ。接尾辞taはtask adoptionを表す。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "task adoption"
+        }
+      ],
+      "source_pdf_pages": [
+        249,
+        252
+      ],
+      "source_unit_ids": [
+        "u0249-014",
+        "u0249-025",
+        "u0252-025"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "REJECT-ta",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4のTask adoption分類とPDF249のReject-td/ta定義を確認。PDF252で参加辞退のOPT-OUT-MESSAGEがこのタイプに対応することも確認。"
+    },
+    {
+      "en": "ASK (communication type)",
+      "ja": "質問",
+      "definition_ja": "別のエージェントに情報を問い合わせる意図をもつ通信タイプ。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "pure information exchange"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-016",
+        "u0249-026"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "ASK",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4の純粋な情報交換の区分とPDF249のAsk/Reply定義、図9.9のASK→REPLYを確認。他エージェントへの情報の問い合わせという意図を表す。"
+    },
+    {
+      "en": "REPLY (communication type)",
+      "ja": "回答",
+      "definition_ja": "別のエージェントからの情報の問い合わせに応じ、その情報を届ける意図をもつ通信タイプ。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "pure information exchange"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-017",
+        "u0249-026"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "REPLY",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4の純粋な情報交換の区分とPDF249のAsk/Reply定義を確認。先行する問い合わせへの応答という条件により、INFORMと区別される。"
+    },
+    {
+      "en": "REPORT (communication type)",
+      "ja": "報告",
+      "definition_ja": "以前に合意したタスク目標に向けて行動した後、その成功・失敗・結果などの達成状況を相手に知らせる通信タイプ。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "pure information exchange"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-018",
+        "u0249-027"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "REPORT",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4の分類とPDF249のReport定義、図9.9のORDER/AGREE→REPORTを確認。以前合意したタスク目標への行動後に達成状況を知らせるため、単なる情報提示とは区別。"
+    },
+    {
+      "en": "INFORM (communication type)",
+      "ja": "通知",
+      "definition_ja": "情報オブジェクトを別のエージェントへ単に届け、提供し、提示する通信タイプ。回答や報告とは異なり、事前の依頼や合意を伴わない独立した情報提供を表す。",
+      "conceptual_category": "predefined_communication_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "communication type"
+        },
+        {
+          "type": "grouped_under",
+          "target_en": "pure information exchange"
+        }
+      ],
+      "source_pdf_pages": [
+        249
+      ],
+      "source_unit_ids": [
+        "u0249-019",
+        "u0249-028"
+      ],
+      "protected_identifier": true,
+      "identifier_policy": "通信タイプの識別子は原綴りを保持し、必要に応じて日本語名を併記。形式的なクラス継承ではなく、表9.4の目的による分類として記録。",
+      "source_label": "INFORM",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "review_reason": "表9.4の分類とPDF249のInform定義を確認。事前の依頼・合意を伴わない独立した情報提供という条件を保持。PDF252のAUCTION-DATA-MESSAGEにも対応する。"
+    }
+  ],
+  "review_changes": [
+    {
+      "en": "Wizard of Oz",
+      "field": "definition_ja",
+      "before": "人間の専門家が予定される知識システムの役を演じ、別室のエンドユーザーとコンピュータ端末だけを通じて通信して、システムとの通信の妥当性を調べる実験的な技法。実装前にも利用できる。",
+      "after": "人間が予定される知識システムの役を演じ、別室のエンドユーザーとコンピュータ端末だけを通じて通信して、システムとの通信の妥当性を調べる実験的な技法。典型的には専門家が演じるが、Homebotsの事例では非専門家でも試せるとされる。システム開発前にも利用できる。",
+      "issue": "PDF254では人間の専門家が予定システムを演じる基本形に加え、Homebotsの例では非専門家でも試せると明記。専門家が必須条件に見えないよう定義を補正し、別室・端末だけの通信・開発前の利用という特徴を保持。"
+    }
+  ],
+  "decision_summary": {
+    "accepted": 37,
+    "rejected": 0,
+    "japanese_term_changes": 0,
+    "definition_changes": 1,
+    "relation_changes": 0
+  },
+  "unresolved": []
+}

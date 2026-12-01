@@ -1,0 +1,315 @@
+[
+  {
+    "en": "fix",
+    "ja": "修正策",
+    "definition_ja": "構成設計で、制約違反を解消するための行動を結び付けた知識。領域スキーマでは、制約と修正行動の集合を結ぶ複合関係として表す。",
+    "source_pdf_pages": [
+      169,
+      170,
+      171,
+      172
+    ]
+  },
+  {
+    "en": "fix action",
+    "ja": "修正行動",
+    "definition_ja": "構成設計で、設計を修正するために適用する行動。領域スキーマでは、行動とその適用先の設計要素との関係クラスとして表す。",
+    "source_pdf_pages": [
+      169,
+      171,
+      172
+    ]
+  },
+  {
+    "en": "design element",
+    "ja": "設計要素",
+    "definition_ja": "構成設計の領域スキーマにおいて、構成要素とパラメータの上位型。設計へ値を追加したり制約を適用したりする対象。",
+    "source_pdf_pages": [
+      169,
+      170,
+      171,
+      172
+    ]
+  },
+  {
+    "en": "calculation expression",
+    "ja": "計算式",
+    "definition_ja": "構成設計における、設計要素間の計算上の依存関係を表すルール型。識別子calculation-expressionはコード等では保持する。",
+    "source_pdf_pages": [
+      171
+    ]
+  },
+  {
+    "en": "constraint expression",
+    "ja": "制約式",
+    "definition_ja": "設計要素に対する制約を記述するルール型。前件は設計要素に関する論理式、結論は制約ラベルに関する式である。識別子constraint-expressionは保持する。",
+    "source_pdf_pages": [
+      171,
+      172
+    ]
+  },
+  {
+    "en": "preference expression",
+    "ja": "選好式",
+    "definition_ja": "設計要素と選好の依存関係を定義するルール型。識別子preference-expressionは保持する。",
+    "source_pdf_pages": [
+      171,
+      172
+    ]
+  },
+  {
+    "en": "preference rating",
+    "ja": "選好評点",
+    "definition_ja": "選好の相対的な重要性を表すもの。具体的な表現はアプリケーションに固有であり、数値表現だけに限定されない。",
+    "source_pdf_pages": [
+      172
+    ]
+  },
+  {
+    "en": "chronological backtracking",
+    "ja": "時系列バックトラッキング",
+    "definition_ja": "修正策の知識が利用できない場合に、構成設計の修正過程を実現する代替技法として挙げられるバックトラッキング。",
+    "source_pdf_pages": [
+      170
+    ]
+  },
+  {
+    "en": "subject",
+    "ja": "主体",
+    "definition_ja": "割当てタスクにおいて、資源を得る必要がある対象。従業員や飛行機などを含む。文法上の主語ではない。",
+    "source_pdf_pages": [
+      172,
+      173,
+      174,
+      175
+    ]
+  },
+  {
+    "en": "resource",
+    "ja": "資源",
+    "definition_ja": "割当てタスクでは、主体が目的のために利用できる対象。スケジューリングでは、作業単位の需要を満たしうるエージェントであり、利用できる時間範囲をもつ。",
+    "source_pdf_pages": [
+      172,
+      173,
+      174,
+      175,
+      178,
+      179,
+      180,
+      181
+    ]
+  },
+  {
+    "en": "subject group",
+    "ja": "主体グループ",
+    "definition_ja": "まとめて一つの資源に割り当てるために作られる主体のグループ。場合によっては単一の主体からなる。",
+    "source_pdf_pages": [
+      172,
+      173,
+      174,
+      175
+    ]
+  },
+  {
+    "en": "allocation",
+    "ja": "配分",
+    "definition_ja": "割当てタスクの用語定義では、主体と資源の間の関係。タスク全体を表すassignment（割当て）と区別して結果や現在の対応関係を指す。",
+    "source_pdf_pages": [
+      172,
+      173,
+      174,
+      175,
+      176,
+      178,
+      182
+    ]
+  },
+  {
+    "en": "job",
+    "ja": "ジョブ",
+    "definition_ja": "スケジューリングにおいて、複数の作業単位をあらかじめ定めた時間順に並べたもの。",
+    "source_pdf_pages": [
+      177,
+      178,
+      179,
+      180,
+      181
+    ]
+  },
+  {
+    "en": "unit",
+    "ja": "作業単位",
+    "definition_ja": "スケジューリングにおいて、ある資源で実行される活動。ジョブの構成要素であり、資源への割当てと開始・終了時刻が定められる。一般的な数量の単位とは区別する。",
+    "source_pdf_pages": [
+      177,
+      178,
+      179,
+      180,
+      181
+    ]
+  },
+  {
+    "en": "candidate unit",
+    "ja": "候補作業単位",
+    "definition_ja": "スケジューリングで、次に資源へ割り当てる候補として選択された作業単位。",
+    "source_pdf_pages": [
+      178,
+      179,
+      180
+    ]
+  },
+  {
+    "en": "target resource",
+    "ja": "割当て先資源",
+    "definition_ja": "スケジューリングで、選択した作業単位の割当て先として選ばれた資源。",
+    "source_pdf_pages": [
+      178,
+      179,
+      180
+    ]
+  },
+  {
+    "en": "resource capacity constraint",
+    "ja": "資源容量制約",
+    "definition_ja": "資源が一度に処理できる数を超える作業単位へ配分されることを防ぐ制約。資源と作業単位の動的な関連に課す。",
+    "source_pdf_pages": [
+      179,
+      181
+    ]
+  },
+  {
+    "en": "unit precedence constraint",
+    "ja": "作業単位の先行制約",
+    "definition_ja": "ジョブ内の作業単位が、問題仕様であらかじめ定めた時間的な順序に従うようにする制約。",
+    "source_pdf_pages": [
+      179,
+      181
+    ]
+  },
+  {
+    "en": "constructive method",
+    "ja": "構築手法",
+    "definition_ja": "スケジューリングで、有効な部分スケジュールを漸進的に拡張し、完全なスケジュールの作成またはバックトラッキングの必要性が生じるまで進める手法。",
+    "source_pdf_pages": [
+      180,
+      181
+    ]
+  },
+  {
+    "en": "repair method",
+    "ja": "修復手法",
+    "definition_ja": "スケジューリングで、完全ではあるが欠陥を含む可能性のある割当ての集合から始め、それを反復して変更する手法。変動条件への対応では局所的な修復を行う。",
+    "source_pdf_pages": [
+      180,
+      181
+    ]
+  },
+  {
+    "en": "release-date",
+    "ja": "投入日時",
+    "definition_ja": "スケジューリングの領域スキーマで、ジョブの投入日時を表すtime型の属性。図のラベルでは訳し、コードの識別子として使われる場合は原綴りを保持する。",
+    "source_pdf_pages": [
+      181
+    ]
+  },
+  {
+    "en": "due-date",
+    "ja": "納期",
+    "definition_ja": "スケジューリングで、ジョブ完了の時期を決める際の基準となる期限。領域スキーマではtime型の属性。",
+    "source_pdf_pages": [
+      178,
+      181
+    ]
+  },
+  {
+    "en": "interpretation model",
+    "ja": "解釈モデル",
+    "definition_ja": "専門家から得た言語データの解釈を導くという働きに着目した、タスクテンプレートの別称。",
+    "source_pdf_pages": [
+      183
+    ]
+  },
+  {
+    "en": "guideline",
+    "ja": "指針",
+    "definition_ja": "知識モデル構築の活動の進め方を判断する助けとなる、実務で有用性が示された指導事項。唯一の正解や経路を保証する規則ではない。",
+    "source_pdf_pages": [
+      184,
+      185,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192
+    ]
+  },
+  {
+    "en": "domain familiarization",
+    "ja": "領域への習熟",
+    "definition_ja": "知識の同定段階で、情報源、用語、シナリオなどを調べ、領域の全体的な理解を得る活動。本格的な領域専門家になることを目標としない。",
+    "source_pdf_pages": [
+      186,
+      187,
+      188
+    ]
+  },
+  {
+    "en": "knowledge item",
+    "ja": "知識項目",
+    "definition_ja": "情報源の一覧等で特定され、知識モデルの仕様化に用いるために調査・準備する知識の項目。",
+    "source_pdf_pages": [
+      185,
+      187
+    ]
+  },
+  {
+    "en": "domain-specific conceptualization",
+    "ja": "領域固有の概念化",
+    "definition_ja": "領域内で直接認識され、その領域をどのように利用するかにかかわらず、アプリケーションに存在する可能性の高い構造の概念化。領域スキーマの一部をなす。",
+    "source_pdf_pages": [
+      191,
+      192
+    ]
+  },
+  {
+    "en": "method-specific conceptualization",
+    "ja": "手法固有の概念化",
+    "definition_ja": "特定の問題を特定の方法で解くために必要な、領域の構成要素の概念化。領域固有の概念化とは導入の理由が異なる。",
+    "source_pdf_pages": [
+      191
+    ]
+  },
+  {
+    "en": "annotated inference structure",
+    "ja": "注釈付き推論構造",
+    "definition_ja": "汎用的な推論構造の図へ領域の例を加え、タスクテンプレートと応用領域との適合性を検討できるようにしたもの。",
+    "source_pdf_pages": [
+      190
+    ]
+  },
+  {
+    "en": "middle-out",
+    "ja": "ミドルアウト",
+    "definition_ja": "推論知識から始め、タスク知識、領域知識、およびロールを介した推論―領域対応付けを完成させる知識モデル仕様化のアプローチ。テンプレートの推論構造が十分に詳細である必要がある。",
+    "source_pdf_pages": [
+      192
+    ]
+  },
+  {
+    "en": "middle-in",
+    "ja": "ミドルイン",
+    "definition_ja": "タスクの分解と領域知識の精緻化を並行し、両者を推論―領域対応付けで合流させて推論を同定するアプローチ。テンプレートの粒度が粗い場合に必要となる。",
+    "source_pdf_pages": [
+      192
+    ]
+  },
+  {
+    "en": "repository",
+    "ja": "リポジトリ",
+    "definition_ja": "再利用候補となるタスクテンプレート等が収められ、参照・選択できる集積場所。第7章ではソースコード用のバージョン管理に限定した語ではない。",
+    "source_pdf_pages": [
+      190
+    ]
+  }
+]

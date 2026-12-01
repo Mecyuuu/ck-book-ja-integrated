@@ -1,0 +1,2197 @@
+{
+  "packet_id": "pp289-300",
+  "page_start": 289,
+  "page_end": 300,
+  "source_words": 4188,
+  "target_ids": [
+    "u0289-001",
+    "u0289-002",
+    "u0289-003",
+    "u0289-004",
+    "u0289-005",
+    "u0289-006",
+    "u0289-007",
+    "u0289-008",
+    "u0289-009",
+    "u0289-010",
+    "u0289-011",
+    "u0289-012",
+    "u0289-013",
+    "u0289-014",
+    "u0289-015",
+    "u0289-016",
+    "u0289-017",
+    "u0289-018",
+    "u0289-019",
+    "u0289-020",
+    "u0289-021",
+    "u0289-022",
+    "u0289-023",
+    "u0289-024",
+    "u0289-025",
+    "u0289-026",
+    "u0290-001",
+    "u0290-002",
+    "u0290-003",
+    "u0290-004",
+    "u0290-005",
+    "u0290-006",
+    "u0290-007",
+    "u0290-008",
+    "u0291-001",
+    "u0291-002",
+    "u0291-003",
+    "u0291-004",
+    "u0291-005",
+    "u0291-006",
+    "u0291-007",
+    "u0291-008",
+    "u0291-009",
+    "u0291-010",
+    "u0291-011",
+    "u0291-012",
+    "u0292-001",
+    "u0292-002",
+    "u0292-003",
+    "u0292-004",
+    "u0292-005",
+    "u0292-006",
+    "u0292-007",
+    "u0292-008",
+    "u0292-009",
+    "u0292-010",
+    "u0292-011",
+    "u0292-012",
+    "u0292-013",
+    "u0292-014",
+    "u0293-001",
+    "u0293-002",
+    "u0293-003",
+    "u0293-004",
+    "u0293-005",
+    "u0293-006",
+    "u0293-007",
+    "u0293-008",
+    "u0293-009",
+    "u0293-010",
+    "u0293-011",
+    "u0293-012",
+    "u0293-013",
+    "u0293-014",
+    "u0293-015",
+    "u0293-016",
+    "u0293-017",
+    "u0293-018",
+    "u0293-019",
+    "u0293-020",
+    "u0294-001",
+    "u0294-002",
+    "u0294-003",
+    "u0294-004",
+    "u0294-005",
+    "u0294-006",
+    "u0294-007",
+    "u0294-008",
+    "u0294-009",
+    "u0294-010",
+    "u0294-011",
+    "u0294-012",
+    "u0295-001",
+    "u0295-002",
+    "u0295-003",
+    "u0295-004",
+    "u0295-005",
+    "u0295-006",
+    "u0295-007",
+    "u0295-008",
+    "u0295-009",
+    "u0295-010",
+    "u0295-011",
+    "u0295-012",
+    "u0295-013",
+    "u0295-014",
+    "u0295-015",
+    "u0295-016",
+    "u0295-017",
+    "u0295-018",
+    "u0295-019",
+    "u0295-020",
+    "u0295-021",
+    "u0295-022",
+    "u0295-023",
+    "u0295-024",
+    "u0295-025",
+    "u0295-026",
+    "u0296-001",
+    "u0296-002",
+    "u0296-003",
+    "u0296-004",
+    "u0296-005",
+    "u0296-006",
+    "u0296-007",
+    "u0296-008",
+    "u0296-009",
+    "u0296-010",
+    "u0296-011",
+    "u0296-012",
+    "u0296-013",
+    "u0297-001",
+    "u0297-002",
+    "u0297-003",
+    "u0297-004",
+    "u0297-005",
+    "u0297-006",
+    "u0297-007",
+    "u0297-008",
+    "u0297-009",
+    "u0297-010",
+    "u0297-011",
+    "u0297-012",
+    "u0297-013",
+    "u0297-014",
+    "u0297-015",
+    "u0297-016",
+    "u0297-017",
+    "u0297-018",
+    "u0297-019",
+    "u0297-020",
+    "u0297-021",
+    "u0297-022",
+    "u0297-023",
+    "u0297-024",
+    "u0297-025",
+    "u0297-026",
+    "u0297-027",
+    "u0297-028",
+    "u0297-029",
+    "u0297-030",
+    "u0298-001",
+    "u0298-002",
+    "u0298-003",
+    "u0298-004",
+    "u0298-005",
+    "u0298-006",
+    "u0298-007",
+    "u0298-008",
+    "u0298-009",
+    "u0298-010",
+    "u0298-011",
+    "u0298-012",
+    "u0298-013",
+    "u0298-014",
+    "u0298-015",
+    "u0298-016",
+    "u0298-017",
+    "u0298-018",
+    "u0298-019",
+    "u0298-020",
+    "u0298-021",
+    "u0298-022",
+    "u0298-023",
+    "u0298-024",
+    "u0298-025",
+    "u0298-026",
+    "u0298-027",
+    "u0298-028",
+    "u0298-029",
+    "u0298-030",
+    "u0298-031",
+    "u0299-001",
+    "u0299-002",
+    "u0299-003",
+    "u0299-004",
+    "u0299-005",
+    "u0299-006",
+    "u0299-007",
+    "u0299-008",
+    "u0299-009",
+    "u0299-010",
+    "u0299-011",
+    "u0299-012",
+    "u0299-013",
+    "u0299-014",
+    "u0300-001",
+    "u0300-002",
+    "u0300-003",
+    "u0300-004",
+    "u0300-005",
+    "u0300-006",
+    "u0300-007",
+    "u0300-008",
+    "u0300-009",
+    "u0300-010",
+    "u0300-011",
+    "u0300-012",
+    "u0300-013",
+    "u0300-014",
+    "u0300-015",
+    "u0300-016",
+    "u0300-017",
+    "u0300-018",
+    "u0300-019",
+    "u0300-020",
+    "u0300-021",
+    "u0300-022",
+    "u0300-023",
+    "u0300-024",
+    "u0300-025",
+    "u0300-026",
+    "u0300-027",
+    "u0300-028",
+    "u0300-029",
+    "u0300-030",
+    "u0300-031",
+    "u0300-032",
+    "u0300-033"
+  ],
+  "context_before": [
+    {
+      "id": "u0288-008",
+      "page": 288,
+      "en": "11.1 Introduction",
+      "context_only": true
+    },
+    {
+      "id": "u0288-009",
+      "page": 288,
+      "en": "In this chapter we look at the problem of turning requirements specified in the analysis models into a software system. The major input for the design process in CommonKADS is the knowledge model, which can be viewed as a specification of the problem-solving requirements. Other inputs are the external interaction requirements (defined in the communication model), and also a set of “nonfunctional” requirements (defined in the organization, task, and agent models) typically related to budget, software. and hardware constraints. Based on these requirements, the CommonKADS design model describes the structure of the software system that needs to be constructed in terms of the subsystems, software modules, computational mechanisms, and representational constructs required to implement the knowledge and communication models.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0289-001",
+      "page": 289,
+      "kind": "running_header",
+      "en": "Chapter 11",
+      "en_sha256": "bca1e39cd700265ce1dd5de6c22deb154fc3e0e324f86b850af0f2f8fdd980db",
+      "protected": false
+    },
+    {
+      "id": "u0289-002",
+      "page": 289,
+      "kind": "page_number",
+      "en": "272",
+      "en_sha256": "1c6c0bb2c7ecdc3be8e134f79b9de45155258c1f554ae7542dce48f5cc8d63f0",
+      "protected": true
+    },
+    {
+      "id": "u0289-003",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "Application domain",
+      "en_sha256": "053b31c65deac38ef520743b1a7ddb2c76a16ab5a14ad3964e5b176b618194b9",
+      "protected": false
+    },
+    {
+      "id": "u0289-004",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "Software system",
+      "en_sha256": "d8d445140433c5c0653edd830378224e5565ae6b31a65021122d85e5a661eea5",
+      "protected": false
+    },
+    {
+      "id": "u0289-005",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "Analysis models",
+      "en_sha256": "13cc307208e385bc5763c6ea0c9bff3a1afbc9956674295b0c793fab428c1f71",
+      "protected": false
+    },
+    {
+      "id": "u0289-006",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "experts",
+      "en_sha256": "a09d7a939a1e007e367310e1614a27951362dd3a5e8d089ce9a0032b6cddeb14",
+      "protected": false
+    },
+    {
+      "id": "u0289-007",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "knowledge model",
+      "en_sha256": "1ca99ff039c1a261468f3f2e51816bfd0578389dd89a0ef63fa6bdf799a5d97e",
+      "protected": false
+    },
+    {
+      "id": "u0289-008",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "software architecture",
+      "en_sha256": "5e9136a95e6d93dc30b4638f401de4a91292a410b305df67ad1299fa753cee17",
+      "protected": false
+    },
+    {
+      "id": "u0289-009",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "textbooks",
+      "en_sha256": "feba31774a9555b8a4bb2be2614d07328bb57d455740e3aadaa928bc29a4dacb",
+      "protected": false
+    },
+    {
+      "id": "u0289-010",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "algorithm design",
+      "en_sha256": "5eea08927a54aba7d136f114c3476f7d969aa46e143ba32d18519dc208b26bf2",
+      "protected": false
+    },
+    {
+      "id": "u0289-011",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "protocols",
+      "en_sha256": "89986171158d633a50a0b7624547f6a6cd312a8471fd29408da3fd4000d832a5",
+      "protected": false
+    },
+    {
+      "id": "u0289-012",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "communication model",
+      "en_sha256": "f9827f114b2630d69fa6b945de1c578ca3bd2fd75d9f397b33c3dc28aea413c4",
+      "protected": false
+    },
+    {
+      "id": "u0289-013",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "cases",
+      "en_sha256": "352b84777d8dd96ac9c0b3c170ecb2c7cca7fc2dbae41a1ec1ed4286fb2c43db",
+      "protected": false
+    },
+    {
+      "id": "u0289-014",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "data structure design",
+      "en_sha256": "c1316d5b375ed4fd7fb98602cdc66b8872440a204bc10f58b727208347d92896",
+      "protected": false
+    },
+    {
+      "id": "u0289-015",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "design model",
+      "en_sha256": "03005af0cf7863850c1e1e889e0eb7c6c2ab018e0c1b3b16b00db497a6f3362a",
+      "protected": false
+    },
+    {
+      "id": "u0289-016",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "reasoning strategies",
+      "en_sha256": "a672ff73e23bd2c2abd083423f0b92725282f56c9d72df08ff0ca3da95a7a3f6",
+      "protected": false
+    },
+    {
+      "id": "u0289-017",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "task model",
+      "en_sha256": "bf7289039df03d6b0b38ece4c2c8bbc6647d161ea00fcf2f6f23a5f0b3fbe3e8",
+      "protected": false
+    },
+    {
+      "id": "u0289-018",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "hardware platform",
+      "en_sha256": "f0a6e46974e5592e077cfecc50506604a9fcd1a630334f32367b3a6017c88534",
+      "protected": false
+    },
+    {
+      "id": "u0289-019",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "required response time",
+      "en_sha256": "91f1287afcbf771ad69c7c5ebfabfb28b775c48b53094bb202cc16b57572df3d",
+      "protected": false
+    },
+    {
+      "id": "u0289-020",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "agent model",
+      "en_sha256": "054b1c471b851c540a95eafc08a73e3ecca4543d1cb51c3b6efbc5543b596cd9",
+      "protected": false
+    },
+    {
+      "id": "u0289-021",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "problems & opportunities",
+      "en_sha256": "1866eaae05d00a5e3d521c64e9ea680f78bd669ebfac460f60ddf1b63d418c60",
+      "protected": false
+    },
+    {
+      "id": "u0289-022",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "implementation language",
+      "en_sha256": "ce7a6445b656ff2cb48f33db52d0b2c5406104f024e88a08c7b6067b039f1571",
+      "protected": false
+    },
+    {
+      "id": "u0289-023",
+      "page": 289,
+      "kind": "figure_label",
+      "en": "organization model",
+      "en_sha256": "14cd156fb7df3327d378807f0844b9971b3fcbbc3545ade2df2828fc14ce0175",
+      "protected": false
+    },
+    {
+      "id": "u0289-024",
+      "page": 289,
+      "kind": "caption",
+      "en": "Figure 11.1 The design model, contrary to the other five CommonKADS models, is part of the software world.",
+      "en_sha256": "733d0c1e199ad2a44f73b554fa47964ffec5ba9701d695e499bca92d25446d47",
+      "protected": false
+    },
+    {
+      "id": "u0289-025",
+      "page": 289,
+      "kind": "paragraph",
+      "en": "In system design, a radically different viewpoint and vocabulary are used when compared to the other models. System design is concerned with software and its internal organization. It is as if we turn our head from the application domain, and start looking at the other side: the resulting system. The other models, in particular the knowledge and communication models, can be seen as setting the requirements for this design process. This change of viewpoint is shown somewhat intuitively in Figure 11.1.",
+      "en_sha256": "9ad15c3b4edc2d2834158d2f0f788bcf0da6867c875dd73fe95cfeb067e53ace",
+      "protected": false
+    },
+    {
+      "id": "u0289-026",
+      "page": 289,
+      "kind": "paragraph",
+      "en": "Design of knowledge-intensive systems is essentially not much different from the design of any complex information system. We assume that you have background knowledge of design methods in general software engineering. A good overview of the software design process can be found in the textbook by Sommerville (1995). Here, we mainly focus on design issues that are specific to knowledge-intensive systems.",
+      "en_sha256": "a33ca06a9f66dbe5cacf0acc65df6cd211f4664abafbbd12118c51e617eb18dc",
+      "protected": false
+    },
+    {
+      "id": "u0290-001",
+      "page": 290,
+      "kind": "running_header",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0290-002",
+      "page": 290,
+      "kind": "page_number",
+      "en": "273",
+      "en_sha256": "303c8bd55875dda240897db158acf70afe4226f300757f3518b86e6817c00022",
+      "protected": true
+    },
+    {
+      "id": "u0290-003",
+      "page": 290,
+      "kind": "paragraph",
+      "en": "Central to the design process is the software architecture. A software architecture describes the structure of the software in terms of subsystems and modules, as well as the control regimen(s) through which these subsystems interact. In this chapter we present a reference architecture that can be used for CommonKADS-based knowledge-intensive systems. A reference architecture is a skeletal form of an architecture that can be instantiated for a class of systems. A reference architecture predefines a number of architectural design decisions. A reference architecture is a powerful way of supporting the design process. The CommonKADS reference architecture makes use of an important modern design principle, namely the principle of structure-preserving design. This principle dictates that both the content and the structure of the information contained in the analysis models (in particular the knowledge model and the communication model) are preserved during design. As we shall see, this principle facilitates transparency and maintainability of the design, and therefore ensures a high design quality.",
+      "en_sha256": "97bcbdaf87cc9cf8b138ca7c1855212055e986708bc29b31ed4f9a8feb1f8009",
+      "protected": false
+    },
+    {
+      "id": "u0290-004",
+      "page": 290,
+      "kind": "paragraph",
+      "en": "Similar to earlier chapters, we document the design model through a number of worksheets that act as a checklist for the design decisions that need to be taken. This chapter starts off with a more detailed discussion about the principle of structure-preservingdesign, because it is considered central to design in CommonKADS. We then give an overview of the design process in the form of four typical design steps that one needs to take. Subsequently, these four steps are described in greater detail. Each step has an associated worksheet. We finally look at two special cases of design, namely design of prototypes and design of distributed systems.",
+      "en_sha256": "2f4375a5326019d351ac192afb62449024db502849a60db59e0a1a64a2874bf2",
+      "protected": false
+    },
+    {
+      "id": "u0290-005",
+      "page": 290,
+      "kind": "heading",
+      "en": "11.2 Structure-Preserving Design",
+      "en_sha256": "413153857d785fcf05018278b2f353b5d2f0d49f6c3a4f0002071f53aa93e742",
+      "protected": false
+    },
+    {
+      "id": "u0290-006",
+      "page": 290,
+      "kind": "heading",
+      "en": "11.2.1 Design Quality",
+      "en_sha256": "6facb8260a147bb43f70c59b6065160428c0908fd4495b7eba1b5cc0c7ad880c",
+      "protected": false
+    },
+    {
+      "id": "u0290-007",
+      "page": 290,
+      "kind": "paragraph",
+      "en": "As a general rule, realizing a system will be simple and transparent if the gap between application and architecture specification is small, meaning that the knowledge and communication constructs map easily onto computational primitives in the architecture. For example, although it is in principle possible to map the knowledge model onto a first-generation rule-based architecture, such a design would result in loss of the distinctions between the various types of knowledge. All knowledge types would be mapped onto the flat rule base. This approach reduces maintainability and reusability.",
+      "en_sha256": "a46ab4f1153a4dc934138686ef703542f98d97fcf65bf6deabde1d8799b951ed",
+      "protected": false
+    },
+    {
+      "id": "u0290-008",
+      "page": 290,
+      "kind": "paragraph",
+      "en": "In principle, the designer is free to make any set of design decisions that result in meeting the requirements formulated during analysis. However, from a methodological viewpoint a structure-preserving design should be strongly favored. By “structure-preserving” we mean that the information content and structure present in the analysis models is preserved in the final artifact. For example, it should be possible to retrieve from the final system both the domain-knowledge structures specified during analysis as well as their relations to knowledge roles. In other words, design should be a process of adding implementation detail to the analysis models.",
+      "en_sha256": "329c88c4421a834fc47b2eb8315cc2377a7ee3028362fa602d7760b7ba730191",
+      "protected": false
+    },
+    {
+      "id": "u0291-001",
+      "page": 291,
+      "kind": "running_header",
+      "en": "Chapter 11",
+      "en_sha256": "bca1e39cd700265ce1dd5de6c22deb154fc3e0e324f86b850af0f2f8fdd980db",
+      "protected": false
+    },
+    {
+      "id": "u0291-002",
+      "page": 291,
+      "kind": "page_number",
+      "en": "274",
+      "en_sha256": "718127812c05853f0bec61582a4a3840b1c844fe11fe1a004b5b7eb8b8b59846",
+      "protected": true
+    },
+    {
+      "id": "u0291-003",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "Thus, the basic principle behind this approach is that distinctions made in the analysis models are maintained in the design and the implemented artifact, while design decisions that add information to the knowledge and communication models are explicitly documented. Design decisions specify computational aspects that are left open during analysis, such as representational formats, computational methods used to compute inferences, dynamic data storage, and the communication media. The advantage of a structure-preserving design is that the knowledge and communication models act as a high-level documentation of the implementation and thus provide pointers to elements of the code that must be changed if the model specifications change.",
+      "en_sha256": "db263c320144d5e17dcbbd3b4261323dbe9a48a4a8bbf8383a258e5781b59524",
+      "protected": false
+    },
+    {
+      "id": "u0291-004",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "Preservation of information is the key notion. Structure-preserving design ensures that the design process meets quality criteria. These quality criteria are:",
+      "en_sha256": "be8666b3fe977232d8d842775967916285d199084dea4f70d4eae934e1c339a8",
+      "protected": false
+    },
+    {
+      "id": "u0291-005",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "• Reusability of code Structure-preserving design prepares the route for reusability of code fragments of a knowledge system, because the purpose and role of code fragments are made explicit. Reusable code fragments can be of various types and grain size, ranging from implementations of inferences to implementations of an aggregation of inferences plus control knowledge. The layered structure of CommonKADS knowledge models facilitates this type of reusability.",
+      "en_sha256": "b1d091be3404647e88fc7ea56e5824248469d59bb01eabb5d7c90f265603952b",
+      "protected": false
+    },
+    {
+      "id": "u0291-006",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "• Maintainability and adaptability The preservation of the structure of the analysis model makes it possible to trace an omission or inconsistency in the implemented artifact back to a particular part of the model. This considerably simplifies maintenance of the final system. It also facilitates future functionality extensions. Experience with systems designed in a structure-preserving fashion indicates that they are indeed much easier to maintain than conventional systems.",
+      "en_sha256": "a9f011347cfc3ad75a66d826c7db5bb1e4d1883dd68f029995f58fc53568845c",
+      "protected": false
+    },
+    {
+      "id": "u0291-007",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "• Explanation The need to explain the rationale behind the reasoning process is a typical feature of knowledge-intensivesystems. A structure-preservingapproach facilitates the development of explanation facilities that explain the reasoning process in the vocabulary of the knowledge model. For example, for some piece of domain knowledge it should be possible to ask:",
+      "en_sha256": "af6379b7d3eb7647de25e071c67ea88d5ae08f80cbf52c68ec70dfe8cee96354",
+      "protected": false
+    },
+    {
+      "id": "u0291-008",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "– in which elementary problem-solving steps it is used and which role it plays; – when and why it is used to solve a particular problem.",
+      "en_sha256": "39497c5c2ccdcc301ae1a1ab3cd13b1a3eeff2cb88a988ef0d8b279be2c8f69b",
+      "protected": false
+    },
+    {
+      "id": "u0291-009",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "As the knowledge model is phrased in a vocabulary understandable to a human observer, a structure-preserving design can provide the building blocks for “sensible” explanations.",
+      "en_sha256": "db9ff4b9fd1f9b8359fd94f61eb6e3008dc9144e720b8c5c9644855ecb484648",
+      "protected": false
+    },
+    {
+      "id": "u0291-010",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "• Knowledge-elicitation support Given a structure-preserving design, the knowledge-model description can fulfill the role of semantic information about pieces of code of the artifact. This additional information can be used to support knowledge elicitation, debugging and refinement in various ways. Some examples:",
+      "en_sha256": "68a6ea293e007f61472f9c31b67c56ce2870d5bb010aff45890b15b6748a8f03",
+      "protected": false
+    },
+    {
+      "id": "u0291-011",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "– One can construct editors for entering domain knowledge directly into the system",
+      "en_sha256": "7ec9904944d833029582867493102b39838dbb379725f2771dd62c33a9e2868e",
+      "protected": false
+    },
+    {
+      "id": "u0291-012",
+      "page": 291,
+      "kind": "paragraph",
+      "en": "which interact with the user in the vocabulary of the model.",
+      "en_sha256": "dff5b2d9a2bef1fe976719394db6917d0d59a14ebb887658c0166b994f669ac5",
+      "protected": false
+    },
+    {
+      "id": "u0292-001",
+      "page": 292,
+      "kind": "running_header",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0292-002",
+      "page": 292,
+      "kind": "page_number",
+      "en": "275",
+      "en_sha256": "3a1dfb05d7257530e6349233688c3e121945c5de50f1273a7620537755d61e45",
+      "protected": true
+    },
+    {
+      "id": "u0292-003",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "– One can build debugging and refinement tools which spot errors and/or gaps in par-",
+      "en_sha256": "aafef927480a2067e95593f7ec4f13bb409d2a2cbd041235c4f54683674400cf",
+      "protected": false
+    },
+    {
+      "id": "u0292-004",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "ticular parts of a knowledge base by examining its intended usage during problem-solving. – It is possible to focus the use of machine-learning techniques to generate a partic-",
+      "en_sha256": "27dc738d9fbffc167043c145d826463969a7108a30e5dc0dc72dcf3d51b25d22",
+      "protected": false
+    },
+    {
+      "id": "u0292-005",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "ular type of knowledge, e.g., abstraction and specification knowledge.",
+      "en_sha256": "d87bd4e74a65dbd050bf11c77cb81bdc3df346990aec1a53177031af122d6bd8",
+      "protected": false
+    },
+    {
+      "id": "u0292-006",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "Structure-preserving design is currently also being advocated in software engineering in general, especially in the area of object-oriented modelling and design. The motivation there follows a similar rationale, with an emphasis on reusability and maintenance.",
+      "en_sha256": "5789006bb12605316711c44fb5cc56380419a0a8649603aa3459667d3c4b1f1c",
+      "protected": false
+    },
+    {
+      "id": "u0292-007",
+      "page": 292,
+      "kind": "heading",
+      "en": "11.2.2 Overview of the Design Process",
+      "en_sha256": "40e2921873366b29b79af11a5e5c153f3d828eebe414125627ca0f7487fe879d",
+      "protected": false
+    },
+    {
+      "id": "u0292-008",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "A typical design process starts with a specification of the software architecture. Once the general structure of the software is defined though the architecture, a detailed architecture specification can be made. This serves as the basis for the actual application. In addition, design decisions need to be taken with respect to the hardware and software platforms designated for implementation. As these latter decisions might influence the rest of the design process, these decisions should be taken early on in the design process.",
+      "en_sha256": "f2eff260195f5a9d0677e2c1dff3021a05d9e054158963a43df223433d4d62d5",
+      "protected": false
+    },
+    {
+      "id": "u0292-009",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "This leads to a design process consisting of four steps:",
+      "en_sha256": "61a8787654ca06e04ffa002fcfeae9dc32cd65df37b30454ea653d119794bd48",
+      "protected": false
+    },
+    {
+      "id": "u0292-010",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "Step 1: Design the system architecture In the first step we specify the general architecture of the system. Typically, this step is largely predefined by the reference architecture provided by CommonKADS (see the next section), and can therefore be carried out quickly.",
+      "en_sha256": "664a9c66941d2b6da69188d9a5644bcd483dcbace8755a42bd0dd1a7a7c8ac80",
+      "protected": false
+    },
+    {
+      "id": "u0292-011",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "Step 2: Identify the target implementation platform In this step we choose the hardware and software that should be used for system implementation. This choice is made early on in the design process, because choices in this area can seriously affect the design decisions in steps 3 and 4. Often, the choice is largely or completely predefined by the customer, so there is in reality not much to choose from.",
+      "en_sha256": "f5e2b8e85463541eb9868d803258d62643a4e3ce33940b7de06b3533fb96a84d",
+      "protected": false
+    },
+    {
+      "id": "u0292-012",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "Step 3: Specify the architectural components In this step the subsystems identified in the architecture are designed in detail. Their interfaces are specified and detailed design choices with respect to representation and control are made. CommonKADS provides a checklist for the design decisions that need to be made here.",
+      "en_sha256": "88ff910784663b3f3be0d70e34571e840d3cd8fa1786d7105d78127d83f5aad0",
+      "protected": false
+    },
+    {
+      "id": "u0292-013",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "Step 4: Specify the application within the architecture In the final step we take the ingredients from the analysis models (e.g., tasks, inferences, knowledge bases, transactions) and map those onto the architecture. As we will see, the strength of the CommonKADS reference architecture is that it already predefines to a large extent how this mapping should be performed.",
+      "en_sha256": "07939954b74c017b5a6548498c4c78c5aaff02383ab28c4cb300b75e6a49eb91",
+      "protected": false
+    },
+    {
+      "id": "u0292-014",
+      "page": 292,
+      "kind": "paragraph",
+      "en": "The design process is graphically summarized in Figure 11.2. The next four sections describe the four steps in more detail. Each section defines a worksheet that acts as a",
+      "en_sha256": "357f680eec4b39ca7ed9d7309ea1634480d68190f08f00d846a78e73f9cf9fc3",
+      "protected": false
+    },
+    {
+      "id": "u0293-001",
+      "page": 293,
+      "kind": "running_header",
+      "en": "Chapter 11",
+      "en_sha256": "bca1e39cd700265ce1dd5de6c22deb154fc3e0e324f86b850af0f2f8fdd980db",
+      "protected": false
+    },
+    {
+      "id": "u0293-002",
+      "page": 293,
+      "kind": "page_number",
+      "en": "276",
+      "en_sha256": "c76b405781134be1dab7fe45adfb8c32104805a01de7b863e1004b66d56edf9f",
+      "protected": true
+    },
+    {
+      "id": "u0293-003",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "Step 1",
+      "en_sha256": "25a8d45469d1048cbe3a77607bf15ac12b02c4575823590df089ad8e7dcdd36d",
+      "protected": false
+    },
+    {
+      "id": "u0293-004",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "Step 2",
+      "en_sha256": "649474af418cac5d8a42bd349856090ecd177c6cf970fbc0ca59b91ee20ff1d0",
+      "protected": false
+    },
+    {
+      "id": "u0293-005",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "Step 3",
+      "en_sha256": "394c36ddc82c482814ed987c2f85f4b610829cd7f5821bce3e7691a18710321f",
+      "protected": false
+    },
+    {
+      "id": "u0293-006",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "Step 4",
+      "en_sha256": "339ade8c4bfedec5afd32051caac293d8333c0fd8ccbf11412c2e70345e322b8",
+      "protected": false
+    },
+    {
+      "id": "u0293-007",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "detailed architecture specification",
+      "en_sha256": "2115e8ea4b12f0b0a06e0e51155c2553a86ecdadb5cf1e590d85b689fc5a372d",
+      "protected": false
+    },
+    {
+      "id": "u0293-008",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "detailed application design",
+      "en_sha256": "df67d8b64e1f9f39bd0d453f976aa9434bdcbf8c56ea12072370daf6ddd93fd4",
+      "protected": false
+    },
+    {
+      "id": "u0293-009",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "design architecture",
+      "en_sha256": "8452e54f00c0e6f41ead0bb766ed0513cbe051909a8684cd01941491ef112342",
+      "protected": false
+    },
+    {
+      "id": "u0293-010",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "specify hw/sw platform",
+      "en_sha256": "fb213881203c33cff08614c0a9c4a5f207a3d2573c4dbb9ed36b5bd6c0494534",
+      "protected": false
+    },
+    {
+      "id": "u0293-011",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "CommonKADS reference architecture",
+      "en_sha256": "e40778c9739dfa8cb046771694bfe8e9f6f42678a646c9a07275f37b1dab0db6",
+      "protected": false
+    },
+    {
+      "id": "u0293-012",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "list of available environments",
+      "en_sha256": "289754d8a16beffecda9c03b9ffd9c06107497f434d5e64a797cfd5366db2259",
+      "protected": false
+    },
+    {
+      "id": "u0293-013",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "checklist of architecture decisions",
+      "en_sha256": "ba6610b14488876a76128b98f603f9c00d84219fb4c2d55cb07a141a7f19efcc",
+      "protected": false
+    },
+    {
+      "id": "u0293-014",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "predefined mappings to architecture",
+      "en_sha256": "fa37c9de8f48e854f6a845447212b3108c7e518121df77962df8edbb195150e8",
+      "protected": false
+    },
+    {
+      "id": "u0293-015",
+      "page": 293,
+      "kind": "figure_label",
+      "en": "support knowledge for CommonKADS design",
+      "en_sha256": "2d8ec34a897e734ff94dcfcf7e4a20fe3226f262578ce1ac40a64d0ddf7275bc",
+      "protected": false
+    },
+    {
+      "id": "u0293-016",
+      "page": 293,
+      "kind": "caption",
+      "en": "Figure 11.2 The four steps in system design. The lower part of the figure shows the support knowledge provided by CommonKADS to help in constructing the design model.",
+      "en_sha256": "40c4108d65ffc72806b6fee316af7ebf454cd8539a3fca24c2e4324b15cc3c12",
+      "protected": false
+    },
+    {
+      "id": "u0293-017",
+      "page": 293,
+      "kind": "paragraph",
+      "en": "documentation of the design step. Together, the filled-in worksheets constitute the design model of an application.",
+      "en_sha256": "2303a9539c8682e22870a3f7c955349a503e75c6e4d03f63c6910b976f5c6d4a",
+      "protected": false
+    },
+    {
+      "id": "u0293-018",
+      "page": 293,
+      "kind": "paragraph",
+      "en": "At this point it might be useful to make a note about the ordering of steps in the design process. As we all know, design is a creative process. When humans perform a design activity, they hardly ever do this in a purely rational top-down fashion. Designers design in an ad hoc fashion, mixing bottom-up with top-down design at will. This is all normal and should not be regarded as “bad.” However, in documenting the design it is wise to write it down as if the design had been done in a rational way. This makes the design much more understandable to outsiders. The reader is referred to the paper entitled “A Rational Design Process: How and Why to Fake It” by Parnas and Clements (1986) for a convincing argument in favor of this approach.",
+      "en_sha256": "b33d77c159b51ffb49f1a55c20508acef1002aecba0e33b7ded27fed0b9c5290",
+      "protected": false
+    },
+    {
+      "id": "u0293-019",
+      "page": 293,
+      "kind": "heading",
+      "en": "11.3 Step 1: Design System Architecture",
+      "en_sha256": "f997c8d0163ea8d6a68f5dd617289fa5dcba8cc51955c87e9fb3c2739e0a0556",
+      "protected": false
+    },
+    {
+      "id": "u0293-020",
+      "page": 293,
+      "kind": "paragraph",
+      "en": "The system architecture defines the general structure of the software you are constructing. An architecture description typically consists of three elements (Sommerville 1995, chapter 13):",
+      "en_sha256": "cda681a1d624aa823a219999859bf264c3b57664f20934723622628930162d8f",
+      "protected": false
+    },
+    {
+      "id": "u0294-001",
+      "page": 294,
+      "kind": "running_header",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0294-002",
+      "page": 294,
+      "kind": "page_number",
+      "en": "277",
+      "en_sha256": "27d719c754aacd492a6dc8a1b76619355abcf5ef473cbec02018d3c57ebbf0d5",
+      "protected": true
+    },
+    {
+      "id": "u0294-003",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "1. a decomposition of the system into subsystems:",
+      "en_sha256": "4b9b507685eff24a743618b2ed0f68749545c9667ae434c316a15913cc43dd3c",
+      "protected": false
+    },
+    {
+      "id": "u0294-004",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "2. the overall control regimen;",
+      "en_sha256": "961578d297ec2cf71980fdb4f32ce80687fb0496b704dc7c1befaa73458f7c63",
+      "protected": false
+    },
+    {
+      "id": "u0294-005",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "3. the decomposition of subsystems into software modules.",
+      "en_sha256": "db11c2c0814938ab1677ac71ac030ab74473f095d16e26c972e53ae1d800ee42",
+      "protected": false
+    },
+    {
+      "id": "u0294-006",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "For CommonKADS we have defined a reference architecture that can be used in most applications. This architecture is described at two levels of granularity.",
+      "en_sha256": "2013af4cb80be4817b5abc7c576b0f47a25d6ecf5ee32c43160a700488ebbb87",
+      "protected": false
+    },
+    {
+      "id": "u0294-007",
+      "page": 294,
+      "kind": "heading",
+      "en": "11.3.1 Global System Architecture",
+      "en_sha256": "0f54e4f18670a3b551bbbdbecebfdefcf320bfeaa4b6bcf77d37cee8fffb9b6b",
+      "protected": false
+    },
+    {
+      "id": "u0294-008",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "We first describe the architecture of the system as a whole. The architecture is based on the Model-View-Controller (MVC) metaphor (Goldberg 1990). The MVC architecture was developed as a paradigm for designing programs in the object-oriented programming language SmallTalk-80. In this architecture three major subsystems are distinguished:",
+      "en_sha256": "f14b104863897c21d400e0dcf410c3766a3ee26bb2552c17999f6e7a3dc32b29",
+      "protected": false
+    },
+    {
+      "id": "u0294-009",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "• Application model This subsystem specifies the functions and data that together deliver the functionality of the application. In the case of a CommonKADS-based system, the application model contains the reasoning functions. The “data” in the application model are the respective knowledge bases and the dynamic data manipulated during the reasoning process.",
+      "en_sha256": "bec94fcfd3420596a1eaf2775d42ec2db8811ae729e90835939f9b981bd0649f",
+      "protected": false
+    },
+    {
+      "id": "u0294-010",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "• Views The “views” subsystem specifies external views on the application functions and data. Typically, these views are visualizations of application objects on a user-interface screen, but it could also be a view of a data request in terms of a SQL query. Views make static and dynamic information of the application available to external agents, such as users and other software systems. The separation of application objects from their visualizations is one of the important strengths of an MVC-type architecture. Application objects are decoupled from their visualizations, and built-in update mechanisms are used to ensure the integrity of the visualizations. Typically, there can be multiple visualizations of the same object. The original MVC architecture focused mainly on views as user-interface objects, but they can equally well be used to interface with other software systems.",
+      "en_sha256": "dede944efeb88c272eb150ea57929d130c5319fc21755cb68d770b1084db338e",
+      "protected": false
+    },
+    {
+      "id": "u0294-011",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "• Controller The controller subsystem is the central “command & control” unit. Typically, it implements an event-driven control regimen. The controller contains handles for both external and internal events, and may also have a clock and start a system process in a demon-like fashion. The controller activates application functions, and decides what to do when the results come back. The controller defines its own view objects to provide information (e.g., on a user interface) about the system-control process. The controller implements the communication model, in particular the control information specified in the communication plan and within the transactions.",
+      "en_sha256": "e36b7b77034320c720061105de4548fdd44abd4512851508b9a95a322a3e8a0b",
+      "protected": false
+    },
+    {
+      "id": "u0294-012",
+      "page": 294,
+      "kind": "paragraph",
+      "en": "Although this architecture was originally developed in an object-oriented environment, there is nothing “inherently” object-oriented about it. In fact, one can see it as a functional decomposition of groups of objects. However, realizing this architecture might indeed be",
+      "en_sha256": "8b9ac678010102efb32fe0c55981f3cccb7dc49844417408242248f0af23c06f",
+      "protected": false
+    },
+    {
+      "id": "u0295-001",
+      "page": 295,
+      "kind": "running_header",
+      "en": "Chapter 11",
+      "en_sha256": "bca1e39cd700265ce1dd5de6c22deb154fc3e0e324f86b850af0f2f8fdd980db",
+      "protected": false
+    },
+    {
+      "id": "u0295-002",
+      "page": 295,
+      "kind": "page_number",
+      "en": "278",
+      "en_sha256": "ee62de25ccc2b55d3a0495244b246fb97055b6f1c2697d837b8e94976c03756f",
+      "protected": true
+    },
+    {
+      "id": "u0295-003",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "User Input",
+      "en_sha256": "5342b62b7a02c9edd1bb75c06957167ec4348747123ff30fab9df7284f38752b",
+      "protected": false
+    },
+    {
+      "id": "u0295-004",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "views",
+      "en_sha256": "74883614c4c79e12bebc45efa35a381bf131416e74f2500c72450a92d39f429c",
+      "protected": false
+    },
+    {
+      "id": "u0295-005",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "controller",
+      "en_sha256": "c1472135b14c77c8bef98e73f70208325fa0dcf1e6bd668ae9b31a9cea295fe7",
+      "protected": false
+    },
+    {
+      "id": "u0295-006",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "User interface",
+      "en_sha256": "493fbaf2489cdc9b4e5ff8ec7f4c8631d6f39665b020b3df01d72a447cbfe0c8",
+      "protected": false
+    },
+    {
+      "id": "u0295-007",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "controller views",
+      "en_sha256": "af124a2407743620e89d024ec09fa5bb26f8c4d6691e104ab30e9a430b0c1e3d",
+      "protected": false
+    },
+    {
+      "id": "u0295-008",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "handles input from external agents and from internal functions",
+      "en_sha256": "6962c72a0fa3541405b171aedd0d9c07f9838a86facabac0dafadbb1eb27f610",
+      "protected": false
+    },
+    {
+      "id": "u0295-009",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "External system interface",
+      "en_sha256": "afe9cf7b3aa8dd0f26c3c66449fa17be22502a3badd7bfc54d55dbbfcf2ff5b9",
+      "protected": false
+    },
+    {
+      "id": "u0295-010",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "Sensors",
+      "en_sha256": "76140e34f635bb941ff5b06eb58aa6c34d688acd2c6c72d4ded71b0d7410b287",
+      "protected": false
+    },
+    {
+      "id": "u0295-011",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "provides output to external agents (user interface, database query)",
+      "en_sha256": "5b1e95acdc752ba4992e0ea5ae8b2fb14f925ed98bfb73efcb372e0132f4834f",
+      "protected": false
+    },
+    {
+      "id": "u0295-012",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "Databases",
+      "en_sha256": "61d2afe2349913ce5b96de2556ffe0f14deb1e86cdfeda218e0a3d83a35670c7",
+      "protected": false
+    },
+    {
+      "id": "u0295-013",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "result report",
+      "en_sha256": "234636948887f1ae2247dc15ab64e13a9a8cd5fcbc2f4c3cd8a15847115bdbf3",
+      "protected": false
+    },
+    {
+      "id": "u0295-014",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "updates",
+      "en_sha256": "35759b3ca7da9a51b9d5bff661c6b6247d9d2f52c6b6df6a9dd4d6cc39209203",
+      "protected": false
+    },
+    {
+      "id": "u0295-015",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "function invocations",
+      "en_sha256": "a5e1944235bf5bcf4caa9db05986ce88d607d667963cde1511ee80fdbd4a26f0",
+      "protected": false
+    },
+    {
+      "id": "u0295-016",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "information access",
+      "en_sha256": "705176726160bb4d77b54ce6d4dc941a192f2250376f962e3ab2d097bdd5631f",
+      "protected": false
+    },
+    {
+      "id": "u0295-017",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "application model",
+      "en_sha256": "96a38f939c9874c8da88893dfd059f1a701360edd94a84b06132749476092677",
+      "protected": false
+    },
+    {
+      "id": "u0295-018",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "reasoning functions (tasks, inferences)",
+      "en_sha256": "bab17209d474774038d1c6bfcb3b9d9f640e47e74c6f078eb9bf427d62d1bca6",
+      "protected": false
+    },
+    {
+      "id": "u0295-019",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "domain schema(s)",
+      "en_sha256": "a952889307f0a0de0dcae18248951e2effc8d700ea1e4cff60376d8a6bc85c60",
+      "protected": false
+    },
+    {
+      "id": "u0295-020",
+      "page": 295,
+      "kind": "figure_label",
+      "en": "data/knowledge bases",
+      "en_sha256": "dce38eb69dc73152fc2bcd3e0d9dc92c48f490db1d252c6004622ba4ede3cee6",
+      "protected": false
+    },
+    {
+      "id": "u0295-021",
+      "page": 295,
+      "kind": "caption",
+      "en": "Figure 11.3 Reference architecture for a CommonKADS system. The architecture is essentially an instantiation of the MVC (Model-View-Controller) architecture.",
+      "en_sha256": "0a1b8eee805790b3d7b7d206c1326e1e7cee56702a4c0a39080363115daa7134",
+      "protected": false
+    },
+    {
+      "id": "u0295-022",
+      "page": 295,
+      "kind": "paragraph",
+      "en": "easier in an O-O programming language, because the control regimen lends itself well to a message-passing approach. The message-passing control paradigm also fits well with the way communication is modelled in CommonKADS (see Chapter 9).",
+      "en_sha256": "54d357c4c2093daff61d11ef182a63fbf8a2d0a2fa0334f135558134a13c5af8",
+      "protected": false
+    },
+    {
+      "id": "u0295-023",
+      "page": 295,
+      "kind": "paragraph",
+      "en": "This global system architecture is depicted graphically in Figure 11.3. System inputs are handled by the controller. The controller can send activation messages to one or more application functions, which in the CommonKADS case are typically reasoning functions (i.e., the activation of a task).",
+      "en_sha256": "3c10096f2b08fc7667bb4cedd0cbdcfc8b20d16202cf2066fb1c6250aad27032",
+      "protected": false
+    },
+    {
+      "id": "u0295-024",
+      "page": 295,
+      "kind": "paragraph",
+      "en": "The “application model” subsystem has itself a more fine-grained architectural description, as we will see in the next section. Further on in this chapter, we discuss in more detail the detailed specification of this architecture (step 3) and how one can design the application within it (step 4).",
+      "en_sha256": "559ccab47b8a62e9bf13ae6cacda4ed33a4ee51fec25acafa12d9026373da5e7",
+      "protected": false
+    },
+    {
+      "id": "u0295-025",
+      "page": 295,
+      "kind": "heading",
+      "en": "11.3.2 Architecture of the “Application-Model” Subsystem",
+      "en_sha256": "0d3da593eca33a235be7fa62ba872d178e4b7c841e579b6045c682b129f3193b",
+      "protected": false
+    },
+    {
+      "id": "u0295-026",
+      "page": 295,
+      "kind": "paragraph",
+      "en": "The application model contains the software components that should realize the functions and data specified during analysis. In CommonKADS terms, the application model con-",
+      "en_sha256": "84eb0d2030560604322066d02f178385869d4ffd3bfc7db69c63a8202880fe15",
+      "protected": false,
+      "continuation_to": "u0296-003"
+    },
+    {
+      "id": "u0296-001",
+      "page": 296,
+      "kind": "running_header",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0296-002",
+      "page": 296,
+      "kind": "page_number",
+      "en": "279",
+      "en_sha256": "efd96aedf377e20afd95285a7c751a864260bd6a149656a4040c5b7757bdbbb6",
+      "protected": true
+    },
+    {
+      "id": "u0296-003",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "tains the reasoning functions (the tasks and inferences) and the information and knowledge structures (the domain knowledge). The reference architecture of this subsystem is shown in Figure 11.4. The architecture is based on the following principles:",
+      "en_sha256": "b5340927bbdb50bff835024b657c6b793ac55124fc4fe105af324b770a6d7cf9",
+      "protected": false,
+      "continuation_from": "u0295-026"
+    },
+    {
+      "id": "u0296-004",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "1. The architecture should follow the principle of “structure-preserving design,” and thus supports an easy mapping of analysis material onto design, and also provides hooks for the necessary design-specific refinements.",
+      "en_sha256": "e9f940e0a8cd67f9595e03b830624114ab651fe16ee854ca0fd87c365ab7ccfc",
+      "protected": false
+    },
+    {
+      "id": "u0296-005",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "2. For several reasons we have opted for an object-oriented decomposition of the architectural components of this subsystem:",
+      "en_sha256": "8987fc62f12b01eb6bc19260d7a48dbfa4291e4b9d46ccbdfb33bf657ee82978",
+      "protected": false
+    },
+    {
+      "id": "u0296-006",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "a. Although some of the analysis components have a functional character (e.g., task,",
+      "en_sha256": "18d79e9f7724482c033e43d7b7182c4fa66f0173a14dd96074a318c39dbdd4ae",
+      "protected": false
+    },
+    {
+      "id": "u0296-007",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "inference), their description during analysis is that of an information object. Tasks and inferences are described in a declarative way, which easily maps onto an object specification. b. Integration and/or coordination with other systems becomes more important in the",
+      "en_sha256": "b4743eb503ff046f5bddda9d7466f7677b40c32812896528c7b6f12a21307fbf",
+      "protected": false
+    },
+    {
+      "id": "u0296-008",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "design stage. As O-O is the prevailing paradigm in contemporary software engineering, an O-O-based design of a knowledge-intensive system will make an integration easier. c. Also, because many implementation environments use an object-oriented approach,",
+      "en_sha256": "7a6a0bf2d8d116f06735a1e5cdec997f1e97e1070e95dc443d6be75664891b5b",
+      "protected": false
+    },
+    {
+      "id": "u0296-009",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "the mapping onto such an environment will be easier.",
+      "en_sha256": "2529150abcebaef4077aadbb4af057f2f6af0546e49d7d44de10231b1880bc22",
+      "protected": false
+    },
+    {
+      "id": "u0296-010",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "The basic idea behind the objects in Figure 11.4 is that we incorporate the structure of the knowledge model into the design and add implementation-specific details. For example, we see in Figure 11.4 that the object “inference method” is introduced. This object does not occur during analysis, because inferences are specified as a black box. However, during design we have to specify a method (algorithm) for implementing the inference, using the roles specified for this inference. Other objects in the architecture come directly from analysis, but contain additional design-specific details. For example, the dynamic roles have an associated datatype as well as a number of access/modify operations, which enable the use of the dynamic roles as the “working memory” of the reasoning system. In the section on step 3 of the design process, we go through the full list of design-specific extensions, and outline the options from which the designer has to choose.",
+      "en_sha256": "74597522e342083b0b07f553e8e6152cacc3882c3c5a593cfc1083bd69a3e538",
+      "protected": false
+    },
+    {
+      "id": "u0296-011",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "Worksheet DM-1 (see Table 11.1) summarizes the outcome of this first step in the design process. In Table 11.2 one can find an instantiated version of this worksheet based on the decisions taken for the reference CommonKADS architecture described in this section. This sample sheet can be used as the point of departure for system design. Deviations from the reference architecture should be clearly reported in this worksheet.",
+      "en_sha256": "ebee9784e7bcb24c1947a238118e2bc4bcb28d520f3ece83ecf38b538b87f560",
+      "protected": false
+    },
+    {
+      "id": "u0296-012",
+      "page": 296,
+      "kind": "heading",
+      "en": "11.4 Step 2: Identify Target Implementation Platform",
+      "en_sha256": "15b9ed36ff7b377c7e9785e0832d8f4edeb3ab925aebc21c8ce1897c8048ab2a",
+      "protected": false
+    },
+    {
+      "id": "u0296-013",
+      "page": 296,
+      "kind": "paragraph",
+      "en": "Theoretically, one can carry out a design completely independent of the implementation platform that will be used. We can make a complete object-oriented design and implement",
+      "en_sha256": "28a8590c8f04277d38b9fe4aeab320b0185591207cbb5666dee2e28f3a1cb008",
+      "protected": false
+    },
+    {
+      "id": "u0297-001",
+      "page": 297,
+      "kind": "running_header",
+      "en": "Chapter 11",
+      "en_sha256": "bca1e39cd700265ce1dd5de6c22deb154fc3e0e324f86b850af0f2f8fdd980db",
+      "protected": false
+    },
+    {
+      "id": "u0297-002",
+      "page": 297,
+      "kind": "page_number",
+      "en": "280",
+      "en_sha256": "7f0a22117f8fe0172cf9209ff622b64a51aaeda21d58b5b62685a93dbe2dad25",
+      "protected": true
+    },
+    {
+      "id": "u0297-003",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "task",
+      "en_sha256": "0ebb429fa86d481c2630fac53db1c91cffed5d4d41d1021c179444eb67e7ee0b",
+      "protected": false
+    },
+    {
+      "id": "u0297-004",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "I/O roles method",
+      "en_sha256": "3747bca62fb9e2d6e7c080ab84c24f71b6c2a32e8cd38409ff7705a76a980c8a",
+      "protected": false
+    },
+    {
+      "id": "u0297-005",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "task method",
+      "en_sha256": "02b791dfa82582d6a93dde13f06eced7fb504b5c195dcdb748bf35617e910604",
+      "protected": false
+    },
+    {
+      "id": "u0297-006",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "intermediate roles control specification",
+      "en_sha256": "544f8db89b79ae0460bd4576103ec52f1cfc10d29a4271ab3d768332cfda814f",
+      "protected": false
+    },
+    {
+      "id": "u0297-007",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "execute",
+      "en_sha256": "be6bdfe81ec4a456a537a4460f1f45e1fe33d30b4e220b0874299b82fd3a71e2",
+      "protected": false
+    },
+    {
+      "id": "u0297-008",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "execute",
+      "en_sha256": "be6bdfe81ec4a456a537a4460f1f45e1fe33d30b4e220b0874299b82fd3a71e2",
+      "protected": false
+    },
+    {
+      "id": "u0297-009",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "inference",
+      "en_sha256": "925733dafd743699fa17409329abdb2728da89ba5736e44ad0fd4a67836e9f9c",
+      "protected": false
+    },
+    {
+      "id": "u0297-010",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "I/O roles static roles method",
+      "en_sha256": "46ae1b8909828bebfdb8a95adbaa48a7b1a7f774ec1881501120ae16809712e1",
+      "protected": false
+    },
+    {
+      "id": "u0297-011",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "inference method",
+      "en_sha256": "870b9f0875d68557400c3e3a4e5629c1c7ad442f3fcd9a4b02f7b32fb0645a2f",
+      "protected": false
+    },
+    {
+      "id": "u0297-012",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "execute has-solution? new-solution?",
+      "en_sha256": "5bf0bcdb1159e3ec57e813b16ffde0245f042ef3519ac3c195467ed4c165b7fc",
+      "protected": false
+    },
+    {
+      "id": "u0297-013",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "algorithm  spec local vars",
+      "en_sha256": "13e79c92d06f78d6e776b67362b3506d974f6e64f9cf70100dac517851400d7b",
+      "protected": false
+    },
+    {
+      "id": "u0297-014",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "execute",
+      "en_sha256": "be6bdfe81ec4a456a537a4460f1f45e1fe33d30b4e220b0874299b82fd3a71e2",
+      "protected": false
+    },
+    {
+      "id": "u0297-015",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "transfer function",
+      "en_sha256": "c63c69321437dc39fbe2412e96d891cea598169d3752c9b3163ba08813776185",
+      "protected": false
+    },
+    {
+      "id": "u0297-016",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "I/O roles",
+      "en_sha256": "678a9d189759f277225bd34aca7bb6569da8d48a9b2be9db4985e8d7aea63f64",
+      "protected": false
+    },
+    {
+      "id": "u0297-017",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected": true
+    },
+    {
+      "id": "u0297-018",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "static role",
+      "en_sha256": "0a2f84c473c02dfa481013972f075e380f00770088d54c7e8bbf3ebfb66aa19c",
+      "protected": false
+    },
+    {
+      "id": "u0297-019",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "domain mapping",
+      "en_sha256": "db213b0a447f5ee96e414ace47b6b0fdbe773dc192db333fa2b59d0d0ffc4a29",
+      "protected": false
+    },
+    {
+      "id": "u0297-020",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "access functions",
+      "en_sha256": "811b4635f91dde51fda6fea2ebed51f213a0d1e0c6d8e9d0f2cb54129a35ab50",
+      "protected": false
+    },
+    {
+      "id": "u0297-021",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "dynamic role",
+      "en_sha256": "25cf7faa6faa2c73fb06bc4980e1401e7406c93585b088a6416faf090729f0cf",
+      "protected": false
+    },
+    {
+      "id": "u0297-022",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "knowledge base",
+      "en_sha256": "7a91b817158e1953642d8b126a66309023325db009f6b7c0ac5dc0cac7ea7e57",
+      "protected": false
+    },
+    {
+      "id": "u0297-023",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "datatype domain mapping current binding",
+      "en_sha256": "de82cf5323af55a4ec291907f609102937d4d473149f4c22cc48ef55c0da0cba",
+      "protected": false
+    },
+    {
+      "id": "u0297-024",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "knowledge-base name uses",
+      "en_sha256": "3697e585c8540cce5ee38bf855cc5e6d2ba258a833915a1095626f4fe3b2df9b",
+      "protected": false
+    },
+    {
+      "id": "u0297-025",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "domain construct",
+      "en_sha256": "b01876a525bed91bc78bc162b836a8059a731b50d61572a4649749ebd4c6c253",
+      "protected": false
+    },
+    {
+      "id": "u0297-026",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "access functions inferencing functions",
+      "en_sha256": "8c28c5ce0f60e8db7b6735e2680ec6d8d94b8d2996058a895292de221b8f258b",
+      "protected": false
+    },
+    {
+      "id": "u0297-027",
+      "page": 297,
+      "kind": "figure_label",
+      "en": "access/update functions",
+      "en_sha256": "b94dbe6bac3f7f7b810a3d42f1071799f943d41c1f99c5ee2dc74cab0dcc220b",
+      "protected": false
+    },
+    {
+      "id": "u0297-028",
+      "page": 297,
+      "kind": "caption",
+      "en": "Figure 11.4 Architecture of the “application-model” subsystem. The subsystem is decomposed in an object-oriented way and follows the structure-preserving design principle. The dotted lines indicate method-invocation paths; the solid lines are information-access paths.",
+      "en_sha256": "95020a93e8c1be252209b72ba8ce87de7677b06ebb61e023f55298c5a6052a41",
+      "protected": false
+    },
+    {
+      "id": "u0297-029",
+      "page": 297,
+      "kind": "paragraph",
+      "en": "it in COBOL. It will usually take more time than if we had chosen an object-oriented implementation language, but in principle there is no inherent limitation. In practice, however, it matters.",
+      "en_sha256": "2f97151693d4a891c67a647e277171b7b836c51a8b6af122ebbe30476c75b80b",
+      "protected": false
+    },
+    {
+      "id": "u0297-030",
+      "page": 297,
+      "kind": "paragraph",
+      "en": "For this reason it is usually a good idea to identify early on in the project what the constraints are with respect to the implementation platform. In particular, if the platform is fixed in advance by the customer, you have to be careful.",
+      "en_sha256": "47e2a02fe5159b45048288d4f4ad87b9efe04d57777c33487173201be5c98d53",
+      "protected": false
+    },
+    {
+      "id": "u0298-001",
+      "page": 298,
+      "kind": "running_header",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0298-002",
+      "page": 298,
+      "kind": "page_number",
+      "en": "281",
+      "en_sha256": "71a1c003a2b855d85582c8f6c7648c49d3fe836408a7e1b5d9b222448acb3c1b",
+      "protected": true
+    },
+    {
+      "id": "u0298-003",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Design Model",
+      "en_sha256": "745686aa94bde069523fa32ef557d23a3902a4f2e5f63b40e0046d0bcc1725ae",
+      "protected": false
+    },
+    {
+      "id": "u0298-004",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Worksheet DM-1: System Architecture",
+      "en_sha256": "a47e61fa32928f787f079e19ca101adcb59e633898dd13c45e12c3b1793568cd",
+      "protected": false
+    },
+    {
+      "id": "u0298-005",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Architecture decision",
+      "en_sha256": "5dc60d88b89b36d7ccdd3a1f968336a2146893b1c4899969c665e45943af1ae9",
+      "protected": false
+    },
+    {
+      "id": "u0298-006",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Format",
+      "en_sha256": "2f343666aaa88c44430b12e6ab8a29591a069de76541125e83ff1b5acc367bf2",
+      "protected": false
+    },
+    {
+      "id": "u0298-007",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "SUBSYSTEM STRUCTURE",
+      "en_sha256": "ae32d981046ce90faf64cf6c33c93a620a6b09c40dcac91b6be668352fce0af2",
+      "protected": false
+    },
+    {
+      "id": "u0298-008",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Refer to diagram with subsystems. One can also refer here to standard subsystem structures such as a repository model, a client-server model, MVC model, abstract machine model, . . .",
+      "en_sha256": "24eccbf0fb5f8b5ef9dad756daccfa95b3950357f7590645e10281a65b48266c",
+      "protected": false
+    },
+    {
+      "id": "u0298-009",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "CONTROL MODEL",
+      "en_sha256": "18b978214a0a3466082d2ef9b9dcac967ea0b424f9a918335024d6bf940f1014",
+      "protected": false
+    },
+    {
+      "id": "u0298-010",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Characterization of the overall system control regimen. E.g., event-driven, centralized control, call-return model, . . .",
+      "en_sha256": "77c51d0119e324d1a74432fce57cb3b762faf14ba52379368455807efa4c8dee",
+      "protected": false
+    },
+    {
+      "id": "u0298-011",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "SUB-SYSTEM DECOMPOSITION",
+      "en_sha256": "091a49470d194e8bd5a152d63a30eb1d9ecbe9af0963075cb915a43b75c0fd8b",
+      "protected": false
+    },
+    {
+      "id": "u0298-012",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Refer to diagrams in which subsystems are being decomposed. Indicate for each decomposition the paradigm underlying the decomposition, e.g., object-oriented or function-oriented.",
+      "en_sha256": "43c6a73bd38901d8311740dc5545c406e2c64f069f7ee8f77aefc645d8af23d8",
+      "protected": false
+    },
+    {
+      "id": "u0298-013",
+      "page": 298,
+      "kind": "caption",
+      "en": "Table 11.1 Worksheet DM-1: System architecture description. The structure of this worksheet is based on the description of a system architecture given by Sommerville (1995, Chapter 13).",
+      "en_sha256": "7b7d9a60cb912d3d4382899df47893ccf4307a8131694347a75916a99f7a033f",
+      "protected": false
+    },
+    {
+      "id": "u0298-014",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Design Model",
+      "en_sha256": "745686aa94bde069523fa32ef557d23a3902a4f2e5f63b40e0046d0bcc1725ae",
+      "protected": false
+    },
+    {
+      "id": "u0298-015",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Worksheet DM-1: System Architecture",
+      "en_sha256": "a47e61fa32928f787f079e19ca101adcb59e633898dd13c45e12c3b1793568cd",
+      "protected": false
+    },
+    {
+      "id": "u0298-016",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Architecture decision",
+      "en_sha256": "5dc60d88b89b36d7ccdd3a1f968336a2146893b1c4899969c665e45943af1ae9",
+      "protected": false
+    },
+    {
+      "id": "u0298-017",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Format",
+      "en_sha256": "2f343666aaa88c44430b12e6ab8a29591a069de76541125e83ff1b5acc367bf2",
+      "protected": false
+    },
+    {
+      "id": "u0298-018",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "SUBSYSTEM STRUCTURE",
+      "en_sha256": "ae32d981046ce90faf64cf6c33c93a620a6b09c40dcac91b6be668352fce0af2",
+      "protected": false
+    },
+    {
+      "id": "u0298-019",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "See Figure 11.3. The architecture is a variation of the MVC model.",
+      "en_sha256": "a0b1c50f57b9b0b0cbc7524b3ff9dd49744e951d0dff14fceda3ad22c6a08873",
+      "protected": false
+    },
+    {
+      "id": "u0298-020",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "CONTROL MODEL",
+      "en_sha256": "18b978214a0a3466082d2ef9b9dcac967ea0b424f9a918335024d6bf940f1014",
+      "protected": false
+    },
+    {
+      "id": "u0298-021",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "Centralized control with a “manager” that handles incoming events and that may have its own internal clock and agenda.",
+      "en_sha256": "e06a4ccc18695b34e691d259e9cc8f7bd7b3cfd5bc532884e621e063fe510b90",
+      "protected": false
+    },
+    {
+      "id": "u0298-022",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "SUBSYSTEM DECOMPOSITION",
+      "en_sha256": "525ccda3cb7022a9f535f748e6b59fb3793e83034f93bcdaf781d8bddfee3031",
+      "protected": false
+    },
+    {
+      "id": "u0298-023",
+      "page": 298,
+      "kind": "figure_label",
+      "en": "The subsystem “application model” is decomposed into modules in Figure 11.4. This decomposition follows object-oriented principles.",
+      "en_sha256": "a983256f7cada4f09271bd3ff63a519d139529195d47df4b075ab51adeabef76",
+      "protected": false
+    },
+    {
+      "id": "u0298-024",
+      "page": 298,
+      "kind": "caption",
+      "en": "Table 11.2 Worksheet DM-1: Instantiation for the reference CommonKADS architecture. This sheet can be used as a template in which deviations from the reference architecture should be clearly reported.",
+      "en_sha256": "7068bc3a42b0d0f4cc71a307e4789955cc5bcd9c96da7677eb9d76f3480f353e",
+      "protected": false
+    },
+    {
+      "id": "u0298-025",
+      "page": 298,
+      "kind": "paragraph",
+      "en": "Guideline 11-1: IF THERE ARE NO EXTERNAL CONSTRAINTS FOR THIS STEP, DEFER",
+      "en_sha256": "efa3b1c01e91b91c734b1df4d92174dae0e81c9b271de1cac7c2ca6c86a6abc9",
+      "protected": false,
+      "continuation_to": "u0298-026"
+    },
+    {
+      "id": "u0298-026",
+      "page": 298,
+      "kind": "text_fragment",
+      "en": "IT TO AFTER STEP 3",
+      "en_sha256": "6c243c8dd5e499325a75cab3b52f8718414609f56ee336f86cab69e7068add4c",
+      "protected": false,
+      "continuation_from": "u0298-025",
+      "continuation_to": "u0298-027"
+    },
+    {
+      "id": "u0298-027",
+      "page": 298,
+      "kind": "paragraph",
+      "en": "Rationale: Steps 2 and 3 influence each other. If you are free in selecting a platform, you can select the one that suits best your architectural decisions.",
+      "en_sha256": "7fe436706a69ff032a79bbf82c747b5bcb04885d075a9284ac5112ea1f5264c6",
+      "protected": false,
+      "continuation_from": "u0298-026"
+    },
+    {
+      "id": "u0298-028",
+      "page": 298,
+      "kind": "paragraph",
+      "en": "Nowadays, the choice of an implementation platform is mainly a software choice. The number of widely used hardware platforms has decreased considerably, and most popular software is available on different platforms. Therefore, we concentrate here on the software choice.",
+      "en_sha256": "7fde264e11e92764386dbd3f49e6125e050dfbe70ac787df5a01eaa854d370f9",
+      "protected": false
+    },
+    {
+      "id": "u0298-029",
+      "page": 298,
+      "kind": "paragraph",
+      "en": "The following characteristics are relevant to the software choice:",
+      "en_sha256": "8859c664261db8369ac03f7d6c32547ffa90f7cfa4f4e40be0604464ca62c127",
+      "protected": false
+    },
+    {
+      "id": "u0298-030",
+      "page": 298,
+      "kind": "paragraph",
+      "en": "• Availability of a library of “view” objects Absence of such a facility will undoubtedly imply much extra implementation work. A pure offline batch-processing system could be an exception.",
+      "en_sha256": "f23d364e452589f69f38cf406d31322e5c9450bb4a6f7728606b73607536166e",
+      "protected": false
+    },
+    {
+      "id": "u0298-031",
+      "page": 298,
+      "kind": "paragraph",
+      "en": "• Declarative knowledge representation The knowledge in the system (often in the form of “rules”) needs to be available in a form in which it can be easily managed, updated, and refined. Therefore, a declarative representation of knowledge is best. This is sometimes a problem in O-O environments.",
+      "en_sha256": "7b1f30efe2cf304da2e060402f3da9986eb691334750162cb813499265867523",
+      "protected": false
+    },
+    {
+      "id": "u0299-001",
+      "page": 299,
+      "kind": "running_header",
+      "en": "Chapter 11",
+      "en_sha256": "bca1e39cd700265ce1dd5de6c22deb154fc3e0e324f86b850af0f2f8fdd980db",
+      "protected": false
+    },
+    {
+      "id": "u0299-002",
+      "page": 299,
+      "kind": "page_number",
+      "en": "282",
+      "en_sha256": "27e1615212f3c6ea846ed6c412df1361ce97f006ee20bb5aa2483a3b61d5cadd",
+      "protected": true
+    },
+    {
+      "id": "u0299-003",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "• Standard interfaces to other software Often, access to databases is needed. You then need to use a protocol for interacting with the database, e.g., ODBC. For a distributed system, a standard CORBA-type interface is desirable.",
+      "en_sha256": "539a7008c47c9e2fb103c7f85f65a47bbcf8266d9d8d5ad4029075632d101e71",
+      "protected": false
+    },
+    {
+      "id": "u0299-004",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "• Language typing Given the O-O nature of the architecture design, an object-oriented typing of software objects simplifies the mapping of analysis and design onto code. In a language like Prolog with hardly any typing, the designer has to build her own type representation.",
+      "en_sha256": "2931c21c60638772eaf79a68c97a37628ec691f37148665b39fa6e56cfce7fe4",
+      "protected": false
+    },
+    {
+      "id": "u0299-005",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "• Control flow Does the environment support a message-passing approach? It is possible to have multiple threads of control?",
+      "en_sha256": "9c1d0ea97accd22d8c120e840dfb35167cf4de76e1cd013e76c0a0fc10c230cd",
+      "protected": false
+    },
+    {
+      "id": "u0299-006",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "• CommonKADS support Does the software provide an implemented CommonKADS architecture, e.g., through a library package? Does it support a link with a CASE tool for CommonKADS analysis, e.g., reading in knowledge-model and communication-model descriptions? Both facilities can speed up the implementation considerably and are particularly useful if prototyping is required.",
+      "en_sha256": "0a327f3e0682cb527f3a4b569474612c68ce90142c12b535b91d2f411b1167e3",
+      "protected": false
+    },
+    {
+      "id": "u0299-007",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "Worksheet DM-2 (see Table 11.3) provides a checklist for the selection of a software environment. In the next chapter we look at two sample software environments each of which could be a reasonable choice. It is not meant as a limitative list, but more as typical examples of a class of software environments. The two environments are:",
+      "en_sha256": "98e4328142ee3abee7d9e493708158c7c336a5e48aa97668012d57dcdce5c2f6",
+      "protected": false
+    },
+    {
+      "id": "u0299-008",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "1. A Prolog environment is described as an example of the class of traditional knowledge-system programminglanguages. We have chosen a Prolog with an add-on O-O package of predefined view objects. Its main disadvantage is the weak language typing.",
+      "en_sha256": "f845c165720ccd31d412f2453698669be0f6e6f576c0f120702489876763d777",
+      "protected": false
+    },
+    {
+      "id": "u0299-009",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "2. The Aion-8 system is a dedicated object-oriented environment for knowledge-intensive systems. It is a richer environment than Prolog, but also less flexible.",
+      "en_sha256": "aa33c8872e30bf8aa7674eb4e5258109e923542eaca49f9024ed360d43ff9a25",
+      "protected": false
+    },
+    {
+      "id": "u0299-010",
+      "page": 299,
+      "kind": "heading",
+      "en": "11.5 Step 3: Specify Architectural Components",
+      "en_sha256": "62b344622bce65f059c3cdfbef5e57b4ef2d4febb6d87345863f6ab67ca45b05",
+      "protected": false
+    },
+    {
+      "id": "u0299-011",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "In step 3 of the design process we define the architecture components in more detail. In particular we define the interfaces between the subsystems and/or system modules. In this section we describe for each component which generic architectural facilities can be provided, and what kind of options the designer has in making these design decisions. For the components involved we refer back to Figures 11.3 and 11.4.",
+      "en_sha256": "2f1048f894bcee4e1b88e9c08b95e8df3dc0d855030dd4c89f245af024cebe2f",
+      "protected": false
+    },
+    {
+      "id": "u0299-012",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "Some platforms may actually provide you with a CommonKADS architecture in which the decisions have been predefined. That has advantages (step 3 hardly takes any time), but destroys your potential for creativity (if there was a need for that anyway).",
+      "en_sha256": "6a46b9914b055115e63a3cfbcdfe3b9ad9ffa2a60393e9b6202184519d732c74",
+      "protected": false
+    },
+    {
+      "id": "u0299-013",
+      "page": 299,
+      "kind": "heading",
+      "en": "11.5.1 Controller",
+      "en_sha256": "33d5fa94662917123398d2528705e6016f8433d0f560a1e4664c57f8bb4367a1",
+      "protected": false
+    },
+    {
+      "id": "u0299-014",
+      "page": 299,
+      "kind": "paragraph",
+      "en": "The controller realizes an event-driven control approach with one central control component. It can be viewed as the implementation of the communication model. The fol-",
+      "en_sha256": "9e69f442df93dc769813b2d45fee15ae44bc89393b57faabdaf7cc28c4dc9571",
+      "protected": false
+    },
+    {
+      "id": "u0300-001",
+      "page": 300,
+      "kind": "running_header",
+      "en": "Designing Knowledge Systems",
+      "en_sha256": "d66b30dcf8cdd59421a253fe8589da88d346dd654cde266f20476dfdff42812a",
+      "protected": false
+    },
+    {
+      "id": "u0300-002",
+      "page": 300,
+      "kind": "page_number",
+      "en": "283",
+      "en_sha256": "e0850a775c17a87060c0cf6efad1020e0cbef5a44ba942bef6add5776598de53",
+      "protected": true
+    },
+    {
+      "id": "u0300-003",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Design Model",
+      "en_sha256": "745686aa94bde069523fa32ef557d23a3902a4f2e5f63b40e0046d0bcc1725ae",
+      "protected": false
+    },
+    {
+      "id": "u0300-004",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Worksheet DM-2: Target Implementation Platform",
+      "en_sha256": "8e3e05374e2b87d702b124af93c9a644c96b7e4b5018b4b6ad05e022368c2062",
+      "protected": false
+    },
+    {
+      "id": "u0300-005",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "SOFTWARE PACKAGE",
+      "en_sha256": "6824176ecb4793048697f770dc26122e48abef70f99e17798b13642d8a644cf7",
+      "protected": false
+    },
+    {
+      "id": "u0300-006",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Name of the software package",
+      "en_sha256": "429569c2908a3834a15d480729594b4c3ae4d1f2b78439222435093d8901cbdc",
+      "protected": false
+    },
+    {
+      "id": "u0300-007",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "POTENTIAL HARDWARE",
+      "en_sha256": "63a9f2ee3b2d73e58d593392279393ed64724d0ba10dbaaceae3130d24772129",
+      "protected": false
+    },
+    {
+      "id": "u0300-008",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Hardware platforms the package runs on",
+      "en_sha256": "b078e07f79258f6f93a3c7856b85406590d8bb9b5e4a2db6862973a4bbd539b8",
+      "protected": false
+    },
+    {
+      "id": "u0300-009",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "TARGET HARDWARE",
+      "en_sha256": "f880f6b3ddc0886303ddf1a7c66caaa785c4423b75ea1e874872a15b1713a998",
+      "protected": false
+    },
+    {
+      "id": "u0300-010",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Platform the software will actually run on",
+      "en_sha256": "76c35de39c734979d14a4a2ae95f07c50b2dbdc351229b5c6b6d48c117b0d077",
+      "protected": false
+    },
+    {
+      "id": "u0300-011",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "VISUALIZATION LIBRARY",
+      "en_sha256": "926bf1fce81459de938c62214faa40e7514baad06fe917b3a1a39fdcf0b6b448",
+      "protected": false
+    },
+    {
+      "id": "u0300-012",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Library available? Facilities for views: automatic updates, etc.",
+      "en_sha256": "41bc008fbbdf5b48b944247900b599b74332516eae7260d5743ce346e2c71558",
+      "protected": false
+    },
+    {
+      "id": "u0300-013",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "LANGUAGE TYPING",
+      "en_sha256": "fb59de8f774555f3038dff64752f373e168e9baef92424212b348148df16e4e3",
+      "protected": false
+    },
+    {
+      "id": "u0300-014",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Strong vs. weak typing. Full O-O typing? Including multiple inheritance?",
+      "en_sha256": "6a2fa12a8dbbf85cfb0b93f0956288f8df80ccc8f7df22da1d8c64bdbe8e13e0",
+      "protected": false
+    },
+    {
+      "id": "u0300-015",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "KNOWLEDGE REPRESENTATION",
+      "en_sha256": "315162ee67ef9b16bbb4e73406e65c7aa177aa587e0ebdbed921f9b6f497a4d0",
+      "protected": false
+    },
+    {
+      "id": "u0300-016",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Declarative or procedural? Possibility to define rule sets?",
+      "en_sha256": "1fd938b7c32b1816960184bc325a552af67cc62d99852429663728c9d523fbae",
+      "protected": false
+    },
+    {
+      "id": "u0300-017",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "INTERACTION PROTOCOLS",
+      "en_sha256": "aee175a814233d1414da78ba2bd397132d78b6e12573d5d5fad2531bbee73b4b",
+      "protected": false
+    },
+    {
+      "id": "u0300-018",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Protocols supported for interacting with the outside world: ODBC, CORBA, . . .",
+      "en_sha256": "5e9962db226f778998b96b0a3e2cfd6c5478bc290a058e7718758247e47ecbf2",
+      "protected": false
+    },
+    {
+      "id": "u0300-019",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "CONTROL FLOW",
+      "en_sha256": "5ea53b8eb7272345b68f3fb8beca3221e378c927d3a1cc0898945937c6930288",
+      "protected": false
+    },
+    {
+      "id": "u0300-020",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Message-passing protocol? Multiple threads of control?",
+      "en_sha256": "5f02015bf7cfb986e14cf719065f64abe7713a8046d0bef9a1adb32058131df5",
+      "protected": false
+    },
+    {
+      "id": "u0300-021",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "COMMONKADS SUPPORT",
+      "en_sha256": "e3fd43c624854480013a02fad7af2b7339fa9b1dc3c13981628202d88affafa0",
+      "protected": false
+    },
+    {
+      "id": "u0300-022",
+      "page": 300,
+      "kind": "figure_label",
+      "en": "Does the software provide an implemented CommonKADS architecture, e.g., through a library package? Does it support a link with a CASE tool for CommonKADS analysis, e.g., reading in knowledge-model and communication-model descriptions?",
+      "en_sha256": "0fbb454eb698dc2c2d29ce219438e694fe5541ea12a2aa3d53de42011cdbd403",
+      "protected": false
+    },
+    {
+      "id": "u0300-023",
+      "page": 300,
+      "kind": "caption",
+      "en": "Table 11.3 Worksheet DM-2: Specification of the facilities offered by a software environment in which the target system will be implemented.",
+      "en_sha256": "c3c08db2ab18b535d9a1c09c9e29b0eb5235e203834cb344353bf58bf9f7949c",
+      "protected": false
+    },
+    {
+      "id": "u0300-024",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "lowing is a list of typical design decisions that need to be taken in connection with the controller:",
+      "en_sha256": "c310860c73bf7426354d44b8540e010c9e2006d8feb8079257fe9297b30050f7",
+      "protected": false
+    },
+    {
+      "id": "u0300-025",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "• Decide on an interface of an event handler, both for external events (incoming data or requests) and internal events (return values of application-model functions).",
+      "en_sha256": "ce149160bf716899f7b15a762e51e30645a463029c22dff3ff621a220fdd0b88",
+      "protected": false
+    },
+    {
+      "id": "u0300-026",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "• Decide whether the controller should be able to perform demon-like control, in which case an internal clock and an agenda mechanism need to be designed for the controller.",
+      "en_sha256": "e7eaaeb32da37047aa3f8e9e7a3172920cbd043fd56806ae7431912e78940151",
+      "protected": false
+    },
+    {
+      "id": "u0300-027",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "• Should interrupts be possible, e.g., of the execution of tasks?",
+      "en_sha256": "ae93543ab8ee410232f1a8b24938433c28e17408dbc00f4d165d334caf191128",
+      "protected": false
+    },
+    {
+      "id": "u0300-028",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "• Is there a need for concurrent processing?",
+      "en_sha256": "254cd8d91db12064f1772e504e9f4a89a102c9f25cc3bc45e8e059b1648fb657",
+      "protected": false
+    },
+    {
+      "id": "u0300-029",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "Guideline 11-2: BE CAREFUL WITH ALLOWING INTERRUPTS AND/OR CONCUR-",
+      "en_sha256": "6d7b44daa87e30f4a55fd2c439d593cac39f0ce93b0fa40fcf6046c5928463ac",
+      "protected": false
+    },
+    {
+      "id": "u0300-030",
+      "page": 300,
+      "kind": "text_fragment",
+      "en": "RENCY",
+      "en_sha256": "0b8a6501ed3d3db8687bb9dd844a85c79f4522fd887e926103e51aac2bfa831e",
+      "protected": false,
+      "continuation_to": "u0300-031"
+    },
+    {
+      "id": "u0300-031",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "Rationale: Specification of control in either case is both difficult and error-prone. Make yourself familiar with the specialized literature on this subject.",
+      "en_sha256": "6ca3cee25889c5637361b7bf44b770b5d0743698f4d7cc2e577a1f5773b890ac",
+      "protected": false,
+      "continuation_from": "u0300-030"
+    },
+    {
+      "id": "u0300-032",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "The need for complex architectural facilities for the controller depends heavily on the complexity of the communication model. A system with a highly interactive style such as the Homebots system used as an example in Chapter 9 will require elaborate facilities. On the other hand, a system performing the assessment of residence applications discussed in Chapter 10 (which is mainly a batch-processing system) have only very few demands. The following facilities are typically needed:",
+      "en_sha256": "e857f38af6f55180bac7a5891163e81fcc9cff675f744e21b7bbf2d4cf08db28",
+      "protected": false
+    },
+    {
+      "id": "u0300-033",
+      "page": 300,
+      "kind": "paragraph",
+      "en": "• Event handlers for activating application-model functions asked for by an external agent (an external event).",
+      "en_sha256": "f6b67eefdd3d866ce2597f2fa5d3be706bb6f244eb2ca06decfa757bf22bc025",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0301-003",
+      "page": 301,
+      "en": "• Event handlers for receive transfer functions in the application model.",
+      "context_only": true
+    },
+    {
+      "id": "u0301-004",
+      "page": 301,
+      "en": "• Event handlers for internal events, in particular events generated by transfer functions of the type obtain. This may also require suspend and resume operations on application-model functions.",
+      "context_only": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "html_sha256": "361502721b2b1745f206e6dc7fba5f4a9f65889744bf21d2bb87ca22896b8443",
+  "crop_bbox": [
+    205,
+    165,
+    264,
+    215
+  ],
+  "scale": 8,
+  "method": "Delete only a translated label group in an analysis copy of the final outlined SVG, render the same crop, and count differing RGB pixels. Originals are not changed.",
+  "base_render_file": "work/ja-project/workflow/restore-concepts-flow/final-label-highres/p0240-front-card-without-base.png",
+  "base_render_sha256": "f4ab5bc3e16da5185102ae30cf8eabacd49cde677bbfb9300b14058a1b52df13",
+  "checks": [
+    {
+      "id": "u0240-005",
+      "pixels_changed_when_removed": 0,
+      "difference_bbox": null,
+      "render_file": "work/ja-project/workflow/restore-concepts-flow/final-label-highres/p0240-front-card-without-u0240-005.png",
+      "render_sha256": "f4ab5bc3e16da5185102ae30cf8eabacd49cde677bbfb9300b14058a1b52df13"
+    },
+    {
+      "id": "u0240-006",
+      "pixels_changed_when_removed": 0,
+      "difference_bbox": null,
+      "render_file": "work/ja-project/workflow/restore-concepts-flow/final-label-highres/p0240-front-card-without-u0240-006.png",
+      "render_sha256": "f4ab5bc3e16da5185102ae30cf8eabacd49cde677bbfb9300b14058a1b52df13"
+    },
+    {
+      "id": "u0240-009",
+      "pixels_changed_when_removed": 9443,
+      "difference_bbox": [
+        108,
+        140,
+        370,
+        300
+      ],
+      "render_file": "work/ja-project/workflow/restore-concepts-flow/final-label-highres/p0240-front-card-without-u0240-009.png",
+      "render_sha256": "38f1de4ae53b012e83d663baf361e71a5d923431f39c2360fcf9d26ae9e5e2b4"
+    }
+  ]
+}

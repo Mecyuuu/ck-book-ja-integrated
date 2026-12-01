@@ -1,0 +1,1887 @@
+{
+  "packet_id": "pp409-420",
+  "page_start": 409,
+  "page_end": 420,
+  "source_words": 3601,
+  "target_ids": [
+    "u0409-001",
+    "u0409-002",
+    "u0409-003",
+    "u0409-004",
+    "u0409-005",
+    "u0409-006",
+    "u0409-007",
+    "u0409-008",
+    "u0409-009",
+    "u0409-010",
+    "u0409-011",
+    "u0409-012",
+    "u0409-013",
+    "u0409-014",
+    "u0409-015",
+    "u0410-001",
+    "u0410-002",
+    "u0410-003",
+    "u0410-004",
+    "u0410-005",
+    "u0410-006",
+    "u0410-007",
+    "u0410-008",
+    "u0410-009",
+    "u0410-010",
+    "u0410-011",
+    "u0410-012",
+    "u0410-013",
+    "u0410-014",
+    "u0410-015",
+    "u0410-016",
+    "u0410-017",
+    "u0410-018",
+    "u0410-019",
+    "u0410-020",
+    "u0410-021",
+    "u0410-022",
+    "u0410-023",
+    "u0410-024",
+    "u0410-025",
+    "u0411-001",
+    "u0411-002",
+    "u0411-003",
+    "u0411-004",
+    "u0411-005",
+    "u0411-006",
+    "u0411-007",
+    "u0411-008",
+    "u0411-009",
+    "u0411-010",
+    "u0411-011",
+    "u0411-012",
+    "u0411-013",
+    "u0411-014",
+    "u0411-015",
+    "u0411-016",
+    "u0411-017",
+    "u0411-018",
+    "u0411-019",
+    "u0411-020",
+    "u0411-021",
+    "u0411-022",
+    "u0411-023",
+    "u0411-024",
+    "u0411-025",
+    "u0411-026",
+    "u0411-027",
+    "u0411-028",
+    "u0411-029",
+    "u0411-030",
+    "u0411-031",
+    "u0411-032",
+    "u0412-001",
+    "u0412-002",
+    "u0412-003",
+    "u0412-004",
+    "u0412-005",
+    "u0412-006",
+    "u0412-007",
+    "u0412-008",
+    "u0412-009",
+    "u0412-010",
+    "u0412-011",
+    "u0412-012",
+    "u0412-013",
+    "u0412-014",
+    "u0412-015",
+    "u0412-016",
+    "u0412-017",
+    "u0412-018",
+    "u0412-019",
+    "u0412-020",
+    "u0412-021",
+    "u0412-022",
+    "u0412-023",
+    "u0412-024",
+    "u0412-025",
+    "u0412-026",
+    "u0412-027",
+    "u0412-028",
+    "u0413-001",
+    "u0413-002",
+    "u0413-003",
+    "u0413-004",
+    "u0413-005",
+    "u0413-006",
+    "u0413-007",
+    "u0413-008",
+    "u0413-009",
+    "u0413-010",
+    "u0413-011",
+    "u0413-012",
+    "u0413-013",
+    "u0413-014",
+    "u0413-015",
+    "u0413-016",
+    "u0413-017",
+    "u0413-018",
+    "u0413-019",
+    "u0413-020",
+    "u0413-021",
+    "u0413-022",
+    "u0413-023",
+    "u0413-024",
+    "u0413-025",
+    "u0413-026",
+    "u0414-001",
+    "u0414-002",
+    "u0414-003",
+    "u0414-004",
+    "u0414-005",
+    "u0414-006",
+    "u0414-007",
+    "u0414-008",
+    "u0414-009",
+    "u0414-010",
+    "u0414-011",
+    "u0414-012",
+    "u0414-013",
+    "u0414-014",
+    "u0414-015",
+    "u0414-016",
+    "u0414-017",
+    "u0414-018",
+    "u0414-019",
+    "u0414-020",
+    "u0414-021",
+    "u0414-022",
+    "u0414-023",
+    "u0415-001",
+    "u0415-002",
+    "u0415-003",
+    "u0415-004",
+    "u0415-005",
+    "u0415-006",
+    "u0415-007",
+    "u0415-008",
+    "u0415-009",
+    "u0415-010",
+    "u0415-011",
+    "u0415-012",
+    "u0415-013",
+    "u0415-014",
+    "u0415-015",
+    "u0415-016",
+    "u0415-017",
+    "u0415-018",
+    "u0415-019",
+    "u0415-020",
+    "u0415-021",
+    "u0415-022",
+    "u0415-023",
+    "u0415-024",
+    "u0416-001",
+    "u0416-002",
+    "u0416-003",
+    "u0416-004",
+    "u0416-005",
+    "u0416-006",
+    "u0416-007",
+    "u0416-008",
+    "u0416-009",
+    "u0417-001",
+    "u0417-002",
+    "u0417-003",
+    "u0417-004",
+    "u0417-005",
+    "u0417-006",
+    "u0417-007",
+    "u0417-008",
+    "u0417-009",
+    "u0417-010",
+    "u0418-001",
+    "u0418-002",
+    "u0418-003",
+    "u0420-001",
+    "u0420-002",
+    "u0420-003",
+    "u0420-004",
+    "u0420-005",
+    "u0420-006",
+    "u0420-007",
+    "u0420-008",
+    "u0420-009",
+    "u0420-010"
+  ],
+  "context_before": [
+    {
+      "id": "u0408-068",
+      "page": 408,
+      "en": "5%",
+      "context_only": true
+    },
+    {
+      "id": "u0408-069",
+      "page": 408,
+      "en": "Table 15.8 Rough distribution of efforts spent in the various activities in a typical knowledge system project.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0409-001",
+      "page": 409,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0409-002",
+      "page": 409,
+      "kind": "page_number",
+      "en": "392",
+      "en_sha256": "6ea2fdb3399f4d2e806beb01e9a3371bd622bed6a409acf3151818d738c370ec",
+      "protected": true
+    },
+    {
+      "id": "u0409-003",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "steam generator",
+      "en_sha256": "fb35bc9ec5c7dd66941490686e837dce89e04f1b4a00aaa734e96422490501ba",
+      "protected": false
+    },
+    {
+      "id": "u0409-004",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "reactor vessel",
+      "en_sha256": "0c1abd5da885dbe61c491ce74a9d0e5e6ed60f09dbdccd82339ea3f11c97e47f",
+      "protected": false
+    },
+    {
+      "id": "u0409-005",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "P",
+      "en_sha256": "5c62e091b8c0565f1bafad0dad5934276143ae2ccef7a5381e8ada5b1a8d26d2",
+      "protected": false
+    },
+    {
+      "id": "u0409-006",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "core",
+      "en_sha256": "0d45f5fd462b8c70bffb10021ac1bcff3f58f29b1faf7568595095427d42812c",
+      "protected": false
+    },
+    {
+      "id": "u0409-007",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "pumps",
+      "en_sha256": "102909870fa6a753906f4beade91a7df067dfb65014a1ad816362404331af265",
+      "protected": false
+    },
+    {
+      "id": "u0409-008",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "neutron detectors",
+      "en_sha256": "ca6c05c2deea0baeb7920c48533d131917e527456d2c846fb0a5258721ca5190",
+      "protected": false
+    },
+    {
+      "id": "u0409-009",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "Figure 15.7 Schematic diagram of a nuclear reactor. The type shown here is a so-called pressurized water reactor.",
+      "en_sha256": "17ea6d5ab08a9f9cffcfb1936e5057f3390681d564ca9629fc6ab2102fdc0607",
+      "protected": false
+    },
+    {
+      "id": "u0409-010",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "15.6",
+      "en_sha256": "dabbeb4a53d00ef7cb490aa9dbb72291e285128eba198151a954287e42afa927",
+      "protected": true
+    },
+    {
+      "id": "u0409-011",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "Case: A Project on Nuclear Reactor Noise Analysis",
+      "en_sha256": "5fd19e79b2f9df8816e631771530c6207f15d6cc29c6b645cc940ddfc8754713",
+      "protected": false
+    },
+    {
+      "id": "u0409-012",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "15.6.1",
+      "en_sha256": "679d55247bbd062752b38215ebbcfa205fbc402d85efa129c7ed12a860f1cd58",
+      "protected": true
+    },
+    {
+      "id": "u0409-013",
+      "page": 409,
+      "kind": "figure_label",
+      "en": "Application Domain and Project Brief",
+      "en_sha256": "68f1fe74b64b2756dbd3c146499341316c43406c0a1140751e875ea7ce4e4cb2",
+      "protected": false
+    },
+    {
+      "id": "u0409-014",
+      "page": 409,
+      "kind": "paragraph",
+      "en": "Noise is a naturally occurring phenomenon in many technical and nontechnical systems, and it is found in very diverse domains, such as acoustics, mechanics, and electromagnetism. It is the joint result of a large variety of small signals caused by the various components of a working system. Noise is not only annoying but also of practical interest: its analysis can yield valuable information about the state of a system. It is the basis, for example, of seismic investigations. By comparing noise signals produced by a system with those generated by a reference system that is considered to be of excellent quality, one can distinguish between good and poor products or equipment. That’s why it is used in industry for product quality control, and for condition monitoring of production process equipment for the purpose of early failure detection and predictive maintenance.",
+      "en_sha256": "c8f13f6cc65bf7eeb0368c351b52755554a262326f76a06d33bafddc64b77637",
+      "protected": false
+    },
+    {
+      "id": "u0409-015",
+      "page": 409,
+      "kind": "paragraph",
+      "en": "At the Netherlands Energy Research Foundation ECN, a specialist group has been working for many years on noise analysis of nuclear reactors. reactor gives a simple schematic of a nuclear reactor. Nuclear fission reactions in the core of the reactor vessel produce heat. This heat is transported by boron-carrying coolant water that is pumped",
+      "en_sha256": "e675d7d71574c685dbb8a215951a89a1d5fe0ca499f233dca899d0953625279a",
+      "protected": false
+    },
+    {
+      "id": "u0410-001",
+      "page": 410,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0410-002",
+      "page": 410,
+      "kind": "page_number",
+      "en": "393",
+      "en_sha256": "99a0b871c9047c4f5555fcf062e0623174bae38746fece6efdf032d80fb2221a",
+      "protected": true
+    },
+    {
+      "id": "u0410-003",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "pow erspectrum neutrondetector",
+      "en_sha256": "ab170c6789c5b58449bd67a57212d4f97cfc2d8acdbe014b67e4192185a272d2",
+      "protected": false
+    },
+    {
+      "id": "u0410-004",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1,0E -04",
+      "en_sha256": "32306fd7993725883ecde6a46c168cf7fd940ac63337a4a7740e22881cd60754",
+      "protected": false
+    },
+    {
+      "id": "u0410-005",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1,0E -05",
+      "en_sha256": "8d668b1e5129ef5b7a42ffb5bd71b773d2c1bca9fd15321197a9404c6052066e",
+      "protected": false
+    },
+    {
+      "id": "u0410-006",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1,0E -06",
+      "en_sha256": "1d50883dd018edc860e250ef2697bd1eebb78b78779213f5ea2d065be80853e6",
+      "protected": false
+    },
+    {
+      "id": "u0410-007",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "nAP SD",
+      "en_sha256": "bb02cba998fe3c93121297d2b4613eaaead8fdd510cf6edc29496a1c7c96e31c",
+      "protected": false
+    },
+    {
+      "id": "u0410-008",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1,0E -07",
+      "en_sha256": "5a98eca3a411665d5df9dbca397f2526882946541a4ea8d7718ae36be72c1153",
+      "protected": false
+    },
+    {
+      "id": "u0410-009",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1,0E -08",
+      "en_sha256": "196c399a1035643fe30bd7ef925a1dd52ba889571e330e5e9178fc1e959976aa",
+      "protected": false
+    },
+    {
+      "id": "u0410-010",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1,0E -09",
+      "en_sha256": "8c0d84db87b9d110415b480b469cf315fd14bafabcea7f831963b0cdf4907e91",
+      "protected": false
+    },
+    {
+      "id": "u0410-011",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1,0E -10",
+      "en_sha256": "4208ff154624ffb76319a5764377b5f2d3f03518807a68a5c1e7b74c6aa54f0e",
+      "protected": false
+    },
+    {
+      "id": "u0410-012",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "0",
+      "en_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "protected": true
+    },
+    {
+      "id": "u0410-013",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0410-014",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "3",
+      "en_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "protected": true
+    },
+    {
+      "id": "u0410-015",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "4",
+      "en_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+      "protected": true
+    },
+    {
+      "id": "u0410-016",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "5",
+      "en_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+      "protected": true
+    },
+    {
+      "id": "u0410-017",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "6",
+      "en_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+      "protected": true
+    },
+    {
+      "id": "u0410-018",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "8",
+      "en_sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+      "protected": true
+    },
+    {
+      "id": "u0410-019",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "9",
+      "en_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+      "protected": true
+    },
+    {
+      "id": "u0410-020",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "10 11 13 14 15 16 18 19 20 21 23 24 25 26 28 29 30 31",
+      "en_sha256": "b4fce3cff7b269d5ac7df10b390abefc2a025df162959f3a7620e06dcc46be47",
+      "protected": true
+    },
+    {
+      "id": "u0410-021",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "f (Hz)",
+      "en_sha256": "78f80c5edbca279336389f1cfffb5a212064eef1b912786972fc6f569a7ddd3f",
+      "protected": false
+    },
+    {
+      "id": "u0410-022",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "Figure 15.8 An example of a noise spectrum of a nuclear reactor, as measured by the neutron detectors.",
+      "en_sha256": "0b8343d5e80f057221937d8c30a53b8678449cab249acabf9052afd32e7159ea",
+      "protected": false
+    },
+    {
+      "id": "u0410-023",
+      "page": 410,
+      "kind": "figure_label",
+      "en": "through the core to a steam generator that drives a turbine. This creates forces on the core as a result of which it will vibrate within the reactor vessel. This generates noise that can",
+      "en_sha256": "0a34fcbb0de3474c1fa7cf37fd07eccce60e92a60a86af60aeba5ce7732d5a2b",
+      "protected": false
+    },
+    {
+      "id": "u0410-024",
+      "page": 410,
+      "kind": "paragraph",
+      "en": "be measured with the help of the neutron detectors located around the vessel. An example of a measured noise spectrum is displayed in Figure 15.8. It shows the energy fluctuations measured by the neutron detectors as a function of the frequency. It is the specialist’s task to interpret the meaning and importance of these fluctuations.",
+      "en_sha256": "b8896cab46048eac590aac240bbebb6a8a9229be6f6f3d11c2f247d6819e6585",
+      "protected": false
+    },
+    {
+      "id": "u0410-025",
+      "page": 410,
+      "kind": "paragraph",
+      "en": "Noise analysis of spectra such as those in Figure 15.8 enables one to infer important physical parameters of the reactor. For example, one can derive the so-called reactivity that indicates how many new neutrons are generated through the nuclear fission reactions. This parameter should remain stable and below a threshold value. For noise analysis, delicate mathematical theories, algorithms, and computer packages are available. These are limited, however. For the interpretation of the produced information in diagnostic terms it appears that noise analysis experts are usually involved. Therefore, the idea sparking off the project was that a knowledge system might be a useful tool in enhancing existing mathematical software by supporting the diagnostic interpretation of the system condition. This would make noise analysis more widely applicable. The project brief was to investigate to what extent this was indeed the case.",
+      "en_sha256": "26e78a88ae55ed4ebf8f25b80f8b32d79abad81039d1bdf0cefb552b805e3787",
+      "protected": false
+    },
+    {
+      "id": "u0411-001",
+      "page": 411,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0411-002",
+      "page": 411,
+      "kind": "page_number",
+      "en": "394",
+      "en_sha256": "04d19fde0a08b17aca69491e714bea43565384d12a63626e08477662cc03780e",
+      "protected": true
+    },
+    {
+      "id": "u0411-003",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0411-004",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Risk Assessment Worksheet PM-1: Noise-Analysis System:",
+      "en_sha256": "4f542943220b718609d8a3b9be5865c3a0e0afd965cb48af5b21841e7d64bb9d",
+      "protected": false
+    },
+    {
+      "id": "u0411-005",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "RISK",
+      "en_sha256": "0021ec158a497012ff8389a0e916be861158f8a0974a6c1db75b66b6a69dfe4e",
+      "protected": false
+    },
+    {
+      "id": "u0411-006",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "AFFECTED QUALITY FEATURE",
+      "en_sha256": "0b3e269966744efe48d7ab4e09d0abf2c5221221645e0da191ba7b8e77e0e1f9",
+      "protected": false
+    },
+    {
+      "id": "u0411-007",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "LIKELIHOOD OF OCCURRENCE",
+      "en_sha256": "34768653c3ad0e6f7455ce5eb067bbb3548b3117b5322071d544c3f456fbecda",
+      "protected": false
+    },
+    {
+      "id": "u0411-008",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "SEVERITY OF EFFECT ON PROJECT",
+      "en_sha256": "ddfad2ace3e0cee185186a7cda248c008dc9e14968a3c7dcc46f22114ef0157c",
+      "protected": false
+    },
+    {
+      "id": "u0411-009",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "RANK OF RISK",
+      "en_sha256": "3844ee83d7afa3cff45219d42b768431b17de29d642cd9fa389647e02af24c25",
+      "protected": false
+    },
+    {
+      "id": "u0411-010",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "COUNTERMEASURE",
+      "en_sha256": "8e0b02b246fb9fd05632636526041ce48dfd37006f3e869719d091f722e59cf4",
+      "protected": false
+    },
+    {
+      "id": "u0411-011",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Lack of acquaintance with domain",
+      "en_sha256": "aab22cc04802c34cd0b5fce85eb959bf1418f76c4d87fdbab0ac812b78f8dbe8",
+      "protected": false
+    },
+    {
+      "id": "u0411-012",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Knowledge capture",
+      "en_sha256": "ea688d9809186a931cc504adc832700db2a25d886b35c1ba98fcefebae3b033a",
+      "protected": false
+    },
+    {
+      "id": "u0411-013",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Very high",
+      "en_sha256": "0a84a4fa1d288ec35bed98f50ceab1a044e37c6546da680cce0153f2f5b5044c",
+      "protected": false
+    },
+    {
+      "id": "u0411-014",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Very high",
+      "en_sha256": "0a84a4fa1d288ec35bed98f50ceab1a044e37c6546da680cce0153f2f5b5044c",
+      "protected": false
+    },
+    {
+      "id": "u0411-015",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0411-016",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Study domain literature, make glossary, on-the-job training with expert group.",
+      "en_sha256": "cd2e1cb30270e3fb5194c260f0e89cd3ff9570b14bae33139199d6fc8174c897",
+      "protected": false
+    },
+    {
+      "id": "u0411-017",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Unknown complexity of task",
+      "en_sha256": "df59e1ef721a21e87214f37cdc0a91cc3ba8d38e2fa7455f1ec9c7d3b1a1d9b8",
+      "protected": false
+    },
+    {
+      "id": "u0411-018",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Knowledge capture",
+      "en_sha256": "ea688d9809186a931cc504adc832700db2a25d886b35c1ba98fcefebae3b033a",
+      "protected": false
+    },
+    {
+      "id": "u0411-019",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Very high",
+      "en_sha256": "0a84a4fa1d288ec35bed98f50ceab1a044e37c6546da680cce0153f2f5b5044c",
+      "protected": false
+    },
+    {
+      "id": "u0411-020",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "High",
+      "en_sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a",
+      "protected": false
+    },
+    {
+      "id": "u0411-021",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "2",
+      "en_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "protected": true
+    },
+    {
+      "id": "u0411-022",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Focus knowledge acquisition with experts early on this topic by empirical scenarios.",
+      "en_sha256": "bdd29b6de63448f1c3ec66e3c0b2ee1b4b9383851f2071ed163de40dde2c667c",
+      "protected": false
+    },
+    {
+      "id": "u0411-023",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Limited availability of expert",
+      "en_sha256": "8c0b191bca78d77fa0a085ddcebd6e8ea7e38b3bf873f58db18c3815674f77c3",
+      "protected": false
+    },
+    {
+      "id": "u0411-024",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Knowledge capture and usability, functionality",
+      "en_sha256": "dc74e8b5fed49c26c26a797fbfc7ae1782361e1e93af09cbc8a884ca84909633",
+      "protected": false
+    },
+    {
+      "id": "u0411-025",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "High",
+      "en_sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a",
+      "protected": false
+    },
+    {
+      "id": "u0411-026",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "High",
+      "en_sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a",
+      "protected": false
+    },
+    {
+      "id": "u0411-027",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "3",
+      "en_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "protected": true
+    },
+    {
+      "id": "u0411-028",
+      "page": 411,
+      "kind": "figure_label",
+      "en": "Develop contacts also with other, outside experts.",
+      "en_sha256": "1da69c2dbb562bf496db9e46ca9bc087418ee864fd1065724adfe177479f0679",
+      "protected": false
+    },
+    {
+      "id": "u0411-029",
+      "page": 411,
+      "kind": "caption",
+      "en": "Table 15.9 Worksheet PM-1: Risk analysis for the nuclear reactor noise analysis and interpretation system.",
+      "en_sha256": "ba4f49efd214841186fdbdf81abc357a4ca6fffc00a1f51c05b67ab18bcbd81d",
+      "protected": false
+    },
+    {
+      "id": "u0411-030",
+      "page": 411,
+      "kind": "heading",
+      "en": "15.6.2 First Project Cycle",
+      "en_sha256": "7cde8e541b44e84005790bbfa198d3b4aabf359272ef957705b701b5e9e88677",
+      "protected": false
+    },
+    {
+      "id": "u0411-031",
+      "page": 411,
+      "kind": "paragraph",
+      "en": "In the initiating cycle-0 of the project, the broad overall project goals and approach were worked out and agreed with the specialist group. In the review stage of first cycle, the central objective defined was to get a detailed understanding of the state of the art and how a knowledge system can advance this. Next, a risk analysis was carried out. It revealed the following main risks (see Table 15.9): (1) insufficient acquaintance with the domain by the knowledge engineer; (2) complexity of the noise analysis task unknown; (3) limited availability of the expert. The first and third risks are very common in knowledge-system projects. The second risk, task complexity, resulted from inspection of early knowledge elicitation data. It appeared to be ambiguous in the sense that the noise interpretation task could be quite simple like a classification task. Alternatively, it might be extremely complex as a form of heavy mathematical model-based reasoning, or it might be of intermediate complexity as in assessment-type tasks. Different parts of the elicitation data could be construed or interpreted to support either position.",
+      "en_sha256": "b995a4293b9c01fb14edc10c6bbd9749599f8864320ea04f9b585380acea495d",
+      "protected": false
+    },
+    {
+      "id": "u0411-032",
+      "page": 411,
+      "kind": "paragraph",
+      "en": "As a result of this risk assessment, in the planning stage a cycle plan has been developed that incorporates the risk countermeasures listed in Table 15.9. Outputs of the cycle are in terms of CommonKADS model components and their states. The resulting plan is shown in the form of a Gantt chart in Figure 15.9, and in summary worksheet form in Table 15.10. The following activities were defined in the cycle-1 plan:",
+      "en_sha256": "2a71065385e21fa2f3968c5ea014ffe5f2f319aead49601f19ec56adb3c77f49",
+      "protected": false
+    },
+    {
+      "id": "u0412-001",
+      "page": 412,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0412-002",
+      "page": 412,
+      "kind": "page_number",
+      "en": "395",
+      "en_sha256": "a3af7b3808c4cf72478d05c9bab9c0d47e31c1d2cb3a29e7481669f7ea278c4e",
+      "protected": true
+    },
+    {
+      "id": "u0412-003",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "OM-a",
+      "en_sha256": "42cbaebd6521a2d3aadad384bc64d2bde8dbcbe2d814022d78a9636f7e0101f1",
+      "protected": false
+    },
+    {
+      "id": "u0412-004",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "OM-b",
+      "en_sha256": "b9d99b936d55c44b19654c75e86779ee9d287276ad6c022238052a339895da58",
+      "protected": false
+    },
+    {
+      "id": "u0412-005",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "8",
+      "en_sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+      "protected": true
+    },
+    {
+      "id": "u0412-006",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "40",
+      "en_sha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+      "protected": true
+    },
+    {
+      "id": "u0412-007",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "TM-a",
+      "en_sha256": "bcdc24ce89ce49bea4904f276bc65111f61937a4374279f15168195c1aa9e60b",
+      "protected": false
+    },
+    {
+      "id": "u0412-008",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "TM-c",
+      "en_sha256": "165bac53fcc26d9be5906539f61efdc3d73da1dcce36a3d2a1a8f08b508c489b",
+      "protected": false
+    },
+    {
+      "id": "u0412-009",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "8",
+      "en_sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+      "protected": true
+    },
+    {
+      "id": "u0412-010",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "8",
+      "en_sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+      "protected": true
+    },
+    {
+      "id": "u0412-011",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "KM-a",
+      "en_sha256": "390f6d774f56ff6efaa396efc27bd2b3d6c7d391e6919dd257c4636c6b112a54",
+      "protected": false
+    },
+    {
+      "id": "u0412-012",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "TM-b",
+      "en_sha256": "7b403fae72be35d7e999d13210ac0dd3c9801438d624ca7763e8393ea3d523d1",
+      "protected": false
+    },
+    {
+      "id": "u0412-013",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "24",
+      "en_sha256": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db",
+      "protected": true
+    },
+    {
+      "id": "u0412-014",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "60",
+      "en_sha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9",
+      "protected": true
+    },
+    {
+      "id": "u0412-015",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "time",
+      "en_sha256": "336074805fc853987abe6f7fe3ad97a6a6f3077a16391fec744f671a015fbd7e",
+      "protected": false
+    },
+    {
+      "id": "u0412-016",
+      "page": 412,
+      "kind": "figure_label",
+      "en": "CYCLE-1",
+      "en_sha256": "aba18158700c23df6cf02079638df0ad48478fc658645b83a8358083ff999178",
+      "protected": false
+    },
+    {
+      "id": "u0412-017",
+      "page": 412,
+      "kind": "caption",
+      "en": "Figure 15.9 Gantt chart of the plan for the first cycle in the noise-analysis knowledge project. The numbers denote the estimated hours of effort for an activity.",
+      "en_sha256": "d1d18f30f0fd453852274f83f254b208c78e82011cf9b707cc196f9fd0688a8f",
+      "protected": false
+    },
+    {
+      "id": "u0412-018",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "KM-a As a preliminary part of the domain layer of the knowledge model, make a",
+      "en_sha256": "1ec962737f9f48d24305539aac3cd63b348989536a29d7fdc2709d4b8bf9ca4b",
+      "protected": false
+    },
+    {
+      "id": "u0412-019",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "glossary of important domain concepts and a first-cut domain-specific ontology (cf. Chapter 7).",
+      "en_sha256": "263ef888f863dd092820fcf3e4ea50b0c1b8fd075c2368b14cd80883a6c40672",
+      "protected": false
+    },
+    {
+      "id": "u0412-020",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "OM-a Develop the organization model for the current situation.",
+      "en_sha256": "18806b1f40a09f8abf4615527bb971539d67e4e8e878b5563452b55ad6f10c90",
+      "protected": false
+    },
+    {
+      "id": "u0412-021",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "OM-b Develop the organization model for the envisaged new situation, with knowledge",
+      "en_sha256": "0d3b2eadd248b8c7c716ec67ff671591e08687fbdf34af2f2b7f0d7eb9ceea9b",
+      "protected": false
+    },
+    {
+      "id": "u0412-022",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "system introduced.",
+      "en_sha256": "fd309277bb5d5f20d58e8ad184a95f5f5a924087f825f03689c951f11d82d882",
+      "protected": false
+    },
+    {
+      "id": "u0412-023",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "TM-a Make a first version of the task model for the existing mathematical signal-",
+      "en_sha256": "88b1821e02df5a3ae974f367899db27b980b96c15071944ea1549e00e4a6c291",
+      "protected": false
+    },
+    {
+      "id": "u0412-024",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "processing software system.",
+      "en_sha256": "614c0b3dfaa7249aeff54b2759a2c5d194c38752401864931f0c50e20134c2ab",
+      "protected": false
+    },
+    {
+      "id": "u0412-025",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "TM-b Make a first version of the task model for the noise interpretation tasks of the",
+      "en_sha256": "3d7d6b9e299cde7d92d2d66d267476a62aa50046d492a7d021ce1b99a94f9a05",
+      "protected": false
+    },
+    {
+      "id": "u0412-026",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "expert.",
+      "en_sha256": "f3d32083feebc849ceefefbdec1874a76a3c63a6f62b922df18402778485b168",
+      "protected": false
+    },
+    {
+      "id": "u0412-027",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "TM-c Make a first version of the task model for the envisaged knowledge system.",
+      "en_sha256": "f13a381ea94944ebf5164683545d5d54993390a990c34d211c5389205797baed",
+      "protected": false
+    },
+    {
+      "id": "u0412-028",
+      "page": 412,
+      "kind": "paragraph",
+      "en": "In the subsequent develop/monitor stage, activities were carried out following the cycle plan. Knowledge acquisition was done by means of an array of different methods, including open and structured interviews, think-aloud protocols by the expert, consulting other specialists, collecting and studying technical domain literature, and on-the-job training in the expert group by the knowledge engineer, actually processing measured real-time data from a nuclear-power station. This approach was indeed successful to counteract the risks mentioned in Table 15.9. A highly interesting conclusion was that reactor-noise interpretation is very close to an assessment type of task. So it could be concluded that, given the fact that the task is not overly complex for a knowledge system, further work on the",
+      "en_sha256": "b9adbc70d57ad20e5ca639574b61ebc7cbcd2f31a5059baf3a717071263bfc51",
+      "protected": false
+    },
+    {
+      "id": "u0413-001",
+      "page": 413,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0413-002",
+      "page": 413,
+      "kind": "page_number",
+      "en": "396",
+      "en_sha256": "3c1b7053f0edd447b778edbc0ad8359b0fa892d69857d9bd5e6b19007bb3f01e",
+      "protected": true
+    },
+    {
+      "id": "u0413-003",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0413-004",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "Model State Planning Worksheet PM-2: Cycle 1 Noise-Analysis System",
+      "en_sha256": "2cf76c2b3050d9a29f9477b68c2f6189e52b67cbfab82c7d1a455f3d2f32253f",
+      "protected": false
+    },
+    {
+      "id": "u0413-005",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "Attribute",
+      "en_sha256": "1d289028b79437ae34b23d1191aded02f2c2ce0cb0a0cc7a6b368e3ba357fe68",
+      "protected": false
+    },
+    {
+      "id": "u0413-006",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "Description",
+      "en_sha256": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+      "protected": false
+    },
+    {
+      "id": "u0413-007",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "MODEL NAME",
+      "en_sha256": "c197c583fadd9b8d9fc52e51bfab9a1430742719879b1f8b5c8125fdde704509",
+      "protected": false
+    },
+    {
+      "id": "u0413-008",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "KM-a: knowledge model",
+      "en_sha256": "2ab5d2708c3af4d6e701620761626df6536523b7e364db0fb53725e0d46801c0",
+      "protected": false
+    },
+    {
+      "id": "u0413-009",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "OM-a/b: organization model",
+      "en_sha256": "07fafaec3f60608a491a5e47f7ed9cc79baee862fbeee30831a3e8c42676b0ca",
+      "protected": false
+    },
+    {
+      "id": "u0413-010",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "TM-a/b/c: task model",
+      "en_sha256": "18bfae7db03308daef7257f649839c044c84ca6529737f680f0bbbc4b8a36873",
+      "protected": false
+    },
+    {
+      "id": "u0413-011",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "STATE VARIABLE",
+      "en_sha256": "73d6f197108ecff47f54d76f67204cc3d3d65ff6ce703ccf7c3d7278815966a7",
+      "protected": false
+    },
+    {
+      "id": "u0413-012",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "KM-a: Domain knowledge (initial domain schema)",
+      "en_sha256": "a2f6636c1f24613e882392f94690471437434095beb347fdd29f065176d6ddb9",
+      "protected": false
+    },
+    {
+      "id": "u0413-013",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "OM-a/b: All organization model components",
+      "en_sha256": "c6323d4d725dc5001589799fc3956eeafd412330566b31ebbbf143575362bd07",
+      "protected": false
+    },
+    {
+      "id": "u0413-014",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "TM-a/b/c: Task type and top-level decomposition",
+      "en_sha256": "c91b01ad566042a0fb3737fcf4c96b0fd5bb700e0998ab3182ac6894151400b3",
+      "protected": false
+    },
+    {
+      "id": "u0413-015",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "STATE VALUE",
+      "en_sha256": "22b44e66ededf62d8fb7af6f3250c14bc9c54063e8ae3e1a488a955b769c8d9f",
+      "protected": false
+    },
+    {
+      "id": "u0413-016",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "KM-a: Identified",
+      "en_sha256": "781d54ca5b9dc0291b3a3d547f149caafd98feabddfa3a99a0e0607f05c922c4",
+      "protected": false
+    },
+    {
+      "id": "u0413-017",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "OM-a/b: Described",
+      "en_sha256": "c7fd9071db2cf0307228591140e008fa4a69bf17dc2367ab11a8abd82b72dcee",
+      "protected": false
+    },
+    {
+      "id": "u0413-018",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "TM-a/b/c: Identified",
+      "en_sha256": "433238c324fc0a2ab5487c80550d00dea5d3043871c49418306d1aa3b4ae4538",
+      "protected": false
+    },
+    {
+      "id": "u0413-019",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "QUALITY METRICS",
+      "en_sha256": "0ca1faa287e22d27357691f24793c2496fc2f246f46cf1a6feea40905569021d",
+      "protected": false
+    },
+    {
+      "id": "u0413-020",
+      "page": 413,
+      "kind": "figure_label",
+      "en": "Knowledge capture, evaluated by e.g., teach back to experts and other responsible staff",
+      "en_sha256": "f47d691e2295aee704c33d1087f681cdef87704823913fc818c6a554b17afea1",
+      "protected": false
+    },
+    {
+      "id": "u0413-021",
+      "page": 413,
+      "kind": "caption",
+      "en": "Table 15.10 Worksheet PM-2: Cycle 1 planning for the nuclear reactor noise analysis and interpretation system.",
+      "en_sha256": "b09782f9aa67c014c1168f044aea498035bd8079a07c5407124925fb98556dd4",
+      "protected": false
+    },
+    {
+      "id": "u0413-022",
+      "page": 413,
+      "kind": "paragraph",
+      "en": "project was warranted. Second, it was concluded that further work could be based on the reusable task template discussed in Chapter 6. This turned out to be indeed the case and it made things significantly easier later on.",
+      "en_sha256": "edf098180a376b76c4a969e2fcd61dc963ed8c39f5cbc3719a9f9fe623f5b54c",
+      "protected": false
+    },
+    {
+      "id": "u0413-023",
+      "page": 413,
+      "kind": "paragraph",
+      "en": "Even with the flexible but sound planning due to the spiral project management approach, project monitoring is needed during development (i.e., the fourth quadrant of the spiral) because unexpected things might happen along the road. In the noise-analysis project, although the activities did follow the cycle plan, the total effort (indicated in Figure 15.9) appeared to be underestimated. This was mainly due to the time it took to consult other experts from outside organizations. The benefit of doing this was, however, that a full second case study could be carried out, based on another nuclear reactor of a different type and situated at a different location. The results were a clear validation of the conclusion that reactor noise interpretation is an assessment type of task. Later on, it turned out to be possible to build a single generic task-inference model covering both cases, and based on the reusable assessment task template.",
+      "en_sha256": "37b19825d44e68e7b3174aa17aa204d107f70f813f7111269b2e4bf3d7863b8c",
+      "protected": false
+    },
+    {
+      "id": "u0413-024",
+      "page": 413,
+      "kind": "paragraph",
+      "en": "Another interesting experience was that initially the expectations of expert and knowledge engineer differed more than was anticipated, although they had formally agreed on project brief and approach beforehand. This became visible in the transcripts of an interview dialogue such as the following:",
+      "en_sha256": "73f8401df90abda9604baa4eda239bc1d59f2a739da528319d7cd32e9ca6ee27",
+      "protected": false
+    },
+    {
+      "id": "u0413-025",
+      "page": 413,
+      "kind": "paragraph",
+      "en": "Knowledge engineer: (shows noise spectra as in Figure 15.8) — If the reactivity differs from the expected value, is it possible to say what the possible causes are? Does it also show up in or affect the values of other physical parameters?",
+      "en_sha256": "397bab58e06c5e9e96bf52834b8ba12c8bf279ce0bd41a2b51a0d25841c9c80d",
+      "protected": false
+    },
+    {
+      "id": "u0413-026",
+      "page": 413,
+      "kind": "paragraph",
+      "en": "In response, initially the expert tended to find such questions not very relevant for developing a knowledge system, and came up with counterquestions such as:",
+      "en_sha256": "37e78a498455c2a83b7306b439864ae365f25b0f5518e0b80082fc212b9579d9",
+      "protected": false
+    },
+    {
+      "id": "u0414-001",
+      "page": 414,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0414-002",
+      "page": 414,
+      "kind": "page_number",
+      "en": "397",
+      "en_sha256": "1d2028ddcd746a7ee87dd0739d7435602b77d4908f96e27ebdad57b09aa27b69",
+      "protected": true
+    },
+    {
+      "id": "u0414-003",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0414-004",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "Model State Planning Worksheet PM-2: Cycle 2 Noise-Analysis System",
+      "en_sha256": "a5ea18691efbadb6dd9bb64a8fea558498c49ebb3b65b2492b1ad5188b593523",
+      "protected": false
+    },
+    {
+      "id": "u0414-005",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "Attribute",
+      "en_sha256": "1d289028b79437ae34b23d1191aded02f2c2ce0cb0a0cc7a6b368e3ba357fe68",
+      "protected": false
+    },
+    {
+      "id": "u0414-006",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "Description",
+      "en_sha256": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+      "protected": false
+    },
+    {
+      "id": "u0414-007",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "MODEL NAME",
+      "en_sha256": "c197c583fadd9b8d9fc52e51bfab9a1430742719879b1f8b5c8125fdde704509",
+      "protected": false
+    },
+    {
+      "id": "u0414-008",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "OM-c: Organization model",
+      "en_sha256": "effc5474f271b765e4e3c428f125ca833b9909d0f21c1cc0f952f5b168161dc4",
+      "protected": false
+    },
+    {
+      "id": "u0414-009",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "TM-d: Task model",
+      "en_sha256": "e58905daf94b789224ea2db15f9d434307ca4734886cfd312d3ec4924099b91b",
+      "protected": false
+    },
+    {
+      "id": "u0414-010",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "STATE VARIABLE",
+      "en_sha256": "73d6f197108ecff47f54d76f67204cc3d3d65ff6ce703ccf7c3d7278815966a7",
+      "protected": false
+    },
+    {
+      "id": "u0414-011",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "OM-c: Resources and problems/opportunities components",
+      "en_sha256": "af5db93fda283bfff4eb975be16d95fd7be5a681ccb4c6ea94d69b41f2a96a51",
+      "protected": false
+    },
+    {
+      "id": "u0414-012",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "TM-d: Task goal/value, performance/quality, and resources components",
+      "en_sha256": "137e2ba725692ca887efd1c81faac83075514fb4cebd382ba35ed62d0b7c7ddf",
+      "protected": false
+    },
+    {
+      "id": "u0414-013",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "STATE VALUE",
+      "en_sha256": "22b44e66ededf62d8fb7af6f3250c14bc9c54063e8ae3e1a488a955b769c8d9f",
+      "protected": false
+    },
+    {
+      "id": "u0414-014",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "OM-c: Completed",
+      "en_sha256": "0e945ef5b7aa7561ef1ccfe38b9d71a5f4d9e67a1c1e5a8704b17f84eef67e81",
+      "protected": false
+    },
+    {
+      "id": "u0414-015",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "TM-d: Described",
+      "en_sha256": "400c8708df2fc0ef4341f3dc8135a223fa3a9906f5457b17648e384af3f7d372",
+      "protected": false
+    },
+    {
+      "id": "u0414-016",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "QUALITY METRICS",
+      "en_sha256": "0ca1faa287e22d27357691f24793c2496fc2f246f46cf1a6feea40905569021d",
+      "protected": false
+    },
+    {
+      "id": "u0414-017",
+      "page": 414,
+      "kind": "figure_label",
+      "en": "Knowledge capture (coverage), knowledge usability (effectiveness), functionality (suitability, accuracy); evaluated mainly by differential or comparative analysis",
+      "en_sha256": "23b3dd67d2b70892ab34c953b6a4003fd6a5379c4554fa949c5c4e68dce02f3f",
+      "protected": false
+    },
+    {
+      "id": "u0414-018",
+      "page": 414,
+      "kind": "caption",
+      "en": "Table 15.11 Worksheet PM-2: Cycle 2 planning for the nuclear reactor noise analysis and interpretation system.",
+      "en_sha256": "c2193fe0bd95fdb9f6f6176139b28b1abba553f5f56afbe1315c4e51b12a5a44",
+      "protected": false
+    },
+    {
+      "id": "u0414-019",
+      "page": 414,
+      "kind": "paragraph",
+      "en": "Expert: In what language are you going to implement the system? On a VAX or a PC?",
+      "en_sha256": "06a4a4b74a30c7bb81358bd1bb9add949e1afb68f3e8a4b7c10230b15f454fd0",
+      "protected": false
+    },
+    {
+      "id": "u0414-020",
+      "page": 414,
+      "kind": "paragraph",
+      "en": "This shows — and this is a very general experience, especially in open-ended projects as many knowledge projects are — that expectation management with respect to the various project parties and stakeholders is a crucial activity.",
+      "en_sha256": "e1a838e95dd2b9061115700d3258d6c6ccba6262a5a879a0c6e50143c179d12c",
+      "protected": false
+    },
+    {
+      "id": "u0414-021",
+      "page": 414,
+      "kind": "heading",
+      "en": "15.6.3 Second and Further Project Cycles",
+      "en_sha256": "a8c38bbd12fe4fa5b2e4865de83c152d67a919be7e1994f2d2fb691736939c5d",
+      "protected": false
+    },
+    {
+      "id": "u0414-022",
+      "page": 414,
+      "kind": "paragraph",
+      "en": "The first project cycle concentrated on task-domain content and complexity, as the main risks were perceived to be related to these aspects. Now that these risks were seen to be quite well under control, the second cycle of the noise analysis project focused on the economic cost-benefit aspects. The reason was that, given the technical feasibility established in the first cycle, the main risk was now considered to lie in the danger that the initial estimates of the economic feasibility might be overly crude. Thus, the cycle-2 plan aimed to cater for this by two activities: OM-c, detailing the organization model especially with respect to its problems/opportunities and resources components (see Chapter 3), and TM-d, comparing the envisaged system task model with the capabilities and associated costs of existing commercial systems on the market (see Table 15.11 and Figure 15.10, left). This resulted in a more detailed insight into added value vs. cost of the prospective noise knowledge system.",
+      "en_sha256": "5bfe222a4391e9f58934944bfa7b2d4aef72b6f377e006ce37f8fa17b2f7b883",
+      "protected": false
+    },
+    {
+      "id": "u0414-023",
+      "page": 414,
+      "kind": "paragraph",
+      "en": "The results of the second cycle were not unequivocal. A market study done by an external company indicated the potential for significant savings on a worldwide basis. It was also clear, however, that national interests and political issues related to nuclear energy were a complicating factor, difficult to quantify in financial terms. Visits of the knowledge engineer to potential end users revealed some, not unexpected, reluctance to change existing work procedures and habits, as well as some, again not unexpected, differences in",
+      "en_sha256": "fb579bfc711e762ea5ef07dcadab9b51c16d3f45f2cc1a10598db5c5cd5d1aba",
+      "protected": false
+    },
+    {
+      "id": "u0415-001",
+      "page": 415,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0415-002",
+      "page": 415,
+      "kind": "page_number",
+      "en": "398",
+      "en_sha256": "188c1fdca79d927f6e812133173fc41d3a4e57074de521020274caa9bb29af7d",
+      "protected": true
+    },
+    {
+      "id": "u0415-003",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "KM-b",
+      "en_sha256": "45200c4c8aae1f75504f186643adf3888e7b2069d6694671282aa00a9aa750c6",
+      "protected": false
+    },
+    {
+      "id": "u0415-004",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "KM-d",
+      "en_sha256": "8ffd88cec98585efe6b31c3695fcf766a78fa0433b8c12c2deb0c6ea121874a5",
+      "protected": false
+    },
+    {
+      "id": "u0415-005",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "20",
+      "en_sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+      "protected": true
+    },
+    {
+      "id": "u0415-006",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "20",
+      "en_sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+      "protected": true
+    },
+    {
+      "id": "u0415-007",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "KM-c",
+      "en_sha256": "63c1db3e07902c647e5071146da50391f70f0688275bb60c15b678f99c630561",
+      "protected": false
+    },
+    {
+      "id": "u0415-008",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "KM-e",
+      "en_sha256": "f128d3feb6a681434b84f25387827d352def0c1864bd5151aa50dda9517e4570",
+      "protected": false
+    },
+    {
+      "id": "u0415-009",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "OM-c",
+      "en_sha256": "0b826b0db07a3ce2252a27dcd334f2dfaaa9c476e7e7c9e9b6f1856c2edab65f",
+      "protected": false
+    },
+    {
+      "id": "u0415-010",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "20",
+      "en_sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+      "protected": true
+    },
+    {
+      "id": "u0415-011",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "20",
+      "en_sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+      "protected": true
+    },
+    {
+      "id": "u0415-012",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "40",
+      "en_sha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+      "protected": true
+    },
+    {
+      "id": "u0415-013",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "DM",
+      "en_sha256": "6a3aea19761ac8238e4e1d298f15207fe12375f13cb79dfba243aabed36163ca",
+      "protected": false
+    },
+    {
+      "id": "u0415-014",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "TM-d",
+      "en_sha256": "9a9f6ce7b81750cdaece9439e68229b2271317e304c62d0c70b5ef610ff3474a",
+      "protected": false
+    },
+    {
+      "id": "u0415-015",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "40",
+      "en_sha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+      "protected": true
+    },
+    {
+      "id": "u0415-016",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "10",
+      "en_sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+      "protected": true
+    },
+    {
+      "id": "u0415-017",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "time",
+      "en_sha256": "336074805fc853987abe6f7fe3ad97a6a6f3077a16391fec744f671a015fbd7e",
+      "protected": false
+    },
+    {
+      "id": "u0415-018",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "time",
+      "en_sha256": "336074805fc853987abe6f7fe3ad97a6a6f3077a16391fec744f671a015fbd7e",
+      "protected": false
+    },
+    {
+      "id": "u0415-019",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "CYCLE-2",
+      "en_sha256": "5c8bb6d40e0e96997a39e43026f757bcaa37015814fe5c0e5d883feed80250e6",
+      "protected": false
+    },
+    {
+      "id": "u0415-020",
+      "page": 415,
+      "kind": "figure_label",
+      "en": "CYCLE-3",
+      "en_sha256": "60983e324b2c90763d6bee390d0331be77a0696aacb6cef35d92dbcd27e7acd1",
+      "protected": false
+    },
+    {
+      "id": "u0415-021",
+      "page": 415,
+      "kind": "caption",
+      "en": "Figure 15.10 Gantt charts of the second (left) and third (right) cycles of the noise-analysis project planning. For an explanation of the activities, see the text.",
+      "en_sha256": "8ac1724a7399f6509e2dffd89542591a35a0cba14a632f7f96c41ac410aa6801",
+      "protected": false
+    },
+    {
+      "id": "u0415-022",
+      "page": 415,
+      "kind": "paragraph",
+      "en": "attitudes between engineers on the work floor and their managers. The comparison with existing commercial systems indicated a quite clear ceiling cost of the knowledge system of some tens of thousands of dollars (a figure which was estimated to be achievable). Furthermore, gradually it became clear that there was some commercial potential in industrial sectors other than nuclear energy, such as the offshore business. Overall, a moderate further investment in noise knowledge systems was considered to be justified.",
+      "en_sha256": "5f215c1ea67f631f0c7e399f7c9c3ffe00ee5e5a0e75b7897e65bb12038ad788",
+      "protected": false
+    },
+    {
+      "id": "u0415-023",
+      "page": 415,
+      "kind": "paragraph",
+      "en": "Next, the third project cycle again focused more on domain-knowledge content: the main risk seen was to ensure that the delicate and rather technical aspects of this domain could indeed be adequately converted into forms and rules suitable for computer treatment. Accordingly, the cycle-3 plan concentrated on filling in the various components of the knowledge and design models, as seen in Figure 15.10 (right). Here, the activities defined were KM-b: describe the assessment task instances in both cases; KM-c: describe the related inference structures; KM-d/e: describe/complete the domain models in the domain layer of the knowledge model; DM: identify ensuing architecture, platform, and application design decisions (cf. Chapter 11).",
+      "en_sha256": "f18fa5a12e52abdd98d702095ecc75943111fe7ad588f930df1be8e5259f4631",
+      "protected": false
+    },
+    {
+      "id": "u0415-024",
+      "page": 415,
+      "kind": "paragraph",
+      "en": "These activities involved some significant technical effort, but did not lead to any unexpected surprises. As the focus was on domain-knowledge content, a regular contact with the noise-analysis expert group was maintained to ensure the quality of the work. From the third cycle onward, the project life cycle became rather predictable, and could be more and more managed in the waterfall form discussed early in this Chapter. For the implementation of the noise knowledge system, it appeared that any standard rule-based software architecture and environment was suitable, with a characteristic size of several dozens of rules for a single application.",
+      "en_sha256": "164e1c4e4d1b0ce53682103701767fe2a4922b4f05d7f6b1579e60084ee31ac6",
+      "protected": false
+    },
+    {
+      "id": "u0416-001",
+      "page": 416,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0416-002",
+      "page": 416,
+      "kind": "page_number",
+      "en": "399",
+      "en_sha256": "0f78540965a86402578f8188c826c1cb6c7ddcb608ae3a3201e532c7cacb6ce3",
+      "protected": true
+    },
+    {
+      "id": "u0416-003",
+      "page": 416,
+      "kind": "heading",
+      "en": "15.6.4 Reflections and Lessons Learned",
+      "en_sha256": "ca1472ca1f3729d3656205fd2c5ad896534887dab6a61605ec24eb6ee8c0b26a",
+      "protected": false
+    },
+    {
+      "id": "u0416-004",
+      "page": 416,
+      "kind": "paragraph",
+      "en": "The project case study described above is, we believe, quite typical of many knowledge projects. Especially in the initial stages, the project manager has to deal with a lot of unknown or uncertain factors. Here, not even the task type and complexity of the application were really clear in advance. In fact, it was taken into account that review of the first cycle could well lead to the recommendation to stop the project, because the task appears too complex for an information system.",
+      "en_sha256": "40f4eb50afdea2b5454b28260373cc76d4bb5a8951185f9568d05757336882eb",
+      "protected": false
+    },
+    {
+      "id": "u0416-005",
+      "page": 416,
+      "kind": "paragraph",
+      "en": "These elements of uncertainty present a compelling case for a flexible and configurable project management approach, as the proposed CommonKADS version of the risk-based spiral model. Even a superficial look at the case study reveals that it leads to a clearly nonwaterfall project. In knowledge projects, iterative elements must be built in by design, often in the course of the learning process itself. Further testimony to this is to imagine what the project plan would have looked like if outcomes of a previous cycle had been slightly different (for example, more or less complexity of the task, more or less optimistic economic feasibility estimates, etc.).",
+      "en_sha256": "149db3533636c9c4a59dd0ba796c7f7bbba48b805bee40f0a8ce817fd0349e19",
+      "protected": false
+    },
+    {
+      "id": "u0416-006",
+      "page": 416,
+      "kind": "paragraph",
+      "en": "The case study also emphasizes the importance of analyzing the business and organizational aspects of knowledge-system development and introduction. These aspects are often underestimated by computer scientists and software engineers, who tend to have a bias and preference for the content-related technical aspects. Then, the danger is often poor handling of what we have called expectation management of end users and customers. Managers, marketers and persons with a background in business administration are often more sensitive to these aspects. For them, a common pitfall is often a limited appreciation of the technical aspects of a knowledge project. As hinted at in the case study, a reasonable technical competence is needed to make adequate economic and marketing forecasts, at least in a second, more refined round of the project spiral.",
+      "en_sha256": "4fb0d7ea18ce01dea85927f406d6fafd70fde298ad57412f60183128b14e21ed",
+      "protected": false
+    },
+    {
+      "id": "u0416-007",
+      "page": 416,
+      "kind": "paragraph",
+      "en": "Sometimes, there can be unanticipated positive surprises. Reactor noise analysis and housing application or credit card fraud assessment are obviously very disparate domains. Nevertheless, it turned out that the assessment task template, originally developed in financial and policy applications, could be reused in this highly technical noise analysis domain. Such a finding is gratifying: something a project team can hope for, strive for, but never plan for. It is a showcase for the unexpectedly wide range and potential of generic and reusable models we have argued for at several places in this book. It also points to a personal quality of good knowledge project managers: to be able to surf good project waves even if you did not expect them — as if you expected them.",
+      "en_sha256": "176e22f2223ccabd44200d8b49ac9a4da3eed0767077ad72a2a2ceeab9d82263",
+      "protected": false
+    },
+    {
+      "id": "u0416-008",
+      "page": 416,
+      "kind": "heading",
+      "en": "15.7 How Not to Manage a Knowledge-System Project",
+      "en_sha256": "27a9ca57febbe435823154762273cbfe9c600ff182a1143907f76dc7bc32f384",
+      "protected": false
+    },
+    {
+      "id": "u0416-009",
+      "page": 416,
+      "kind": "paragraph",
+      "en": "To end this chapter, it would be useful to summarize lessons and guidelines for good project management. In contrast, however, it may be even more illuminating and memorable to show — based on true stories and many years of practical experience! — what to do as a",
+      "en_sha256": "361b7085502694a71c05f82a704e511b458df82205aeab49c1b2cc0fee766898",
+      "protected": false,
+      "continuation_to": "u0417-003"
+    },
+    {
+      "id": "u0417-001",
+      "page": 417,
+      "kind": "running_header",
+      "en": "Chapter 15",
+      "en_sha256": "ff0168b52817862d689dd532d368e0c71c7928fd9e1acc8450ed2c6c30484195",
+      "protected": false
+    },
+    {
+      "id": "u0417-002",
+      "page": 417,
+      "kind": "page_number",
+      "en": "400",
+      "en_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94",
+      "protected": true
+    },
+    {
+      "id": "u0417-003",
+      "page": 417,
+      "kind": "paragraph",
+      "en": "project manager if you want to head for disaster in your knowledge project. Here, then, are some (only some!) of our recipes for failure:",
+      "en_sha256": "d106e39fbd5540bfc66cec2b07b5fa00a1b17f0a5338aac30cd4d9246019b9cb",
+      "protected": false,
+      "continuation_from": "u0416-009"
+    },
+    {
+      "id": "u0417-004",
+      "page": 417,
+      "kind": "paragraph",
+      "en": "1. One of the tedious aspects of being a project manager is that you have to balance the different, and often conflicting, interests of outside stakeholders such as clients, users, experts, and department managers. This is extremely time-consuming and slows down the technical progress of your project. So the best strategy is not to waste too much time on these stakeholders. Since they usually are ignorant about knowledge systems, they are not of much help to you anyway.",
+      "en_sha256": "cdff8e3d434f4ac977b6695c894b49973e7593f10017be58fa8aa2614c070f2f",
+      "protected": false
+    },
+    {
+      "id": "u0417-005",
+      "page": 417,
+      "kind": "paragraph",
+      "en": "2. Cautious project managers live by so-called 80-20 rules. For example, 80% of the system functionality can often be delivered with only 20% of the project budget, while the final 20% of functionality consumes the remaining 80% of the budget. Such rules are used to argue in favor of modest improvements in the degree of automation. You, on the other hand, will of course make the real difference. So, go for the full 100%. If you cannot think big, you will never act big.",
+      "en_sha256": "14f0e74db0465cf2f39644275c173f5e6d9d6a6332624640348c020136fcdc38",
+      "protected": false
+    },
+    {
+      "id": "u0417-006",
+      "page": 417,
+      "kind": "paragraph",
+      "en": "3. Knowledge projects are often viewed by outsiders as innovative, sometimes complex and risky. This may lead to some resistance. To overcome this, you as a project manager have to sell the project well. Do this by introducing high ambitions and expectations from all stakeholders right from the start. In this era of business process redesign, one must go for quantum leaps of improvement, not limited steps. After all, as a project manager you will be remembered only for a big success, not for a number of small ones. (The drawback to this strategy is that you may also be remembered for a big mistake.)",
+      "en_sha256": "30d078a7fa38c71d7bd6430b8b3a2dec71847e0d32b66969f3039d662bc62076",
+      "protected": false
+    },
+    {
+      "id": "u0417-007",
+      "page": 417,
+      "kind": "paragraph",
+      "en": "4. The power, image, and position of a project manager within an organization in practice depends on the budget he controls. This is why a spiral approach is not adequate: the danger is that you get your budget only in portions cycle by cycle, and that each time you have to make a case for it based on results. To improve your status in the organization, you will be better off by going for one big budget right at the start, based on big expectations.",
+      "en_sha256": "36cc29b3e1b1910e5f67744d46e43426b313b7661e6afbace927f3009a294f2e",
+      "protected": false
+    },
+    {
+      "id": "u0417-008",
+      "page": 417,
+      "kind": "paragraph",
+      "en": "5. We are happy to include some more real-life recipes for disaster from you... Of course, the above “guidelines” are meant in an ironic way. This helps, we hope, to get the message across about careful project management: because situations as indicated here are not only Dilbert-like cartoons but regrettably do really happen in projects.",
+      "en_sha256": "1cd3de5cb6cf565421a447aa3ae71fc5eb4e5ce16bdc3f5004ab1d825c0af591",
+      "protected": false
+    },
+    {
+      "id": "u0417-009",
+      "page": 417,
+      "kind": "heading",
+      "en": "15.8 Bibliographical Notes and Further Reading",
+      "en_sha256": "9952087b195ba0286ef7e152d9cf2eeeaca4e2ca582a6d900c52ac3d56c44e65",
+      "protected": false
+    },
+    {
+      "id": "u0417-010",
+      "page": 417,
+      "kind": "paragraph",
+      "en": "A classic and still useful text on the economic aspects of the software life cycle and its planning is Boehm (1981). The spiral life-cycle model was first proposed in Boehm (1988). The CommonKADS adaptation of this, including the state-based project management approach, was developed in the KADS-II project (see the reports at the CommonKADS web-site). A recent, concise student text on software project management is Ricketts (1998). Related risk analysis is extensively treated in Hall (1998). System project management",
+      "en_sha256": "237cf3d1d0bcaab4226848d9f3ef4cd96a84702e6bae08540fdcbea1d4e278eb",
+      "protected": false,
+      "continuation_to": "u0418-003"
+    },
+    {
+      "id": "u0418-001",
+      "page": 418,
+      "kind": "running_header",
+      "en": "Project Management",
+      "en_sha256": "58a34ff5ee9e7f084176d046f3d4a097c840081442ce8ad5fc9c2982fd59c3b5",
+      "protected": false
+    },
+    {
+      "id": "u0418-002",
+      "page": 418,
+      "kind": "page_number",
+      "en": "401",
+      "en_sha256": "dcaadad1cfce437735b81ab025f776e5857e48558c47f6960e6a5f2595664a85",
+      "protected": true
+    },
+    {
+      "id": "u0418-003",
+      "page": 418,
+      "kind": "paragraph",
+      "en": "procedures are often a formal element in quality management systems in organizations (Peratec 1994). As pointed out in this chapter, the CommonKADS suite of aspect models constitutes a comprehensive approach to knowledge-oriented requirements engineering that includes the upfront stages before system specification. For techniques useful in the very early stages, see also Chapter 8 on knowledge elicitation. For knowledge managers and related business consultancy, Scott-Morgan (1994) is recommended additional reading. A recent good practice guide on software requirements engineering in general is Sommerville (1997). The work described in the case study was carried out by Sjaak Kaandorp at ECN.",
+      "en_sha256": "a68471b28e87295901e577f72c161a51ad8b006bb5e0a6be88aaaa886ae251c9",
+      "protected": false,
+      "continuation_from": "u0417-010"
+    },
+    {
+      "id": "u0420-001",
+      "page": 420,
+      "kind": "heading",
+      "en": "Appendix: Knowledge-Model Language",
+      "en_sha256": "64b36d522a6d6198fc077b6a3e3df777c91add1d56350bbeec1f848551cbdf64",
+      "protected": false
+    },
+    {
+      "id": "u0420-002",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "This appendix contains detailed information about the CommonKADS language for specifying knowledge models. Section A.2 contains a full specification of the knowledge-model language using a BNF notation. Section A.3 contains the full knowledge model for the housing application (see Chapter 10).",
+      "en_sha256": "342bdf588f1714b2351498924f19d7423285206ed42241d69a6cb878e1029a0f",
+      "protected": false
+    },
+    {
+      "id": "u0420-003",
+      "page": 420,
+      "kind": "heading",
+      "en": "A.1 Language Conventions",
+      "en_sha256": "a9f4555af38976c002fb1bf7ade050cca65adba342632cfa3dab96b3311d933b",
+      "protected": false
+    },
+    {
+      "id": "u0420-004",
+      "page": 420,
+      "kind": "heading",
+      "en": "A.1.1 Syntactic Conventions",
+      "en_sha256": "d09b526024f66f02c582f99b2ea75413103e71b7505459cfc7f08c0dd12afe92",
+      "protected": false
+    },
+    {
+      "id": "u0420-005",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "The conventions used in the syntax specification. are listed in Table A.1.",
+      "en_sha256": "a148570da6ee675ba0189dd5f77c3d1562b03aa133e6d8006d774bbbad75634c",
+      "protected": false
+    },
+    {
+      "id": "u0420-006",
+      "page": 420,
+      "kind": "heading",
+      "en": "A.1.2 Low-Level Syntax",
+      "en_sha256": "b2779291c28ae76ca7ad103faa177619d1e17c088ad2093d3ee215b9069d8eea",
+      "protected": false
+    },
+    {
+      "id": "u0420-007",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "Comments Comments are not formally part of the syntax of CML. Comments follow the C style: initiate a comment with /* and terminate with */. Comments can appear anywhere between the symbols of the CML syntax.",
+      "en_sha256": "67c5d44bdca19f5d669d11ad5ca81a16ef3b9dc2365b2245913f8217c8df2f43",
+      "protected": false
+    },
+    {
+      "id": "u0420-008",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "Names The most frequently occurring low-level construct is a name. CML defines a name to start with a letter followed by letters, digits, hyphens, and underbars in an arbitrary order. If additional characters are required in a name, the entire name must be embedded in single quotes. For example, the concept Monster of Loch Ness is defined as follows:",
+      "en_sha256": "6bafddebac85f7de916610a443268fa276cf8541fcaa2c892d5ab3ce66431381",
+      "protected": false
+    },
+    {
+      "id": "u0420-009",
+      "page": 420,
+      "kind": "code",
+      "en": "CONCEPT ’Monster of Loch Ness’;\n...\nEND CONCEPT ’Monster of Loch Ness’;",
+      "en_sha256": "5a1416cf3f9eeeb0c0434644dbf4e99d107c993d5df8ed6232c4f8d890e4547b",
+      "protected": true
+    },
+    {
+      "id": "u0420-010",
+      "page": 420,
+      "kind": "paragraph",
+      "en": "What a name refers to is suggested by the convention Construct-name, where Construct is the type of thing the name denotes. The CML parser will take this rather literally, if the parser encounters a Concept-name, it will create a concept of the given name if it did not already exist.",
+      "en_sha256": "083d339c653acc2c230c30010ab48f4dd49e8099caca91b032077b7e14848e4a",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0421-003",
+      "page": 421,
+      "en": "X ::= Y",
+      "context_only": true
+    },
+    {
+      "id": "u0421-004",
+      "page": 421,
+      "en": "The syntax of X (a nonterminal) is defined by Y.",
+      "context_only": true
+    }
+  ]
+}

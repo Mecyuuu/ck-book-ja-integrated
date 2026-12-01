@@ -1,0 +1,162 @@
+[
+  {
+    "en": "differential",
+    "ja": "鑑別候補群",
+    "definition_ja": "診断過程で現在有効な仮説の集合を表す知識ロール。鑑別という活動そのものではなく、候補集合を指す。",
+    "source_pdf_pages": [
+      125
+    ]
+  },
+  {
+    "en": "expected finding",
+    "ja": "予期される所見",
+    "definition_ja": "仮説が真である場合に予測され、実際の所見と比較される所見のロール。",
+    "source_pdf_pages": [
+      126,
+      127,
+      128,
+      132
+    ]
+  },
+  {
+    "en": "actual finding",
+    "ja": "実際の所見",
+    "definition_ja": "観測や外部エージェントから実際に得られ、予期される所見と比較される所見のロール。",
+    "source_pdf_pages": [
+      126,
+      127,
+      128,
+      132
+    ]
+  },
+  {
+    "en": "evidence",
+    "ja": "証拠",
+    "definition_ja": "診断過程で得られた観測をまとめ、仮説や故障カテゴリを裏付ける知識ロール。",
+    "source_pdf_pages": [
+      125,
+      129,
+      131,
+      132
+    ]
+  },
+  {
+    "en": "fault category",
+    "ja": "故障カテゴリ",
+    "definition_ja": "診断タスクが出力する故障の分類先を、領域から独立して表す機能的ロール。",
+    "source_pdf_pages": [
+      129,
+      131,
+      132
+    ]
+  },
+  {
+    "en": "primitive task",
+    "ja": "基本タスク",
+    "definition_ja": "それ以上ほかのタスクへ分解せず、推論や伝達関数などの末端機能へ直接分解するタスク。",
+    "source_pdf_pages": [
+      129,
+      130
+    ]
+  },
+  {
+    "en": "composite task",
+    "ja": "複合タスク",
+    "definition_ja": "ほかのタスクへ分解されるタスク。基本タスクとの区別で用いる。",
+    "source_pdf_pages": [
+      129
+    ]
+  },
+  {
+    "en": "function-data decoupling",
+    "ja": "機能とデータの分離",
+    "definition_ja": "知識ロールを介して機能と領域データとの直接の結び付きを避け、機能の再利用を可能にする構成。",
+    "source_pdf_pages": [
+      123
+    ]
+  },
+  {
+    "en": "metatype",
+    "ja": "メタ型",
+    "definition_ja": "知識モデルの記述言語そのものの要素を指すカテゴリ。領域内の型と区別する。",
+    "source_pdf_pages": [
+      135
+    ]
+  },
+  {
+    "en": "design pattern",
+    "ja": "デザインパターン",
+    "definition_ja": "オブジェクト指向分析で用いられる再利用可能な設計のパターン。本書では知識集約型タスクのタスクテンプレートとの類似が論じられる。",
+    "source_pdf_pages": [
+      141
+    ]
+  },
+  {
+    "en": "decision class",
+    "ja": "決定クラス",
+    "definition_ja": "評価タスクがケースを特徴付けるための出力クラス。融資の可・否・追加情報が必要などを表す。",
+    "source_pdf_pages": [
+      143
+    ]
+  },
+  {
+    "en": "discrepancy class",
+    "ja": "逸脱クラス",
+    "definition_ja": "監視タスクの出力として、システムの正常な振る舞いからの逸脱を分類するクラス。",
+    "source_pdf_pages": [
+      143
+    ]
+  },
+  {
+    "en": "skeletal design",
+    "ja": "設計の骨格",
+    "definition_ja": "構成設計の知識として利用する、設計の基本的な骨格。表6.2では構成要素、制約、選好とともに挙げられる。",
+    "source_pdf_pages": [
+      144
+    ]
+  },
+  {
+    "en": "creative design",
+    "ja": "創造的設計",
+    "definition_ja": "設計対象の構成要素自体を創造する設計。すべての構成要素が事前定義される構成設計との対比で用いる。",
+    "source_pdf_pages": [
+      144
+    ]
+  },
+  {
+    "en": "retrodiction",
+    "ja": "遡及予測",
+    "definition_ja": "未来の状態を構成する予測とは逆に、過去について推定するもの。本文はビッグバン理論を例に挙げる。",
+    "source_pdf_pages": [
+      144
+    ]
+  },
+  {
+    "en": "data-flow diagram",
+    "ja": "データフロー図",
+    "definition_ja": "機能とデータの流れを図で表す記法。本文ではDFDと略し、推論構造との違いを論じる。",
+    "source_pdf_pages": [
+      123,
+      124,
+      127,
+      128,
+      129
+    ]
+  },
+  {
+    "en": "invariant",
+    "ja": "不変条件",
+    "definition_ja": "処理仕様を宣言的に表す際に用いられる、変化せず成立すべき条件。",
+    "source_pdf_pages": [
+      122
+    ]
+  },
+  {
+    "en": "process specification",
+    "ja": "処理仕様",
+    "definition_ja": "各末端機能の処理を、手続き的または宣言的に記述する仕様。",
+    "source_pdf_pages": [
+      122
+    ]
+  }
+]

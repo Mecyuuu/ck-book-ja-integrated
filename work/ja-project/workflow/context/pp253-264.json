@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp253-264",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0251-019",
+      "page": 251,
+      "kind": "paragraph",
+      "en": "For the control specification of the submit-the-bid transaction in worksheet CM-2, we now use the pseudocode format as presented in Table 9.1. The specification is shown in Figure 9.10.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0251-020",
+      "page": 251,
+      "kind": "paragraph",
+      "en": "In multiagent systems, transactions related to task adoption and delegation come into play. In contrast, conventional knowledge systems that have an advisory function (e.g., assessment of housing applications, or diagnosis of technical systems) are characterized by the fact that most communication refers to basic information exchange. Core information objects are either simply provided or delivered (INFORM message type), or exchanged through a question-and-answer pattern (ASK/REPLY communication types). Supporting information items such as help and explanation texts belong to a different type, however. Since such items are only presented as an open option to the user, the related support item messages are typically of the OFFER communication type. Hence, for intelligent multiagent systems we indeed need a richer repertoire in communication modelling.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0252-042",
+      "page": 252,
+      "kind": "caption",
+      "en": "Table 9.6 Worksheet CM-2: The submit-the-bid messages and their communication types in the Homebots system.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0265-034",
+      "page": 265,
+      "kind": "caption",
+      "en": "Table 10.5 Worksheet OM-4: Knowledge assets.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0265-035",
+      "page": 265,
+      "kind": "heading",
+      "en": "10.3.4 OM-5: Judging Feasibility",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0265-036",
+      "page": 265,
+      "kind": "paragraph",
+      "en": "In the final worksheet OM-5 we indicate the feasibility of potential solutions for perceived organizational problems. The worksheet for the housing application describes the feasibility of the solution we proposed in worksheet OM-1, namely automating the application-assessment task plus retraining staff. When discussing business feasibility it is often dangerous to expect large paybacks in terms of cost reduction. Even if a system saves labor effort, it might well be that from a social perspective it will be impossible to fire people. It is usually more realistic to use the knowledge system for quality improvement.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

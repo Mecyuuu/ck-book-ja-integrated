@@ -1,0 +1,758 @@
+{
+  "packet_id": "pp409-420",
+  "stage": "final_proofreading",
+  "status": "complete",
+  "agent": "/root/restore_final_proof",
+  "source_path": "corpus/packets/pages-409-420-compact.json",
+  "source_hash": "40b4d2e14b6f78f1b2ac6756fa60af50069e5ab260f26c091553b15e42bcd21c",
+  "source_full_path": "corpus/packets/pages-409-420.json",
+  "source_full_hash": "a4d9f8b1e7997c890fc0fb8a12b88bdb593fd97cae4037a0c0e8f9a179955152",
+  "source_corpus_hash": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "revised_hash": "7285c33c3745b9a432169f9d8ceb8799d1d28f1ca74716d76b4e829692caab56",
+  "final_hash": "5fcff5fb43e708d7c9b5d10e1fabc7e6df927a7e099799f99b6a5bd1a20c2e4a",
+  "source_review_path": "reviews/source/pp409-420.json",
+  "source_review_hash": "285ef4efd3e6f3ddeeab16e8ba5332e6c33f2a71f791511f6bc44eb6109c4ca1",
+  "independence": {
+    "draft_author": "/root",
+    "source_reviewer": "/root/review_031_034",
+    "final_reviewer": "/root/restore_final_proof",
+    "different_from_both": true
+  },
+  "reviewed_ids": [
+    "u0409-001",
+    "u0409-002",
+    "u0409-003",
+    "u0409-004",
+    "u0409-005",
+    "u0409-006",
+    "u0409-007",
+    "u0409-008",
+    "u0409-009",
+    "u0409-010",
+    "u0409-011",
+    "u0409-012",
+    "u0409-013",
+    "u0409-014",
+    "u0409-015",
+    "u0410-001",
+    "u0410-002",
+    "u0410-003",
+    "u0410-004",
+    "u0410-005",
+    "u0410-006",
+    "u0410-007",
+    "u0410-008",
+    "u0410-009",
+    "u0410-010",
+    "u0410-011",
+    "u0410-012",
+    "u0410-013",
+    "u0410-014",
+    "u0410-015",
+    "u0410-016",
+    "u0410-017",
+    "u0410-018",
+    "u0410-019",
+    "u0410-020",
+    "u0410-021",
+    "u0410-022",
+    "u0410-023",
+    "u0410-024",
+    "u0410-025",
+    "u0411-001",
+    "u0411-002",
+    "u0411-003",
+    "u0411-004",
+    "u0411-005",
+    "u0411-006",
+    "u0411-007",
+    "u0411-008",
+    "u0411-009",
+    "u0411-010",
+    "u0411-011",
+    "u0411-012",
+    "u0411-013",
+    "u0411-014",
+    "u0411-015",
+    "u0411-016",
+    "u0411-017",
+    "u0411-018",
+    "u0411-019",
+    "u0411-020",
+    "u0411-021",
+    "u0411-022",
+    "u0411-023",
+    "u0411-024",
+    "u0411-025",
+    "u0411-026",
+    "u0411-027",
+    "u0411-028",
+    "u0411-029",
+    "u0411-030",
+    "u0411-031",
+    "u0411-032",
+    "u0412-001",
+    "u0412-002",
+    "u0412-003",
+    "u0412-004",
+    "u0412-005",
+    "u0412-006",
+    "u0412-007",
+    "u0412-008",
+    "u0412-009",
+    "u0412-010",
+    "u0412-011",
+    "u0412-012",
+    "u0412-013",
+    "u0412-014",
+    "u0412-015",
+    "u0412-016",
+    "u0412-017",
+    "u0412-018",
+    "u0412-019",
+    "u0412-020",
+    "u0412-021",
+    "u0412-022",
+    "u0412-023",
+    "u0412-024",
+    "u0412-025",
+    "u0412-026",
+    "u0412-027",
+    "u0412-028",
+    "u0413-001",
+    "u0413-002",
+    "u0413-003",
+    "u0413-004",
+    "u0413-005",
+    "u0413-006",
+    "u0413-007",
+    "u0413-008",
+    "u0413-009",
+    "u0413-010",
+    "u0413-011",
+    "u0413-012",
+    "u0413-013",
+    "u0413-014",
+    "u0413-015",
+    "u0413-016",
+    "u0413-017",
+    "u0413-018",
+    "u0413-019",
+    "u0413-020",
+    "u0413-021",
+    "u0413-022",
+    "u0413-023",
+    "u0413-024",
+    "u0413-025",
+    "u0413-026",
+    "u0414-001",
+    "u0414-002",
+    "u0414-003",
+    "u0414-004",
+    "u0414-005",
+    "u0414-006",
+    "u0414-007",
+    "u0414-008",
+    "u0414-009",
+    "u0414-010",
+    "u0414-011",
+    "u0414-012",
+    "u0414-013",
+    "u0414-014",
+    "u0414-015",
+    "u0414-016",
+    "u0414-017",
+    "u0414-018",
+    "u0414-019",
+    "u0414-020",
+    "u0414-021",
+    "u0414-022",
+    "u0414-023",
+    "u0415-001",
+    "u0415-002",
+    "u0415-003",
+    "u0415-004",
+    "u0415-005",
+    "u0415-006",
+    "u0415-007",
+    "u0415-008",
+    "u0415-009",
+    "u0415-010",
+    "u0415-011",
+    "u0415-012",
+    "u0415-013",
+    "u0415-014",
+    "u0415-015",
+    "u0415-016",
+    "u0415-017",
+    "u0415-018",
+    "u0415-019",
+    "u0415-020",
+    "u0415-021",
+    "u0415-022",
+    "u0415-023",
+    "u0415-024",
+    "u0416-001",
+    "u0416-002",
+    "u0416-003",
+    "u0416-004",
+    "u0416-005",
+    "u0416-006",
+    "u0416-007",
+    "u0416-008",
+    "u0416-009",
+    "u0417-001",
+    "u0417-002",
+    "u0417-003",
+    "u0417-004",
+    "u0417-005",
+    "u0417-006",
+    "u0417-007",
+    "u0417-008",
+    "u0417-009",
+    "u0417-010",
+    "u0418-001",
+    "u0418-002",
+    "u0418-003",
+    "u0420-001",
+    "u0420-002",
+    "u0420-003",
+    "u0420-004",
+    "u0420-005",
+    "u0420-006",
+    "u0420-007",
+    "u0420-008",
+    "u0420-009",
+    "u0420-010"
+  ],
+  "reviewed_unit_count": 205,
+  "read_evidence": [
+    {
+      "pages": [
+        409,
+        410
+      ],
+      "reviewed_ids": [
+        "u0409-001",
+        "u0409-002",
+        "u0409-003",
+        "u0409-004",
+        "u0409-005",
+        "u0409-006",
+        "u0409-007",
+        "u0409-008",
+        "u0409-009",
+        "u0409-010",
+        "u0409-011",
+        "u0409-012",
+        "u0409-013",
+        "u0409-014",
+        "u0409-015",
+        "u0410-001",
+        "u0410-002",
+        "u0410-003",
+        "u0410-004",
+        "u0410-005",
+        "u0410-006",
+        "u0410-007",
+        "u0410-008",
+        "u0410-009",
+        "u0410-010",
+        "u0410-011",
+        "u0410-012",
+        "u0410-013",
+        "u0410-014",
+        "u0410-015",
+        "u0410-016",
+        "u0410-017",
+        "u0410-018",
+        "u0410-019",
+        "u0410-020",
+        "u0410-021",
+        "u0410-022",
+        "u0410-023",
+        "u0410-024",
+        "u0410-025"
+      ],
+      "method": "Every original en, revised ja, notes, preserved_reason and any ja_short individually read and compared. Source figures separately inspected where listed.",
+      "result": "No additional final translation correction required."
+    },
+    {
+      "pages": [
+        411,
+        412
+      ],
+      "reviewed_ids": [
+        "u0411-001",
+        "u0411-002",
+        "u0411-003",
+        "u0411-004",
+        "u0411-005",
+        "u0411-006",
+        "u0411-007",
+        "u0411-008",
+        "u0411-009",
+        "u0411-010",
+        "u0411-011",
+        "u0411-012",
+        "u0411-013",
+        "u0411-014",
+        "u0411-015",
+        "u0411-016",
+        "u0411-017",
+        "u0411-018",
+        "u0411-019",
+        "u0411-020",
+        "u0411-021",
+        "u0411-022",
+        "u0411-023",
+        "u0411-024",
+        "u0411-025",
+        "u0411-026",
+        "u0411-027",
+        "u0411-028",
+        "u0411-029",
+        "u0411-030",
+        "u0411-031",
+        "u0411-032",
+        "u0412-001",
+        "u0412-002",
+        "u0412-003",
+        "u0412-004",
+        "u0412-005",
+        "u0412-006",
+        "u0412-007",
+        "u0412-008",
+        "u0412-009",
+        "u0412-010",
+        "u0412-011",
+        "u0412-012",
+        "u0412-013",
+        "u0412-014",
+        "u0412-015",
+        "u0412-016",
+        "u0412-017",
+        "u0412-018",
+        "u0412-019",
+        "u0412-020",
+        "u0412-021",
+        "u0412-022",
+        "u0412-023",
+        "u0412-024",
+        "u0412-025",
+        "u0412-026",
+        "u0412-027",
+        "u0412-028"
+      ],
+      "method": "Every original en, revised ja, notes, preserved_reason and any ja_short individually read and compared. Source figures separately inspected where listed.",
+      "result": "No additional final translation correction required."
+    },
+    {
+      "pages": [
+        413,
+        414
+      ],
+      "reviewed_ids": [
+        "u0413-001",
+        "u0413-002",
+        "u0413-003",
+        "u0413-004",
+        "u0413-005",
+        "u0413-006",
+        "u0413-007",
+        "u0413-008",
+        "u0413-009",
+        "u0413-010",
+        "u0413-011",
+        "u0413-012",
+        "u0413-013",
+        "u0413-014",
+        "u0413-015",
+        "u0413-016",
+        "u0413-017",
+        "u0413-018",
+        "u0413-019",
+        "u0413-020",
+        "u0413-021",
+        "u0413-022",
+        "u0413-023",
+        "u0413-024",
+        "u0413-025",
+        "u0413-026",
+        "u0414-001",
+        "u0414-002",
+        "u0414-003",
+        "u0414-004",
+        "u0414-005",
+        "u0414-006",
+        "u0414-007",
+        "u0414-008",
+        "u0414-009",
+        "u0414-010",
+        "u0414-011",
+        "u0414-012",
+        "u0414-013",
+        "u0414-014",
+        "u0414-015",
+        "u0414-016",
+        "u0414-017",
+        "u0414-018",
+        "u0414-019",
+        "u0414-020",
+        "u0414-021",
+        "u0414-022",
+        "u0414-023"
+      ],
+      "method": "Every original en, revised ja, notes, preserved_reason and any ja_short individually read and compared. Source figures separately inspected where listed.",
+      "result": "No additional final translation correction required."
+    },
+    {
+      "pages": [
+        415,
+        416
+      ],
+      "reviewed_ids": [
+        "u0415-001",
+        "u0415-002",
+        "u0415-003",
+        "u0415-004",
+        "u0415-005",
+        "u0415-006",
+        "u0415-007",
+        "u0415-008",
+        "u0415-009",
+        "u0415-010",
+        "u0415-011",
+        "u0415-012",
+        "u0415-013",
+        "u0415-014",
+        "u0415-015",
+        "u0415-016",
+        "u0415-017",
+        "u0415-018",
+        "u0415-019",
+        "u0415-020",
+        "u0415-021",
+        "u0415-022",
+        "u0415-023",
+        "u0415-024",
+        "u0416-001",
+        "u0416-002",
+        "u0416-003",
+        "u0416-004",
+        "u0416-005",
+        "u0416-006",
+        "u0416-007",
+        "u0416-008",
+        "u0416-009"
+      ],
+      "method": "Every original en, revised ja, notes, preserved_reason and any ja_short individually read and compared. Source figures separately inspected where listed.",
+      "result": "No additional final translation correction required."
+    },
+    {
+      "pages": [
+        417,
+        418
+      ],
+      "reviewed_ids": [
+        "u0417-001",
+        "u0417-002",
+        "u0417-003",
+        "u0417-004",
+        "u0417-005",
+        "u0417-006",
+        "u0417-007",
+        "u0417-008",
+        "u0417-009",
+        "u0417-010",
+        "u0418-001",
+        "u0418-002",
+        "u0418-003"
+      ],
+      "method": "Every original en, revised ja, notes, preserved_reason and any ja_short individually read and compared. Source figures separately inspected where listed.",
+      "result": "No additional final translation correction required."
+    },
+    {
+      "pages": [
+        419,
+        420
+      ],
+      "reviewed_ids": [
+        "u0420-001",
+        "u0420-002",
+        "u0420-003",
+        "u0420-004",
+        "u0420-005",
+        "u0420-006",
+        "u0420-007",
+        "u0420-008",
+        "u0420-009",
+        "u0420-010"
+      ],
+      "method": "Every original en, revised ja, notes, preserved_reason and any ja_short individually read and compared. Source figures separately inspected where listed.",
+      "result": "No additional final translation correction required."
+    }
+  ],
+  "original_images_checked": [
+    {
+      "page": 409,
+      "file": "tmp/restore-final-proof/page-0409.png",
+      "sha256": "6a6800aca8b0e997baef06dce4f36dfd7d61263e34188439b52ecf4e82e23fc9"
+    },
+    {
+      "page": 410,
+      "file": "tmp/restore-final-proof/page-0410.png",
+      "sha256": "86c56a1bbcc5831a3b81354d3aee17e8384980a4cfe9ebd22c17a064349d9702"
+    },
+    {
+      "page": 411,
+      "file": "tmp/restore-final-proof/page-0411.png",
+      "sha256": "b2320563d15be3123f1e3ac3ebaa5e3a95cd72031155d99a8257b1fc76b40e93"
+    },
+    {
+      "page": 412,
+      "file": "tmp/restore-final-proof/page-0412.png",
+      "sha256": "a9558df28fe59d1be59176b41c214654e71910dc88e5eb72ecf2035fa327058f"
+    },
+    {
+      "page": 413,
+      "file": "tmp/restore-final-proof/page-0413.png",
+      "sha256": "492a939a2503e368ff0086451560472d34f37e3e597cd162abf40f07c49e594d"
+    },
+    {
+      "page": 414,
+      "file": "tmp/restore-final-proof/page-0414.png",
+      "sha256": "a1494e379b9602cfd243bcbb18ad1296b14bd86122322b1d91e78f17531d3434"
+    },
+    {
+      "page": 415,
+      "file": "tmp/restore-final-proof/page-0415.png",
+      "sha256": "c9794552f1728eee7450156c1093a2d49b3e1e1ef915d653052560472c436634"
+    },
+    {
+      "page": 420,
+      "file": "tmp/restore-final-proof/page-0420.png",
+      "sha256": "1170835f3487725cc68313767915cb21fa27704b39e40b2b55ca43edc39e49dc"
+    }
+  ],
+  "changes": [],
+  "unresolved": [],
+  "retained_source_anomalies": [
+    {
+      "id": "u0409-015",
+      "finding": "原本画像にもreactor gives a simple schematicとある。図15.7への黙った置換をせず、既存注記・原綴りを保持。",
+      "translation_blocker": false
+    },
+    {
+      "id": "u0410-003",
+      "finding": "図のpow erspectrum neutrondetectorの抽出空白は注記し、意味は中性子検出器のパワースペクトルとして保持。",
+      "translation_blocker": false
+    },
+    {
+      "id": "u0420-005",
+      "finding": "syntax specification. areの原本句読点異常を注記に保持。",
+      "translation_blocker": false
+    }
+  ],
+  "page_boundary_checks": [
+    {
+      "from": "u0409-015",
+      "to": "u0410-023",
+      "finding": "pumped through the coreを、冷却水は、／炉心を通り…ポンプで送られると接続。"
+    },
+    {
+      "from": "u0410-023",
+      "to": "u0410-024",
+      "finding": "noise that can be measuredの同一文を接続。"
+    },
+    {
+      "from": "u0412-028",
+      "to": "u0413-022",
+      "finding": "複雑すぎないためプロジェクト継続が妥当、という因果を保持。"
+    },
+    {
+      "from": "u0414-023",
+      "to": "u0415-022",
+      "finding": "differences in attitudesの境界を接続。"
+    },
+    {
+      "from": "u0416-009",
+      "to": "u0417-003",
+      "finding": "失敗への皮肉な処方箋の導入を接続、後続5項目を皮肉のまま保持。"
+    },
+    {
+      "from": "u0417-010",
+      "to": "u0418-003",
+      "finding": "System project management proceduresの一文を接続。"
+    }
+  ],
+  "checks": {
+    "all_target_ids_once": true,
+    "every_source_and_revised_unit_read": true,
+    "all_notes_and_preserved_reasons_individually_read": true,
+    "meaning_subjects_negation_conditions_modality_checked": true,
+    "numbers_units_references_checked": true,
+    "numeric_flags_reviewed": [
+      {
+        "id": "u0411-031",
+        "source_numeric_tokens": {
+          "0": 1,
+          "15.9": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        },
+        "final_numeric_tokens": {
+          "0": 1,
+          "15.9": 1,
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "finding": "first/third/second risksの再言及を第1/第3/第2と表記。cycle-0、(1)(2)(3)、表15.9は保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0412-017",
+        "source_numeric_tokens": {
+          "15.9": 1
+        },
+        "final_numeric_tokens": {
+          "15.9": 1,
+          "1": 1
+        },
+        "finding": "first cycleを第1サイクルと表記し、図15.9を保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0413-022",
+        "source_numeric_tokens": {
+          "6": 1
+        },
+        "final_numeric_tokens": {
+          "2": 1,
+          "6": 1
+        },
+        "finding": "Secondを第2にと表記し、第6章を保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0413-023",
+        "source_numeric_tokens": {
+          "15.9": 1
+        },
+        "final_numeric_tokens": {
+          "4": 1,
+          "15.9": 1,
+          "2": 1
+        },
+        "finding": "fourth quadrantとfull second case studyを第4象限、第2の事例研究と表記し、図15.9を保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0414-021",
+        "source_numeric_tokens": {
+          "15.6.3": 1
+        },
+        "final_numeric_tokens": {
+          "15.6.3": 1,
+          "2": 1
+        },
+        "finding": "Secondを第2と表記し、節番号15.6.3を保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0414-022",
+        "source_numeric_tokens": {
+          "2": 1,
+          "3": 1,
+          "15.11": 1,
+          "15.10": 1
+        },
+        "final_numeric_tokens": {
+          "2": 3,
+          "1": 1,
+          "3": 1,
+          "15.11": 1,
+          "15.10": 1
+        },
+        "finding": "first/second cycle、two activitiesを第1/第2サイクル、2つの活動と表記。cycle-2、第3章、表15.11、図15.10を保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0414-023",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "2": 1
+        },
+        "finding": "second cycleを第2サイクルと表記。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0415-021",
+        "source_numeric_tokens": {
+          "15.10": 1
+        },
+        "final_numeric_tokens": {
+          "15.10": 1,
+          "2": 1,
+          "3": 1
+        },
+        "finding": "second/thirdを第2/第3と表記し、左右および図15.10を保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0415-023",
+        "source_numeric_tokens": {
+          "3": 1,
+          "15.10": 1,
+          "11": 1
+        },
+        "final_numeric_tokens": {
+          "3": 2,
+          "15.10": 1,
+          "11": 1
+        },
+        "finding": "third project cycleを第3プロジェクトサイクルと表記。cycle-3、図15.10、第11章を保持。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0415-024",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "3": 1
+        },
+        "finding": "third cycleを第3サイクルと表記。",
+        "status": "verified_number_words_to_digits"
+      },
+      {
+        "id": "u0416-006",
+        "source_numeric_tokens": {},
+        "final_numeric_tokens": {
+          "2": 1
+        },
+        "finding": "second, more refined roundを第2周のより精密な検討と表記。",
+        "status": "verified_number_words_to_digits"
+      }
+    ],
+    "protected_units_source_exact": true,
+    "code_units_source_exact": true,
+    "source_review_changes_rechecked_against_actual_draft_and_revised": true,
+    "frozen_corpus_draft_and_revised_unchanged": true,
+    "terminology_and_concept_relationships_checked": true,
+    "page_boundaries_checked": true,
+    "final_target_html_render_verified": false,
+    "live_browser_tests_performed": false
+  },
+  "summary": {
+    "reviewed_units": 205,
+    "changed_units": 0,
+    "changed_fields": 0,
+    "prior_source_changed_units_rechecked": 47,
+    "prior_source_changes_rechecked": 50,
+    "original_image_pages_checked": 8,
+    "unresolved_translation_issues": 0
+  },
+  "review_scope_note": "Restored checkpoint lacked this final packet. The complete original and revised text were independently reread, including all original source-review corrections, sentence/page continuations and technical figures. No semantic approval is inferred from copying or automated coverage checks. Final HTML geometry/render checks belong to the integration stage.",
+  "completed_at": "2026-12-01T09:54:32.345468+00:00"
+}

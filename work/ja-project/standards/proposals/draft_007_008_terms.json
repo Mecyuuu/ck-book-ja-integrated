@@ -1,0 +1,332 @@
+{
+  "agent": "/root/draft_007_008",
+  "status": "proposed_pending_independent_terminology_review",
+  "basis": "PDF73–96の提供原文。既存glossaryは変更していない。",
+  "terms": [
+    {
+      "en": "explicit knowledge",
+      "ja": "形式知",
+      "definition_ja": "明示的に表現され、書籍・手順などの形で説明や統合の対象になりうる知識。暗黙知との対比で用いる。",
+      "conceptual_category": "knowledge_form",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "tacit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        86,
+        87,
+        88,
+        95
+      ]
+    },
+    {
+      "en": "tacit knowledge",
+      "ja": "暗黙知",
+      "definition_ja": "保有者が明示的に記述しにくく、経験に由来する背景的能力として行為に用いる知識。無意識の側面を含む。",
+      "conceptual_category": "knowledge_form",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "explicit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        86,
+        87,
+        88,
+        91,
+        95
+      ]
+    },
+    {
+      "en": "socialization",
+      "ja": "共同化",
+      "definition_ja": "実際に示すことなどを通じて、暗黙知から暗黙知へ知識を生み出す様式。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "tacit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "tacit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87
+      ]
+    },
+    {
+      "en": "externalization",
+      "ja": "表出化",
+      "definition_ja": "知識集約的な実践を文書や手順に表し、暗黙知を形式知へ変換する様式。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "tacit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "explicit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87,
+        88
+      ]
+    },
+    {
+      "en": "combination",
+      "ja": "連結化",
+      "definition_ja": "異なる形式知の断片を統合し、形式知から形式知へ知識を創造する様式。一般語の組合せとは文脈を区別する。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "explicit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "explicit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87,
+        88
+      ]
+    },
+    {
+      "en": "internalization",
+      "ja": "内面化",
+      "definition_ja": "タスクの実行を通して、意識的に考えずに遂行できる状態に至る、形式知から暗黙知への変換様式。",
+      "conceptual_category": "knowledge_conversion_mode",
+      "relations": [
+        {
+          "type": "transforms_from",
+          "target": "explicit knowledge"
+        },
+        {
+          "type": "transforms_to",
+          "target": "tacit knowledge"
+        }
+      ],
+      "source_pdf_pages": [
+        87,
+        88
+      ]
+    },
+    {
+      "en": "conceptualize",
+      "ja": "概念化",
+      "definition_ja": "組織内の知識を同定し、その強みと弱みを把握する知識管理の活動。知識対象レベルの記述とボトルネック分析を含む。",
+      "conceptual_category": "knowledge_management_activity",
+      "relations": [
+        {
+          "type": "activity_in",
+          "target": "knowledge management cycle"
+        },
+        {
+          "type": "describes",
+          "target": "knowledge object level"
+        }
+      ],
+      "source_pdf_pages": [
+        93,
+        94,
+        96
+      ]
+    },
+    {
+      "en": "reflect",
+      "ja": "省察",
+      "definition_ja": "改善点を特定し、変更を計画する知識管理サイクルの活動。",
+      "conceptual_category": "knowledge_management_activity",
+      "relations": [
+        {
+          "type": "activity_in",
+          "target": "knowledge management cycle"
+        }
+      ],
+      "source_pdf_pages": [
+        93,
+        94
+      ]
+    },
+    {
+      "en": "act",
+      "ja": "行動",
+      "definition_ja": "変更を実施し、改善を監視する知識管理サイクルの活動。",
+      "conceptual_category": "knowledge_management_activity",
+      "relations": [
+        {
+          "type": "activity_in",
+          "target": "knowledge management cycle"
+        }
+      ],
+      "source_pdf_pages": [
+        93,
+        94
+      ]
+    },
+    {
+      "en": "knowledge object level",
+      "ja": "知識対象レベル",
+      "definition_ja": "知識管理の行動が働きかける対象のレベル。知識資産、エージェントまたは組織内のロール、業務プロセスを扱う。管理レベルとの区別であり、型の上下位関係ではない。",
+      "conceptual_category": "management_analysis_level",
+      "relations": [
+        {
+          "type": "managed_by",
+          "target": "knowledge management level"
+        },
+        {
+          "type": "has_component",
+          "target": "knowledge assets"
+        },
+        {
+          "type": "has_component",
+          "target": "agents / organizational roles"
+        },
+        {
+          "type": "has_component",
+          "target": "business processes"
+        }
+      ],
+      "source_pdf_pages": [
+        92,
+        93,
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "en": "knowledge management level",
+      "ja": "知識管理レベル",
+      "definition_ja": "知識を資源として管理し、対象レベルへの行動を開始・実行し、報告や観察によって成果を監視するレベル。",
+      "conceptual_category": "management_analysis_level",
+      "relations": [
+        {
+          "type": "acts_on",
+          "target": "knowledge object level"
+        }
+      ],
+      "source_pdf_pages": [
+        92,
+        93,
+        94,
+        96
+      ]
+    },
+    {
+      "en": "knowledge-value chain",
+      "ja": "知識価値連鎖",
+      "definition_ja": "知識の同定、計画、獲得・開発、配分、利用促進、品質管理・維持、廃棄の各活動を、一貫した全体として捉えたもの。",
+      "conceptual_category": "knowledge_management_framework",
+      "relations": [
+        {
+          "type": "analogy_with",
+          "target": "value chain"
+        }
+      ],
+      "source_pdf_pages": [
+        88,
+        89
+      ]
+    },
+    {
+      "en": "knowledge transfer",
+      "ja": "知識移転",
+      "definition_ja": "ある主体や場所の知識を別の主体や場所で使えるようにする活動。本章では単純な物の受渡しではなく、共有や共同的な再創造を伴うものと説明する。",
+      "conceptual_category": "knowledge_activity",
+      "relations": [
+        {
+          "type": "related_to",
+          "target": "knowledge sharing"
+        }
+      ],
+      "source_pdf_pages": [
+        74,
+        75,
+        79,
+        90,
+        91,
+        92
+      ]
+    },
+    {
+      "en": "knowledge pull",
+      "ja": "知識への需要",
+      "definition_ja": "進行中の応用プロジェクトのニーズを出発点に生じ、知識管理が作り出し維持する、知識を必要とする側からの要請。",
+      "conceptual_category": "knowledge_management_orientation",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "information push"
+        }
+      ],
+      "source_pdf_pages": [
+        91,
+        92
+      ]
+    },
+    {
+      "en": "knowledge logistics",
+      "ja": "知識の物流",
+      "definition_ja": "知識を対象集団へ移転する方法や流れ。本章では研究機関が再考・再設計する対象として引用符付きで用いる。",
+      "conceptual_category": "knowledge_distribution_concept",
+      "relations": [],
+      "source_pdf_pages": [
+        90
+      ]
+    },
+    {
+      "en": "knowledge repository",
+      "ja": "知識リポジトリ",
+      "definition_ja": "知識を蓄積して利用に供する仕組み。本章では実施したプロジェクトと得られた教訓の分散データベースを例に挙げる。",
+      "conceptual_category": "knowledge_storage_construct",
+      "relations": [],
+      "source_pdf_pages": [
+        90
+      ]
+    },
+    {
+      "en": "organizational memory",
+      "ja": "組織記憶",
+      "definition_ja": "組織の知識共有を支える、再利用可能なモデル断片、情報、ソフトウェア構成要素などの蓄積。",
+      "conceptual_category": "organizational_knowledge_construct",
+      "relations": [
+        {
+          "type": "supports",
+          "target": "knowledge sharing"
+        }
+      ],
+      "source_pdf_pages": [
+        90
+      ]
+    },
+    {
+      "en": "feasibility phase",
+      "ja": "実現可能性検討段階",
+      "definition_ja": "アイスクリーム製品開発事例において、新製品アイデアを合意済み仕様にすることで、製品特性、加工、包装、マーケティング面の実現可能性を確認する段階。",
+      "conceptual_category": "case_process_phase",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "ice-cream product development process"
+        }
+      ],
+      "source_pdf_pages": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    }
+  ]
+}

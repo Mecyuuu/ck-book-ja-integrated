@@ -1,0 +1,1959 @@
+{
+  "packet_id": "pp049-060",
+  "page_start": 49,
+  "page_end": 60,
+  "source_words": 3711,
+  "target_ids": [
+    "u0049-001",
+    "u0049-002",
+    "u0049-003",
+    "u0049-004",
+    "u0049-005",
+    "u0049-006",
+    "u0049-007",
+    "u0049-008",
+    "u0049-009",
+    "u0049-010",
+    "u0049-011",
+    "u0049-012",
+    "u0049-013",
+    "u0049-014",
+    "u0049-015",
+    "u0049-016",
+    "u0049-017",
+    "u0050-001",
+    "u0050-002",
+    "u0050-003",
+    "u0050-004",
+    "u0050-005",
+    "u0050-006",
+    "u0050-007",
+    "u0050-008",
+    "u0050-009",
+    "u0050-010",
+    "u0050-011",
+    "u0050-012",
+    "u0050-013",
+    "u0050-014",
+    "u0050-015",
+    "u0050-016",
+    "u0050-017",
+    "u0050-018",
+    "u0050-019",
+    "u0050-020",
+    "u0050-021",
+    "u0050-022",
+    "u0050-023",
+    "u0050-024",
+    "u0050-025",
+    "u0050-026",
+    "u0050-027",
+    "u0050-028",
+    "u0050-029",
+    "u0050-030",
+    "u0050-031",
+    "u0050-032",
+    "u0050-033",
+    "u0050-034",
+    "u0050-035",
+    "u0050-036",
+    "u0051-001",
+    "u0051-002",
+    "u0051-003",
+    "u0051-004",
+    "u0051-005",
+    "u0051-006",
+    "u0051-007",
+    "u0051-008",
+    "u0051-009",
+    "u0051-010",
+    "u0051-011",
+    "u0051-012",
+    "u0051-013",
+    "u0051-014",
+    "u0051-015",
+    "u0051-016",
+    "u0051-017",
+    "u0051-018",
+    "u0051-019",
+    "u0051-020",
+    "u0051-021",
+    "u0051-022",
+    "u0051-023",
+    "u0051-024",
+    "u0051-025",
+    "u0052-001",
+    "u0052-002",
+    "u0052-003",
+    "u0052-004",
+    "u0052-005",
+    "u0052-006",
+    "u0052-007",
+    "u0052-008",
+    "u0052-009",
+    "u0052-010",
+    "u0052-011",
+    "u0052-012",
+    "u0052-013",
+    "u0052-014",
+    "u0052-015",
+    "u0052-016",
+    "u0052-017",
+    "u0052-018",
+    "u0052-019",
+    "u0052-020",
+    "u0052-021",
+    "u0052-022",
+    "u0052-023",
+    "u0052-024",
+    "u0052-025",
+    "u0052-026",
+    "u0053-001",
+    "u0053-002",
+    "u0053-003",
+    "u0053-004",
+    "u0053-005",
+    "u0053-006",
+    "u0053-007",
+    "u0053-008",
+    "u0053-009",
+    "u0053-010",
+    "u0053-011",
+    "u0054-001",
+    "u0054-002",
+    "u0054-003",
+    "u0054-004",
+    "u0054-005",
+    "u0054-006",
+    "u0054-007",
+    "u0054-008",
+    "u0055-001",
+    "u0055-002",
+    "u0055-003",
+    "u0055-004",
+    "u0055-005",
+    "u0055-006",
+    "u0055-007",
+    "u0055-008",
+    "u0055-009",
+    "u0055-010",
+    "u0055-011",
+    "u0055-012",
+    "u0055-013",
+    "u0055-014",
+    "u0055-015",
+    "u0055-016",
+    "u0055-017",
+    "u0055-018",
+    "u0055-019",
+    "u0055-020",
+    "u0055-021",
+    "u0055-022",
+    "u0056-001",
+    "u0056-002",
+    "u0056-003",
+    "u0056-004",
+    "u0056-005",
+    "u0056-006",
+    "u0056-007",
+    "u0056-008",
+    "u0056-009",
+    "u0056-010",
+    "u0056-011",
+    "u0056-012",
+    "u0056-013",
+    "u0056-014",
+    "u0056-015",
+    "u0056-016",
+    "u0056-017",
+    "u0057-001",
+    "u0057-002",
+    "u0057-003",
+    "u0057-004",
+    "u0057-005",
+    "u0057-006",
+    "u0057-007",
+    "u0057-008",
+    "u0057-009",
+    "u0057-010",
+    "u0057-011",
+    "u0057-012",
+    "u0057-013",
+    "u0057-014",
+    "u0057-015",
+    "u0058-001",
+    "u0058-002",
+    "u0058-003",
+    "u0058-004",
+    "u0058-005",
+    "u0058-006",
+    "u0058-007",
+    "u0058-008",
+    "u0058-009",
+    "u0058-010",
+    "u0058-011",
+    "u0058-012",
+    "u0058-013",
+    "u0059-001",
+    "u0059-002",
+    "u0059-003",
+    "u0059-004",
+    "u0059-005",
+    "u0059-006",
+    "u0059-007",
+    "u0059-008",
+    "u0059-009",
+    "u0059-010",
+    "u0059-011",
+    "u0059-012",
+    "u0059-013",
+    "u0059-014",
+    "u0059-015",
+    "u0060-001",
+    "u0060-002",
+    "u0060-003",
+    "u0060-004",
+    "u0060-005",
+    "u0060-006",
+    "u0060-007",
+    "u0060-008"
+  ],
+  "context_before": [
+    {
+      "id": "u0048-022",
+      "page": 48,
+      "en": "The process is also specified in more detail with the help of a separate worksheet. The business process is broken down into smaller tasks, because an envisaged knowledge system always carries out a specific task — and this has to fit properly into the process as a whole. Often, some process adaptations are needed by changing tasks, or combining or connecting them differently. To investigate this aspect better, Table 3.3 presents a worksheet (numbered OM-3) to specify details of the task breakdown of the business process. A rough indication is given how knowledge-intensive these tasks are and what knowledge is used. You might find it difficult to establish the knowledge-intensiveness of a task at this point, but after reading more about knowledge-intensive task types in Chapter 6 you will have background knowledge to help you in this respect.",
+      "context_only": true
+    },
+    {
+      "id": "u0048-023",
+      "page": 48,
+      "en": "Also, an indication is given of the significance of each task, e.g., on an ordinal scale of 1-5. There are no hard rules for assessing task significance and it can be tricky, but it is typically a combination of effort required, resources required, task criticality, and task complexity.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0049-001",
+      "page": 49,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0049-002",
+      "page": 49,
+      "kind": "page_number",
+      "en": "32",
+      "en_sha256": "e29c9c180c6279b0b02abd6a1801c7c04082cf486ec027aa13515e4f3884bb6b",
+      "protected": true
+    },
+    {
+      "id": "u0049-003",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "SALES DEPARTMENT",
+      "en_sha256": "86c1ab1ff888901298a139ff84308b20be41de5499aa7de1d681c01fe26b6866",
+      "protected": false
+    },
+    {
+      "id": "u0049-004",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "DESIGN DEPARTMENT",
+      "en_sha256": "d1346afc025a7c8cfd00da5211f53329a119d3525937c17d0735919678bca0cc",
+      "protected": false
+    },
+    {
+      "id": "u0049-005",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "CUSTOMER",
+      "en_sha256": "8df6bc3f93a218ee4cb31427312f62d4498cabd22742e5dea3561e16b3e5b260",
+      "protected": false
+    },
+    {
+      "id": "u0049-006",
+      "page": 49,
+      "kind": "figure_label",
+      "en": ":customer information",
+      "en_sha256": "109d860ddd02087fae676d6a4eb394c8758c6a56b93ee4f8d2dfd80bd20e87c4",
+      "protected": false
+    },
+    {
+      "id": "u0049-007",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "process customer information",
+      "en_sha256": "9b309c1e504bf9b78c2a41e58d77c19802d54f7d1e19f604116811359fae120e",
+      "protected": false
+    },
+    {
+      "id": "u0049-008",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "decide  about design type",
+      "en_sha256": "d3d0f3b36614fd82e4e4ee3008ccdcad95518eb1a9a6b2471e50042543607628",
+      "protected": false
+    },
+    {
+      "id": "u0049-009",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "cost calculation",
+      "en_sha256": "cf43b1b82cfd7857a1bf310d08ec080b6f74aca9d581b3ef1f3900bd69a46bee",
+      "protected": false
+    },
+    {
+      "id": "u0049-010",
+      "page": 49,
+      "kind": "figure_label",
+      "en": ":elevator",
+      "en_sha256": "82f15c93f317597f82df61e50fe884d230d5e9c4abea9187327811ef7fa150a5",
+      "protected": false
+    },
+    {
+      "id": "u0049-011",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "design",
+      "en_sha256": "a77de8a6daa1129516b14c8ca1e233a51a8414b202eac7c8acfbb9b485046ad4",
+      "protected": false
+    },
+    {
+      "id": "u0049-012",
+      "page": 49,
+      "kind": "figure_label",
+      "en": "write tender",
+      "en_sha256": "e4e260885fdf5f6c266d6460114665edcbae61a0c3fb5767cb96dcdf40a206ba",
+      "protected": false
+    },
+    {
+      "id": "u0049-013",
+      "page": 49,
+      "kind": "figure_label",
+      "en": ":tender",
+      "en_sha256": "a48eed75af40e7f8bb20153272e4070501209e275c06951110029e7bc75a6701",
+      "protected": false
+    },
+    {
+      "id": "u0049-014",
+      "page": 49,
+      "kind": "caption",
+      "en": "Figure 3.2 Business process of a company designing and selling elevators, specified through a UML activity diagram.",
+      "en_sha256": "ee3eb7146049c9bbb0ef5f7dcb1428545446ee64b8bb3bafa990cb1020deda6f",
+      "protected": false
+    },
+    {
+      "id": "u0049-015",
+      "page": 49,
+      "kind": "paragraph",
+      "en": "The business process is modelled down to the level of detail that enables us to make decisions about a task, e.g., construct a knowledge model to automate or explicate that task.",
+      "en_sha256": "63f01e2d20ddd3a0ac9fecf30de331aa7f35d5bf988c072ad859cb893a0e3833",
+      "protected": false
+    },
+    {
+      "id": "u0049-016",
+      "page": 49,
+      "kind": "heading",
+      "en": "3.3.4 Knowledge Assets",
+      "en_sha256": "376835986b848f85ef5ca4683f2976275ed98e61d97f381602b5743d16e38027",
+      "protected": false
+    },
+    {
+      "id": "u0049-017",
+      "page": 49,
+      "kind": "paragraph",
+      "en": "Let’s turn now to the “knowledge” element in worksheet OM-2. Evidently, knowledge is the single most important aspect of the organization to analyze here in detail. Accordingly, Table 3.4 provides a worksheet (numbered OM-4) to describe knowledge assets. This worksheet provides the specification of the knowledge component of the CommonKADS organization model. Later on, this specification will be further refined, first in the task",
+      "en_sha256": "e3118d5f161879d158f50467c4c1d13055993e1809922be869cc44f0e8de1fea",
+      "protected": false
+    },
+    {
+      "id": "u0050-001",
+      "page": 50,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0050-002",
+      "page": 50,
+      "kind": "page_number",
+      "en": "33",
+      "en_sha256": "c6f3ac57944a531490cd39902d0f777715fd005efac9a30622d5f5205e7f6894",
+      "protected": true
+    },
+    {
+      "id": "u0050-003",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "Organization Model",
+      "en_sha256": "b5750a9787adf538b42b37b2bb97f8d299ae3805cc3368e33ebe3b6d361e40ff",
+      "protected": false
+    },
+    {
+      "id": "u0050-004",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "Process Breakdown Worksheet OM-3",
+      "en_sha256": "9f0d95e095a8973c07e943f4f84f3cd70a1c61aeefecf3126ba4311d2e3f863e",
+      "protected": false
+    },
+    {
+      "id": "u0050-005",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "NO.",
+      "en_sha256": "38306492a1aa831afeeea69e08688a151937f24d20f61b84e98a2e42f2313bf9",
+      "protected": false
+    },
+    {
+      "id": "u0050-006",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "TASK",
+      "en_sha256": "e3091486247e1aa08c721716ec36c40e218a9c3b84aff13396fa0f6e2b4d8b5d",
+      "protected": false
+    },
+    {
+      "id": "u0050-007",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "PERFORMED BY",
+      "en_sha256": "e30eeef8a79d86be090b4de05879263bb367fa63cde5446013c6fda8b476761e",
+      "protected": false
+    },
+    {
+      "id": "u0050-008",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "WHERE?",
+      "en_sha256": "928b5c8507f618a90e0cf060024c5be02df84a1ef46fedae4aa285635f5854cf",
+      "protected": false
+    },
+    {
+      "id": "u0050-009",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "KNOWLEDGE ASSET",
+      "en_sha256": "f27a48bcb6fd3fb594fe60057cae21bdca1718498fde044fc1bbc21c50db466d",
+      "protected": false
+    },
+    {
+      "id": "u0050-010",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "INTENSIVE?",
+      "en_sha256": "cf239121764f1c2e2efee2d87ab47e43fb368fe14791cba853eb0b99d5f70cc8",
+      "protected": false
+    },
+    {
+      "id": "u0050-011",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "SIGNIFICANCE",
+      "en_sha256": "d4ef36459edb92dd204732dfe0916019d2c015badbf77c62c3d45fbffc391e49",
+      "protected": false
+    },
+    {
+      "id": "u0050-012",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "task identifier",
+      "en_sha256": "d47896c2283143069c7a7cfa9bcef14911e8a91f32f2929224ffb3dbf8c7b822",
+      "protected": false
+    },
+    {
+      "id": "u0050-013",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "task name (some part of the process in OM-2)",
+      "en_sha256": "4bfe0e08ba34ce195bd92cbc4d813db29f1dc4a954bf70a1aa7fed553abdcf10",
+      "protected": false
+    },
+    {
+      "id": "u0050-014",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "a certain agent, either a human (see ‘People” in OM-2) or a software system (see “Resource” in OM-2))",
+      "en_sha256": "a96a2b95530ce59e8c2df8192218d442ac7611c58120c7c096fa0013938e8ac6",
+      "protected": false
+    },
+    {
+      "id": "u0050-015",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "some location in the organization structure (see OM-2)",
+      "en_sha256": "55ce8e188eb9da066f91bd16a2e1f7367a26d342eb0f7734ea576ea5a1a7e5bb",
+      "protected": false
+    },
+    {
+      "id": "u0050-016",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "list of knowledge resources used by this task",
+      "en_sha256": "41462bf3e997351f35efccd391737e1c9d085236d891683beeb8e5ee5dbda657",
+      "protected": false
+    },
+    {
+      "id": "u0050-017",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "boolean indicating whether the task is considered knowledge-intensive?",
+      "en_sha256": "b7b21295d484b9394372d550d1ff8dc18fccc3dae6e4a48651c62d5537855409",
+      "protected": false
+    },
+    {
+      "id": "u0050-018",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "indication of how significant the task is considered to be (e.g., on a five-point scale in terms of frequency, costs, resources or mission criticality)",
+      "en_sha256": "710da3118172c3d3dde6c4872b7635ceb69f8144bce7a2e5843644be2e568aee",
+      "protected": false
+    },
+    {
+      "id": "u0050-019",
+      "page": 50,
+      "kind": "caption",
+      "en": "Table 3.3 Worksheet OM-3: Description of the process in terms of the tasks of which it is composed.",
+      "en_sha256": "2e1062f12b7e56c70a1fa8e2cc3bcb96c592da06ba2fd256b50089d73e409618",
+      "protected": false
+    },
+    {
+      "id": "u0050-020",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "Organization Model",
+      "en_sha256": "b5750a9787adf538b42b37b2bb97f8d299ae3805cc3368e33ebe3b6d361e40ff",
+      "protected": false
+    },
+    {
+      "id": "u0050-021",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "Knowledge Assets Worksheet OM-4",
+      "en_sha256": "a85aed585e01411a854bf2fd89beed4c193909e9fbac0c784497041adb7a8b9f",
+      "protected": false
+    },
+    {
+      "id": "u0050-022",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "KNOWLEDGE ASSET",
+      "en_sha256": "f27a48bcb6fd3fb594fe60057cae21bdca1718498fde044fc1bbc21c50db466d",
+      "protected": false
+    },
+    {
+      "id": "u0050-023",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "POSSESSED BY",
+      "en_sha256": "015d53ddad6106f0847400d52ba6c5c272b71a042daf2899aff48bee6a1770ca",
+      "protected": false
+    },
+    {
+      "id": "u0050-024",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "USED IN",
+      "en_sha256": "f101c435ebd121c71ff37cbc7625a1fce7743485c9c960d4c14dd3575470fda4",
+      "protected": false
+    },
+    {
+      "id": "u0050-025",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "RIGHT FORM?",
+      "en_sha256": "4ac9f7c014a602ac69e5a811af09af5dbfe83d14ea857a53ca1a8ba630e3a3d0",
+      "protected": false
+    },
+    {
+      "id": "u0050-026",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "RIGHT PLACE?",
+      "en_sha256": "5196e881fbac1a3bae50003527373d487762a26ca6e7a5f429748c7cfec458cd",
+      "protected": false
+    },
+    {
+      "id": "u0050-027",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "RIGHT TIME?",
+      "en_sha256": "52f8be5713a7200595655307ca42a7f3c96c47a354e5cdaeab21c2e217e89d8d",
+      "protected": false
+    },
+    {
+      "id": "u0050-028",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "RIGHT QUALITY?",
+      "en_sha256": "22c6bf49384656ad3cd70d8c78fb1a4d3da0d5714c731545d8612cfda4a60826",
+      "protected": false
+    },
+    {
+      "id": "u0050-029",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "Name (cf. worksheet OM-3)",
+      "en_sha256": "33552515128fef3b357af7f6797a70ed005b9ff2a1880529c4f5441fc94c73f4",
+      "protected": false
+    },
+    {
+      "id": "u0050-030",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "Agent (cf. worksheet OM-3)",
+      "en_sha256": "b0f947aa7156a47b70d50755038e4dd8cf067dae5c668a5b9dab87d323d9e694",
+      "protected": false
+    },
+    {
+      "id": "u0050-031",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "Task (cf. worksheet OM-3)",
+      "en_sha256": "30fa3713d5719fcd0cf6338b23700e20970aec6e6ed2b93213283426668ff95a",
+      "protected": false
+    },
+    {
+      "id": "u0050-032",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "(Yes or no; comments)",
+      "en_sha256": "3e49d7823227397d950f0201e420e176d2f3cd3be15085ad85c6ce9c1d577e89",
+      "protected": false
+    },
+    {
+      "id": "u0050-033",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "(Yes or no; comments)",
+      "en_sha256": "3e49d7823227397d950f0201e420e176d2f3cd3be15085ad85c6ce9c1d577e89",
+      "protected": false
+    },
+    {
+      "id": "u0050-034",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "(Yes or no; comments)",
+      "en_sha256": "3e49d7823227397d950f0201e420e176d2f3cd3be15085ad85c6ce9c1d577e89",
+      "protected": false
+    },
+    {
+      "id": "u0050-035",
+      "page": 50,
+      "kind": "figure_label",
+      "en": "(Yes or no; comments)",
+      "en_sha256": "3e49d7823227397d950f0201e420e176d2f3cd3be15085ad85c6ce9c1d577e89",
+      "protected": false
+    },
+    {
+      "id": "u0050-036",
+      "page": 50,
+      "kind": "caption",
+      "en": "Table 3.4 Worksheet OM-4: Description of the knowledge component of the organization model.",
+      "en_sha256": "b520b36dda05b67accc232405f78a23de33e36c4158b6cfc8d9a62d39c80f606",
+      "protected": false
+    },
+    {
+      "id": "u0051-001",
+      "page": 51,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0051-002",
+      "page": 51,
+      "kind": "page_number",
+      "en": "34",
+      "en_sha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef",
+      "protected": true
+    },
+    {
+      "id": "u0051-003",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "Organization Model",
+      "en_sha256": "b5750a9787adf538b42b37b2bb97f8d299ae3805cc3368e33ebe3b6d361e40ff",
+      "protected": false
+    },
+    {
+      "id": "u0051-004",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "Checklist for Feasibility Decision Document: Worksheet OM-5",
+      "en_sha256": "b50078c7d83bd3a6b9fd1baa63607f74f7618c85ca7439001206ae52dce2d368",
+      "protected": false
+    },
+    {
+      "id": "u0051-005",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "BUSINESS FEASIBILITY",
+      "en_sha256": "413187d08bedd2c1218cab61a1dd02b8fddd3b611fb03facade794c9e35b0560",
+      "protected": false
+    },
+    {
+      "id": "u0051-006",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "For a given problem/opportunity area and a suggested solution, the following questions have to be answered:",
+      "en_sha256": "5441b5cf54d653625839c2731a7f8f4c419292c4696de762b874c38fd1969a74",
+      "protected": false
+    },
+    {
+      "id": "u0051-007",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "1. What are the expected benefits for the organization from the considered solution? Both tangible economic and intangible business benefits should be identified here.",
+      "en_sha256": "8b15b8acd619e2ad8f85f60e59d0a855d5b541d2e888935be9065b0864bddb73",
+      "protected": false
+    },
+    {
+      "id": "u0051-008",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "2. How large is this expected added value?",
+      "en_sha256": "7d3b367252b6f146fe9a031090f75b24834cfdd3b2a1d195580429ab501480c8",
+      "protected": false
+    },
+    {
+      "id": "u0051-009",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "3. What are the expected costs for the considered solution?",
+      "en_sha256": "6c70785bff9460e6e8c6515f85206bb97022491533b0a6b7799539de1d98df59",
+      "protected": false
+    },
+    {
+      "id": "u0051-010",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "4. How does this compare to possible alternative solutions?",
+      "en_sha256": "7354570c06470429d3fa0542a64e30cf8275888e8b4d9a94beb7cde598011dd3",
+      "protected": false
+    },
+    {
+      "id": "u0051-011",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "5. Are organizational changes required?",
+      "en_sha256": "ade003c90145f9af908f52244ad15309d904f65e8f803fb4227e2ce0ec19183d",
+      "protected": false
+    },
+    {
+      "id": "u0051-012",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "6. To what extent are economic and business risks and uncertainties involved regarding the considered solution direction?",
+      "en_sha256": "f4d1647716516a8d73192a810ee3b20c4a8b6b8ada620dd1c6be82c4e1dd518d",
+      "protected": false
+    },
+    {
+      "id": "u0051-013",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "TECHNICAL FEASIBILITY",
+      "en_sha256": "7ba7d858f910efe8ae6e391175b56d2934b677ad411a6d81e08d7ff5cfc4c675",
+      "protected": false
+    },
+    {
+      "id": "u0051-014",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "For a given problem/opportunity area and a suggested solution, the following questions have to be answered:",
+      "en_sha256": "5441b5cf54d653625839c2731a7f8f4c419292c4696de762b874c38fd1969a74",
+      "protected": false
+    },
+    {
+      "id": "u0051-015",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "1. How complex, in terms of knowledge stored and reasoning processes to be carried out, is the task to be performed by the considered knowledge-system solution? Are state-of-the-art methods and techniques available and adequate?",
+      "en_sha256": "c47f7957137b9e22f28d041d246cffd5a601af571d494eb3b7c390ac878c6246",
+      "protected": false
+    },
+    {
+      "id": "u0051-016",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "2. Are there critical aspects involved, relating to time, quality, needed resources, or otherwise? If so, how to go about them?",
+      "en_sha256": "c05635760146dcf3b324966c7016ed0fa8ffbdab9576b6fe24f8a9df52822ba4",
+      "protected": false
+    },
+    {
+      "id": "u0051-017",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "3. Is it clear what the success measures are and how to test for validity, quality, and satisfactory performance?",
+      "en_sha256": "b3f6755cfb52f7064a9bd81a2e47d8c7d8acfb8b6a98c7f007ede6243424b1a6",
+      "protected": false
+    },
+    {
+      "id": "u0051-018",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "4. How complex is the required interaction with end users (user interfaces)? Are state-of-the-art methods and techniques available and adequate?",
+      "en_sha256": "0390e42a74412a9a66fe764a7b1904cc12dcd9f6b51c451508428416cc46739f",
+      "protected": false
+    },
+    {
+      "id": "u0051-019",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "5. How complex is the interaction with other information systems and possible other resources (interoperablity, systems integration)? Are state-of-the-art methods and techniques available and adequate?",
+      "en_sha256": "0c60835b5beb2b26229aa993b5a556186e058cc844c416caa57a825d55ed047c",
+      "protected": false
+    },
+    {
+      "id": "u0051-020",
+      "page": 51,
+      "kind": "figure_label",
+      "en": "6. Are there further technological risks and uncertainties?",
+      "en_sha256": "49347e6abd172fb0c4eacab211620548576c13a7a4c64140a49df059fafcd7c9",
+      "protected": false
+    },
+    {
+      "id": "u0051-021",
+      "page": 51,
+      "kind": "caption",
+      "en": "Table 3.5 Worksheet OM-5: Checklist for the feasibility decision document (Part I).",
+      "en_sha256": "c55e7e0cb6b333868e7a42388f70e19002528588ccc2ab055580579ad3242d43",
+      "protected": false
+    },
+    {
+      "id": "u0051-022",
+      "page": 51,
+      "kind": "paragraph",
+      "en": "model and very extensively (of course) in the knowledge model. This piecemeal approach gives more opportunities for flexibility in knowledge project management.",
+      "en_sha256": "8229fbd14eea5d5219be8310931de92f8059ca017b14a1fe4fd67fdcb895e9b8",
+      "protected": false
+    },
+    {
+      "id": "u0051-023",
+      "page": 51,
+      "kind": "paragraph",
+      "en": "Thus, the knowledge asset worksheet (OM-4) is meant as a first-cut analysis. The perspective we take here is that those pieces of knowledge are significant as an asset, that are in active use by workers within the organization for the purpose of a specific task or process. An important issue in this part of the study is to single out dimensions in which knowledge assets may be improved, in form, accessibility in time or space, or in quality. This analysis is not only important in knowledge-systems engineering, but perhaps even more so in knowledge management actions in general.",
+      "en_sha256": "973971c34fb8a462c78df5474ba85cc60dbf0b9d431cc663ede2b8479ecb1952",
+      "protected": false
+    },
+    {
+      "id": "u0051-024",
+      "page": 51,
+      "kind": "heading",
+      "en": "3.3.5 Feasibility Decision-Making",
+      "en_sha256": "59ecfdb26282475783140e50f1476239b0eacb2ad726513b9ba41b8b3655775d",
+      "protected": false
+    },
+    {
+      "id": "u0051-025",
+      "page": 51,
+      "kind": "paragraph",
+      "en": "Now, after carrying out the steps represented in the worksheets of Tables 3.1–3.4, we have all the information ready related to the CommonKADS organization model of Figure 3.1.",
+      "en_sha256": "b7f847c5cb51c8f4ba39c9f8614cf7dfcaaea646dc4bcd9b86c11662feed2952",
+      "protected": false
+    },
+    {
+      "id": "u0052-001",
+      "page": 52,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0052-002",
+      "page": 52,
+      "kind": "page_number",
+      "en": "35",
+      "en_sha256": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+      "protected": true
+    },
+    {
+      "id": "u0052-003",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "Organization Model",
+      "en_sha256": "b5750a9787adf538b42b37b2bb97f8d299ae3805cc3368e33ebe3b6d361e40ff",
+      "protected": false
+    },
+    {
+      "id": "u0052-004",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "Checklist for Feasibility Decision Document: Worksheet OM-5 (continued)",
+      "en_sha256": "3d916deb2dc134a3fbd444680158de04e7167f4d58c7392d75b10ca0cbb204d0",
+      "protected": false
+    },
+    {
+      "id": "u0052-005",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "Project feasibility",
+      "en_sha256": "1ba277878047b3b3d6540eea9cac294838e2b67d5ed16e6f655c0ec534e8c053",
+      "protected": false
+    },
+    {
+      "id": "u0052-006",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "For a given problem/opportunity area and a suggested solution, the following questions have to be answered:",
+      "en_sha256": "5441b5cf54d653625839c2731a7f8f4c419292c4696de762b874c38fd1969a74",
+      "protected": false
+    },
+    {
+      "id": "u0052-007",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "1. Is there adequate commitment from the actors and stakeholders (managers, experts, users, customers, project team members) for further project steps?",
+      "en_sha256": "8c959c59121bd9322d8aed2d835f5f662635ec8fcb7e42bae9197a841638b586",
+      "protected": false
+    },
+    {
+      "id": "u0052-008",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "2. Can the needed resources in terms of time, budget, equipment, staffing be made available?",
+      "en_sha256": "aec75f4d5fc2deea0d9f1a70cc04b0f2060044771158e6e07731a99b7057bf96",
+      "protected": false
+    },
+    {
+      "id": "u0052-009",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "3. Are the required knowledge and other competences available?",
+      "en_sha256": "29305a1d037599c2191ead6c2a23733f74c4fa87cd53dae9090e87d031d4d881",
+      "protected": false
+    },
+    {
+      "id": "u0052-010",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "4. Are the expectations regarding the project and its results realistic?",
+      "en_sha256": "347557c51e39f81e7666d2e0b15f94e6d7492729e174198f0edebd1ed05d81c3",
+      "protected": false
+    },
+    {
+      "id": "u0052-011",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "5. Are the project organization and its internal as well as external communication adequate?",
+      "en_sha256": "f1a462466f2b7a523f56bdbb2117b014b4000a70fbeb11038105c2942da9c27e",
+      "protected": false
+    },
+    {
+      "id": "u0052-012",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "6. Are there further project risks and uncertainties?",
+      "en_sha256": "a133a77c359bba6af69829f076dfcbd17b80cf486dbcce2de9592505332c18e4",
+      "protected": false
+    },
+    {
+      "id": "u0052-013",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "Proposed actions",
+      "en_sha256": "5232196f46259ef9b5ba1873314a0c2560e0af4660b9aa785b0d55f28660f398",
+      "protected": false
+    },
+    {
+      "id": "u0052-014",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "This is the part of the feasibility decision document that is directly subject to managerial commitment and decision making. It weights and integrates the previous analysis results into recommended concrete steps for action:",
+      "en_sha256": "2f74767eb0649bda61748e023455f469092097be43ac820bbece28bc12f47fcc",
+      "protected": false
+    },
+    {
+      "id": "u0052-015",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "1. Focus: What is the recommended focus in the identified problem-opportunity areas?",
+      "en_sha256": "fdf4c51d9f8d0ed028b2efbf203caee5f69c0351f22ef7bde8538ac78069aa6e",
+      "protected": false
+    },
+    {
+      "id": "u0052-016",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "2. Target solution: What is the recommended solution direction for this focus area?",
+      "en_sha256": "5619c146265109d73e7d894be308e41f110c72842b94c3194301da56d1aba37d",
+      "protected": false
+    },
+    {
+      "id": "u0052-017",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "3. What are the expected results, costs, and benefits?",
+      "en_sha256": "29b126b165588a2463df77ded51f8ea8c6fd425fe386a92f824677e69f496622",
+      "protected": false
+    },
+    {
+      "id": "u0052-018",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "4. What project actions are required to get there?",
+      "en_sha256": "a47878017ac8c02b9c933c05b710f44b4b5fdf3d0196a672430017ddb7af52b1",
+      "protected": false
+    },
+    {
+      "id": "u0052-019",
+      "page": 52,
+      "kind": "figure_label",
+      "en": "5. Risks: If circumstances inside or outside the organization change, under what conditions is it wise to reconsider the proposed decisions?",
+      "en_sha256": "c27bb0a1f899bcb9d72119601a24a83261a922e93ad94e120e2d1a6c6ad74393",
+      "protected": false
+    },
+    {
+      "id": "u0052-020",
+      "page": 52,
+      "kind": "caption",
+      "en": "Table 3.6 Worksheet OM-5: Checklist for the feasibility decision document (Part II).",
+      "en_sha256": "14f64bafefcfba17a2afe7c11c5a987a7599738dc868db65dd58ad45b2046840",
+      "protected": false
+    },
+    {
+      "id": "u0052-021",
+      "page": 52,
+      "kind": "paragraph",
+      "en": "The final step is to wrap up the key implications of this information in a document, on the basis of which commitments and decisions by management are made. At this stage of a knowledge system project, decision-making will focus on:",
+      "en_sha256": "37b2cc241a20905af6ede4da00dab715976f1e9af3dadccb3b908524f15a7bcd",
+      "protected": false
+    },
+    {
+      "id": "u0052-022",
+      "page": 52,
+      "kind": "paragraph",
+      "en": "• What is the most promising opportunity area for applications, and what is the best solution direction?",
+      "en_sha256": "1361e3c4164fc3d1ec65ac09bcf940be1eadb5605b51136c4917f8eb6b75e5cb",
+      "protected": false
+    },
+    {
+      "id": "u0052-023",
+      "page": 52,
+      "kind": "paragraph",
+      "en": "• What are the benefits versus the costs (business feasibility)?",
+      "en_sha256": "1f68a921736bb7c32af88315d793ea2b6cb420f65e98286228105f6e57958d7a",
+      "protected": false
+    },
+    {
+      "id": "u0052-024",
+      "page": 52,
+      "kind": "paragraph",
+      "en": "• Are the needed technologies for this solution available and within reach (technical feasibility)?",
+      "en_sha256": "8c899c6d7e8a27401e931c15f2f12027e8141062667896a5cd70a5b093ac8dcd",
+      "protected": false
+    },
+    {
+      "id": "u0052-025",
+      "page": 52,
+      "kind": "paragraph",
+      "en": "• What further project actions can successfully be undertaken (project feasibility)?",
+      "en_sha256": "8fb743abd62131306022d144ebf44c1f24aa08a34e541072541c080dfa52dda8",
+      "protected": false
+    },
+    {
+      "id": "u0052-026",
+      "page": 52,
+      "kind": "paragraph",
+      "en": "Tables 3.5 and 3.6 present an extensive and self-contained checklist for producing the feasibility decision document (worksheet OM-5). This completes the CommonKADS organizational analysis. The further stages focus more on the features of specific tasks, pieces of knowledge, and individuals involved. But before going into these topics, we will first further illuminate the above organization analysis by an illustrative case example.",
+      "en_sha256": "132b2f893b7ec1b6da02e5d5ebe49c5db4cf5ad33e91b1a0a8cab76aac24b32a",
+      "protected": false
+    },
+    {
+      "id": "u0053-001",
+      "page": 53,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0053-002",
+      "page": 53,
+      "kind": "page_number",
+      "en": "36",
+      "en_sha256": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269",
+      "protected": true
+    },
+    {
+      "id": "u0053-003",
+      "page": 53,
+      "kind": "heading",
+      "en": "3.4 Case: Social Security Services",
+      "en_sha256": "750759201cf9c796f60bd8918f5c45fb97a197ee0cda06c37cee39697a43f17f",
+      "protected": false
+    },
+    {
+      "id": "u0053-004",
+      "page": 53,
+      "kind": "paragraph",
+      "en": "In this section we illustrate the above organizational model study by a real-life case study.",
+      "en_sha256": "406d3c5cba6cb274114f4707cdaa88835e6c6b22e0acc585465e5b7ee75613b2",
+      "protected": false
+    },
+    {
+      "id": "u0053-005",
+      "page": 53,
+      "kind": "heading",
+      "en": "3.4.1 Problem-Opportunity Context",
+      "en_sha256": "4587cd23af3ee4a489d210619e32dad896af331f8ce39caa8cd233a95b26a41d",
+      "protected": false
+    },
+    {
+      "id": "u0053-006",
+      "page": 53,
+      "kind": "paragraph",
+      "en": "In the Netherlands, the administration of a range of social security benefits is carried out by municipalities. The most important ones are general assistance benefits. The latter category is an end-of-the-line type of benefit, in the sense that if no other regulations apply, a person may ultimately apply for this type of benefit. At the time of the project, in the municipality of Amsterdam, approximately 60,000 people were supported by these general assistance benefits. In order to qualify for this financial assistance, each applicant is screened in great detail. The rules for this are codified in in or can be derived from several volumes of laws and regulations.",
+      "en_sha256": "3b8566a7dac53534d46267189640470efc8815cac69b48657fa3250ff1e066df",
+      "protected": false
+    },
+    {
+      "id": "u0053-007",
+      "page": 53,
+      "kind": "paragraph",
+      "en": "In Amsterdam, a considerable backlog in dealing with (the growing numbers of) clients had accumulated over the years. This led to long queues in the offices, as well as long elapse times between initial client intake and final decision. At the level of the directorate of the responsible municipal service, this backlog created concerns over the efficiency of the work being done. Moreover, the clients themselves started to complain about the delays, and these complaints found their way into the local media. In this context, the secretary of the directorate suggested the use of knowledge systems to help reduce the backlog. It is highly important to stress the initial hypothesis because it shows how crucial modelling organizational features is. Briefly, the initial problem/opportunity formulation was:",
+      "en_sha256": "21272635b9bac88f13bc21fb903ff77e58e4196546cf9eb1d4e59445b8daaef6",
+      "protected": false
+    },
+    {
+      "id": "u0053-008",
+      "page": 53,
+      "kind": "paragraph",
+      "en": "Because the applicable laws and regulations are so complex, it takes a long time for the staff involved to reach a decision. If we can assist these people with a knowledge system that stores the needed legal decision-making knowledge, the decision process can be speeded up, so that more clients can be served in the same time and the application backlog will be significantly reduced.",
+      "en_sha256": "8c0436ffad5a8d7f40afcd67c18570c9ae4af9f376c5a4f91cd41e0775050208",
+      "protected": false
+    },
+    {
+      "id": "u0053-009",
+      "page": 53,
+      "kind": "paragraph",
+      "en": "Thus, at the beginning a very clear idea existed about the problem area, the direction of the solution, and the benefits for the organization at large. Although we give this part of the case study in a narrative form, it is obvious how the above information constitutes fillers for the invariant components of the organization model, according to the problems and opportunities worksheet (Table 3.1, worksheet OM-1).",
+      "en_sha256": "70845768b7e80c7a850726c40cdabdf5039f04b1e0d1be38ecf37b7d4a3cc132",
+      "protected": false
+    },
+    {
+      "id": "u0053-010",
+      "page": 53,
+      "kind": "heading",
+      "en": "3.4.2 Organization Model: Variant Components",
+      "en_sha256": "021504fcfa207a72de05cab8c040485a261741e01e4e6da7c46ffa06622ccc15",
+      "protected": false
+    },
+    {
+      "id": "u0053-011",
+      "page": 53,
+      "kind": "paragraph",
+      "en": "The next step in the study is to consider the various aspects of the organization model, as indicated in Figure 3.1 and particularly in the variant component worksheet (Table 3.2,",
+      "en_sha256": "f96539f223460e1bf7ac66996bd44e3d2971c598c9d91f822f45add9beca3610",
+      "protected": false,
+      "continuation_to": "u0054-003"
+    },
+    {
+      "id": "u0054-001",
+      "page": 54,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0054-002",
+      "page": 54,
+      "kind": "page_number",
+      "en": "37",
+      "en_sha256": "7a61b53701befdae0eeeffaecc73f14e20b537bb0f8b91ad7c2936dc63562b25",
+      "protected": true
+    },
+    {
+      "id": "u0054-003",
+      "page": 54,
+      "kind": "paragraph",
+      "en": "worksheet OM-2). For the social security service case, we briefly discuss the main elements and results below.",
+      "en_sha256": "97ca98c19250f19628335ca9a18009985003004371fc81db867b30e8622d5f44",
+      "protected": false,
+      "continuation_from": "u0053-011"
+    },
+    {
+      "id": "u0054-004",
+      "page": 54,
+      "kind": "paragraph",
+      "en": "Structure The formal organizational structure of the social security service is given in the form of an organization chart, as presented in Figure 3.3. The service consists of a central office and a branch office in each of the sixteen boroughs of the municipality of Amsterdam. The structure of each of these branch offices is the same. The central office has a mixture of line and staff departments. In addition, the chart includes the computer center of the municipality of Amsterdam, although it is strictly speaking not a part of the service organization (hence the dotted lines). However, it is important to include the connection, since the computer center performed a sizable amount of work for the social security service, and (at that time) every municipal institution was formally required to use this center for all its computer work.",
+      "en_sha256": "be8468c4bfc54303d19a77b1d9c9b7695a9aec84ae89cea5450405cb050d7593",
+      "protected": false
+    },
+    {
+      "id": "u0054-005",
+      "page": 54,
+      "kind": "paragraph",
+      "en": "People In a complex organization,there are many different people playing many different organizational roles, requiring very different levels of expertise. Given the brief for the project (see the problem-opportunity component of the organization model), only a very limited area has been taken into account, mostly staff members that are directly involved in some way in the decision-making process.",
+      "en_sha256": "813bcce26b07b84dd59d28398e87a354c223bd3b1960aeeeb12599ae025bb215",
+      "protected": false
+    },
+    {
+      "id": "u0054-006",
+      "page": 54,
+      "kind": "paragraph",
+      "en": "The major roles played by people in the organization in our case can be found in Figure 3.3.",
+      "en_sha256": "ea46aceba3dd160c19114540133a17dc34be62813f4d41b1edd59df66be5e415",
+      "protected": false
+    },
+    {
+      "id": "u0054-007",
+      "page": 54,
+      "kind": "paragraph",
+      "en": "Culture and power Power relations among the main people in the organization are shown in Figure 3.4. This figure shows not only formal relationships of authority between people but also informal influencing relationships.",
+      "en_sha256": "712c6873be68983123674344a5a30b4cb33c2ec3dda9ee9e48276f4a00710450",
+      "protected": false
+    },
+    {
+      "id": "u0054-008",
+      "page": 54,
+      "kind": "paragraph",
+      "en": "To get a grip on these aspects is often not easy, because informal relationships between disparate actors may be difficult to detect. Three types of power relationships are shown in Figure 3.4. Strong official lines of formal authority are indicated by solid lines. These relations are formally laid down in the organization and its hierarchy. For example, the branch director is the boss of a branch office, and as such has formal authority over chiefs and testers in this office. Rather strong informal power relations are shown in the figure by means of dashed lines. These relations have often slowly grown over time, and have come to be viewed as more or less regular. For example, the regulations expert from the central office can convene meetings at which all testers of the branch offices are present. Moreover, he can use these meetings to launch certain quality-control campaigns. This can be done almost without interference from the branch director, in spite of his formal authority over the tester in the branch office. Finally, weak informal relations of influence are the hardest to uncover, because they reflect occasional but sometimes very important links between persons in the organization (see dotted lines in Figure 3.4). This influence is mainly exercised through informal meetings and telephone calls.",
+      "en_sha256": "05ebbd45bf8c79fc47f1d78f61adbf7e5f4bd8f46799498ac33a6ab06c37a290",
+      "protected": false
+    },
+    {
+      "id": "u0055-001",
+      "page": 55,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0055-002",
+      "page": 55,
+      "kind": "page_number",
+      "en": "38",
+      "en_sha256": "aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470",
+      "protected": true
+    },
+    {
+      "id": "u0055-003",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0055-004",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "Central Office",
+      "en_sha256": "f906fde30ea6fa25e20cd6bb38c54b504fb9eb1b2e8d4d013a9019615a3b8808",
+      "protected": false
+    },
+    {
+      "id": "u0055-005",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "archive dept.",
+      "en_sha256": "34a30a14c1dea55ff9d453d16ba0c3f5364ebac7f8c4ba7240ad3c643057e00a",
+      "protected": false
+    },
+    {
+      "id": "u0055-006",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "support",
+      "en_sha256": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+      "protected": false
+    },
+    {
+      "id": "u0055-007",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "registration control",
+      "en_sha256": "8effd75a4a72e2bcd029155167e568ca2eeca7ad967eb902d40c9509692f1fb1",
+      "protected": false
+    },
+    {
+      "id": "u0055-008",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "coding dept.",
+      "en_sha256": "8ef5fa2a5d5046d4e30b5a983094426f616640900271f283198d581a6fab4664",
+      "protected": false
+    },
+    {
+      "id": "u0055-009",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "computer center",
+      "en_sha256": "373d4c64c02431eef454b6bf8a42a87d21663e83caa5c42e97b425aac120790e",
+      "protected": false
+    },
+    {
+      "id": "u0055-010",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "*",
+      "en_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "protected": true
+    },
+    {
+      "id": "u0055-011",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "finance dept.",
+      "en_sha256": "5ca78caf2abcb4dabc0b1e6fe552500f2d2208e741dd54da1b4cb8a748ed283c",
+      "protected": false
+    },
+    {
+      "id": "u0055-012",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "Branch Office",
+      "en_sha256": "419e060d01b3b4050f69d7f75b23d46d1b9a03834aff63579213e836e36116c9",
+      "protected": false
+    },
+    {
+      "id": "u0055-013",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "team",
+      "en_sha256": "ca8b22d0db83a22db163b560b3e4e51527e533d31d067b614a0c33c4d2df8432",
+      "protected": false
+    },
+    {
+      "id": "u0055-014",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "support",
+      "en_sha256": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+      "protected": false
+    },
+    {
+      "id": "u0055-015",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "external visiting",
+      "en_sha256": "2cc7dbd2d2e01131528784db61b21dca6caa1d410162797df4508642d1670140",
+      "protected": false
+    },
+    {
+      "id": "u0055-016",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "training",
+      "en_sha256": "c2fb788c7deedbeaa296e424d4c2921b871a4f6cb4cf393c1c1105653ab399b4",
+      "protected": false
+    },
+    {
+      "id": "u0055-017",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "archive section",
+      "en_sha256": "7e705cbbad96a252b6068b37c5b96427d77a7f1ff3002ad670e5965602b810aa",
+      "protected": false
+    },
+    {
+      "id": "u0055-018",
+      "page": 55,
+      "kind": "figure_label",
+      "en": "test section",
+      "en_sha256": "6365e600885ebebcbda7e6c00ad2fd0a117af91f6e4b6580665a5cf0f181d253",
+      "protected": false
+    },
+    {
+      "id": "u0055-019",
+      "page": 55,
+      "kind": "caption",
+      "en": "Figure 3.3 The structure component in the social security service case.",
+      "en_sha256": "4dc805f1a3c98ae74e1c3beea15ea02dbe31a6541eea34932a61ec88618e7dcb",
+      "protected": false
+    },
+    {
+      "id": "u0055-020",
+      "page": 55,
+      "kind": "paragraph",
+      "en": "Resources For the present project, the following resources were deemed to be most relevant:",
+      "en_sha256": "143dc0e9df2840a9c08d7c9f371bcc0a29727b2452ae752b7b71323047a9906c",
+      "protected": false
+    },
+    {
+      "id": "u0055-021",
+      "page": 55,
+      "kind": "paragraph",
+      "en": "• Computers: In the service as a whole, at the time of the project, only a limited number of computers were available. All computing was done by the central computer Center (see Figure 3.3). In each of the branch offices there were a few terminals connected to the central computer. In some branch offices, local experiments with personal computers had started to take over routine work, such as producing letters of notification.",
+      "en_sha256": "d87e40a5f6d980c03abe900705508a34f9208c33648ef9ebd1e2656106f3b548",
+      "protected": false
+    },
+    {
+      "id": "u0055-022",
+      "page": 55,
+      "kind": "paragraph",
+      "en": "• Office space: Some branch offices were inadequately housed, leading to insufficient facilities for doing the client intake work.",
+      "en_sha256": "645417339b777e73f565ab9f8cd886b0ea26cad461be3a2b48569a05533438a9",
+      "protected": false
+    },
+    {
+      "id": "u0056-001",
+      "page": 56,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0056-002",
+      "page": 56,
+      "kind": "page_number",
+      "en": "39",
+      "en_sha256": "0b918943df0962bc7a1824c0555a389347b4febdc7cf9d1254406d80ce44e3f9",
+      "protected": true
+    },
+    {
+      "id": "u0056-003",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Directorate",
+      "en_sha256": "53fcb5a6033042f165e3b7b70528311a083f63b72847aadd9452fbd62db325fc",
+      "protected": false
+    },
+    {
+      "id": "u0056-004",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Branch Director",
+      "en_sha256": "9f778e3e5716ffb10b1656a49a13eda288decdd6d793697a3e8638d1ff040599",
+      "protected": false
+    },
+    {
+      "id": "u0056-005",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Secretary",
+      "en_sha256": "1395996a1068d26dcb8486df1e1db89b97a66f2ecf98d655defe059fcec4bd97",
+      "protected": false
+    },
+    {
+      "id": "u0056-006",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Team Chief",
+      "en_sha256": "76df2e5c280802e2873c846e3d171532114fa8edd6f16a35d7ebb22ee633bc92",
+      "protected": false
+    },
+    {
+      "id": "u0056-007",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Tester",
+      "en_sha256": "9e7cd9cb5a63a3591e16f4d835f32a1c4a84ab66e39ae27aa448c03b66bf63e7",
+      "protected": false
+    },
+    {
+      "id": "u0056-008",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Chief External",
+      "en_sha256": "650278b73f77e117ac96eea3f140fe9f5884316ca09c5c89cf9bca1c94ca1c2c",
+      "protected": false
+    },
+    {
+      "id": "u0056-009",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Chief Payments",
+      "en_sha256": "9d30421fdf53e133e75deb73c41215c1cd6bb426585cf02ee20f2184b2e19fe9",
+      "protected": false
+    },
+    {
+      "id": "u0056-010",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Regulations Expert",
+      "en_sha256": "60ccc8b58391967a55c9305063355d84a9eb156de6b6ed9d5df747f459c2eba2",
+      "protected": false
+    },
+    {
+      "id": "u0056-011",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Team Members",
+      "en_sha256": "e2204b3eaff613de9506bbe9004bb16e267170aa61c8859b68dd2a589d63dc21",
+      "protected": false
+    },
+    {
+      "id": "u0056-012",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Formal power relations",
+      "en_sha256": "24b51211bd3d7d52671f42db5615bc355c99ec6791decdfbb8a9cd6563011332",
+      "protected": false
+    },
+    {
+      "id": "u0056-013",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Strong informal relations",
+      "en_sha256": "372829350b2515dffe387887e1cb3c47be3bbe8a7096460d72e3fcaf08798a05",
+      "protected": false
+    },
+    {
+      "id": "u0056-014",
+      "page": 56,
+      "kind": "figure_label",
+      "en": "Weak informal relations",
+      "en_sha256": "fe0983da7dff6f173dcfce18e2e7058a2999f74271d02e3953776fb7295c1ad0",
+      "protected": false
+    },
+    {
+      "id": "u0056-015",
+      "page": 56,
+      "kind": "caption",
+      "en": "Figure 3.4 Various power relationships in the social security service case.",
+      "en_sha256": "e3d00a1e492ec60b3f402b931b78b24f0831f631137ac2dcb4ba8f74e22384d8",
+      "protected": false
+    },
+    {
+      "id": "u0056-016",
+      "page": 56,
+      "kind": "paragraph",
+      "en": "Process, knowledge As follows from the brief for the project, the main focus was the knowledge for the decision-making process about benefits by the social security service. These aspects are treated separately in the next subsection.",
+      "en_sha256": "42af5b60fda308e6866958b1df383016f16e928ba6d4c3eb482b5849a385f508",
+      "protected": false
+    },
+    {
+      "id": "u0056-017",
+      "page": 56,
+      "kind": "paragraph",
+      "en": "Generally, we note that a flexible use of the organization model and its representation techniques gives the best results. It is neither always helpful nor necessary to fill in all slots of all organization model components and worksheets. This should only be done if the information bears relevance to conclusions and has implications for action. However, this selectivity must be a conscious decision on the part of the knowledge engineer, whereby the given worksheets provide guidance as comprehensive checklists. In addition, the form of representing the collected information will generally vary. Short pieces of text, e.g., filling in slots of worksheets, are useful, but as we have seen sometimes simple diagrams, charts, or pictures are much more clear and effective. Thus, the knowledge engineer should feel free to pick the most appropriate form. The criterion here is what means will be the most effective in communicating with the persons for whom the study is carried out.",
+      "en_sha256": "f08ccd01cd37fddffdc28fb301090857aa976a65952cc9f0930d3d2e3c79ab55",
+      "protected": false
+    },
+    {
+      "id": "u0057-001",
+      "page": 57,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0057-002",
+      "page": 57,
+      "kind": "page_number",
+      "en": "40",
+      "en_sha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+      "protected": true
+    },
+    {
+      "id": "u0057-003",
+      "page": 57,
+      "kind": "heading",
+      "en": "3.4.3 Process Breakdown and Knowledge Assets",
+      "en_sha256": "eae9f62229af8a9dcab059ee784214cb7646bc44df2a2557053d2578645c0ed9",
+      "protected": false
+    },
+    {
+      "id": "u0057-004",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "The process and knowledge components of the organization model are modelled with the help of separate worksheets (Table 3.3, worksheet OM-3, and Table 3.4, worksheet OM-4, respectively). Now, we will give the most important results, in various forms, for the process breakdown in tasks and the associated knowledge assets in the social security service case.",
+      "en_sha256": "5aaae57dab1f828e1fdd5a07be8c6b80de665dee90c87de61e5c4ae1d08ed5da",
+      "protected": false
+    },
+    {
+      "id": "u0057-005",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "Process breakdown in tasks On the basis of interviews with key personnel, among others the secretary of the directorate, the following main parts (tasks) of the overall process were identified.",
+      "en_sha256": "b9cafda82ac3a87fd8cc23db4b7b0501446b7318d80e581e7f1084521cb4f9bf",
+      "protected": false
+    },
+    {
+      "id": "u0057-006",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "• Intake: This task refers to obtaining all relevant information about a client, for example, age, address, additional sources of income, various aspects of the personal situation of the client. Direct person-to-person contact is commonly involved in the intake work.",
+      "en_sha256": "99c04b88f604eb43209068ed5ce88871c51332a5c829f10e295d689537a66fd9",
+      "protected": false
+    },
+    {
+      "id": "u0057-007",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "• Archiving: Keeping and maintaining files and documents for all clients throughout the life cycle of their being clients of the social security service.",
+      "en_sha256": "c09fb30af8128a3ffb8d5d32a20a9a228262db98442d6ccd59d3698222f902ad",
+      "protected": false
+    },
+    {
+      "id": "u0057-008",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "• Decision-making: Taking the decision, based on the data concerning the personal situation of the client (as obtained from the intake work) and the applicable laws and rules, whether the client qualifies for a benefit, as well as deciding about the amount of money he or she is entitled to.",
+      "en_sha256": "baba014b2ecb9a4e9ea8a302ac2f5aa56e900f22150d4feb9748d85254ed0997",
+      "protected": false
+    },
+    {
+      "id": "u0057-009",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "• Notifying: Informing the client about the decisions made. Without a written notification a decision has no legal status.",
+      "en_sha256": "11c0e8550ee71be9799e02df60fd7aef9625d997aec1fa600db3a7dd29c2b2ab",
+      "protected": false
+    },
+    {
+      "id": "u0057-010",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "• Reporting: Writing an internal report about the client. This report serves, for example, as input for paying.",
+      "en_sha256": "a6f56090ae707c3324bc8dce7358296c427cd407778ebbe7dfbba6a150cd4338",
+      "protected": false
+    },
+    {
+      "id": "u0057-011",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "• Paying: Making the actual payment to the client.",
+      "en_sha256": "6566105cf4f0d0dfb5da2689bd159aed730cf151f7144857b6a572a62ac7f658",
+      "protected": false
+    },
+    {
+      "id": "u0057-012",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "• Quality control: Controlling whether the decisions made are correct in view of the applicable laws and regulations. This control task is carried out “after the fact.” It is based on sampled cases from the decision-making task, as laid down in the reporting task.",
+      "en_sha256": "db9c96362243a064c401bb9c08f1d909b26b06136488e186b9792440b01edb02",
+      "protected": false
+    },
+    {
+      "id": "u0057-013",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "An overall view of what the process looks like, in terms of the tasks it is composed of and their mutual dependencies, is shown in Figure 3.5. Some tasks, such as archiving, occur at several points within the process. There is a distinction between the primary process and the supporting tasks (see the two “compartments” in Figure 3.5).",
+      "en_sha256": "173ad0dd7102c300b909f96d5a034eef2e0e3ad5732ce528c713712211018fb7",
+      "protected": false
+    },
+    {
+      "id": "u0057-014",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "The start focus of the project was on the decision-making task, but now it has become clear that it is directly linked to the intake and notifying tasks, and that in addition there is likely to be some interaction with the archiving task.",
+      "en_sha256": "15b9d02c03bd35a1e6a8e279580153494fe6484a4d162c80631858726a922c03",
+      "protected": false
+    },
+    {
+      "id": "u0057-015",
+      "page": 57,
+      "kind": "paragraph",
+      "en": "Knowledge assets and task significance From the study it became clear that only some of the tasks were knowledge intensive, namely intake, decision-making, and quality control. In intake, other competences are also important, particularly interpersonal and communication skills. As the project’s focus was on speeding up decision-making, it was a",
+      "en_sha256": "d4f7c7c0c7c97557716d3962452923cb4ad2ad9d16e7b1f505bd56b6d387f8fb",
+      "protected": false
+    },
+    {
+      "id": "u0058-001",
+      "page": 58,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0058-002",
+      "page": 58,
+      "kind": "page_number",
+      "en": "41",
+      "en_sha256": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9",
+      "protected": true
+    },
+    {
+      "id": "u0058-003",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "primary process",
+      "en_sha256": "9da3984e98a91f045fce04bcfacaa06d8d888b11b88732c7796fa7884df691e9",
+      "protected": false
+    },
+    {
+      "id": "u0058-004",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "secondary process",
+      "en_sha256": "b8b52874f6d827b35a809ca06fc14ec48ce719272c448c80b84006e1c76f65f6",
+      "protected": false
+    },
+    {
+      "id": "u0058-005",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "intake",
+      "en_sha256": "4736bc313525a831796b50cd96372e4144ff3f53466f535349e476230e730c17",
+      "protected": false
+    },
+    {
+      "id": "u0058-006",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "decision making",
+      "en_sha256": "eab7180c26835102b3b9be34b623f5a1cb7266d4c94d8b7737219186827abfda",
+      "protected": false
+    },
+    {
+      "id": "u0058-007",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "notifying",
+      "en_sha256": "bc9d0ce3ef8cbecd7167ac161823a7e96ad61636d7b1a6ad0340820fb55769de",
+      "protected": false
+    },
+    {
+      "id": "u0058-008",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "archiving",
+      "en_sha256": "1bd768529618dcdfd476639848666567b2995bde0d80579091dfa748891cb567",
+      "protected": false
+    },
+    {
+      "id": "u0058-009",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "reporting",
+      "en_sha256": "637d7becb9983937d58f53af972dc87373f3b7a2010cfb6805880f1463fcef8d",
+      "protected": false
+    },
+    {
+      "id": "u0058-010",
+      "page": 58,
+      "kind": "figure_label",
+      "en": ":archive",
+      "en_sha256": "96ee454ffd9e80f5fb8e82980ddf6bfd05b0cfa7907d2dda52fe43b5fe1964e5",
+      "protected": false
+    },
+    {
+      "id": "u0058-011",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "quality control",
+      "en_sha256": "59ee9d6e5d71185ab4cf7bff7b6ab1a9646f8e0075cbae1ff539425fe60cecd8",
+      "protected": false
+    },
+    {
+      "id": "u0058-012",
+      "page": 58,
+      "kind": "figure_label",
+      "en": "paying",
+      "en_sha256": "6b45d21704c9a8eb8c6c426ccbed0b35deaca29c5d9b08902b47574f03dabec7",
+      "protected": false
+    },
+    {
+      "id": "u0058-013",
+      "page": 58,
+      "kind": "caption",
+      "en": "Figure 3.5 Activity diagram of the tasks in the business process of the social security service.",
+      "en_sha256": "d35dc36573e5c88b4544324e6dfca1f67cbadf60a4ffe6516c1e95486d93b552",
+      "protected": false
+    },
+    {
+      "id": "u0059-001",
+      "page": 59,
+      "kind": "running_header",
+      "en": "Chapter 3",
+      "en_sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6",
+      "protected": false
+    },
+    {
+      "id": "u0059-002",
+      "page": 59,
+      "kind": "page_number",
+      "en": "42",
+      "en_sha256": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049",
+      "protected": true
+    },
+    {
+      "id": "u0059-003",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "Time (%)",
+      "en_sha256": "96837b799972d3fdf8627952b38f58d6d5f15771359dc7359292c64af96dbf7a",
+      "protected": false
+    },
+    {
+      "id": "u0059-004",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "Task",
+      "en_sha256": "4bc74b21357c6cf5cca8f66b4d4ee948be64d0396feb434c9645e168ad61ceaf",
+      "protected": false
+    },
+    {
+      "id": "u0059-005",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "NO",
+      "en_sha256": "23794d91c53ae875c8e247d72561e35d9d06ee07c70c9e0dbcc977a6d161504a",
+      "protected": false
+    },
+    {
+      "id": "u0059-006",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "IN",
+      "en_sha256": "fed1d872f6d540f4118582ec694270274e987b12f5dfe2057dddf1e12df2761a",
+      "protected": false
+    },
+    {
+      "id": "u0059-007",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "DM",
+      "en_sha256": "6a3aea19761ac8238e4e1d298f15207fe12375f13cb79dfba243aabed36163ca",
+      "protected": false
+    },
+    {
+      "id": "u0059-008",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "PAY",
+      "en_sha256": "481359cab117cf683516dcc635c72bb1df2329e3a5d0e94c05d98b2e735d3e4c",
+      "protected": false
+    },
+    {
+      "id": "u0059-009",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "AR",
+      "en_sha256": "b1b7afa76db271451a1f3fff738ff21ed53cca91f7f580bb294193e9d2da31b4",
+      "protected": false
+    },
+    {
+      "id": "u0059-010",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "REP QC",
+      "en_sha256": "d3811d9918a0e818c8f3bc054c1b366ceef44ea4ab06873f1d6b78f013acaca7",
+      "protected": false
+    },
+    {
+      "id": "u0059-011",
+      "page": 59,
+      "kind": "figure_label",
+      "en": "Figure 3.6 Task significance: Workload in the social security service case, expressed in percentage of total time spent.",
+      "en_sha256": "25bf3016029387e521a1b9f44acad5a72efe1e4de3b64ec5a272d32f352b9aee",
+      "protected": false
+    },
+    {
+      "id": "u0059-012",
+      "page": 59,
+      "kind": "paragraph",
+      "en": "straightforward step to investigate in more detail the knowledge underlying the decision-making task. Given the above process results, it was also natural to look at the intake and notifying tasks, since there are direct input-output dependencies with decision-making.",
+      "en_sha256": "0dc7288afd5cf8f9fa702c6ae71eb92959e85877528c8592c6371aefb8974995",
+      "protected": false
+    },
+    {
+      "id": "u0059-013",
+      "page": 59,
+      "kind": "paragraph",
+      "en": "After some initial knowledge acquisition it became clear that there are at least two aspects of decision-making that were insufficiently understood, and therefore might compromise the construction or functioning of the envisaged knowledge system. First, clients sometimes cheat about their data in order to qualify for a benefit. Detecting this is a highly sensitive process that relies strongly upon all kinds of nonverbal cues. Personnel doing the intake were very good at interpreting these cues. A knowledge system, however, will of course have a very hard time in distinguishing between such true and (slightly) false client data.",
+      "en_sha256": "cd2ec942ebdc3e567f5296d1acc18beb199a1fe1e98902828a4f1fd3271aa5ab",
+      "protected": false
+    },
+    {
+      "id": "u0059-014",
+      "page": 59,
+      "kind": "paragraph",
+      "en": "Second, civil servants do have the (understandable) tendency to sometimes adjust the client data somewhat when they feel a client is justified in getting the benefit but the official rules do not cover the special case. Again, a knowledge system would entirely miss this point of fudging client data. It would produce advice that is, strictly speaking, correct, but that does not take into account special circumstances. This would make at least some of the proposed decisions hard to accept for the responsible decision-makers. Both the cheat and fudge factors represents a delicate gray area in decision-making. It lies outside the competence of a knowledge system, consequently restricting its scope and usability.",
+      "en_sha256": "9a8c30240ab900e032c81c0a7abe38ada4db4ef9981bca94aa4944f9538958f4",
+      "protected": false
+    },
+    {
+      "id": "u0059-015",
+      "page": 59,
+      "kind": "paragraph",
+      "en": "Finally, as a check on the initial project hypothesis that the problem source was related to the decision-making task, a field study was undertaken to estimate the actual workload for the various tasks within the process. During two weeks the work of the people in a number of sampled branch offices was followed closely. During this investigation it was",
+      "en_sha256": "dd9ad60a70d2df07ce2befaac23adb4c8b8834706535d1302f58d19182f56ae2",
+      "protected": false,
+      "continuation_to": "u0060-003"
+    },
+    {
+      "id": "u0060-001",
+      "page": 60,
+      "kind": "running_header",
+      "en": "The Task and Its Organizational Context",
+      "en_sha256": "57b31a80cfed893e7755f42f34516084959a14fbf045e28384f88cc8223657b1",
+      "protected": false
+    },
+    {
+      "id": "u0060-002",
+      "page": 60,
+      "kind": "page_number",
+      "en": "43",
+      "en_sha256": "44cb730c420480a0477b505ae68af508fb90f96cf0ec54c6ad16949dd427f13a",
+      "protected": true
+    },
+    {
+      "id": "u0060-003",
+      "page": 60,
+      "kind": "paragraph",
+      "en": "captured how often decision-making problems occurred as a result of the complexities of the regulations, and how this was reflected in the average workload. The results are shown in Figure 3.6.",
+      "en_sha256": "958125967df7684721e8a64869af75154714a10de560b97ebd841d7b5deb96c7",
+      "protected": false,
+      "continuation_from": "u0059-015"
+    },
+    {
+      "id": "u0060-004",
+      "page": 60,
+      "kind": "paragraph",
+      "en": "A striking result of this analysis is that the major workload is not due to the complexity of decision-making. Over 60% of the time is spent in archiving and reporting. This was the result of the paper-based archives in use at that time in the social security service. Much time had to be spent in finding lost client files, and overcoming or bypassing all kinds of bureaucratic hurdles and procedures.",
+      "en_sha256": "3247530d3c5da9d7c5257f3f7afb50506809f7efa0340ca53646d9b574fc2446",
+      "protected": false
+    },
+    {
+      "id": "u0060-005",
+      "page": 60,
+      "kind": "paragraph",
+      "en": "In order to assess the relative task significance (cf. Table 3.3, worksheet OM-3) these observations are of prime importance. It yields one clear quantitative measure of the relative significance of tasks in the process. If we take time spent as an indicator of process cost (which is probably quite adequate in this case), it is evident that the cost and inefficiency drivers are in archiving and reporting, rather than in decision-making. Even if decision-making could be fully automated (which is judged to be highly unrealistic given the nature of the knowledge assets), the maximum gain would be about 10% (as seen from Figure 3.6) relative to the total process. Much more modest improvements (more realistic and easy to achieve, say on the order of 10% only) within archiving and reporting would already result in similar gains relative to the overall process. Thus, focusing on these tasks is much more likely to result in speeding up the total process and reducing backlogs.",
+      "en_sha256": "53b0d0738288a09097005bbbb693a9171b8c62d4b18c3d61233dc089a91be499",
+      "protected": false
+    },
+    {
+      "id": "u0060-006",
+      "page": 60,
+      "kind": "heading",
+      "en": "3.4.4 Scope and Feasibility Decision-making",
+      "en_sha256": "f556b7f8f67f70371a90e5c39507ca7e1bb95d7e6020f8750277818af1086626",
+      "protected": false
+    },
+    {
+      "id": "u0060-007",
+      "page": 60,
+      "kind": "paragraph",
+      "en": "Given the above results of the organization model study, ample material is now available for well-founded decision-making on feasibility and scope. Very briefly, following the format given for this in worksheet OM-5 the main proposed conclusions and decisions are as follows.",
+      "en_sha256": "85c7d5a38bcf0e1b0d4bce24dcad9058fa0f4271729e4b829fde54041f1c086e",
+      "protected": false
+    },
+    {
+      "id": "u0060-008",
+      "page": 60,
+      "kind": "paragraph",
+      "en": "Business feasibility From the study it is clear that building a knowledge system for decision-making will not, in itself, solve the problem. Higher benefits in speeding up the overall process can be expected by focusing on improvements in archiving and reporting instead. Quantitative indicators have been given above. The knowledge-system solution would be limited with respect to needed changes in the organization. It would require a more decentralized PC-based computer infrastructure, and associated changes with respect to the individual offices. Also, the position of the testers would clearly change, while people at the intake might lose some of their discretionary power in making “gray area” decisions. If archiving and reporting is chosen as the target area, the impact on the organization is likely to be much more important. As can be seen by comparing the structure and process/task components of the organization model, several different departments play a role, and moreover these tasks reoccur at different places in the overall process. Even the external computer center, largely outside the control of the organization, would have to be involved.",
+      "en_sha256": "87d186147e1f79915fdf047613e8247e99ff9d1de28e5ce6c98928617cb405ba",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0061-003",
+      "page": 61,
+      "en": "Technical feasibility The main technical risk associated with the knowledge system according to the above analysis is how to deal with (or perhaps better, how to leave it to humans) the gray aspects (improper cheat or fudge data) of decision-making. These provide very good examples of tacit knowledge in the organization, hard to explicate and formalize in a computational fashion. The alternative solution, focusing on improving archiving and reporting, did not appear to pose technical risks, at least at the first stage (we mention in passing that it did later on).",
+      "context_only": true
+    },
+    {
+      "id": "u0061-004",
+      "page": 61,
+      "en": "Project feasibility For the knowledge-system solution, the technical risk combined with the limited benefits expected in terms of time saved gives rise to wonder whether it is wise to continue now in the initially suggested direction. On the other hand, a project targeted at archiving and reporting would need, as a first step, to ensure participation and commitment from the various actors, or need to downscale desired procedural changes to a more restricted and local level to start with.",
+      "context_only": true
+    }
+  ]
+}

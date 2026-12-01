@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp025-036",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0024-041",
+      "page": 24,
+      "kind": "paragraph",
+      "en": "• Knowledge engineering helps, as a result, to build better knowledge systems: systems that are easier to use, have a well-structured architecture, and are simpler to maintain.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0024-042",
+      "page": 24,
+      "kind": "heading",
+      "en": "1.4 Book Overview",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0024-043",
+      "page": 24,
+      "kind": "paragraph",
+      "en": "This book explains in detail how to carry out structured knowledge management, knowledge analysis, and associated knowledge-intensive system development. It is comprehensive. The book covers all relevant aspects ranging from the study of organizational benefits",
+      "continuation_from": null,
+      "continuation_to": "u0025-003"
+    }
+  ],
+  "after": [
+    {
+      "id": "u0037-003",
+      "page": 37,
+      "kind": "paragraph",
+      "en": "model real-world entities in a natural fashion. This has clear similarities to the knowledge-level principle discussed above. (And the consequences of the limited-role concept, introduced later on, will show that there is more to information systems than objects alone!) Thus, there is a gradual transition. CommonKADS has integrated elements of other existing methodologies, and also makes it possible to switch to other methods at certain points. This is in line with the modern view of knowledge systems as enhancements embedded in already existing information infrastructures, instead of stand-alone expert systems. Hence, CommonKADS-style knowledge engineering is to be seen as an extension of existing methods: it is useful when tasks, processes, domains, or applications become knowledge intensive.",
+      "continuation_from": "u0036-011",
+      "continuation_to": null
+    },
+    {
+      "id": "u0037-004",
+      "page": 37,
+      "kind": "heading",
+      "en": "2.5 Process Roles",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0037-005",
+      "page": 37,
+      "kind": "paragraph",
+      "en": "It is important to identify a number of roles that humans play in the knowledge management and engineering processes. We distinguish six different roles, which we briefly discuss below. Note that a certain individual can play several roles, in particular in smaller projects. Figure 2.6 gives a graphical overview of the six process roles.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

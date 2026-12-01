@@ -1,0 +1,2362 @@
+[
+  {
+    "id": "flow-u0341-013",
+    "kind": "guideline",
+    "page": 341,
+    "ids": [
+      "u0341-013",
+      "u0341-014"
+    ],
+    "heading_id": null,
+    "continues": false,
+    "source_file": "reviews/source/pp337-348.json",
+    "source_sha256": "762534cfe29396de46c8a825256e815faa059fe8f31a7953668f57c2426c5202",
+    "final_file": "reviews/final/pp337-348.json",
+    "final_sha256": "c81d61717fe13b76818c7f0835b1602a71705d8fd06f6177b41eb8208f0da07f",
+    "joins": [
+      {
+        "from": "u0341-013",
+        "to": "u0341-014",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0341-013": "2eb8afc534641a4032c157c415b7cf67cde1b9734854b8b4d258eee1a9760e6b",
+      "u0341-014": "d4bcf07a2ff46e595df2bc057fa8fa8ac4cb541923cf4e0f83fa4e94a2da4a10"
+    }
+  },
+  {
+    "id": "flow-u0342-004",
+    "kind": "guideline",
+    "page": 342,
+    "ids": [
+      "u0342-004",
+      "u0342-005"
+    ],
+    "heading_id": null,
+    "continues": false,
+    "source_file": "reviews/source/pp337-348.json",
+    "source_sha256": "762534cfe29396de46c8a825256e815faa059fe8f31a7953668f57c2426c5202",
+    "final_file": "reviews/final/pp337-348.json",
+    "final_sha256": "c81d61717fe13b76818c7f0835b1602a71705d8fd06f6177b41eb8208f0da07f",
+    "joins": [
+      {
+        "from": "u0342-004",
+        "to": "u0342-005",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0342-004": "4e5d43262eb764732598cd5b09bbe3b880dbd8194d7d3375cc4df981bb0d89ba",
+      "u0342-005": "ddf2e20ec90a9884cea24b413a7dd1828219bd6d647f6efe6995924d6f9b0878"
+    }
+  },
+  {
+    "id": "flow-u0342-007",
+    "kind": "guideline",
+    "page": 342,
+    "ids": [
+      "u0342-007",
+      "u0342-008"
+    ],
+    "heading_id": null,
+    "continues": false,
+    "source_file": "reviews/source/pp337-348.json",
+    "source_sha256": "762534cfe29396de46c8a825256e815faa059fe8f31a7953668f57c2426c5202",
+    "final_file": "reviews/final/pp337-348.json",
+    "final_sha256": "c81d61717fe13b76818c7f0835b1602a71705d8fd06f6177b41eb8208f0da07f",
+    "joins": [
+      {
+        "from": "u0342-007",
+        "to": "u0342-008",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0342-007": "022a93e35c0dfda21a4a48a494042c8cec33bf3dd2e586fb7fd20ca23f0319a0",
+      "u0342-008": "1ea05d448efbf315117dba527490a94a5fc7c55c1bdc0518b4bd8b7049d0650f"
+    }
+  },
+  {
+    "id": "flow-u0345-003",
+    "kind": "guideline",
+    "page": 345,
+    "ids": [
+      "u0345-003",
+      "u0345-004"
+    ],
+    "heading_id": null,
+    "continues": false,
+    "source_file": "reviews/source/pp337-348.json",
+    "source_sha256": "762534cfe29396de46c8a825256e815faa059fe8f31a7953668f57c2426c5202",
+    "final_file": "reviews/final/pp337-348.json",
+    "final_sha256": "c81d61717fe13b76818c7f0835b1602a71705d8fd06f6177b41eb8208f0da07f",
+    "joins": [
+      {
+        "from": "u0345-003",
+        "to": "u0345-004",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0345-003": "737b5ee42ff4729bac47e7375d43f6ff72bdfe3dff609920c10ac24ba3fed686",
+      "u0345-004": "65c6cf93e7907c674bb156db0e1b289525d9d7ad3d8e636d771ff8665fdaf9b6"
+    }
+  },
+  {
+    "id": "flow-u0349-019",
+    "kind": "inference-catalog",
+    "page": 349,
+    "ids": [
+      "u0349-019",
+      "u0349-020"
+    ],
+    "heading_id": "u0349-018",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0349-019",
+        "to": "u0349-020",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "abstracted",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0349-019": "3f505312e4d0dbeb590a4d28bc36ff517a1915eb06690776e26e018053aae1a1",
+      "u0349-020": "063cf5014612a0ad1866c784111dbf400b879f34a11f5097ca2d5eece1d27bd2"
+    }
+  },
+  {
+    "id": "flow-u0350-003",
+    "kind": "inference-catalog",
+    "page": 350,
+    "ids": [
+      "u0350-003",
+      "u0350-004",
+      "u0350-005",
+      "u0350-006",
+      "u0350-007"
+    ],
+    "heading_id": "u0349-018",
+    "continues": true,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0350-003",
+        "to": "u0350-004",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0350-004",
+        "to": "u0350-005",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0350-005",
+        "to": "u0350-006",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0350-006",
+        "to": "u0350-007",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "information",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0350-003": "faed5f294c47fd994d3e143fb8df463399aaee1b79b8d9dd3b833c87cad9f667",
+      "u0350-004": "ec109144c53acd20d91b042b34dd9ad5ffc3d4f4a3ca204d590f0b31cd267058",
+      "u0350-005": "2fe9cc7e95055ad382da5b27432aaf710d547545b46331264e38bbd39167611c",
+      "u0350-006": "46cf9d5ba95b5cb4e47d83f816d9cdb6ebb3815769263ba5d1823bb33d4fa518",
+      "u0350-007": "368e480b8d94d914e3f49be32959d09b87b33d865d27b1fdbb52b5dbc6aadb82"
+    }
+  },
+  {
+    "id": "flow-u0350-009",
+    "kind": "inference-catalog",
+    "page": 350,
+    "ids": [
+      "u0350-009",
+      "u0350-010",
+      "u0350-011",
+      "u0350-012",
+      "u0350-013",
+      "u0350-014"
+    ],
+    "heading_id": "u0350-008",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0350-009",
+        "to": "u0350-010",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "assigned",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0350-010",
+        "to": "u0350-011",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0350-011",
+        "to": "u0350-012",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0350-012",
+        "to": "u0350-013",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0350-013",
+        "to": "u0350-014",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0350-009": "bbb09483fba97f704fcb40abebf01115c66075ef4150d24f27a080959847a320",
+      "u0350-010": "62434b17fcd6aa76df5dd98ed1aba82ef9618f58328e2ca8e12d9b42fbdec524",
+      "u0350-011": "867e0f0b4581515e996594f2bf386014709482ffdfb2a5a0bb238d904ef4f481",
+      "u0350-012": "c7af2521ca8c18885ab59aac4a4f012f5642784d8a8ae85a45fbef061fd49562",
+      "u0350-013": "b4a551c31ea01a19a372c1a57c9ab00a0e4d040d22a46c6e14135e7bc966caef",
+      "u0350-014": "3f439d9a9351c7eb96b072206dbcefb7da51ee08630cc0ff64e1c9ce1eade80c"
+    }
+  },
+  {
+    "id": "flow-u0351-004",
+    "kind": "inference-catalog",
+    "page": 351,
+    "ids": [
+      "u0351-004",
+      "u0351-005",
+      "u0351-006",
+      "u0351-007",
+      "u0351-008",
+      "u0351-009",
+      "u0351-010",
+      "u0351-011",
+      "u0351-012",
+      "u0351-013",
+      "u0351-014",
+      "u0351-015"
+    ],
+    "heading_id": "u0351-003",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0351-004",
+        "to": "u0351-005",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-005",
+        "to": "u0351-006",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-006",
+        "to": "u0351-007",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-007",
+        "to": "u0351-008",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-008",
+        "to": "u0351-009",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-009",
+        "to": "u0351-010",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-010",
+        "to": "u0351-011",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-011",
+        "to": "u0351-012",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-012",
+        "to": "u0351-013",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-013",
+        "to": "u0351-014",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-014",
+        "to": "u0351-015",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0351-004": "0a9b280adff75f0233e35662ec91637c7b80c4b38eb28e6eb4dcea47c2d2e8f4",
+      "u0351-005": "1496361227e4b098924dd21e7b4143ccfd2c8bf94b91e92d5ab2ac309b6b4937",
+      "u0351-006": "6b89c8c5bdd3c99c536f9b483e8c30c9ae1c41df19c1b06f365c2fcf1177c07d",
+      "u0351-007": "7c5db2bef6860c949083327563012cff4800d69b0224efcc528a2ed8fa4bf4ec",
+      "u0351-008": "f3051843344cca909319fa998277cd228ea53d992b71a0a2a7f90ceb777807ed",
+      "u0351-009": "4a6dfd2464a25f51b5787cae87501bd54ecca7f4af47cc9e999f942382127204",
+      "u0351-010": "2a63391e94ad6b716322f200c44e6588b2c57da208b45fb8560c4e4230e5332d",
+      "u0351-011": "d5bc27674b3dc4102f8e79effaddb30ee212b5380bbadc369e3027aec4adcdb0",
+      "u0351-012": "609e2dcdcd83b0cfc7521372952020f850907b2cfe44485b7910558cdd09a8f9",
+      "u0351-013": "9befa01ed5de99a6cc31840678ca545388cc3ded646203c8aabb3d924383a513",
+      "u0351-014": "d2dcf10b55a845c62b0335f7a0073865f6ee66b79f9302f9eb2b011bf07f8e35",
+      "u0351-015": "5f39f2d606fdfb13b845acd40fac7dd80e410fb2e29841071aa1bdc74c9cb3d3"
+    }
+  },
+  {
+    "id": "flow-u0351-017",
+    "kind": "inference-catalog",
+    "page": 351,
+    "ids": [
+      "u0351-017",
+      "u0351-018",
+      "u0351-019",
+      "u0351-020",
+      "u0351-021",
+      "u0351-022"
+    ],
+    "heading_id": "u0351-016",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0351-017",
+        "to": "u0351-018",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-018",
+        "to": "u0351-019",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-019",
+        "to": "u0351-020",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "system",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0351-020",
+        "to": "u0351-021",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0351-021",
+        "to": "u0351-022",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "because",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0351-017": "1ae83f57025ff5006c1c5f1d4d3322727a2edb8e02264e79a41f7209d1086330",
+      "u0351-018": "f7e4552e0a239886d487f8e3fb189ded3bb86567db043cc140c71151436ee893",
+      "u0351-019": "ce8d7d683eac978e569221f994c9f147a314f3154010c33ed236ab853886e54e",
+      "u0351-020": "c795149f2059de7dd0410c83d01ba88055bcd6fcd5e9ca00c2a95ce432c4c7e8",
+      "u0351-021": "b8dd567d26009284c21c34eb45548ff02909a1151b4445cf6093750d81008ddf",
+      "u0351-022": "4299579eb35a4cc63fc7fa2de205093ddda1398b519d2f29a3233458cf4241a6"
+    }
+  },
+  {
+    "id": "flow-u0352-003",
+    "kind": "inference-catalog",
+    "page": 352,
+    "ids": [
+      "u0352-003"
+    ],
+    "heading_id": "u0351-016",
+    "continues": true,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [],
+    "source_en_sha256": {
+      "u0352-003": "94f22b296e3bc457b6453e997119d5148a3f8c24516675a62045e7bd0571be0a"
+    }
+  },
+  {
+    "id": "flow-u0352-005",
+    "kind": "inference-catalog",
+    "page": 352,
+    "ids": [
+      "u0352-005",
+      "u0352-006",
+      "u0352-007",
+      "u0352-008",
+      "u0352-009",
+      "u0352-010"
+    ],
+    "heading_id": "u0352-004",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0352-005",
+        "to": "u0352-006",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0352-006",
+        "to": "u0352-007",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0352-007",
+        "to": "u0352-008",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0352-008",
+        "to": "u0352-009",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0352-009",
+        "to": "u0352-010",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0352-005": "edc8a5000b9917a3571c53dfd5568b46634d0b5870d3cd0d7c1c99117c801f49",
+      "u0352-006": "db798504502c51089b2e762d406cdfeb2ad8c641f43a62d567da3b620382d506",
+      "u0352-007": "37a99778215c7235be2edba97041660a02fee5a5a55de9d24ddacbfac673650f",
+      "u0352-008": "6246e18ecc70693aaa0c0db1fa5309248a85aef6b27aa3239bcdda729a73b09d",
+      "u0352-009": "364c31b5ee1f9734a915d75513eb47a2bfe39ceb66d3c4a3d51a388372d3b1c2",
+      "u0352-010": "6858d5f682ae47d6c6a910bf8966c51015ef01dbe346c3d7acdb8ae0b763e619"
+    }
+  },
+  {
+    "id": "flow-u0352-012",
+    "kind": "inference-catalog",
+    "page": 352,
+    "ids": [
+      "u0352-012",
+      "u0352-013",
+      "u0352-014",
+      "u0352-015"
+    ],
+    "heading_id": "u0352-011",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0352-012",
+        "to": "u0352-013",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0352-013",
+        "to": "u0352-014",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "domain-specific",
+        "reason_ja": "原文の複合語ハイフンを保持する。"
+      },
+      {
+        "from": "u0352-014",
+        "to": "u0352-015",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0352-012": "87f7e07825aa110eaab975bf1345a8d22fada38796a969bd356f565057a213e7",
+      "u0352-013": "2b45b4833bcc3115387fe5ea87da7628683e6c613fa1649360aee9e318e15f1c",
+      "u0352-014": "d735606167ec5761d0f4806a8337f3f2f9e26ec484a00660c24a6e9d79584806",
+      "u0352-015": "72d4a50b2275de0c6ef1b148803c60767fd367fc89b15b6eccb23c4173468198"
+    }
+  },
+  {
+    "id": "flow-u0353-003",
+    "kind": "inference-catalog",
+    "page": 353,
+    "ids": [
+      "u0353-003",
+      "u0353-004",
+      "u0353-005"
+    ],
+    "heading_id": "u0352-011",
+    "continues": true,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0353-003",
+        "to": "u0353-004",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0353-004",
+        "to": "u0353-005",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "propose-critique-modify",
+        "reason_ja": "原文の複合語ハイフンを保持する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0353-003": "f1c174ac49391de547802c37f63dc4f3b6d0fc4889fb7cd5b979fcead9372b8b",
+      "u0353-004": "d7aebc7039053bfa16bd6c9fec3ec30a8f14047086f65c28dae403723db1b494",
+      "u0353-005": "a440d7db5e5288f12b947ef938ecedf75bc409596a6a1ddbb1aeafab346e9aa7"
+    }
+  },
+  {
+    "id": "flow-u0353-007",
+    "kind": "inference-catalog",
+    "page": 353,
+    "ids": [
+      "u0353-007",
+      "u0353-008",
+      "u0353-009",
+      "u0353-010"
+    ],
+    "heading_id": "u0353-006",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0353-007",
+        "to": "u0353-008",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0353-008",
+        "to": "u0353-009",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0353-009",
+        "to": "u0353-010",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "particular",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0353-007": "dde493aff6bd4f4b3d06d55bda86b8e2ed13b923aa24558a49c19239a49eb981",
+      "u0353-008": "db9104b7f4b2d0ed344ce95327c12308fa9b1f2729d86629c7c2a48573f3ea87",
+      "u0353-009": "6d033e4e3725cf4bdcef42ca970dba28daddc1b9c7cbd9bdcaa531d78417129e",
+      "u0353-010": "913e33735bfff4ca583ebe00551e04f74658607f9b6ce470ef85485296aa5090"
+    }
+  },
+  {
+    "id": "flow-u0353-012",
+    "kind": "inference-catalog",
+    "page": 353,
+    "ids": [
+      "u0353-012",
+      "u0353-013",
+      "u0353-014",
+      "u0353-015",
+      "u0353-016"
+    ],
+    "heading_id": "u0353-011",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0353-012",
+        "to": "u0353-013",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "requirements",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0353-013",
+        "to": "u0353-014",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0353-014",
+        "to": "u0353-015",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0353-015",
+        "to": "u0353-016",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "output",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0353-012": "4a2c2b5344358c4c63f3d4dccc416e16ad4f96957b9b1a8cbc3d4bd0b6e4fa08",
+      "u0353-013": "ff4a8e5633fb238eb19701abf06dd7edc47d855e11b9bcb97f0f42fe4dda2e40",
+      "u0353-014": "fe2e1fa61fa1ecb1c3f3df429890cdc54c07c21b2b1fea5b6ee32865f82c0a23",
+      "u0353-015": "f7bc2484927b4acf9666552c6e66987c55d2568a187d099c2fc11a2df063a6a2",
+      "u0353-016": "9857b813e1219d353fc7de2d08de4c8d78ac19cb2fbb49c69a1d3cfec703f36e"
+    }
+  },
+  {
+    "id": "flow-u0354-003",
+    "kind": "inference-catalog",
+    "page": 354,
+    "ids": [
+      "u0354-003",
+      "u0354-004",
+      "u0354-005",
+      "u0354-006",
+      "u0354-007",
+      "u0354-008"
+    ],
+    "heading_id": "u0353-011",
+    "continues": true,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0354-003",
+        "to": "u0354-004",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "Sometimes",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0354-004",
+        "to": "u0354-005",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-005",
+        "to": "u0354-006",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "algorithm",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0354-006",
+        "to": "u0354-007",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-007",
+        "to": "u0354-008",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0354-003": "2e140dbe25fb6983d8379c4ea384c532cd6b6f7018844137113e93e02c23ee37",
+      "u0354-004": "9c465ea91073d52a0325c5ed2ade06584d230a724610985780d78d135b0e76c6",
+      "u0354-005": "fa0b9614de1f94f6accbaa30f5d3b57b85d5a4718b648bb6d1fa2a69a65464b0",
+      "u0354-006": "b297442eab5b73d8613fb1b52c4013a8046c518f8efc61183213a711fa9498ce",
+      "u0354-007": "e977838fd34f2ff434e203ee99b13013547b8d50e2ba69e8777ba8718af01735",
+      "u0354-008": "df80119d65e6776ad354389202ac325911539e812195d7945da1ea7c977a8a89"
+    }
+  },
+  {
+    "id": "flow-u0354-010",
+    "kind": "inference-catalog",
+    "page": 354,
+    "ids": [
+      "u0354-010",
+      "u0354-011",
+      "u0354-012",
+      "u0354-013",
+      "u0354-014",
+      "u0354-015",
+      "u0354-016",
+      "u0354-017",
+      "u0354-018",
+      "u0354-019",
+      "u0354-020",
+      "u0354-021"
+    ],
+    "heading_id": "u0354-009",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0354-010",
+        "to": "u0354-011",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-011",
+        "to": "u0354-012",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-012",
+        "to": "u0354-013",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-013",
+        "to": "u0354-014",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-014",
+        "to": "u0354-015",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-015",
+        "to": "u0354-016",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-016",
+        "to": "u0354-017",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-017",
+        "to": "u0354-018",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-018",
+        "to": "u0354-019",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-019",
+        "to": "u0354-020",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-020",
+        "to": "u0354-021",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0354-010": "e3639448147e6300b5028e06748a4c7ae43e8fa4dcf9a551aceb5e8c88be22cc",
+      "u0354-011": "cc98a1ef81888e89ad2cfd78676c57a8f24b5eaf09df6c9ab684c986f9edacfe",
+      "u0354-012": "6deaaf22c069f5599f1e77a4aa446de7f43498e9cc39b87e22942a12934eaed5",
+      "u0354-013": "1bac8734c140d8d55e691d3c90a4e73cf8c6f2e116183c7481558251eda4d38b",
+      "u0354-014": "5e4bc2d1acbb4ba21bdbfc5e80ba8aaf477641b401f59dba1d20b673e5272962",
+      "u0354-015": "a9a0d380a81cc1f538ba54ef8a306a2a686e7229707b8540d606e323e06f4053",
+      "u0354-016": "d78ed1c5ab8819d7f6addd4db928f1478b5eb4849cb26d164a46f60389513b0b",
+      "u0354-017": "42d5d5f88f648ac058b8c986a2c7612fd2635b3c7fb47bb31d3684eb4059fa33",
+      "u0354-018": "68bdb4986d2670edc590e9cb6473a50e2e9afb69a022b3bd73a9ba8232e74585",
+      "u0354-019": "0d7832829e8b8174b93aec758bf47755b64420ccf89df50ab245813cbbe6d5a9",
+      "u0354-020": "e8d4ad5c1dbdc478e23d3551dd71aba990e5a5bf2dfcc2380371776c88b81825",
+      "u0354-021": "479cefe276a3e563c573f4aed167e1f0a5c34bdf3ea61f5cad20a4e58bfe6c65"
+    }
+  },
+  {
+    "id": "flow-u0354-023",
+    "kind": "inference-catalog",
+    "page": 354,
+    "ids": [
+      "u0354-023",
+      "u0354-024",
+      "u0354-025",
+      "u0354-026"
+    ],
+    "heading_id": "u0354-022",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0354-023",
+        "to": "u0354-024",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-024",
+        "to": "u0354-025",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0354-025",
+        "to": "u0354-026",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0354-023": "39bd3bd29117f959a66f68f70b3db23d27e3257116124060b2afec6d3e181197",
+      "u0354-024": "e9ec6208789669b2bf11cdd6f5650fdc25feb6c263e27c1c1a74fba3f4c5cda0",
+      "u0354-025": "515f6946fb25756eaea6971bcbfb0c1a14b2866eaf18c46ae0013e8edc40a673",
+      "u0354-026": "e87e5456f2403bf993c1069cda8560c7cfa0ae936136157eb6886152d6f066a9"
+    }
+  },
+  {
+    "id": "flow-u0355-003",
+    "kind": "inference-catalog",
+    "page": 355,
+    "ids": [
+      "u0355-003",
+      "u0355-004",
+      "u0355-005",
+      "u0355-006"
+    ],
+    "heading_id": "u0354-022",
+    "continues": true,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0355-003",
+        "to": "u0355-004",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0355-004",
+        "to": "u0355-005",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0355-005",
+        "to": "u0355-006",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "different",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0355-003": "e28cddd6cc51768e5fd74091680f5ba6c2dfa90700e0cf1ff86ac43f9d221654",
+      "u0355-004": "4c529d8ec53c4cea14233f2192900e6e13f8158a0a5e2a5fbb8a7d0580d39141",
+      "u0355-005": "a99fdcd10316dc32b20f6cfaa0eaafe529b5152f1e60299a85fe22c6569d8624",
+      "u0355-006": "dc9d2f8dea275f89154150cab0a1ab7bbb82bf266f725e25023817d3dac58fb5"
+    }
+  },
+  {
+    "id": "flow-u0355-008",
+    "kind": "inference-catalog",
+    "page": 355,
+    "ids": [
+      "u0355-008",
+      "u0355-009",
+      "u0355-010",
+      "u0355-011",
+      "u0355-012",
+      "u0355-013"
+    ],
+    "heading_id": "u0355-007",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0355-008",
+        "to": "u0355-009",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0355-009",
+        "to": "u0355-010",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "machine",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0355-010",
+        "to": "u0355-011",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "repeatable",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0355-011",
+        "to": "u0355-012",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0355-012",
+        "to": "u0355-013",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0355-008": "16797a2832d2755d7ef83945b0578e6ee2e9a59647563650b6974cc91a26cebb",
+      "u0355-009": "26f8ec6d38c07a2c9c7201424ae8bfc7de5b5164da347d49a32706e9523ccf5d",
+      "u0355-010": "62c767eaf96236cb7d4eabf14c454e94b3fb76618bc97cb6dc9483bb45b4b6fc",
+      "u0355-011": "b3687ab42231f77dce238e53110e9491ccf54478fcfe4f2255bfb4071a349e21",
+      "u0355-012": "70271585628e42362d9b9639bd70b79aaf9bc989a625b024eadaa617f973f3be",
+      "u0355-013": "757db965d765c5c1e272d02ff8a0fa9ea5970a29e3ca11d4a4e5d1fa098f9730"
+    }
+  },
+  {
+    "id": "flow-u0355-015",
+    "kind": "inference-catalog",
+    "page": 355,
+    "ids": [
+      "u0355-015",
+      "u0355-016",
+      "u0355-017",
+      "u0355-018"
+    ],
+    "heading_id": "u0355-014",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0355-015",
+        "to": "u0355-016",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "requirements",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0355-016",
+        "to": "u0355-017",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0355-017",
+        "to": "u0355-018",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0355-015": "014942c1db89d1c64d038d4375fa42f8af552bf14900838b1007af6d0151890c",
+      "u0355-016": "a1a33c9a86d1006079beac7ec3f6b1cd25822356991fea7952cd60c45b307238",
+      "u0355-017": "375c0b3b9d4c41d7ec5463244b4b98e5184c2a5bf09cf67fa9e690090779cc67",
+      "u0355-018": "ecbf62dc8f0d4453f2069306f78cd0901a42336cf9213e67c463a7748f972147"
+    }
+  },
+  {
+    "id": "flow-u0356-003",
+    "kind": "inference-catalog",
+    "page": 356,
+    "ids": [
+      "u0356-003",
+      "u0356-004",
+      "u0356-005",
+      "u0356-006",
+      "u0356-007"
+    ],
+    "heading_id": "u0355-014",
+    "continues": true,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0356-003",
+        "to": "u0356-004",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "alternative",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0356-004",
+        "to": "u0356-005",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-005",
+        "to": "u0356-006",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-006",
+        "to": "u0356-007",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "because",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0356-003": "81b708d8a30db2968c7a9a70ae842d81c5e16412db7e32afcdb81f6d95f42d3e",
+      "u0356-004": "c608d6ad3571957c5bf560dbdd17ded15ec4dcb5804582959a007bde5b29ae00",
+      "u0356-005": "ddfefef45f8e6a3330ee21c974bd94fc169bede98c914167dc2fe742dbcd0df0",
+      "u0356-006": "bc92be1cf8f25b1615f76798073e41c799f0cf94ea1a246361ba08b94c788e28",
+      "u0356-007": "cd3b8361933081405736952dfccd08966f85033d4c3a7571b73c93169214f4ff"
+    }
+  },
+  {
+    "id": "flow-u0356-009",
+    "kind": "inference-catalog",
+    "page": 356,
+    "ids": [
+      "u0356-009",
+      "u0356-010",
+      "u0356-011",
+      "u0356-012",
+      "u0356-013",
+      "u0356-014",
+      "u0356-015",
+      "u0356-016",
+      "u0356-017",
+      "u0356-018"
+    ],
+    "heading_id": "u0356-008",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0356-009",
+        "to": "u0356-010",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-010",
+        "to": "u0356-011",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-011",
+        "to": "u0356-012",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-012",
+        "to": "u0356-013",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-013",
+        "to": "u0356-014",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-014",
+        "to": "u0356-015",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-015",
+        "to": "u0356-016",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-016",
+        "to": "u0356-017",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-017",
+        "to": "u0356-018",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0356-009": "a27ba733cc31d15f679f6397aa5e1d59211df03cfd1ef61ad0cc38f2acae152a",
+      "u0356-010": "65a747202e96e276f4c2600aad64545e3dd7ca335d6e5c9fd671353ce92c8d5e",
+      "u0356-011": "908cb4750231fc331a6fb7bb292c06ad66728b8d6ae965ccfebac89e90ebd114",
+      "u0356-012": "896b8f5088b1e63a420d91d31744e54b3c1b56eabd18bc815b1ff9c46baec5a7",
+      "u0356-013": "b8ae9f3a68ab3fc7d6e19a07e8c15f1d4d84dccf964e77fb095ce8c3edcfeec9",
+      "u0356-014": "2669ef8746b04c64fe395a1833818f03099331f570782a8025eaeadfbc415f56",
+      "u0356-015": "b243db1a0066b9f4dbc3da1e3a273fa52adc2809783b7169cd40e255c5f6f94d",
+      "u0356-016": "2933ee12356775cf5497d4f1e9e814f549d198f82fa16de710df433f2a2f7634",
+      "u0356-017": "6ee10239b581871376f58edc7b3d9469677580e20f26c636eb311fe441efa466",
+      "u0356-018": "9c6b315a280ff2c1d89cc83ea0110df5eedfe95b241c98995b803794c89b1dbb"
+    }
+  },
+  {
+    "id": "flow-u0356-020",
+    "kind": "inference-catalog",
+    "page": 356,
+    "ids": [
+      "u0356-020",
+      "u0356-021",
+      "u0356-022",
+      "u0356-023",
+      "u0356-024",
+      "u0356-025",
+      "u0356-026",
+      "u0356-027",
+      "u0356-028",
+      "u0356-029",
+      "u0356-030",
+      "u0356-031"
+    ],
+    "heading_id": "u0356-019",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0356-020",
+        "to": "u0356-021",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-021",
+        "to": "u0356-022",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-022",
+        "to": "u0356-023",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-023",
+        "to": "u0356-024",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-024",
+        "to": "u0356-025",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-025",
+        "to": "u0356-026",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-026",
+        "to": "u0356-027",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-027",
+        "to": "u0356-028",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-028",
+        "to": "u0356-029",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-029",
+        "to": "u0356-030",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0356-030",
+        "to": "u0356-031",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0356-020": "4f90ee59a340c7a621fbb851a89a299c81670e2340386d0e35ef2b553b465958",
+      "u0356-021": "423a7a1e3e103bcb5511a04b0bfbc742f11b1226b9610c39a753da8290692adb",
+      "u0356-022": "251b58cc42d119fd4ebd195bd6eeb15addaa5372fe0bcc89ddf44803f0f81acf",
+      "u0356-023": "8f23d2dee0ccd783d02d254a2fac30f51c6d224fdb085a1642a051660408ba6d",
+      "u0356-024": "da7ba76dc4443ee581bfea8a9feb62b9859b0ce79eca31d8ebbe98f7d9bcc7ad",
+      "u0356-025": "e86b599cba74588b849229aa9e82bb7cac3c2542b5084e79f450bc1a361a5bb0",
+      "u0356-026": "e2df216e656f16d567cb397858f9f2956effdb8cfa9e31a974e7e8f03060699d",
+      "u0356-027": "98d23b3b62bb9af76207a84f2b00b0b92802856fcd7c3440946b086d1426a242",
+      "u0356-028": "5022267502e68b9de57725f7efed39add837a39ae46dbb9377c1f1f8f40b7452",
+      "u0356-029": "ec30525ce895067b8909cf55178c582402957556ca58f5ee1b627f6bb9e3e544",
+      "u0356-030": "a730b0b99d7a07627bf90227f9bdc7258416a44a9391a02d3b3d02a312d642ac",
+      "u0356-031": "af5ed736db16d204f6d844b155c85ae8c44b41fdb920f256b1e6829920c99c28"
+    }
+  },
+  {
+    "id": "flow-u0357-004",
+    "kind": "inference-catalog",
+    "page": 357,
+    "ids": [
+      "u0357-004",
+      "u0357-005",
+      "u0357-006",
+      "u0357-007",
+      "u0357-008",
+      "u0357-009",
+      "u0357-010",
+      "u0357-011",
+      "u0357-012",
+      "u0357-013"
+    ],
+    "heading_id": "u0357-003",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0357-004",
+        "to": "u0357-005",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "subset",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0357-005",
+        "to": "u0357-006",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-006",
+        "to": "u0357-007",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "differential",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0357-007",
+        "to": "u0357-008",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-008",
+        "to": "u0357-009",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "formulated",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      },
+      {
+        "from": "u0357-009",
+        "to": "u0357-010",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-010",
+        "to": "u0357-011",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-011",
+        "to": "u0357-012",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-012",
+        "to": "u0357-013",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0357-004": "3d21335cb861726b16027138355c10dd1fab896f4aed6c1dab58921094d3ce78",
+      "u0357-005": "fff664e6c099e91169a85c30cfc0470833cd1959a308852bb9ee8754a886e43e",
+      "u0357-006": "0cd1958ecc3a0ff1a3d8f764eb7245945478456175d568f207f6adae280c85d8",
+      "u0357-007": "f15851af454560f8c47ecff5b6f9b3e1dae4571e04f222c25c15147753270ffe",
+      "u0357-008": "05a3a5d4e740804ba46bc49eeb2027d0131fdc713cf88a5578f4ae04dcbe8f4a",
+      "u0357-009": "7e898d4dbeaacd40712e954fb28bdc78800e90a20e55dc21d4a87a27a43ca645",
+      "u0357-010": "0b1f0e0307c5a75784234ad694aafa7f273a52de051c38b4d39f8660407c4d48",
+      "u0357-011": "fc880c47a579e2eb413146bfd78d3915fee59766d36339bf39ae5a77a815105c",
+      "u0357-012": "0f803503eb4e2c1ad639864f43e765b229c264a9e674b70a05fbbe84a3de9915",
+      "u0357-013": "b170742554d7322d0504305ad3674c4169b153a7e4e7d285b5d97964aaf25f8e"
+    }
+  },
+  {
+    "id": "flow-u0357-015",
+    "kind": "inference-catalog",
+    "page": 357,
+    "ids": [
+      "u0357-015",
+      "u0357-016",
+      "u0357-017",
+      "u0357-018",
+      "u0357-019",
+      "u0357-020",
+      "u0357-021",
+      "u0357-022"
+    ],
+    "heading_id": "u0357-014",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0357-015",
+        "to": "u0357-016",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-016",
+        "to": "u0357-017",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-017",
+        "to": "u0357-018",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-018",
+        "to": "u0357-019",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-019",
+        "to": "u0357-020",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-020",
+        "to": "u0357-021",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0357-021",
+        "to": "u0357-022",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "particular",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0357-015": "c5bbe4b129f65492e41c7ec4a6e22523cb9309d248c883e136a3466e84242ffa",
+      "u0357-016": "a3f72fe04f254df3a7484326a72ac0a3d0756f4c79a34ce82ea262d23c755ff0",
+      "u0357-017": "3380edbf8a83eb6ed5f4c2bbec364249dadd51abd82d67552cde4363440bc84a",
+      "u0357-018": "939cc5756d8cc9319309c982746a3cf9dad61087c026c4da62ae2e2bb0625a50",
+      "u0357-019": "4493c53e3e96a354faf452ad10fdd87724334747c3560e5b0a48088acbf8273b",
+      "u0357-020": "849e7512a5512b45a9c26a4e44e07596ecb6e0638cdd90e4217cbdc78a74610b",
+      "u0357-021": "2157bd4148ed10b769463ea4d477ba2c5b70a9e607920e9015047bb33dc6a9eb",
+      "u0357-022": "babb6cbb498aaa50880cd506b80a23dc21b5527f6c4040d43dd5098a4ce4b8dd"
+    }
+  },
+  {
+    "id": "flow-u0358-003",
+    "kind": "inference-catalog",
+    "page": 358,
+    "ids": [
+      "u0358-003",
+      "u0358-004"
+    ],
+    "heading_id": "u0357-014",
+    "continues": true,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0358-003",
+        "to": "u0358-004",
+        "en": {
+          "joiner": "",
+          "remove_trailing_hyphen": true
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        },
+        "joined_token": "flavor",
+        "reason_ja": "原文の行末で分割された単語を、表示時のみ復元する。"
+      }
+    ],
+    "source_en_sha256": {
+      "u0358-003": "7d78bfe4466259aa8b572cf3860f8a283a65aa024ad1261d116a94c241f46d47",
+      "u0358-004": "7bcd6e0563e96d7c8940edfe188ab019db242993b45f1ce0a16534c493d8ec57"
+    }
+  },
+  {
+    "id": "flow-u0358-006",
+    "kind": "inference-catalog",
+    "page": 358,
+    "ids": [
+      "u0358-006",
+      "u0358-007",
+      "u0358-008",
+      "u0358-009",
+      "u0358-010",
+      "u0358-011"
+    ],
+    "heading_id": "u0358-005",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0358-006",
+        "to": "u0358-007",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0358-007",
+        "to": "u0358-008",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0358-008",
+        "to": "u0358-009",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0358-009",
+        "to": "u0358-010",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0358-010",
+        "to": "u0358-011",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0358-006": "4b79b752d322a7e419ff1f14dadce26412d3666eef4496ad861686ea901a8df9",
+      "u0358-007": "cdf5071dda086be836026aaf313c175e857ae01648c41781beb774bfbcddf394",
+      "u0358-008": "75ecfe7e32e0e4ef81f66bc06d03f78955bb822fc8566846bb79b6e4acd39d38",
+      "u0358-009": "04027d3f36be16364fd034c363e9fc397d7abca356d9769bea0dc79f8b9848a8",
+      "u0358-010": "7b9d0ffef81483becf357ebc664b361262eb556c2b4bb77e9adb528f49e42da4",
+      "u0358-011": "c782c1125685a802fb9007eb49ebe1a23aa284ef7a8c34097810119ff2ec2636"
+    }
+  },
+  {
+    "id": "flow-u0358-013",
+    "kind": "inference-catalog",
+    "page": 358,
+    "ids": [
+      "u0358-013",
+      "u0358-014",
+      "u0358-015",
+      "u0358-016"
+    ],
+    "heading_id": "u0358-012",
+    "continues": false,
+    "source_file": "reviews/source/pp349-360.json",
+    "source_sha256": "67e4610d7a1a7f751071c296e738ca3fd3f7ee70deba6abc4d52c64699cbdf34",
+    "final_file": "reviews/final/pp349-360.json",
+    "final_sha256": "bba20c82ed7fd43a741abdd920e367c228c5ab8164613cbc15e751c810c15973",
+    "joins": [
+      {
+        "from": "u0358-013",
+        "to": "u0358-014",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0358-014",
+        "to": "u0358-015",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      },
+      {
+        "from": "u0358-015",
+        "to": "u0358-016",
+        "en": {
+          "joiner": " ",
+          "remove_trailing_hyphen": false
+        },
+        "ja": {
+          "joiner": "",
+          "remove_trailing_hyphen": false
+        }
+      }
+    ],
+    "source_en_sha256": {
+      "u0358-013": "d8e3d04e6c7d4df529cc3861ab8b928d1c597a5ec79cf3c44a96c4779ed3b623",
+      "u0358-014": "19b6b862311304f47aded16b00d0f8335d6e925bbc6b56fc0a27cfaa68120ef8",
+      "u0358-015": "8e1915aa30e6dbc67bf1dacbde6255671edff6c6c10f01ceed1091fde96c18f2",
+      "u0358-016": "3ac8e542a0fc6713ebd252ad3ca58c8ed774f621144a114e3a30cb167f69ae54"
+    }
+  }
+]

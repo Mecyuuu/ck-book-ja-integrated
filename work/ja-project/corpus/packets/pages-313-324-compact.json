@@ -1,0 +1,3359 @@
+{
+  "packet_id": "pp313-324",
+  "page_start": 313,
+  "page_end": 324,
+  "source_words": 3872,
+  "target_ids": [
+    "u0313-001",
+    "u0313-002",
+    "u0313-003",
+    "u0313-004",
+    "u0313-005",
+    "u0313-006",
+    "u0313-007",
+    "u0313-008",
+    "u0313-009",
+    "u0313-010",
+    "u0313-011",
+    "u0313-012",
+    "u0313-013",
+    "u0313-014",
+    "u0313-015",
+    "u0313-016",
+    "u0313-017",
+    "u0313-018",
+    "u0313-019",
+    "u0314-001",
+    "u0314-002",
+    "u0314-003",
+    "u0314-004",
+    "u0314-005",
+    "u0314-006",
+    "u0314-007",
+    "u0314-008",
+    "u0314-009",
+    "u0314-010",
+    "u0314-011",
+    "u0314-012",
+    "u0314-013",
+    "u0314-014",
+    "u0315-001",
+    "u0315-002",
+    "u0315-003",
+    "u0315-004",
+    "u0315-005",
+    "u0315-006",
+    "u0315-007",
+    "u0315-008",
+    "u0315-009",
+    "u0315-010",
+    "u0315-011",
+    "u0315-012",
+    "u0315-013",
+    "u0315-014",
+    "u0316-001",
+    "u0316-002",
+    "u0316-003",
+    "u0316-004",
+    "u0316-005",
+    "u0316-006",
+    "u0316-007",
+    "u0316-008",
+    "u0316-009",
+    "u0316-010",
+    "u0316-011",
+    "u0316-012",
+    "u0316-013",
+    "u0316-014",
+    "u0316-015",
+    "u0316-016",
+    "u0316-017",
+    "u0316-018",
+    "u0316-019",
+    "u0316-020",
+    "u0316-021",
+    "u0316-022",
+    "u0316-023",
+    "u0316-024",
+    "u0316-025",
+    "u0316-026",
+    "u0316-027",
+    "u0316-028",
+    "u0316-029",
+    "u0316-030",
+    "u0316-031",
+    "u0316-032",
+    "u0316-033",
+    "u0317-001",
+    "u0317-002",
+    "u0317-003",
+    "u0317-004",
+    "u0317-005",
+    "u0317-006",
+    "u0317-007",
+    "u0317-008",
+    "u0317-009",
+    "u0317-010",
+    "u0317-011",
+    "u0317-012",
+    "u0318-001",
+    "u0318-002",
+    "u0318-003",
+    "u0318-004",
+    "u0318-005",
+    "u0318-006",
+    "u0318-007",
+    "u0318-008",
+    "u0318-009",
+    "u0318-010",
+    "u0318-011",
+    "u0318-012",
+    "u0318-013",
+    "u0319-001",
+    "u0319-002",
+    "u0319-003",
+    "u0319-004",
+    "u0319-005",
+    "u0319-006",
+    "u0319-007",
+    "u0319-008",
+    "u0319-009",
+    "u0319-010",
+    "u0319-011",
+    "u0319-012",
+    "u0319-013",
+    "u0320-001",
+    "u0320-002",
+    "u0320-003",
+    "u0320-004",
+    "u0320-005",
+    "u0320-006",
+    "u0320-007",
+    "u0320-008",
+    "u0320-009",
+    "u0320-010",
+    "u0320-011",
+    "u0320-012",
+    "u0320-013",
+    "u0320-014",
+    "u0320-015",
+    "u0320-016",
+    "u0320-017",
+    "u0320-018",
+    "u0320-019",
+    "u0320-020",
+    "u0320-021",
+    "u0320-022",
+    "u0320-023",
+    "u0320-024",
+    "u0320-025",
+    "u0320-026",
+    "u0320-027",
+    "u0320-028",
+    "u0320-029",
+    "u0320-030",
+    "u0320-031",
+    "u0320-032",
+    "u0320-033",
+    "u0320-034",
+    "u0320-035",
+    "u0320-036",
+    "u0320-037",
+    "u0320-038",
+    "u0320-039",
+    "u0320-040",
+    "u0321-001",
+    "u0321-002",
+    "u0321-003",
+    "u0321-004",
+    "u0321-005",
+    "u0321-006",
+    "u0321-007",
+    "u0321-008",
+    "u0321-009",
+    "u0321-010",
+    "u0321-011",
+    "u0321-012",
+    "u0321-013",
+    "u0321-014",
+    "u0321-015",
+    "u0321-016",
+    "u0321-017",
+    "u0321-018",
+    "u0321-019",
+    "u0321-020",
+    "u0321-021",
+    "u0321-022",
+    "u0321-023",
+    "u0321-024",
+    "u0321-025",
+    "u0321-026",
+    "u0321-027",
+    "u0321-028",
+    "u0321-029",
+    "u0321-030",
+    "u0321-031",
+    "u0321-032",
+    "u0321-033",
+    "u0321-034",
+    "u0321-035",
+    "u0321-036",
+    "u0321-037",
+    "u0321-038",
+    "u0321-039",
+    "u0321-040",
+    "u0321-041",
+    "u0321-042",
+    "u0321-043",
+    "u0321-044",
+    "u0321-045",
+    "u0321-046",
+    "u0321-047",
+    "u0321-048",
+    "u0321-049",
+    "u0321-050",
+    "u0321-051",
+    "u0321-052",
+    "u0321-053",
+    "u0321-054",
+    "u0321-055",
+    "u0321-056",
+    "u0321-057",
+    "u0321-058",
+    "u0321-059",
+    "u0321-060",
+    "u0321-061",
+    "u0322-001",
+    "u0322-002",
+    "u0322-003",
+    "u0322-004",
+    "u0322-005",
+    "u0322-006",
+    "u0322-007",
+    "u0322-008",
+    "u0322-009",
+    "u0322-010",
+    "u0322-011",
+    "u0322-012",
+    "u0322-013",
+    "u0322-014",
+    "u0322-015",
+    "u0322-016",
+    "u0322-017",
+    "u0322-018",
+    "u0322-019",
+    "u0322-020",
+    "u0322-021",
+    "u0322-022",
+    "u0322-023",
+    "u0322-024",
+    "u0322-025",
+    "u0322-026",
+    "u0322-027",
+    "u0322-028",
+    "u0322-029",
+    "u0322-030",
+    "u0322-031",
+    "u0322-032",
+    "u0322-033",
+    "u0322-034",
+    "u0322-035",
+    "u0322-036",
+    "u0322-037",
+    "u0322-038",
+    "u0322-039",
+    "u0322-040",
+    "u0322-041",
+    "u0322-042",
+    "u0322-043",
+    "u0322-044",
+    "u0322-045",
+    "u0322-046",
+    "u0322-047",
+    "u0322-048",
+    "u0322-049",
+    "u0322-050",
+    "u0322-051",
+    "u0322-052",
+    "u0322-053",
+    "u0322-054",
+    "u0322-055",
+    "u0322-056",
+    "u0322-057",
+    "u0322-058",
+    "u0322-059",
+    "u0322-060",
+    "u0322-061",
+    "u0322-062",
+    "u0322-063",
+    "u0322-064",
+    "u0322-065",
+    "u0322-066",
+    "u0322-067",
+    "u0323-001",
+    "u0323-002",
+    "u0323-003",
+    "u0323-004",
+    "u0323-005",
+    "u0323-006",
+    "u0323-007",
+    "u0323-008",
+    "u0323-009",
+    "u0323-010",
+    "u0323-011",
+    "u0323-012",
+    "u0323-013",
+    "u0323-014",
+    "u0323-015",
+    "u0323-016",
+    "u0323-017",
+    "u0323-018",
+    "u0323-019",
+    "u0323-020",
+    "u0323-021",
+    "u0323-022",
+    "u0323-023",
+    "u0323-024",
+    "u0323-025",
+    "u0323-026",
+    "u0323-027",
+    "u0323-028",
+    "u0323-029",
+    "u0323-030",
+    "u0323-031",
+    "u0323-032",
+    "u0323-033",
+    "u0323-034",
+    "u0323-035",
+    "u0323-036",
+    "u0323-037",
+    "u0323-038",
+    "u0323-039",
+    "u0323-040",
+    "u0323-041",
+    "u0323-042",
+    "u0323-043",
+    "u0323-044",
+    "u0323-045",
+    "u0323-046",
+    "u0323-047",
+    "u0323-048",
+    "u0323-049",
+    "u0323-050",
+    "u0323-051",
+    "u0323-052",
+    "u0323-053",
+    "u0323-054",
+    "u0323-055",
+    "u0323-056",
+    "u0323-057",
+    "u0323-058",
+    "u0323-059",
+    "u0323-060",
+    "u0323-061",
+    "u0323-062",
+    "u0323-063",
+    "u0323-064",
+    "u0323-065",
+    "u0323-066",
+    "u0324-001",
+    "u0324-002",
+    "u0324-003",
+    "u0324-004",
+    "u0324-005",
+    "u0324-006",
+    "u0324-007",
+    "u0324-008",
+    "u0324-009",
+    "u0324-010",
+    "u0324-011",
+    "u0324-012",
+    "u0324-013",
+    "u0324-014",
+    "u0324-015",
+    "u0324-016",
+    "u0324-017"
+  ],
+  "context_before": [
+    {
+      "id": "u0312-009",
+      "page": 312,
+      "en": "You might have wondered while reading about all this model stuff in previous chapters: does this paperwork ever lead to something that works? The answer is yes! In fact, implementation of CommonKADS models is usually relatively straightforward. It may still be a reasonable amount of work, particularly if there are specific user-interface requirements, but there should not be any major obstacles left.",
+      "context_only": true
+    },
+    {
+      "id": "u0312-010",
+      "page": 312,
+      "en": "In this chapter we show how you can implement a CommonKADS analysis and design in two sample implementation environments. One is a public domain Prolog environment and is particularly targeted to the academic community. The other environment is Platinum’s AionDS version 8.0 (nicknamed Aion), an environment which integrates an object-oriented and a rule-based approach and is used in business practice. However, we should stress that our choice is in a sense arbitrary and is based on convenience (in particular, availability). The sample application is the housing application, the analysis of which is described in Chapter 10. The source code of both implementations can be found at the",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0313-001",
+      "page": 313,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0313-002",
+      "page": 313,
+      "kind": "page_number",
+      "en": "296",
+      "en_sha256": "a0f8b2c4cb1ac82abdb37f0fe5203b97be556c4468c83bba18684d620fd8eaf9",
+      "protected": true
+    },
+    {
+      "id": "u0313-003",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "\"views\"",
+      "en_sha256": "f51ad48275128167febf6df5118a91cb43b2080462177f4cf12c4c8232092dba",
+      "protected": false
+    },
+    {
+      "id": "u0313-004",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "application realization",
+      "en_sha256": "f33c82b37282def1e44b1d244becd8e36754905a74f6e3e75333eff5b8b3940b",
+      "protected": false
+    },
+    {
+      "id": "u0313-005",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "\"model\"",
+      "en_sha256": "18fb9fa0b971b807a1312d3702d18747a3b1b39a129df8c5d1a8f68d512bd1fd",
+      "protected": false
+    },
+    {
+      "id": "u0313-006",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "\"controller\"",
+      "en_sha256": "e1a8c5d7a2b9ed545532463e600a5dd47919560b4f42fbcd1e86da66f2843054",
+      "protected": false
+    },
+    {
+      "id": "u0313-007",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "CommonKADS kernel",
+      "en_sha256": "da5139dedf679ea782c79127d515dcaa2ae6890e1db807681cde7cfc62b9496a",
+      "protected": false
+    },
+    {
+      "id": "u0313-008",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "inference method library",
+      "en_sha256": "bcd34b686e90109193da97e1dbd439408f301ec3e7c12cea4221c2f25064e6f4",
+      "protected": false
+    },
+    {
+      "id": "u0313-009",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "architectural facilities",
+      "en_sha256": "b60fed9c08ad2644248fcc461ff7984962c326ff105698de89f8f9925f0044cf",
+      "protected": false
+    },
+    {
+      "id": "u0313-010",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "O-O kernel",
+      "en_sha256": "70979ffe63706156db513552824d25fefb710e07b7831f0bd53ddfe5a1eb8925",
+      "protected": false
+    },
+    {
+      "id": "u0313-011",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "implementation platform",
+      "en_sha256": "0535afeb165ed8c84497fc20a49bf13f2e8b0b9d3e342347922b6f9334e82541",
+      "protected": false
+    },
+    {
+      "id": "u0313-012",
+      "page": 313,
+      "kind": "figure_label",
+      "en": "SWI-Prolog (+XPCE)",
+      "en_sha256": "22394a7d01da788f9f776627d84503314d3adb1ac5b01983aeebb3b556386d79",
+      "protected": false
+    },
+    {
+      "id": "u0313-013",
+      "page": 313,
+      "kind": "caption",
+      "en": "Figure 12.1 Software architecture of the Prolog implementation. The software on top of Prolog can be conceived of as consisting of three layers. The first layer implements object-oriented concepts on top of Prolog and implements the underlying view-update facilities required for the MVC architecture. The second layer implements in a generic way the mapping of CommonKADS objects on the MVC architecture. The third layer is the implementation of the actual application. The inference-method library is an additional architectural facility that provides implementations of algorithms frequently used for realizing inferences, e.g., rule-based reasoning. This library is implemented directly on top of Prolog.",
+      "en_sha256": "41a2c3d2597740250ffe20fa50075c55d2cb4c5db296acbb0abaf93a6b721bd4",
+      "protected": false
+    },
+    {
+      "id": "u0313-014",
+      "page": 313,
+      "kind": "paragraph",
+      "en": "CommonKADS website (see the preface). For the Prolog implementation a link is added to the download site of the Prolog system used.",
+      "en_sha256": "3ff5c6d486d2239c7163b29ea9af75ad81c3f4e31f48b1e1575c8f638b0cb7d6",
+      "protected": false
+    },
+    {
+      "id": "u0313-015",
+      "page": 313,
+      "kind": "heading",
+      "en": "12.1 Implementation in Prolog",
+      "en_sha256": "2e18dbff5be561cd756bbc3890dd10fc40671e9949bc3e8f3468b0200b638146",
+      "protected": false
+    },
+    {
+      "id": "u0313-016",
+      "page": 313,
+      "kind": "heading",
+      "en": "12.1.1 Overview",
+      "en_sha256": "e884c1e7c10625ce96078828a034514e6a6390264cd34aea533e67b58f7742d0",
+      "protected": false
+    },
+    {
+      "id": "u0313-017",
+      "page": 313,
+      "kind": "paragraph",
+      "en": "The implementation described here uses the public domain SWI-Prolog system (Wielemaker 1994) which runs on Windows95 and UNIX platforms (see the CommonKADS web-site for more information). The implementation is intended purely for educational purposes. No efforts have been made to add gadgets such as syntax checking, editors, and so on. Detailed analysis of the code will undoubtedly reveal places where the implementation contains bugs or can be improved. Still, we hope it serves its role as an insightful example of an implementation.",
+      "en_sha256": "47861bf124acb742fd2a2de9a02dc775d249573517832aaee72aa8d262f14341",
+      "protected": false
+    },
+    {
+      "id": "u0313-018",
+      "page": 313,
+      "kind": "paragraph",
+      "en": "Figure 12.1 shows the main elements of the software architecture of the Prolog implementation. The software can be conceived of as consisting of three layers, i.e., two architectural layers and one application layer:",
+      "en_sha256": "b59adac31f9fa83fcc573eca7d7d41bec06874e9be450b4e9c9b25ca70aa261b",
+      "protected": false
+    },
+    {
+      "id": "u0313-019",
+      "page": 313,
+      "kind": "paragraph",
+      "en": "1. The first layer implements object-oriented concepts on top of Prolog and provides the underlying view-update facilities required for the MVC architecture (the O-O kernel in Figure 12.1).",
+      "en_sha256": "232e619a764d76c016e234ca8cf2e01414e584d8d1909905422acabee770e3db",
+      "protected": false
+    },
+    {
+      "id": "u0314-001",
+      "page": 314,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0314-002",
+      "page": 314,
+      "kind": "page_number",
+      "en": "297",
+      "en_sha256": "4c15f47afe7f817fd559e12ddbc276f4930c5822f2049088d6f6605bec7cea56",
+      "protected": true
+    },
+    {
+      "id": "u0314-003",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "2. The second layer contains class, attribute, and operation definitions for generic CommonKADS objects (the CommonKADS kernel in Figure 12.1). These definitions provide the building blocks for realizing a CommonKADS application in an MVC-like architecture.",
+      "en_sha256": "4d776ababa620d8190c38037c05dafba9017be0e583bd10808bff75480e001da",
+      "protected": false
+    },
+    {
+      "id": "u0314-004",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "3. The third layer is the implementation of the actual application: it constitutes a specialization of the generic objects of the CommonKADS kernel. It implements the “model,” “view,” and “controller” objects of the actual application.",
+      "en_sha256": "648d3dfe9f49bc93c3416012075ce38cbe6f46f36a1d35fe73f371ef0a041b19",
+      "protected": false
+    },
+    {
+      "id": "u0314-005",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "The next subsections discuss these three layers in more detail. The inference-method library is an additional architectural facility that provides implementations of algorithms frequently used for realizing inferences, e.g., rule-based reasoning. This library is implemented directly on top of Prolog and is used in the realization of the housing application.",
+      "en_sha256": "79870bb2d780625793f32c62822d4ddcd6653aed131970ad60f64323a55918e3",
+      "protected": false
+    },
+    {
+      "id": "u0314-006",
+      "page": 314,
+      "kind": "heading",
+      "en": "12.1.2 Baseline Architecture",
+      "en_sha256": "3ceb7aa8a24c7ac0de3859a8190a291c50e3c8b2a1eed84681dff68a037730a7",
+      "protected": false
+    },
+    {
+      "id": "u0314-007",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "We first implemented a small set of O-O primitives on top of Prolog. The primitives provide a simple typing system on top of Prolog. The purpose of these primitives is to simplify the mapping from the CommonKADS design as shown in Figure 11.4 onto the Prolog code. Thus, it is meant to ensure a transparent structure-preserving implementation.",
+      "en_sha256": "5ce9225ac4ec6c03738c57018ea608ad374a3b2a9f490e7ce9a62ba5f6882594",
+      "protected": false
+    },
+    {
+      "id": "u0314-008",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "The object-oriented primitives fall into three classes:",
+      "en_sha256": "78a0a2425b8e1b8ec26cf389597765307652feb5798b743f0affba548d3e10f2",
+      "protected": false
+    },
+    {
+      "id": "u0314-009",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "1. definitions of classes, attributes, and operations;",
+      "en_sha256": "e6925011557e3a6a97eb2a2f55f5b1266ac32e2cdd6f83153337aa874ff222c5",
+      "protected": false
+    },
+    {
+      "id": "u0314-010",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "2. actions such as creating an object, changing attribute values, and invoking operations;",
+      "en_sha256": "0444859a6f7187bf143609f5314d45be9f162c98405e8b8543a9c532ef3b8f81",
+      "protected": false
+    },
+    {
+      "id": "u0314-011",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "3. queries such as asking for the current value of an attribute and checking the superclasses of a class.",
+      "en_sha256": "19477d623e161632cff5fd676eae27879b4f5c2c2a9e23a65a63c5233a2f2316",
+      "protected": false
+    },
+    {
+      "id": "u0314-012",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "Figure 12.2 gives an overview of the main O-O primitives. For more details the reader is referred to the source code. The O-O layer also provides architectural facilities for the separation of application objects from their visualization. This is done by including a mechanism that broadcasts any change in an object state. Such state changes can be the creation of an object or a change of an attribute value. As we will see, the view subsystem can catch such messages to update object visualizers.",
+      "en_sha256": "d33a3ce1b39da24b005d76739779769d5cffa7b3593ea97447304768510da7c4",
+      "protected": false
+    },
+    {
+      "id": "u0314-013",
+      "page": 314,
+      "kind": "heading",
+      "en": "12.1.3 Implementing the CommonKADS Architecture",
+      "en_sha256": "5cfb3bcdfc99924f4aaee26efe0d58a4e7ad97702f1f5f3c6fa5297f539e689f",
+      "protected": false
+    },
+    {
+      "id": "u0314-014",
+      "page": 314,
+      "kind": "paragraph",
+      "en": "Using the O-O primitives discussed above, we implemented the CommonKADS architecture described in the previous chapter. This architecture should allow an easy mapping of the communication model onto the “controller” subsystem and of the knowledge model onto the “model” subsystem. The architecture of the latter subsystem is in fact a more or less direct implementation of the subsystem decomposition shown in Figure 11.4. The classes, attributes, and operations defined in the CommonKADS Prolog architecture are shown in Figure 12.3.",
+      "en_sha256": "0390697da534aceee1ab367fc15efb835f9c49ae4948ebbf8a74e488a7cfe8ef",
+      "protected": false
+    },
+    {
+      "id": "u0315-001",
+      "page": 315,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0315-002",
+      "page": 315,
+      "kind": "page_number",
+      "en": "298",
+      "en_sha256": "76ebdb6d45c61ca12e622118cc90939ade672adf7890aa2b246405d4884dd75a",
+      "protected": true
+    },
+    {
+      "id": "u0315-003",
+      "page": 315,
+      "kind": "code",
+      "en": "% DEFINITIONS",
+      "en_sha256": "35db065a4c0e5e41ebdefbfe4dd43805d5a8796e29507b2d4337634ae0a3b6e1",
+      "protected": true
+    },
+    {
+      "id": "u0315-004",
+      "page": 315,
+      "kind": "code",
+      "en": "def_class(+Class, +ListOfSuperClasses)\ndef_attribute(+Class, +Attribute, +ValueType, +Cardinality).\ndef_operation(+Class, +Operation, +ListOfArgumentTypes, +RetrunType).\ndef_value_type(+ValueType, +NominalOrOrdinal, +ListOFValues).",
+      "en_sha256": "a3f4c027b25b590b416fd7523c02376a4072d3ef16ed3339fa75915ee1f211f9",
+      "protected": true
+    },
+    {
+      "id": "u0315-005",
+      "page": 315,
+      "kind": "code",
+      "en": "method(+Class, +Operation, +Object, +Input, -Output).\nmethod(+Class, +Operation, +Input, -Output).",
+      "en_sha256": "7aa1dabf8c281e1907b6e3ffd848c7a3e09c7dc160d14e3ed9008d2be4680f2a",
+      "protected": true
+    },
+    {
+      "id": "u0315-006",
+      "page": 315,
+      "kind": "code",
+      "en": "% ACTIONS",
+      "en_sha256": "709b13ee6ade128f31c0b617f1b482c1d3b41e9c97798b85d246e101cb0b2e4f",
+      "protected": true
+    },
+    {
+      "id": "u0315-007",
+      "page": 315,
+      "kind": "code",
+      "en": "create(+Class, ?ObjectID, +ListOfAttributeValues).\nput_attribute_value(+ClassOrObject, +Attribute = +Value).\ninvoke(+ObjectOrClass, +Operation, +Input, -Output).",
+      "en_sha256": "16d1367b31bdce106fe469eec40030a01949cb4a9f661b3029b2d9fbe6a6afb2",
+      "protected": true
+    },
+    {
+      "id": "u0315-008",
+      "page": 315,
+      "kind": "code",
+      "en": "% QUERIES",
+      "en_sha256": "6f82ef2dbd5e7d5d944a68b792a92efb107f9cd7f70e4380114bd198d765bea0",
+      "protected": true
+    },
+    {
+      "id": "u0315-009",
+      "page": 315,
+      "kind": "code",
+      "en": "get_attribute_value(+ClassOrObject, +Attribute = -Value).\nhas_base_class(+ObjectOrClass, ?Class).\nis_a(+ObjectOrClass, ?Class).\n..........",
+      "en_sha256": "98b38d0f528d059e16071d42fe66a34bd9c95a94b11251bdc84d01a3f03e0484",
+      "protected": true
+    },
+    {
+      "id": "u0315-010",
+      "page": 315,
+      "kind": "caption",
+      "en": "Figure 12.2 Informal specification of the main predicates available in the O-O layer on top of Prolog. The plus indicates that the argument needs to be bound when the predicate is called; the minus indicates that the variable will be bound by execution of the predicate; arguments preceded by ? can either be bound or unbound. For example, the predicate “is-a” can be used both to find an immediate superclass of an object (second argument is unbound) or to check whether this the case for a particular superclass (second argument is bound). Operations may have a void return type: in that case the “invoke” predicate will return an empty list [].",
+      "en_sha256": "97dfc9c18c51280aa4b2ff17f83c7d4c00b9914833c91d5235909864c5b93520",
+      "protected": false
+    },
+    {
+      "id": "u0315-011",
+      "page": 315,
+      "kind": "paragraph",
+      "en": "The classes shown contain the information contained in the knowledge and communication model. This is in accordance with the structure-preserving principle. In addition, these class definitions contain implementation-specific extensions. We distinguish two types of extensions:",
+      "en_sha256": "6b4dcfcd3e1e95b80b30ebaa0f21d7aa937170633e99b23bf2d1165c55b06eef",
+      "protected": false
+    },
+    {
+      "id": "u0315-012",
+      "page": 315,
+      "kind": "paragraph",
+      "en": "1. architecture-specific extensions which concern code that can be written generically (the same for each application);",
+      "en_sha256": "ddfec42fe120656f28ef30af3d6e5d3d7992e090cee983c6a76d429bed4cf8c6",
+      "protected": false
+    },
+    {
+      "id": "u0315-013",
+      "page": 315,
+      "kind": "paragraph",
+      "en": "2. application-specific extensions which point to the code that needs to be added for each individual application.",
+      "en_sha256": "d58ba9198a202103f49961406eb3f424e75fabd2deaad3adb532d952ebe214f2",
+      "protected": false
+    },
+    {
+      "id": "u0315-014",
+      "page": 315,
+      "kind": "paragraph",
+      "en": "Our goal is to keep these application-specific extensions as minimal as possible. This enables fast construction of prototype systems. In the Prolog architecture we have included only simple facilities for handling the communication model. It only supports (like Prolog itself) a single thread of control. Therefore, the transactions need to be implemented as standard procedure invocations. The Prolog environment has limited use in highly interactive systems and is mainly intended for prototyping of the knowledge model.",
+      "en_sha256": "dd7069ba60867d9ed3500e5acf2f30e6d890b68214ef718b1a3bc474dbaff569",
+      "protected": false
+    },
+    {
+      "id": "u0316-001",
+      "page": 316,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0316-002",
+      "page": 316,
+      "kind": "page_number",
+      "en": "299",
+      "en_sha256": "308831041ea4863c3f87d222c31f759411898c874a9006b4bd6c745858b8f3bd",
+      "protected": true
+    },
+    {
+      "id": "u0316-003",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<controller object> transaction",
+      "en_sha256": "2b315ac72bb4f054dab17aca9af6e127a6420b40b459cd6101b0de11c2dde8b0",
+      "protected": false
+    },
+    {
+      "id": "u0316-004",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "input: list(dynamic role) output: list(dynamic role) communication-type: {obtain, receive, present, provide} status: {active, finished}",
+      "en_sha256": "be66aadef51f60b370ab1e1a8fe2e6f72a486d0de6905bc93e087bc59981a9bd",
+      "protected": false
+    },
+    {
+      "id": "u0316-005",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "execute() handler()",
+      "en_sha256": "c49492787421b795befc1a3e4bf608927c88957af7f03dc33d903dc832b63d75",
+      "protected": false
+    },
+    {
+      "id": "u0316-006",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> function",
+      "en_sha256": "9009b7edb8a0a3ae3da6b9494fa66c0586d2c85035a1eed971ea928746cdbab6",
+      "protected": false
+    },
+    {
+      "id": "u0316-007",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> task method",
+      "en_sha256": "8204f0bc7c9ecb8a61f0321aa8f643fe01865caa48c8c08ecb8180c2d5ec663e",
+      "protected": false
+    },
+    {
+      "id": "u0316-008",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> knowledge role",
+      "en_sha256": "be33260dcbe97391f9d139705c4a1dd00f0e00a22bbff6c91b8055b4eb5d179a",
+      "protected": false
+    },
+    {
+      "id": "u0316-009",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "input roles: list(dynamic role) output roles: list(dynamic role) specification: text",
+      "en_sha256": "363a63c71dab27146c95fd3679e644284930fb501521d0a9a2e8e21213efd3ff",
+      "protected": false
+    },
+    {
+      "id": "u0316-010",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "realizes: task",
+      "en_sha256": "b45fdf8ceff3565a140c5b2546a9b7b316eedebfdc2e5f7c26f17f9cf3d1889b",
+      "protected": false
+    },
+    {
+      "id": "u0316-011",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "domain mapping: domain construct",
+      "en_sha256": "37e3adb5ec508d6c5020a69dcbff53f534af2eb728b53685ab958f5a72f841b7",
+      "protected": false
+    },
+    {
+      "id": "u0316-012",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "execute()",
+      "en_sha256": "8d326652a51c7ab9ba6dfa4a6d48255657b9614a9be28e1e310a0638dbb3123f",
+      "protected": false
+    },
+    {
+      "id": "u0316-013",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> inference",
+      "en_sha256": "f7e8df946d748583c42dafb25a055a88a9286b4c1cdc135261d0a2ec039a5fab",
+      "protected": false
+    },
+    {
+      "id": "u0316-014",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> dynamic role",
+      "en_sha256": "3c255ec1c37a853cbfb7d2b33752a273b771b827232e556b81ff8a034c1ac16a",
+      "protected": false
+    },
+    {
+      "id": "u0316-015",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> static role",
+      "en_sha256": "3e48ebaacbe5120b06a5d2aae2735c47d19dba7330117ba321b34838c359719a",
+      "protected": false
+    },
+    {
+      "id": "u0316-016",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> task",
+      "en_sha256": "80c55c76e551d2873c46335b584736c1c901bfeea331aa0d4c083807d6874380",
+      "protected": false
+    },
+    {
+      "id": "u0316-017",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "operation name: string static roles: list(static role) status: {succeeded, failed}",
+      "en_sha256": "70f1f90e559f5b7537e84cba8a68f19fc1e89a7d95fdc91ffba798d1f7bbf7f0",
+      "protected": false
+    },
+    {
+      "id": "u0316-018",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "contents: list(universal) datatype: {element, set, list}",
+      "en_sha256": "7f52035b9f53c8d12694abf15ec542351a11167c96fea3f7529955ea1a2d9fd3",
+      "protected": false
+    },
+    {
+      "id": "u0316-019",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "knowledge base: knowledge base",
+      "en_sha256": "9f99f67d80c3d3689727f372be7411ff915af873c5f2a810faf66f8ee7ddc16c",
+      "protected": false
+    },
+    {
+      "id": "u0316-020",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "domain name: string goal: text realized by: task method status: {activated, terminated}",
+      "en_sha256": "aa72b1a21fbd7c5a60c4db82805c6954a4e84520b8036aca6e76aa262ea6b182",
+      "protected": false
+    },
+    {
+      "id": "u0316-021",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "store(universal) retrieve() -> universal is empty() -> boolean get member() -> universal is-member(universal) -> boolean select() -> universal add(universal) delete(universal)",
+      "en_sha256": "2672f6280940736fe4d657c1ecfc7a1b985058ef39e33eaf8163c0e50023a4c7",
+      "protected": false
+    },
+    {
+      "id": "u0316-022",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "retrieve() -> set(universal)",
+      "en_sha256": "945efa6dd8b96389b198132a9f756687e3d7ea0b2451d1668cedb870675b5dcf",
+      "protected": false
+    },
+    {
+      "id": "u0316-023",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "execute() has solution() -> boolean method call()",
+      "en_sha256": "515153939535f1aeca782c4b090d2feb0da14e1c0f8068b04a8e17d935a1e1ed",
+      "protected": false
+    },
+    {
+      "id": "u0316-024",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "execute()",
+      "en_sha256": "8d326652a51c7ab9ba6dfa4a6d48255657b9614a9be28e1e310a0638dbb3123f",
+      "protected": false
+    },
+    {
+      "id": "u0316-025",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> domain construct",
+      "en_sha256": "7aeee89e71233d866544f1e50d619bc1f8882cc26ce27648b07db52ea7c9e555",
+      "protected": false
+    },
+    {
+      "id": "u0316-026",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> knowledge base",
+      "en_sha256": "dce751cfd03db3ecdb53f67751529bb6e03521147f6fd81af2c1a4c26c9cf28c",
+      "protected": false
+    },
+    {
+      "id": "u0316-027",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "uses: list(domain construct)",
+      "en_sha256": "416eb2688d446961fff5b4a8a24326be44086eb38d538ece7e5a93c3d9622d5f",
+      "protected": false
+    },
+    {
+      "id": "u0316-028",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> concept",
+      "en_sha256": "0c4f675d372f5164eb093c9a552d09f82926563038d2233b2d020b8d196a2fab",
+      "protected": false
+    },
+    {
+      "id": "u0316-029",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> binary relation",
+      "en_sha256": "70bd53f513eb80df3aa5560135de4f36ee18f253e943ed5339bcb21f0b549847",
+      "protected": false
+    },
+    {
+      "id": "u0316-030",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "<model object> rule schema",
+      "en_sha256": "a4dc20ce7a3e36b652ab1c12402a69070a0e498e48b1b1c5539f61b8d94baa14",
+      "protected": false
+    },
+    {
+      "id": "u0316-031",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "argument 1: domain construct argument 2: domain construct",
+      "en_sha256": "db0be3392b2cd1154238424bfd12ec94e944507078a8cabb3789077ad6621b59",
+      "protected": false
+    },
+    {
+      "id": "u0316-032",
+      "page": 316,
+      "kind": "figure_label",
+      "en": "antecedent: domain construct consequent: domain construct connection symbol: string",
+      "en_sha256": "6854dce0a1c57683ac7057fd039f48c74289f4d477cc2a6b5bd59da197340376",
+      "protected": false
+    },
+    {
+      "id": "u0316-033",
+      "page": 316,
+      "kind": "caption",
+      "en": "Figure 12.3 Classes for the “model” and the “controller” subsystem of the Prolog architecture. Only one controller class is included: “transaction.” The signature of operations is defined in a sketchy manner. The keyword “universal” stands for any object.",
+      "en_sha256": "4ad48dff0101095ba2e4df29def70c2de6b9dc65152bdaed876cda46c571e377",
+      "protected": false
+    },
+    {
+      "id": "u0317-001",
+      "page": 317,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0317-002",
+      "page": 317,
+      "kind": "page_number",
+      "en": "300",
+      "en_sha256": "983bd614bb5afece5ab3b6023f71147cd7b6bc2314f9d27af7422541c6558389",
+      "protected": true
+    },
+    {
+      "id": "u0317-003",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "Architecture-specific extensions Architecture-specific extensions need only be defined once for the architecture. The application builder does not need to be concerned with these extensions. An example of such an extension is the implementation of the execute operation defined on a task. The implementation of this operation can be defined at the architecture level, because it just invokes the execute operation of the corresponding task method. Note that this assumes we have defined only one possible method per task. In case of multiple task methods (see Chapter 13) the operation implementation needs to be defined by the application to indicate how a specific task method is chosen.",
+      "en_sha256": "7ed8a0cf0503bec8ebe601380b05be29161db8522143c73e1ae64901a996334e",
+      "protected": false
+    },
+    {
+      "id": "u0317-004",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "Another example of a architecture-specific extension is the addition of a status attribute to transaction, task, and inference. As we will see, the value of this attribute is used by the trace facility in the “view” subsystem. This is a typical implementation-specific extension: during knowledge analysis this attribute is not of interest.",
+      "en_sha256": "ec3ba6da0ed7c9df2c49cc4e360981fff866866cddbde23a38da0183964369e3",
+      "protected": false
+    },
+    {
+      "id": "u0317-005",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "Application-specific extensions A number of extensions need to be defined for each application. This can be considered the “real” implementation work for an application. At least the following extensions need to be defined for implementing an application:",
+      "en_sha256": "09c771a560e9abfbd550c21bb9356d56bf6836ed4603f2cc689890e711d54731",
+      "protected": false
+    },
+    {
+      "id": "u0317-006",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "• For each transaction in the communication model: define an implementation of the handler operation.This handler should implement the information transfer in and out of the system. For example, the “get-case” transaction contains the code for retrieving data about a case that needs to be assessed from a database of cases.",
+      "en_sha256": "47be715f0654dd85c2db6507991d5bd9fa3372bd782b5124d1a98a8403744453",
+      "protected": false
+    },
+    {
+      "id": "u0317-007",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "• For each task method: define an implementation of the execute operation. This code should implement the control structure of the task method using the control primitives provided by the architecture.",
+      "en_sha256": "7c71853725bf5ded7fa6da0776cee9f498f8206d5f26e4f6a52464af0184a07b",
+      "protected": false
+    },
+    {
+      "id": "u0317-008",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "• For each inference: define an implementation of the method-call operation. This operation is responsible for specifying how the inference is realized using existing or newly coded inference methods. The Prolog architecture has a small catalog of predefined inference methods, including a rule interpreter which can handle backward and forward reasoning. The implementation of the method-call operation can contain any “hack” you want, because the internals of an inference are assumed to be of no interest to the user.",
+      "en_sha256": "eb7221b29d2baf51170a793380447fa8be8c1c208d58e3e2fe2fac74d7f24da6",
+      "protected": false
+    },
+    {
+      "id": "u0317-009",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "• For each dynamic role: specify the value of the datatype attribute. In the Prolog architecture this value can be an element, set (unordered collection, no duplicates), or list (ordered collection, duplicates allowed).",
+      "en_sha256": "7808912220332d8582d03eaf65cac7ac5f0ca729546aeb56ceed2196a12edc69",
+      "protected": false
+    },
+    {
+      "id": "u0317-010",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "In the next subsection we see how these three types of application-specific extension are defined for the housing application.",
+      "en_sha256": "588e1565ef6ffb9a20d4a8d064c935d6054068837be8f7220679ff5d072d20f7",
+      "protected": false
+    },
+    {
+      "id": "u0317-011",
+      "page": 317,
+      "kind": "heading",
+      "en": "12.1.4 Realizing the Housing Application",
+      "en_sha256": "3571b05e04c84f57c81bb577d2b7a4049dcf07e5613d18164c5df52ada846e34",
+      "protected": false
+    },
+    {
+      "id": "u0317-012",
+      "page": 317,
+      "kind": "paragraph",
+      "en": "As we saw in Chapter 11, realizing the application in fact consists of carrying out three implementation activities:",
+      "en_sha256": "7f6c9f172107b5dd40b08b560abdfad6d18c79fa4ea2ff20f93aaf5207efe727",
+      "protected": false
+    },
+    {
+      "id": "u0318-001",
+      "page": 318,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0318-002",
+      "page": 318,
+      "kind": "page_number",
+      "en": "301",
+      "en_sha256": "c3ea99f86b2f8a74ef4145bb245155ff5f91cd856f287523481c15a1959d5fd1",
+      "protected": true
+    },
+    {
+      "id": "u0318-003",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "1. mapping analysis objects onto the architecture;",
+      "en_sha256": "7c93e05088a4f9c51dc13ca2d30e9c007f34b326146e0be1f8aff67f22b91fc5",
+      "protected": false
+    },
+    {
+      "id": "u0318-004",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "2. coding the implementation-specific extensions of the analysis objects (see the list of four items in the previous section);",
+      "en_sha256": "103055935636c18dd243e1f407c29834a7ad9700dc596e5a18f20ee5b74f32ee",
+      "protected": false
+    },
+    {
+      "id": "u0318-005",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "3. coding the required application views to realize the user interface and possibly other interfaces.",
+      "en_sha256": "c1b83e0392f090d5f1614083a7166672b161d7a82be21a9c01326fcc4e34f2ba",
+      "protected": false
+    },
+    {
+      "id": "u0318-006",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "Mapping the analysis objects This step is carried out by specializing the CommonKADS-specific classes defined in the architecture. Thus, the task ASSESS-CASE is defined as a specialization of the class task. The reader is referred to the Prolog code at the CommonKADS website for examples. This mapping process form knowledge model to implementation should typically be supported by an appropriate CASE tool that handles the code generation from the knowledge-model specification. Manual transformations are tiresome and error-prone, and should be avoided as much as possible.",
+      "en_sha256": "ca047db7f3ef8a4914f5d220ba32ae75655d69e770ecf45af7211e4afdd71961",
+      "protected": false
+    },
+    {
+      "id": "u0318-007",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "Coding the implementation-specific extensions In this second step one has to write additional code for the four items identified earlier: (1) defining data types for dynamic roles, (2) writing an implementation for each method-call operation for each inference, (3) writing an implementation of the execute method of each task method, and (4) writing handlers for each transaction. Examples of this code for the housing application are shown in Figure 12.4. The implementation of the method call for the inference evaluate is a typical example of what one has to do when implementing an inference.",
+      "en_sha256": "28da08d2aacff57216a59ff8793ebc32566a7db6b1e143aa4d6f2cab99b623d6",
+      "protected": false
+    },
+    {
+      "id": "u0318-008",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "The implementation consists of the following steps (see Figure 12.4):",
+      "en_sha256": "b9fdf81b78b388d9fe1f80e830d0f6b335173fda505b6af6fac11c28cf751918",
+      "protected": false
+    },
+    {
+      "id": "u0318-009",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "1. The various inputs for the inference are retrieved using operation calls on the respective dynamic and static roles. This particular inference is in fact a bit more complex than usual, because part of its dynamic input is in fact a rule set (the case-specific requirements). The implementation joins the static and the dynamic rule sets into one rule set (see the append clause). The first two retrievals concern the two other dynamic input roles.",
+      "en_sha256": "5880213c092ac7e25060f4f871017ef848879eb890f1d20fbb71ec34ab37b096",
+      "protected": false
+    },
+    {
+      "id": "u0318-010",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "2. The rule interpreter is invoked. This is a predefined method which can do forward as well as backward reasoning. For the evaluate inference, backward reasoning is used (cf. the first argument of the predicate). The second and third arguments are, respectively, the rule set and the data set used for backward reasoning. Finally, the fourth argument of the predicate is the goal that needs to be proved by backward reasoning. In this case the goal is to find a truth value for a norm. We can see that for this inference the operational interpretation is apparently that successful execution of the “requirement” rules means the norm is true. Only in case no rule is successful does the norm get a “false” value.",
+      "en_sha256": "a8659e97e383f195102c4be3b0c6bc0f7279f97532e9726842305aae2d3684b3",
+      "protected": false
+    },
+    {
+      "id": "u0318-011",
+      "page": 318,
+      "kind": "figure_label",
+      "en": ".",
+      "en_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+      "protected": true
+    },
+    {
+      "id": "u0318-012",
+      "page": 318,
+      "kind": "figure_label",
+      "en": "3. Finally, the result is placed in the output role norm-value",
+      "en_sha256": "ad301b965ab720b74ae1e55a0cc2e93c5983ec8cfa57469931132adbab5a53de",
+      "protected": false
+    },
+    {
+      "id": "u0318-013",
+      "page": 318,
+      "kind": "paragraph",
+      "en": "The implementation of the execute operation for the task methods should be more or less a direct implementation of the control structure of the task method. For example,",
+      "en_sha256": "104f950835955b15367fa1bd9df241c9d9f167fb65bac8edd2ef5658e7abc86b",
+      "protected": false
+    },
+    {
+      "id": "u0319-001",
+      "page": 319,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0319-002",
+      "page": 319,
+      "kind": "page_number",
+      "en": "302",
+      "en_sha256": "f32828acecb4282c87eaa554d2e1db74e418cd6845843012463a3324028bdd9d",
+      "protected": true
+    },
+    {
+      "id": "u0319-003",
+      "page": 319,
+      "kind": "code_comment",
+      "en": "/*\nStep 4b: Adding implementation-specific decisions\n*/",
+      "en_sha256": "37204738d0f03eff17c4bf4524fbe3b3b094edce53d5f36934ef7f8bc808cee0",
+      "protected": false
+    },
+    {
+      "id": "u0319-004",
+      "page": 319,
+      "kind": "code",
+      "en": "% data types of dynamic roles",
+      "en_sha256": "9860ff1b97caab125203805f0c5bb0ec50b003b34621f204e72d184b725402e2",
+      "protected": true
+    },
+    {
+      "id": "u0319-005",
+      "page": 319,
+      "kind": "code",
+      "en": "def_class_value(norm, data_type = element).\ndef_class_value(norm_value, data_type = element).\ndef_class_value(norms, data_type = set).",
+      "en_sha256": "8ae015b5fc71b2d449bbaf77219ed4e01a02b1e838eb2a64378be1eb51a8576d",
+      "protected": true
+    },
+    {
+      "id": "u0319-006",
+      "page": 319,
+      "kind": "code",
+      "en": "% linking inferences to method calls (here: the rule interpreter)",
+      "en_sha256": "373d458b198fee204e948b0b70ebad866059ae2c3ea0910c607dd2e8ab6142ce",
+      "protected": true
+    },
+    {
+      "id": "u0319-007",
+      "page": 319,
+      "kind": "code",
+      "en": "method(evaluate, method_call, [], []) :-\ninvoke(norm, retrieve, [], Norm),\ninvoke(abstracted_case, retrieve, [], Case),\ninvoke(requirements, retrieve, [], StaticRules),\ninvoke(case_specific_requirements, retrieve, [], DynamicRules),\nunion(StaticRules, DynamicRules, Rules),\nif(rule_interpreter(backward,Rules,Case,Norm:truth_value=true),\nthen(invoke(norm_value, store, Norm:truth_value = true, [])),\nelse(invoke(norm_value, store, Norm:truth_value = false, []))).",
+      "en_sha256": "2d26dc9dde1bed86db169f7fa53f64a9b42233a366bd8a433d4011b157e86e2d",
+      "protected": true
+    },
+    {
+      "id": "u0319-008",
+      "page": 319,
+      "kind": "code",
+      "en": "% implementation of control structures of tasks",
+      "en_sha256": "6ae283025d793036a27ceb9ce5d6732b828d37e4b25f58ac5775c5a5f97aa75f",
+      "protected": true
+    },
+    {
+      "id": "u0319-009",
+      "page": 319,
+      "kind": "code",
+      "en": "method(match_method, execute, [], []) :-\ninvoke(specify, execute, [], []),\nrepeat(\n( invoke(select, has_solution, [], true),\ninvoke(evaluate, execute, [], []),\ninvoke(norm_value, retrieve, [], NV),\ninvoke(evaluation_results, add, NV, [])),\nuntil(invoke(match, has_solution, [], true))).",
+      "en_sha256": "3c13f3ba596b33e4fca24f8ae8db36bf29b74749cb2233acf36099d81c9a2186",
+      "protected": true
+    },
+    {
+      "id": "u0319-010",
+      "page": 319,
+      "kind": "caption",
+      "en": "Figure 12.4 Application-specific code for the housing system.",
+      "en_sha256": "5a460cd2f8c9d2ee125b5ba576a33a3b88b11517bd110b92bc89ef23d0f9e056",
+      "protected": false
+    },
+    {
+      "id": "u0319-011",
+      "page": 319,
+      "kind": "paragraph",
+      "en": "compare the code at the bottom of Figure 12.4 with the control structure of the MATCH method in the knowledge model. The main difference is that I/O is done “behind the scenes” (an implementation detail).",
+      "en_sha256": "b04a27741ca36ba0ab651c481ea01e6f8ec250b8ff959b747c2407a37fc5b586",
+      "protected": false
+    },
+    {
+      "id": "u0319-012",
+      "page": 319,
+      "kind": "paragraph",
+      "en": "The reader is referred to the source code for details of the implementation of the transactions (which were kept simple in the housing case).",
+      "en_sha256": "1e8e85d46d67af5a1bc174d4341d426b013c532b897352aa9a9d315c09c44660",
+      "protected": false
+    },
+    {
+      "id": "u0319-013",
+      "page": 319,
+      "kind": "paragraph",
+      "en": "Coding the views Finally, we need to write the required view implementations. In our sample system we only included some simple views to allow tracing the system execution. Most of the views currently in the Prolog code are generic: they can be used for other applications as well. Views often have a compositional structure. For example, in the Prolog implementation there is one large application window frame, consisting of three",
+      "en_sha256": "fa0551345fc6999b09a9fbacb748cf26c81fbac9ad4239127e86d6b3345ed47b",
+      "protected": false
+    },
+    {
+      "id": "u0320-001",
+      "page": 320,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0320-002",
+      "page": 320,
+      "kind": "page_number",
+      "en": "303",
+      "en_sha256": "8bd9c0d453533757387ed019c45617cdc440ba680a67b1a101c85b998ef715c0",
+      "protected": true
+    },
+    {
+      "id": "u0320-003",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Assessment of a residence application",
+      "en_sha256": "e04fb8301e4723cdcf2e5110a41307e28587d53a03d338dcccc23ed8423c10eb",
+      "protected": false
+    },
+    {
+      "id": "u0320-004",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0320-005",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Blackboard",
+      "en_sha256": "384b8fa5f401bdb96e928206fbc9179ff6e8f504e69a4b79b9a86eec461d5461",
+      "protected": false
+    },
+    {
+      "id": "u0320-006",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0320-007",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Continue",
+      "en_sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+      "protected": false
+    },
+    {
+      "id": "u0320-008",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Transaction \"order_assessment\" is active",
+      "en_sha256": "01175e32bbfa345234c71fad0327cf6add5cf49f70211f9c0446977fdca3636c",
+      "protected": false
+    },
+    {
+      "id": "u0320-009",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is active",
+      "en_sha256": "407b6426c7e8c8ddae0f471cd66944223e8fd6cf15866fb321772768f37a85f1",
+      "protected": false
+    },
+    {
+      "id": "u0320-010",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is finished",
+      "en_sha256": "ca8124a766272953aefb5abf9600dc0f13250d24f2d24681634936ba50a0f6a3",
+      "protected": false
+    },
+    {
+      "id": "u0320-011",
+      "page": 320,
+      "kind": "image_label",
+      "en": "Task \"assess_case\" has been activated",
+      "en_sha256": "dca2d9be3f3918bf63d4c6868d5024c5a2692127797a9114e54b05ecc32ffda6",
+      "protected": false
+    },
+    {
+      "id": "u0320-012",
+      "page": 320,
+      "kind": "image_label",
+      "en": "New value for role \"case_id\":",
+      "en_sha256": "e4c4cea86ac7b05781df9e27d520864d526dbeb72ac6dc8e759a533d5907586d",
+      "protected": false
+    },
+    {
+      "id": "u0320-013",
+      "page": 320,
+      "kind": "image_label",
+      "en": "1",
+      "en_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "protected": true
+    },
+    {
+      "id": "u0320-014",
+      "page": 320,
+      "kind": "image_label",
+      "en": "New value for role \"case_description\":",
+      "en_sha256": "ea7197868014b7497902fc02edd2578d0aa1451cbaffdc9b596d6c0292f8f88d",
+      "protected": false
+    },
+    {
+      "id": "u0320-015",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:number=11274",
+      "en_sha256": "21c942e385828f25e1de07312a848eb02c29ab86e4f120994574c67784594035",
+      "protected": false
+    },
+    {
+      "id": "u0320-016",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:category=starter_residence",
+      "en_sha256": "80f96ce285afc286fd0f6193e12b6bde5d4e49023e4197b14325bf457f22735a",
+      "protected": false
+    },
+    {
+      "id": "u0320-017",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:build_type=house",
+      "en_sha256": "48b1fa95d919fc479da9a609371e5649579846fe0a24170eeeffa65c5cb6f7c1",
+      "protected": false
+    },
+    {
+      "id": "u0320-018",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:street_address=Van Houtlein 5",
+      "en_sha256": "74f11eac3dd577df61bc025e3746a50c1d6d588ad6efe60d4a8ffb5020d81727",
+      "protected": false
+    },
+    {
+      "id": "u0320-019",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:city=Utrecht",
+      "en_sha256": "3444045e6f051cc37f911e5824715daac1d7ef73dbe8db104b495a77879c1299",
+      "protected": false
+    },
+    {
+      "id": "u0320-020",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:num_rooms=4",
+      "en_sha256": "c43ea92f867122fa31e131953143c39389288b3d8b3b6c9690e0ce3833539737",
+      "protected": false
+    },
+    {
+      "id": "u0320-021",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:rent=442",
+      "en_sha256": "b59af509ef93690c871ab7c353cf8d2c65d942ee142da5536b654714dea74a61",
+      "protected": false
+    },
+    {
+      "id": "u0320-022",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:min_num_inhabitants=2",
+      "en_sha256": "8be21b3c46a7e838131874a3d35541fd52dc1e99d7f7813ff61cf7e30f872223",
+      "protected": false
+    },
+    {
+      "id": "u0320-023",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:max_num_inhabitants=4",
+      "en_sha256": "9302ef54c8046398b38a85d6f878d32273ddaa4474ac0b95b7bd64b51f7e793d",
+      "protected": false
+    },
+    {
+      "id": "u0320-024",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:subsidy_type=subsidizable",
+      "en_sha256": "9800b7b8e5324131b2a80a75221ae5b3cabcfe81d34e9ae6de3c72bf8bd78660",
+      "protected": false
+    },
+    {
+      "id": "u0320-025",
+      "page": 320,
+      "kind": "image_label",
+      "en": "residence:surface_in_square_meters=94",
+      "en_sha256": "44207bea0d22432be57f3e4305e01306eef4be188020d504e8e6b28c0627b99f",
+      "protected": false
+    },
+    {
+      "id": "u0320-026",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:regsitration_number=xyza-240690",
+      "en_sha256": "b2b8bfa229163c0015874b1bf6dad301261d43884bd071684e34ee23d599d06f",
+      "protected": false
+    },
+    {
+      "id": "u0320-027",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:applicant_type=starter",
+      "en_sha256": "1285e9eed11bce2cb553add97ddf567507f7d35b2790565c3636d1a597bc89bc",
+      "protected": false
+    },
+    {
+      "id": "u0320-028",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:name=N.N.",
+      "en_sha256": "95fb99a61ffe754959be87a852a8297d0b06dec8c335c5205e543db41da1e1c6",
+      "protected": false
+    },
+    {
+      "id": "u0320-029",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:street_address=Ijzerlaan 10",
+      "en_sha256": "a3fd5dfdea19ecf012ad9ac7da308ed8b21f797178e7e64216f2a8202888fa9e",
+      "protected": false
+    },
+    {
+      "id": "u0320-030",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:city=Utrecht",
+      "en_sha256": "0f26d23c41ce8bf278aa079f66fe7329594dc41eabf3f477445580ed339a8854",
+      "protected": false
+    },
+    {
+      "id": "u0320-031",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:age=21",
+      "en_sha256": "aa8b381115dd0326bd8685c552ea6bc7031ef56afa01206c9e8e4ceda3c41ba0",
+      "protected": false
+    },
+    {
+      "id": "u0320-032",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:gross_yearly_income=36000",
+      "en_sha256": "3c48401e868f75317278d9ce6e01396de2830d9a93d9f711066e176a32d20042",
+      "protected": false
+    },
+    {
+      "id": "u0320-033",
+      "page": 320,
+      "kind": "image_label",
+      "en": "applicant:household_size=2",
+      "en_sha256": "86b0bf9bf0cab2135e0feff9298ff82cf9577f39c9815e9180b0a793a9f44b59",
+      "protected": false
+    },
+    {
+      "id": "u0320-034",
+      "page": 320,
+      "kind": "image_label",
+      "en": "New value for role \"case_specific_requirements\":",
+      "en_sha256": "432fdc02a1e508ecddf3fee1f56a89e460312da0cacf0293a73e2458d2fcd9ff",
+      "protected": false
+    },
+    {
+      "id": "u0320-035",
+      "page": 320,
+      "kind": "image_label",
+      "en": "[[], residence_specific_constraints:truth_value=tr",
+      "en_sha256": "6bd1e6fd6cc2696e9c666eb1d0458503614780489bfbbab179431bfa724c64b2",
+      "protected": false
+    },
+    {
+      "id": "u0320-036",
+      "page": 320,
+      "kind": "image_label",
+      "en": "ue]",
+      "en_sha256": "33fd9e05586b66e0a0940b91097193e8ebd56a98e41a590dd36e63e444c7bbf0",
+      "protected": false
+    },
+    {
+      "id": "u0320-037",
+      "page": 320,
+      "kind": "caption",
+      "en": "Figure 12.5 Starting the assessment of a residence application. The data of the case to be assessed are shown at the right. For this case, there are no case-specific requirements.",
+      "en_sha256": "c9586a62d3ae7e0e771185138bb09e28e384e50b47a3e8be5d7baa92255d32a7",
+      "protected": false
+    },
+    {
+      "id": "u0320-038",
+      "page": 320,
+      "kind": "paragraph",
+      "en": "subviews. These subviews are represented as text windows which show information about transaction, task, and inference activity, as well as changes in dynamic role values. The views are shown in the next section (Figures 12.5–12.8).",
+      "en_sha256": "e94d7f3af50cafe8dbb7542af5619ba6ea225bbfa9c4af2f6652edac02295a4f",
+      "protected": false
+    },
+    {
+      "id": "u0320-039",
+      "page": 320,
+      "kind": "heading",
+      "en": "12.1.5 Running the Application",
+      "en_sha256": "d276bcf5bde20b167623e44e40571323e5ad22d4a3803aeba1a703f246658703",
+      "protected": false
+    },
+    {
+      "id": "u0320-040",
+      "page": 320,
+      "kind": "paragraph",
+      "en": "Included are a number of screen dumps that give the flavor of the Prolog housing application in action. In Figure 12.5 we see the start of the assessment process for a particular residence application. The data of the case to be assessed are shown at the right. For this case, there are no case-specific requirements. The interface used here is a simple generic tracer that is used for validation prototypes. The application window consists of three areas. In the upper-left text area state changes of transactions and tasks (i.e., activation, termination) are written. In the lower-left area the success and failure of inference execution is reported. The text area at the right is used to report changes in the contents of dynamic knowledge roles. The system halts each time some new piece of information is",
+      "en_sha256": "19706da44f005a32f735f935a7ba16f66b813fd3a63734f634903dea33fe6fc0",
+      "protected": false
+    },
+    {
+      "id": "u0321-001",
+      "page": 321,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0321-002",
+      "page": 321,
+      "kind": "page_number",
+      "en": "304",
+      "en_sha256": "d874e4e4a5df21173b0f83e313151f813bea4f488686efe670ae47f87c177595",
+      "protected": true
+    },
+    {
+      "id": "u0321-003",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Assessment of a residence application",
+      "en_sha256": "e04fb8301e4723cdcf2e5110a41307e28587d53a03d338dcccc23ed8423c10eb",
+      "protected": false
+    },
+    {
+      "id": "u0321-004",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0321-005",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Blackboard",
+      "en_sha256": "384b8fa5f401bdb96e928206fbc9179ff6e8f504e69a4b79b9a86eec461d5461",
+      "protected": false
+    },
+    {
+      "id": "u0321-006",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0321-007",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Continue",
+      "en_sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+      "protected": false
+    },
+    {
+      "id": "u0321-008",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Transaction \"order_assessment\" is active",
+      "en_sha256": "01175e32bbfa345234c71fad0327cf6add5cf49f70211f9c0446977fdca3636c",
+      "protected": false
+    },
+    {
+      "id": "u0321-009",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is active",
+      "en_sha256": "407b6426c7e8c8ddae0f471cd66944223e8fd6cf15866fb321772768f37a85f1",
+      "protected": false
+    },
+    {
+      "id": "u0321-010",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is finished",
+      "en_sha256": "ca8124a766272953aefb5abf9600dc0f13250d24f2d24681634936ba50a0f6a3",
+      "protected": false
+    },
+    {
+      "id": "u0321-011",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Task \"assess_case\" has been activated",
+      "en_sha256": "dca2d9be3f3918bf63d4c6868d5024c5a2692127797a9114e54b05ecc32ffda6",
+      "protected": false
+    },
+    {
+      "id": "u0321-012",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Task \"abstract_case\" has been activated",
+      "en_sha256": "9a24b9c03dac8b2ea0e6fb642ca68d24029c281f666058bbcfe4ba41db645d23",
+      "protected": false
+    },
+    {
+      "id": "u0321-013",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has started",
+      "en_sha256": "5084164cebf9498228bb511e0f389f5e15599cfa81272fe70e9d7575e1d0c8a5",
+      "protected": false
+    },
+    {
+      "id": "u0321-014",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has succeeded",
+      "en_sha256": "8bb800b4541bb0d4a6b3cd3b6bbf20be59bdd40d40f2ae3dded4a25ae153904c",
+      "protected": false
+    },
+    {
+      "id": "u0321-015",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has started",
+      "en_sha256": "5084164cebf9498228bb511e0f389f5e15599cfa81272fe70e9d7575e1d0c8a5",
+      "protected": false
+    },
+    {
+      "id": "u0321-016",
+      "page": 321,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has succeeded",
+      "en_sha256": "8bb800b4541bb0d4a6b3cd3b6bbf20be59bdd40d40f2ae3dded4a25ae153904c",
+      "protected": false
+    },
+    {
+      "id": "u0321-017",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:num_rooms=4",
+      "en_sha256": "c43ea92f867122fa31e131953143c39389288b3d8b3b6c9690e0ce3833539737",
+      "protected": false
+    },
+    {
+      "id": "u0321-018",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:rent=442",
+      "en_sha256": "b59af509ef93690c871ab7c353cf8d2c65d942ee142da5536b654714dea74a61",
+      "protected": false
+    },
+    {
+      "id": "u0321-019",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:min_num_inhabitants=2",
+      "en_sha256": "8be21b3c46a7e838131874a3d35541fd52dc1e99d7f7813ff61cf7e30f872223",
+      "protected": false
+    },
+    {
+      "id": "u0321-020",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:max_num_inhabitants=4",
+      "en_sha256": "9302ef54c8046398b38a85d6f878d32273ddaa4474ac0b95b7bd64b51f7e793d",
+      "protected": false
+    },
+    {
+      "id": "u0321-021",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:subsidy_type=subsidizable",
+      "en_sha256": "9800b7b8e5324131b2a80a75221ae5b3cabcfe81d34e9ae6de3c72bf8bd78660",
+      "protected": false
+    },
+    {
+      "id": "u0321-022",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:surface_in_square_meters=94",
+      "en_sha256": "44207bea0d22432be57f3e4305e01306eef4be188020d504e8e6b28c0627b99f",
+      "protected": false
+    },
+    {
+      "id": "u0321-023",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:regsitration_number=xyza-240690",
+      "en_sha256": "b2b8bfa229163c0015874b1bf6dad301261d43884bd071684e34ee23d599d06f",
+      "protected": false
+    },
+    {
+      "id": "u0321-024",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:applicant_type=starter",
+      "en_sha256": "1285e9eed11bce2cb553add97ddf567507f7d35b2790565c3636d1a597bc89bc",
+      "protected": false
+    },
+    {
+      "id": "u0321-025",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:name=N.N.",
+      "en_sha256": "95fb99a61ffe754959be87a852a8297d0b06dec8c335c5205e543db41da1e1c6",
+      "protected": false
+    },
+    {
+      "id": "u0321-026",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:street_address=Ijzerlaan 10",
+      "en_sha256": "a3fd5dfdea19ecf012ad9ac7da308ed8b21f797178e7e64216f2a8202888fa9e",
+      "protected": false
+    },
+    {
+      "id": "u0321-027",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:city=Utrecht",
+      "en_sha256": "0f26d23c41ce8bf278aa079f66fe7329594dc41eabf3f477445580ed339a8854",
+      "protected": false
+    },
+    {
+      "id": "u0321-028",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:age=21",
+      "en_sha256": "aa8b381115dd0326bd8685c552ea6bc7031ef56afa01206c9e8e4ceda3c41ba0",
+      "protected": false
+    },
+    {
+      "id": "u0321-029",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:gross_yearly_income=36000",
+      "en_sha256": "3c48401e868f75317278d9ce6e01396de2830d9a93d9f711066e176a32d20042",
+      "protected": false
+    },
+    {
+      "id": "u0321-030",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:household_size=2",
+      "en_sha256": "86b0bf9bf0cab2135e0feff9298ff82cf9577f39c9815e9180b0a793a9f44b59",
+      "protected": false
+    },
+    {
+      "id": "u0321-031",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:household_type=multi_person",
+      "en_sha256": "b5f723ebdbcbfb89f281d8dec877129e63d28dff3d67c8c2e23bebbd03007f9d",
+      "protected": false
+    },
+    {
+      "id": "u0321-032",
+      "page": 321,
+      "kind": "image_label",
+      "en": "New value for role \"abstracted_case\":",
+      "en_sha256": "1e4563c3678bbb13653bc795cff3d521123cfbe25591ab6d5294778ec09e9ee9",
+      "protected": false
+    },
+    {
+      "id": "u0321-033",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:number=11274",
+      "en_sha256": "21c942e385828f25e1de07312a848eb02c29ab86e4f120994574c67784594035",
+      "protected": false
+    },
+    {
+      "id": "u0321-034",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:category=starter_residence",
+      "en_sha256": "80f96ce285afc286fd0f6193e12b6bde5d4e49023e4197b14325bf457f22735a",
+      "protected": false
+    },
+    {
+      "id": "u0321-035",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:build_type=house",
+      "en_sha256": "48b1fa95d919fc479da9a609371e5649579846fe0a24170eeeffa65c5cb6f7c1",
+      "protected": false
+    },
+    {
+      "id": "u0321-036",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:street_address=Van Houtlein 5",
+      "en_sha256": "74f11eac3dd577df61bc025e3746a50c1d6d588ad6efe60d4a8ffb5020d81727",
+      "protected": false
+    },
+    {
+      "id": "u0321-037",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:city=Utrecht",
+      "en_sha256": "3444045e6f051cc37f911e5824715daac1d7ef73dbe8db104b495a77879c1299",
+      "protected": false
+    },
+    {
+      "id": "u0321-038",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:num_rooms=4",
+      "en_sha256": "c43ea92f867122fa31e131953143c39389288b3d8b3b6c9690e0ce3833539737",
+      "protected": false
+    },
+    {
+      "id": "u0321-039",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:rent=442",
+      "en_sha256": "b59af509ef93690c871ab7c353cf8d2c65d942ee142da5536b654714dea74a61",
+      "protected": false
+    },
+    {
+      "id": "u0321-040",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:min_num_inhabitants=2",
+      "en_sha256": "8be21b3c46a7e838131874a3d35541fd52dc1e99d7f7813ff61cf7e30f872223",
+      "protected": false
+    },
+    {
+      "id": "u0321-041",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:max_num_inhabitants=4",
+      "en_sha256": "9302ef54c8046398b38a85d6f878d32273ddaa4474ac0b95b7bd64b51f7e793d",
+      "protected": false
+    },
+    {
+      "id": "u0321-042",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:subsidy_type=subsidizable",
+      "en_sha256": "9800b7b8e5324131b2a80a75221ae5b3cabcfe81d34e9ae6de3c72bf8bd78660",
+      "protected": false
+    },
+    {
+      "id": "u0321-043",
+      "page": 321,
+      "kind": "image_label",
+      "en": "residence:surface_in_square_meters=94",
+      "en_sha256": "44207bea0d22432be57f3e4305e01306eef4be188020d504e8e6b28c0627b99f",
+      "protected": false
+    },
+    {
+      "id": "u0321-044",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:regsitration_number=xyza-240690",
+      "en_sha256": "b2b8bfa229163c0015874b1bf6dad301261d43884bd071684e34ee23d599d06f",
+      "protected": false
+    },
+    {
+      "id": "u0321-045",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:applicant_type=starter",
+      "en_sha256": "1285e9eed11bce2cb553add97ddf567507f7d35b2790565c3636d1a597bc89bc",
+      "protected": false
+    },
+    {
+      "id": "u0321-046",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:name=N.N.",
+      "en_sha256": "95fb99a61ffe754959be87a852a8297d0b06dec8c335c5205e543db41da1e1c6",
+      "protected": false
+    },
+    {
+      "id": "u0321-047",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:street_address=Ijzerlaan 10",
+      "en_sha256": "a3fd5dfdea19ecf012ad9ac7da308ed8b21f797178e7e64216f2a8202888fa9e",
+      "protected": false
+    },
+    {
+      "id": "u0321-048",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:city=Utrecht",
+      "en_sha256": "0f26d23c41ce8bf278aa079f66fe7329594dc41eabf3f477445580ed339a8854",
+      "protected": false
+    },
+    {
+      "id": "u0321-049",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:age=21",
+      "en_sha256": "aa8b381115dd0326bd8685c552ea6bc7031ef56afa01206c9e8e4ceda3c41ba0",
+      "protected": false
+    },
+    {
+      "id": "u0321-050",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:gross_yearly_income=36000",
+      "en_sha256": "3c48401e868f75317278d9ce6e01396de2830d9a93d9f711066e176a32d20042",
+      "protected": false
+    },
+    {
+      "id": "u0321-051",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:household_size=2",
+      "en_sha256": "86b0bf9bf0cab2135e0feff9298ff82cf9577f39c9815e9180b0a793a9f44b59",
+      "protected": false
+    },
+    {
+      "id": "u0321-052",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:household_type=multi_person",
+      "en_sha256": "b5f723ebdbcbfb89f281d8dec877129e63d28dff3d67c8c2e23bebbd03007f9d",
+      "protected": false
+    },
+    {
+      "id": "u0321-053",
+      "page": 321,
+      "kind": "image_label",
+      "en": "applicant:age_category=upto 22",
+      "en_sha256": "2764717f985bc48fbb65159b4a4219bbfb9116051d2e6ce24d1c06b23e9bee24",
+      "protected": false
+    },
+    {
+      "id": "u0321-054",
+      "page": 321,
+      "kind": "caption",
+      "en": "Figure 12.6 The task “abstract-case” has finished. It has produced two new case attributes: the age category and the household type (see the last two lines of the role “abstracted-case-description”).",
+      "en_sha256": "eb8e28c7161e4025419996d85f624db97fc92b7f1ccf3f72c2d1c80ab518c23a",
+      "protected": false
+    },
+    {
+      "id": "u0321-055",
+      "page": 321,
+      "kind": "paragraph",
+      "en": "written in one of the text areas, and waits for the user to press the continue button (see bottom of the window).",
+      "en_sha256": "9db35c1f3d18c2d1c41cd15e08cd06525540b132abf5fc52e937fdc710ccce19",
+      "protected": false
+    },
+    {
+      "id": "u0321-056",
+      "page": 321,
+      "kind": "paragraph",
+      "en": "In the second figure (Figure 12.6) the task ABSTRACT-CASE is being carried out. As we see in the lower-left box, the abstraction inference has succeeded two times and produced two new case attributes: the age category and the household type (see the last two lines of the role abstracted-case-description. Once the inference fails, the abstraction",
+      "en_sha256": "64401c057e777db79993ce1d5f5dfc3f2aa451036c336408382d445d5f5be645",
+      "protected": false
+    },
+    {
+      "id": "u0321-057",
+      "page": 321,
+      "kind": "paragraph",
+      "en": "task will be terminated.",
+      "en_sha256": "c64c4c4f96ff9944f1e7fb494d91fdc2504721a7adc332c059221a9b3082f62d",
+      "protected": false
+    },
+    {
+      "id": "u0321-058",
+      "page": 321,
+      "kind": "paragraph",
+      "en": "In Figure 12.7 we see that the MATCH-CASE task has been activated. Four norms have been specified as being relevant to this case. One norm has been (randomly) selected, namely correct-household-size. This norm is evaluated and turns out to be true for this case. The match inference does not deliver a decision. This means that the select-evaluate-match loop needs to be repeated for other norms.",
+      "en_sha256": "136e125623d10d059910eef869a63fbb17c24ad999b3de849468952424ee4651",
+      "protected": false
+    },
+    {
+      "id": "u0321-059",
+      "page": 321,
+      "kind": "paragraph",
+      "en": "Finally, in Figure 12.8 we see the termination of the assessment process for the sample case. All norms have been evaluated and have been found to be true for this case (see",
+      "en_sha256": "bd505f78a055e427096ac4d79d364212744c262b7a3166b8878cad3e6d90f218",
+      "protected": false
+    },
+    {
+      "id": "u0321-060",
+      "page": 321,
+      "kind": "figure_label",
+      "en": "). This leads to the decision that the applicant is eligible for the",
+      "en_sha256": "eac4414f4ac5b12d3d1f3ec7381f206a861cbecee04cdf604385115c48c6ef90",
+      "protected": false
+    },
+    {
+      "id": "u0321-061",
+      "page": 321,
+      "kind": "figure_label",
+      "en": "the role evaluation-results",
+      "en_sha256": "9f330045119a48b073145f461c096421c2059ff9434afa681749f3dba9f42bbb",
+      "protected": false
+    },
+    {
+      "id": "u0322-001",
+      "page": 322,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0322-002",
+      "page": 322,
+      "kind": "page_number",
+      "en": "305",
+      "en_sha256": "090d3859ff6840b2280f4708cf08cdaed873d967183a4d1deedc1a7964a21eee",
+      "protected": true
+    },
+    {
+      "id": "u0322-003",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Assessment of a residence application",
+      "en_sha256": "e04fb8301e4723cdcf2e5110a41307e28587d53a03d338dcccc23ed8423c10eb",
+      "protected": false
+    },
+    {
+      "id": "u0322-004",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0322-005",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Blackboard",
+      "en_sha256": "384b8fa5f401bdb96e928206fbc9179ff6e8f504e69a4b79b9a86eec461d5461",
+      "protected": false
+    },
+    {
+      "id": "u0322-006",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0322-007",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Continue",
+      "en_sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+      "protected": false
+    },
+    {
+      "id": "u0322-008",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Transaction \"order_assessment\" is active",
+      "en_sha256": "01175e32bbfa345234c71fad0327cf6add5cf49f70211f9c0446977fdca3636c",
+      "protected": false
+    },
+    {
+      "id": "u0322-009",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is active",
+      "en_sha256": "407b6426c7e8c8ddae0f471cd66944223e8fd6cf15866fb321772768f37a85f1",
+      "protected": false
+    },
+    {
+      "id": "u0322-010",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is finished",
+      "en_sha256": "ca8124a766272953aefb5abf9600dc0f13250d24f2d24681634936ba50a0f6a3",
+      "protected": false
+    },
+    {
+      "id": "u0322-011",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Task \"assess_case\" has been activated",
+      "en_sha256": "dca2d9be3f3918bf63d4c6868d5024c5a2692127797a9114e54b05ecc32ffda6",
+      "protected": false
+    },
+    {
+      "id": "u0322-012",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Task \"abstract_case\" has been activated",
+      "en_sha256": "9a24b9c03dac8b2ea0e6fb642ca68d24029c281f666058bbcfe4ba41db645d23",
+      "protected": false
+    },
+    {
+      "id": "u0322-013",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Task \"abstract_case\" has been terminated",
+      "en_sha256": "f4917638890b37c8e50a269646fe0db9d6af21b524e941dc56a1ee3323b818f9",
+      "protected": false
+    },
+    {
+      "id": "u0322-014",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Task \"match_case\" has been activated",
+      "en_sha256": "535741fc6d84b876dc66f34f3b403617e59acda67817a559637de364656e2f8f",
+      "protected": false
+    },
+    {
+      "id": "u0322-015",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has started",
+      "en_sha256": "5084164cebf9498228bb511e0f389f5e15599cfa81272fe70e9d7575e1d0c8a5",
+      "protected": false
+    },
+    {
+      "id": "u0322-016",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has succeeded",
+      "en_sha256": "8bb800b4541bb0d4a6b3cd3b6bbf20be59bdd40d40f2ae3dded4a25ae153904c",
+      "protected": false
+    },
+    {
+      "id": "u0322-017",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has started",
+      "en_sha256": "5084164cebf9498228bb511e0f389f5e15599cfa81272fe70e9d7575e1d0c8a5",
+      "protected": false
+    },
+    {
+      "id": "u0322-018",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has succeeded",
+      "en_sha256": "8bb800b4541bb0d4a6b3cd3b6bbf20be59bdd40d40f2ae3dded4a25ae153904c",
+      "protected": false
+    },
+    {
+      "id": "u0322-019",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has started",
+      "en_sha256": "5084164cebf9498228bb511e0f389f5e15599cfa81272fe70e9d7575e1d0c8a5",
+      "protected": false
+    },
+    {
+      "id": "u0322-020",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"abstract\" has failed",
+      "en_sha256": "3f37fcbc9f62a2761fd2d590a2c0d7fcae86628f5f4ed8a51cd9a9d3bae38480",
+      "protected": false
+    },
+    {
+      "id": "u0322-021",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"specify\" has started",
+      "en_sha256": "acb814a1efed1f783f9ef371e67d564be635bfa39d222320e937b116f9d49ed3",
+      "protected": false
+    },
+    {
+      "id": "u0322-022",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"specify\" has succeeded",
+      "en_sha256": "43c0163f66575116584a5e583e97832b75cb95c0e3dff5e968c3a339c193c5b8",
+      "protected": false
+    },
+    {
+      "id": "u0322-023",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"select\" has started",
+      "en_sha256": "c63d5235215e814bcbc24c71f24e47dbd1bbf898c0ea8afcfab7982ef3c6d992",
+      "protected": false
+    },
+    {
+      "id": "u0322-024",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"select\" has succeeded",
+      "en_sha256": "bbca634c2bbedd40000f84f207fd84ec2ec5bceeca0b59be1d318f24239f172f",
+      "protected": false
+    },
+    {
+      "id": "u0322-025",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has started",
+      "en_sha256": "650e8cf4ad8c4156ad06653154dbd3e3665bb0293ef7254d29c71e4d5c5b9896",
+      "protected": false
+    },
+    {
+      "id": "u0322-026",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has succeeded",
+      "en_sha256": "7122b83e4eb02c560c346bd5045380ed2ca15206300dbcb3ce0eac27fb5c9dc6",
+      "protected": false
+    },
+    {
+      "id": "u0322-027",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"match\" has started",
+      "en_sha256": "4741f2f0e557e3bff89a40d3b4133793766b860e15f2e73a6d0a7b66ad1ce124",
+      "protected": false
+    },
+    {
+      "id": "u0322-028",
+      "page": 322,
+      "kind": "image_label",
+      "en": "Inference \"match\" has failed",
+      "en_sha256": "af88877f00561fa7a4e75cbfa4b25eaa19f43a84b56f9ca7e6558c81766a9946",
+      "protected": false
+    },
+    {
+      "id": "u0322-029",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:street_address=Van Houtlein 5",
+      "en_sha256": "74f11eac3dd577df61bc025e3746a50c1d6d588ad6efe60d4a8ffb5020d81727",
+      "protected": false
+    },
+    {
+      "id": "u0322-030",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:city=Utrecht",
+      "en_sha256": "3444045e6f051cc37f911e5824715daac1d7ef73dbe8db104b495a77879c1299",
+      "protected": false
+    },
+    {
+      "id": "u0322-031",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:num_rooms=4",
+      "en_sha256": "c43ea92f867122fa31e131953143c39389288b3d8b3b6c9690e0ce3833539737",
+      "protected": false
+    },
+    {
+      "id": "u0322-032",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:rent=442",
+      "en_sha256": "b59af509ef93690c871ab7c353cf8d2c65d942ee142da5536b654714dea74a61",
+      "protected": false
+    },
+    {
+      "id": "u0322-033",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:min_num_inhabitants=2",
+      "en_sha256": "8be21b3c46a7e838131874a3d35541fd52dc1e99d7f7813ff61cf7e30f872223",
+      "protected": false
+    },
+    {
+      "id": "u0322-034",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:max_num_inhabitants=4",
+      "en_sha256": "9302ef54c8046398b38a85d6f878d32273ddaa4474ac0b95b7bd64b51f7e793d",
+      "protected": false
+    },
+    {
+      "id": "u0322-035",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:subsidy_type=subsidizable",
+      "en_sha256": "9800b7b8e5324131b2a80a75221ae5b3cabcfe81d34e9ae6de3c72bf8bd78660",
+      "protected": false
+    },
+    {
+      "id": "u0322-036",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence:surface_in_square_meters=94",
+      "en_sha256": "44207bea0d22432be57f3e4305e01306eef4be188020d504e8e6b28c0627b99f",
+      "protected": false
+    },
+    {
+      "id": "u0322-037",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:regsitration_number=xyza-240690",
+      "en_sha256": "b2b8bfa229163c0015874b1bf6dad301261d43884bd071684e34ee23d599d06f",
+      "protected": false
+    },
+    {
+      "id": "u0322-038",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:applicant_type=starter",
+      "en_sha256": "1285e9eed11bce2cb553add97ddf567507f7d35b2790565c3636d1a597bc89bc",
+      "protected": false
+    },
+    {
+      "id": "u0322-039",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:name=N.N.",
+      "en_sha256": "95fb99a61ffe754959be87a852a8297d0b06dec8c335c5205e543db41da1e1c6",
+      "protected": false
+    },
+    {
+      "id": "u0322-040",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:street_address=Ijzerlaan 10",
+      "en_sha256": "a3fd5dfdea19ecf012ad9ac7da308ed8b21f797178e7e64216f2a8202888fa9e",
+      "protected": false
+    },
+    {
+      "id": "u0322-041",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:city=Utrecht",
+      "en_sha256": "0f26d23c41ce8bf278aa079f66fe7329594dc41eabf3f477445580ed339a8854",
+      "protected": false
+    },
+    {
+      "id": "u0322-042",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:age=21",
+      "en_sha256": "aa8b381115dd0326bd8685c552ea6bc7031ef56afa01206c9e8e4ceda3c41ba0",
+      "protected": false
+    },
+    {
+      "id": "u0322-043",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:gross_yearly_income=36000",
+      "en_sha256": "3c48401e868f75317278d9ce6e01396de2830d9a93d9f711066e176a32d20042",
+      "protected": false
+    },
+    {
+      "id": "u0322-044",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:household_size=2",
+      "en_sha256": "86b0bf9bf0cab2135e0feff9298ff82cf9577f39c9815e9180b0a793a9f44b59",
+      "protected": false
+    },
+    {
+      "id": "u0322-045",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:household_type=multi_person",
+      "en_sha256": "b5f723ebdbcbfb89f281d8dec877129e63d28dff3d67c8c2e23bebbd03007f9d",
+      "protected": false
+    },
+    {
+      "id": "u0322-046",
+      "page": 322,
+      "kind": "image_label",
+      "en": "applicant:age_category=upto 22",
+      "en_sha256": "2764717f985bc48fbb65159b4a4219bbfb9116051d2e6ce24d1c06b23e9bee24",
+      "protected": false
+    },
+    {
+      "id": "u0322-047",
+      "page": 322,
+      "kind": "image_label",
+      "en": "New value for role \"norms\":",
+      "en_sha256": "6f7ee1f9881b23bd42ba8e6e89163c3b5ea2ff40c115b938026514b9397e3f83",
+      "protected": false
+    },
+    {
+      "id": "u0322-048",
+      "page": 322,
+      "kind": "image_label",
+      "en": "rent_fits_income",
+      "en_sha256": "4b2b2a061a58094e6c6f9c17ec0bfb50d742240fdc1a78d590dd0056dae8a606",
+      "protected": false
+    },
+    {
+      "id": "u0322-049",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence_specific_constraints",
+      "en_sha256": "2cc4bc4132dd63c7a629969d99172dba0bc466b16f98837897ec3c8c1a6b2594",
+      "protected": false
+    },
+    {
+      "id": "u0322-050",
+      "page": 322,
+      "kind": "image_label",
+      "en": "correct_residence_category",
+      "en_sha256": "f920011f2874a232b4c2605e6df6de02ce89cfb87ebc51e0f14a531212e7c9ba",
+      "protected": false
+    },
+    {
+      "id": "u0322-051",
+      "page": 322,
+      "kind": "image_label",
+      "en": "correct_household_size",
+      "en_sha256": "65fb4b0e020a0a2e6c02a6e8b561eadf0f54dc8eb6d45e50b6ff47d61f90dc57",
+      "protected": false
+    },
+    {
+      "id": "u0322-052",
+      "page": 322,
+      "kind": "image_label",
+      "en": "New value for role \"norm\":",
+      "en_sha256": "39b8d458bd67534d8889107e9ae35c895e59d0f8461ef57632c7d43f43c9df90",
+      "protected": false
+    },
+    {
+      "id": "u0322-053",
+      "page": 322,
+      "kind": "image_label",
+      "en": "rent_fits_income",
+      "en_sha256": "4b2b2a061a58094e6c6f9c17ec0bfb50d742240fdc1a78d590dd0056dae8a606",
+      "protected": false
+    },
+    {
+      "id": "u0322-054",
+      "page": 322,
+      "kind": "image_label",
+      "en": "residence_specific_constraints",
+      "en_sha256": "2cc4bc4132dd63c7a629969d99172dba0bc466b16f98837897ec3c8c1a6b2594",
+      "protected": false
+    },
+    {
+      "id": "u0322-055",
+      "page": 322,
+      "kind": "image_label",
+      "en": "correct_residence_category",
+      "en_sha256": "f920011f2874a232b4c2605e6df6de02ce89cfb87ebc51e0f14a531212e7c9ba",
+      "protected": false
+    },
+    {
+      "id": "u0322-056",
+      "page": 322,
+      "kind": "image_label",
+      "en": "New value for role \"norm\":",
+      "en_sha256": "39b8d458bd67534d8889107e9ae35c895e59d0f8461ef57632c7d43f43c9df90",
+      "protected": false
+    },
+    {
+      "id": "u0322-057",
+      "page": 322,
+      "kind": "image_label",
+      "en": "correct_household_size",
+      "en_sha256": "65fb4b0e020a0a2e6c02a6e8b561eadf0f54dc8eb6d45e50b6ff47d61f90dc57",
+      "protected": false
+    },
+    {
+      "id": "u0322-058",
+      "page": 322,
+      "kind": "image_label",
+      "en": "New value for role \"norm_value\":",
+      "en_sha256": "85738025a29efe01887960446bd45063bdeefa1f7efd1f42464dc65361d3b5bc",
+      "protected": false
+    },
+    {
+      "id": "u0322-059",
+      "page": 322,
+      "kind": "image_label",
+      "en": "correct_household_size:truth_value=true",
+      "en_sha256": "5152dc733a4185c76fa1ce6a70c256c6a768d99bc13cfb2384d294c12881665b",
+      "protected": false
+    },
+    {
+      "id": "u0322-060",
+      "page": 322,
+      "kind": "image_label",
+      "en": "New value for role \"evaluation_results\":",
+      "en_sha256": "4581be8639fc807dc7542acee76ac49db63e8f6fd8bd707e8f1655a90cb7ed81",
+      "protected": false
+    },
+    {
+      "id": "u0322-061",
+      "page": 322,
+      "kind": "image_label",
+      "en": "correct_household_size:truth_value=true",
+      "en_sha256": "5152dc733a4185c76fa1ce6a70c256c6a768d99bc13cfb2384d294c12881665b",
+      "protected": false
+    },
+    {
+      "id": "u0322-062",
+      "page": 322,
+      "kind": "caption",
+      "en": "Figure 12.7 The match case task has been activated. One norm has been (randomly) selected, namely “correct-household-size.” This norm is evaluated and turns out to be true for this case. The match inference does not deliver a decision, so the process needs to be repeated for other norms.",
+      "en_sha256": "43f71b0a53b2e2c4f29e3b002a6975290fd576cb0353e192023b7e0ae489984e",
+      "protected": false
+    },
+    {
+      "id": "u0322-063",
+      "page": 322,
+      "kind": "paragraph",
+      "en": "residence in question. The execution of the “report-decision” transaction is the final system action.",
+      "en_sha256": "06fd51f36dcc0131c38d080b3ce43c794d783572ffe261b11b86c8b6fff0a5e1",
+      "protected": false
+    },
+    {
+      "id": "u0322-064",
+      "page": 322,
+      "kind": "heading",
+      "en": "12.2 Implementation in Aion",
+      "en_sha256": "8b2f13266b4b267c122a255edf008a92987007250a4ec3fd786f65b626cc8d10",
+      "protected": false
+    },
+    {
+      "id": "u0322-065",
+      "page": 322,
+      "kind": "heading",
+      "en": "12.2.1 Overview",
+      "en_sha256": "6fc5c0df4188fcdc5091b420cdc999723a52f151e01ee2a93207a77158b79efa",
+      "protected": false
+    },
+    {
+      "id": "u0322-066",
+      "page": 322,
+      "kind": "paragraph",
+      "en": "The second CommonKADS implementation of the housing application uses the implementation environment AionDS. This environment is used in business practice. The 8.0 version (also called Aion) has an object-oriented basis (classes, attributes, methods) with rule-based extensions, such as rule-definition formats and rule-execution methods. The code of the implementation can be downloaded from the CommonKADS website. You will require the Aion environment to be able to run it.",
+      "en_sha256": "c5aefcbd78331d0632af9d28b149b354a5a81745576143d11f526311a8b6fcd9",
+      "protected": false
+    },
+    {
+      "id": "u0322-067",
+      "page": 322,
+      "kind": "paragraph",
+      "en": "Although the environment is a different one, the implementation is in essence quite similar to the Prolog implementation described in the previous section. Figure 12.9 gives",
+      "en_sha256": "d334fd4e14fdf95ccdeae20641aaabd7a569c7c6edfab6bd1cd983ddc1d0eebe",
+      "protected": false
+    },
+    {
+      "id": "u0323-001",
+      "page": 323,
+      "kind": "running_header",
+      "en": "Chapter 12",
+      "en_sha256": "b070a8fd514252765e81ba6a750fd2e08275cd93fc213c44b7a011fd2901a8e8",
+      "protected": false
+    },
+    {
+      "id": "u0323-002",
+      "page": 323,
+      "kind": "page_number",
+      "en": "306",
+      "en_sha256": "38b83caefa1ef26940f1d07bd4ec94c60809b0f88f2118e82ef8ec2d98938a84",
+      "protected": true
+    },
+    {
+      "id": "u0323-003",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Assessment of a residence application",
+      "en_sha256": "e04fb8301e4723cdcf2e5110a41307e28587d53a03d338dcccc23ed8423c10eb",
+      "protected": false
+    },
+    {
+      "id": "u0323-004",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Tasks",
+      "en_sha256": "b3a60e61a5233d0506ac737405a2a45280349683cac68722f18d0b73eb495ef4",
+      "protected": false
+    },
+    {
+      "id": "u0323-005",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Blackboard",
+      "en_sha256": "384b8fa5f401bdb96e928206fbc9179ff6e8f504e69a4b79b9a86eec461d5461",
+      "protected": false
+    },
+    {
+      "id": "u0323-006",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inferences",
+      "en_sha256": "74ca898a8df87cea7e71826cc13b4e4559fc04a745bbf5b988ad7706c7911b8c",
+      "protected": false
+    },
+    {
+      "id": "u0323-007",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Continue",
+      "en_sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+      "protected": false
+    },
+    {
+      "id": "u0323-008",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Transaction \"order_assessment\" is active",
+      "en_sha256": "01175e32bbfa345234c71fad0327cf6add5cf49f70211f9c0446977fdca3636c",
+      "protected": false
+    },
+    {
+      "id": "u0323-009",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is active",
+      "en_sha256": "407b6426c7e8c8ddae0f471cd66944223e8fd6cf15866fb321772768f37a85f1",
+      "protected": false
+    },
+    {
+      "id": "u0323-010",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Transaction \"get_case\" is finished",
+      "en_sha256": "ca8124a766272953aefb5abf9600dc0f13250d24f2d24681634936ba50a0f6a3",
+      "protected": false
+    },
+    {
+      "id": "u0323-011",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Task \"assess_case\" has been activated",
+      "en_sha256": "dca2d9be3f3918bf63d4c6868d5024c5a2692127797a9114e54b05ecc32ffda6",
+      "protected": false
+    },
+    {
+      "id": "u0323-012",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Task \"abstract_case\" has been activated",
+      "en_sha256": "9a24b9c03dac8b2ea0e6fb642ca68d24029c281f666058bbcfe4ba41db645d23",
+      "protected": false
+    },
+    {
+      "id": "u0323-013",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Task \"abstract_case\" has been terminated",
+      "en_sha256": "f4917638890b37c8e50a269646fe0db9d6af21b524e941dc56a1ee3323b818f9",
+      "protected": false
+    },
+    {
+      "id": "u0323-014",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Task \"match_case\" has been activated",
+      "en_sha256": "535741fc6d84b876dc66f34f3b403617e59acda67817a559637de364656e2f8f",
+      "protected": false
+    },
+    {
+      "id": "u0323-015",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Task \"match_case\" has been terminated",
+      "en_sha256": "64046e6082a2bd3cff6ea592eb590c202bb3bff3534073f6dc28f109fa300835",
+      "protected": false
+    },
+    {
+      "id": "u0323-016",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Task \"assess_case\" has been terminated",
+      "en_sha256": "4af9d138924cd0c4b6ad261c9edc35a7391a148fef1d86116290d2dd475b4bb8",
+      "protected": false
+    },
+    {
+      "id": "u0323-017",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Transaction \"report_decision\" is active",
+      "en_sha256": "9c64dce058547a452d46744a2e88d700ed70f3d6f06660011f4304a45c256714",
+      "protected": false
+    },
+    {
+      "id": "u0323-018",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Transaction \"report_decision\" is finished",
+      "en_sha256": "99ccf89020bca3d72444a0ea23dfd4e15479d563892925742e3b3f8f97382857",
+      "protected": false
+    },
+    {
+      "id": "u0323-019",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Transaction \"order_assessment\" is finishe",
+      "en_sha256": "698e7fe372fd1f87ec11d2198a809d77900faffd103a68307569054c2ab6832e",
+      "protected": false
+    },
+    {
+      "id": "u0323-020",
+      "page": 323,
+      "kind": "image_label",
+      "en": "d",
+      "en_sha256": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+      "protected": false
+    },
+    {
+      "id": "u0323-021",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has started",
+      "en_sha256": "650e8cf4ad8c4156ad06653154dbd3e3665bb0293ef7254d29c71e4d5c5b9896",
+      "protected": false
+    },
+    {
+      "id": "u0323-022",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has succeeded",
+      "en_sha256": "7122b83e4eb02c560c346bd5045380ed2ca15206300dbcb3ce0eac27fb5c9dc6",
+      "protected": false
+    },
+    {
+      "id": "u0323-023",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"match\" has started",
+      "en_sha256": "4741f2f0e557e3bff89a40d3b4133793766b860e15f2e73a6d0a7b66ad1ce124",
+      "protected": false
+    },
+    {
+      "id": "u0323-024",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"match\" has failed",
+      "en_sha256": "af88877f00561fa7a4e75cbfa4b25eaa19f43a84b56f9ca7e6558c81766a9946",
+      "protected": false
+    },
+    {
+      "id": "u0323-025",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"select\" has started",
+      "en_sha256": "c63d5235215e814bcbc24c71f24e47dbd1bbf898c0ea8afcfab7982ef3c6d992",
+      "protected": false
+    },
+    {
+      "id": "u0323-026",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"select\" has succeeded",
+      "en_sha256": "bbca634c2bbedd40000f84f207fd84ec2ec5bceeca0b59be1d318f24239f172f",
+      "protected": false
+    },
+    {
+      "id": "u0323-027",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has started",
+      "en_sha256": "650e8cf4ad8c4156ad06653154dbd3e3665bb0293ef7254d29c71e4d5c5b9896",
+      "protected": false
+    },
+    {
+      "id": "u0323-028",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has succeeded",
+      "en_sha256": "7122b83e4eb02c560c346bd5045380ed2ca15206300dbcb3ce0eac27fb5c9dc6",
+      "protected": false
+    },
+    {
+      "id": "u0323-029",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"match\" has started",
+      "en_sha256": "4741f2f0e557e3bff89a40d3b4133793766b860e15f2e73a6d0a7b66ad1ce124",
+      "protected": false
+    },
+    {
+      "id": "u0323-030",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"match\" has failed",
+      "en_sha256": "af88877f00561fa7a4e75cbfa4b25eaa19f43a84b56f9ca7e6558c81766a9946",
+      "protected": false
+    },
+    {
+      "id": "u0323-031",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"select\" has started",
+      "en_sha256": "c63d5235215e814bcbc24c71f24e47dbd1bbf898c0ea8afcfab7982ef3c6d992",
+      "protected": false
+    },
+    {
+      "id": "u0323-032",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"select\" has succeeded",
+      "en_sha256": "bbca634c2bbedd40000f84f207fd84ec2ec5bceeca0b59be1d318f24239f172f",
+      "protected": false
+    },
+    {
+      "id": "u0323-033",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has started",
+      "en_sha256": "650e8cf4ad8c4156ad06653154dbd3e3665bb0293ef7254d29c71e4d5c5b9896",
+      "protected": false
+    },
+    {
+      "id": "u0323-034",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"evaluate\" has succeeded",
+      "en_sha256": "7122b83e4eb02c560c346bd5045380ed2ca15206300dbcb3ce0eac27fb5c9dc6",
+      "protected": false
+    },
+    {
+      "id": "u0323-035",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"match\" has started",
+      "en_sha256": "4741f2f0e557e3bff89a40d3b4133793766b860e15f2e73a6d0a7b66ad1ce124",
+      "protected": false
+    },
+    {
+      "id": "u0323-036",
+      "page": 323,
+      "kind": "image_label",
+      "en": "Inference \"match\" has succeeded",
+      "en_sha256": "42e7a1893e16990bd63599f6483b9b22a931a444af31eb86cd04195f11f97bc5",
+      "protected": false
+    },
+    {
+      "id": "u0323-037",
+      "page": 323,
+      "kind": "image_label",
+      "en": "correct_household_size:truth_value=true",
+      "en_sha256": "5152dc733a4185c76fa1ce6a70c256c6a768d99bc13cfb2384d294c12881665b",
+      "protected": false
+    },
+    {
+      "id": "u0323-038",
+      "page": 323,
+      "kind": "image_label",
+      "en": "correct_residence_category:truth_value=true",
+      "en_sha256": "168276479907e126d2dbc46e3366d9c3517f3fe0621318e387d01d5306b9ba34",
+      "protected": false
+    },
+    {
+      "id": "u0323-039",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"norms\":",
+      "en_sha256": "6f7ee1f9881b23bd42ba8e6e89163c3b5ea2ff40c115b938026514b9397e3f83",
+      "protected": false
+    },
+    {
+      "id": "u0323-040",
+      "page": 323,
+      "kind": "image_label",
+      "en": "rent_fits_income",
+      "en_sha256": "4b2b2a061a58094e6c6f9c17ec0bfb50d742240fdc1a78d590dd0056dae8a606",
+      "protected": false
+    },
+    {
+      "id": "u0323-041",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"norm\":",
+      "en_sha256": "39b8d458bd67534d8889107e9ae35c895e59d0f8461ef57632c7d43f43c9df90",
+      "protected": false
+    },
+    {
+      "id": "u0323-042",
+      "page": 323,
+      "kind": "image_label",
+      "en": "residence_specific_constraints",
+      "en_sha256": "2cc4bc4132dd63c7a629969d99172dba0bc466b16f98837897ec3c8c1a6b2594",
+      "protected": false
+    },
+    {
+      "id": "u0323-043",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"norm_value\":",
+      "en_sha256": "85738025a29efe01887960446bd45063bdeefa1f7efd1f42464dc65361d3b5bc",
+      "protected": false
+    },
+    {
+      "id": "u0323-044",
+      "page": 323,
+      "kind": "image_label",
+      "en": "residence_specific_constraints:truth_value=true",
+      "en_sha256": "1ebf897b80cccde79012c13834e082e3bb9a192c62598a7379c3420a7c93a308",
+      "protected": false
+    },
+    {
+      "id": "u0323-045",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"evaluation_results\":",
+      "en_sha256": "4581be8639fc807dc7542acee76ac49db63e8f6fd8bd707e8f1655a90cb7ed81",
+      "protected": false
+    },
+    {
+      "id": "u0323-046",
+      "page": 323,
+      "kind": "image_label",
+      "en": "correct_household_size:truth_value=true",
+      "en_sha256": "5152dc733a4185c76fa1ce6a70c256c6a768d99bc13cfb2384d294c12881665b",
+      "protected": false
+    },
+    {
+      "id": "u0323-047",
+      "page": 323,
+      "kind": "image_label",
+      "en": "correct_residence_category:truth_value=true",
+      "en_sha256": "168276479907e126d2dbc46e3366d9c3517f3fe0621318e387d01d5306b9ba34",
+      "protected": false
+    },
+    {
+      "id": "u0323-048",
+      "page": 323,
+      "kind": "image_label",
+      "en": "residence_specific_constraints:truth_value=true",
+      "en_sha256": "1ebf897b80cccde79012c13834e082e3bb9a192c62598a7379c3420a7c93a308",
+      "protected": false
+    },
+    {
+      "id": "u0323-049",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"norms\":",
+      "en_sha256": "6f7ee1f9881b23bd42ba8e6e89163c3b5ea2ff40c115b938026514b9397e3f83",
+      "protected": false
+    },
+    {
+      "id": "u0323-050",
+      "page": 323,
+      "kind": "image_label",
+      "en": "[]",
+      "en_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "protected": true
+    },
+    {
+      "id": "u0323-051",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"norm\":",
+      "en_sha256": "39b8d458bd67534d8889107e9ae35c895e59d0f8461ef57632c7d43f43c9df90",
+      "protected": false
+    },
+    {
+      "id": "u0323-052",
+      "page": 323,
+      "kind": "image_label",
+      "en": "rent_fits_income",
+      "en_sha256": "4b2b2a061a58094e6c6f9c17ec0bfb50d742240fdc1a78d590dd0056dae8a606",
+      "protected": false
+    },
+    {
+      "id": "u0323-053",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"norm_value\":",
+      "en_sha256": "85738025a29efe01887960446bd45063bdeefa1f7efd1f42464dc65361d3b5bc",
+      "protected": false
+    },
+    {
+      "id": "u0323-054",
+      "page": 323,
+      "kind": "image_label",
+      "en": "rent_fits_income:truth_value=true",
+      "en_sha256": "03fb7c00cf86d4038dcdb4f19a223906d3be278155acc5987f9cb20bd679b0f4",
+      "protected": false
+    },
+    {
+      "id": "u0323-055",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"evaluation_results\":",
+      "en_sha256": "4581be8639fc807dc7542acee76ac49db63e8f6fd8bd707e8f1655a90cb7ed81",
+      "protected": false
+    },
+    {
+      "id": "u0323-056",
+      "page": 323,
+      "kind": "image_label",
+      "en": "correct_household_size:truth_value=true",
+      "en_sha256": "5152dc733a4185c76fa1ce6a70c256c6a768d99bc13cfb2384d294c12881665b",
+      "protected": false
+    },
+    {
+      "id": "u0323-057",
+      "page": 323,
+      "kind": "image_label",
+      "en": "correct_residence_category:truth_value=true",
+      "en_sha256": "168276479907e126d2dbc46e3366d9c3517f3fe0621318e387d01d5306b9ba34",
+      "protected": false
+    },
+    {
+      "id": "u0323-058",
+      "page": 323,
+      "kind": "image_label",
+      "en": "residence_specific_constraints:truth_value=true",
+      "en_sha256": "1ebf897b80cccde79012c13834e082e3bb9a192c62598a7379c3420a7c93a308",
+      "protected": false
+    },
+    {
+      "id": "u0323-059",
+      "page": 323,
+      "kind": "image_label",
+      "en": "rent_fits_income:truth_value=true",
+      "en_sha256": "03fb7c00cf86d4038dcdb4f19a223906d3be278155acc5987f9cb20bd679b0f4",
+      "protected": false
+    },
+    {
+      "id": "u0323-060",
+      "page": 323,
+      "kind": "image_label",
+      "en": "New value for role \"decision\":",
+      "en_sha256": "bbc6b93934567cb5f21be9cf391d20a221d92931c835965849d6e227edc0afb2",
+      "protected": false
+    },
+    {
+      "id": "u0323-061",
+      "page": 323,
+      "kind": "image_label",
+      "en": "residence_decision:value=eligible",
+      "en_sha256": "8cebd6d51b164917e09dd563a21d4c20f6e3f9e43339f806b07a36bff2f3e171",
+      "protected": false
+    },
+    {
+      "id": "u0323-062",
+      "page": 323,
+      "kind": "caption",
+      "en": "Figure 12.8 The termination of the assessment process. All norms have been found to be true for this case (see the role “evaluation-results”), so the decision is that the applicant is eligible for the house in question.",
+      "en_sha256": "8e3ef2591d90bb75a25d43296fe95d489f138d5e02603fe2c61fb0c24706fe9e",
+      "protected": false
+    },
+    {
+      "id": "u0323-063",
+      "page": 323,
+      "kind": "paragraph",
+      "en": "an overview of the architecture. Each box in this figure represents an Aion library. The architecture consists of four layers:",
+      "en_sha256": "27b20b78de1597f35e4863c33be065c76edcc9765cb77b86d76c38b1b8fe1ae5",
+      "protected": false
+    },
+    {
+      "id": "u0323-064",
+      "page": 323,
+      "kind": "paragraph",
+      "en": "1. Framework layer This layer provides the basic architectural facilities underlying the implementation. The application was built in such a way that it constitutes a framework for realizing task-oriented applications. CommonKADS-based applications fall into this category. The design principles of this framework are discussed in the next subsection. This layer is implemented as a single Aion library (the framelib).",
+      "en_sha256": "acff90de92f14d140fb81cf8adc83ea8ce36f5589d16c8d565718f2af065968d",
+      "protected": false
+    },
+    {
+      "id": "u0323-065",
+      "page": 323,
+      "kind": "paragraph",
+      "en": "2. CommonKADS layer This layer is in many respects similar to the CommonKADS layer in the Prolog architecture. It provides a set of Aion object classes which can be used to implement the CommonKADS analysis objects. For the moment, the Aion implementation is limited to knowledge-model objects. This layer is also implemented as a single Aion library (the commonkadslib).",
+      "en_sha256": "07c360283aed3fce930c1294b6702a3d91610be9808fb5d5d2bafd6cdbf766b5",
+      "protected": false
+    },
+    {
+      "id": "u0323-066",
+      "page": 323,
+      "kind": "paragraph",
+      "en": "3. Task-template layer The architecture has a special layer for constructing implementations of task templates. These can be seen as generic implementations of tasks, which",
+      "en_sha256": "e178136cca687d7ad173f2615a7238fc8052892662ede7fbc0209fd99ff0d07e",
+      "protected": false
+    },
+    {
+      "id": "u0324-001",
+      "page": 324,
+      "kind": "running_header",
+      "en": "Knowledge-System Implementation",
+      "en_sha256": "0859354d3d1c1e8fa61b41cebde41cd7ad7d582e2b9df9e592ed42a5fc15efcb",
+      "protected": false
+    },
+    {
+      "id": "u0324-002",
+      "page": 324,
+      "kind": "page_number",
+      "en": "307",
+      "en_sha256": "6d976934be74941fba578b143ba964eded443d10384e3f3d62a1ba7b4d339df8",
+      "protected": true
+    },
+    {
+      "id": "u0324-003",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "application layer",
+      "en_sha256": "f0e069a96d88c1c2cb43c137d944cf18761649b56fb32a8ac04218246dcb9dc7",
+      "protected": false
+    },
+    {
+      "id": "u0324-004",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "<other applications>",
+      "en_sha256": "354a99d373023fdd0f47de0d97f416aab424e728f7af270034a04890dfc7f6a3",
+      "protected": false
+    },
+    {
+      "id": "u0324-005",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "housing application",
+      "en_sha256": "4711ba571d4b3aef62349dea3bf77164070e3e2e97f6561d6c6b79f11644bf06",
+      "protected": false
+    },
+    {
+      "id": "u0324-006",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "task-template layer",
+      "en_sha256": "7ccff6c57a769fecaed15a6f1546c18632df129c5e843f7fa5fbfb498c26d3d1",
+      "protected": false
+    },
+    {
+      "id": "u0324-007",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "assessment template",
+      "en_sha256": "5ba30e14764b165b6f4de7d6473d82beb4c2f5ed01475a8960839e9f5a3499c5",
+      "protected": false
+    },
+    {
+      "id": "u0324-008",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "<other templates>",
+      "en_sha256": "4e27b72ca667fca4265605ddbdffdd224834ed42da3a360b2fef631d1c62511a",
+      "protected": false
+    },
+    {
+      "id": "u0324-009",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "CommonKADS layer",
+      "en_sha256": "b259c3c35c12ecc07b8452fd2bf690a9c7b81248294c38ea8c360be8f63224fc",
+      "protected": false
+    },
+    {
+      "id": "u0324-010",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "CommonKADS Library",
+      "en_sha256": "bd13fdcd10922ae67c48dfd584fb99cc9ae68face5413e058911332b5b0e3589",
+      "protected": false
+    },
+    {
+      "id": "u0324-011",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "framework layer",
+      "en_sha256": "4a2192ee558a3384cfcaf38a451ca700a8e797175509212f13b92c54c8bfb5c4",
+      "protected": false
+    },
+    {
+      "id": "u0324-012",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "Framework Library",
+      "en_sha256": "d443005144ca39c1e1f45553c553e4c00908e9f6a66ee5beeb6d8ffd78a7e018",
+      "protected": false
+    },
+    {
+      "id": "u0324-013",
+      "page": 324,
+      "kind": "figure_label",
+      "en": "assessment framework",
+      "en_sha256": "aca7ddfa94684474b73c43389e7a698544d2ae1827d1c8ce89b1b135652eefac",
+      "protected": false
+    },
+    {
+      "id": "u0324-014",
+      "page": 324,
+      "kind": "caption",
+      "en": "Figure 12.9 Architecture of the Aion implementation. The solid boxes have been implemented. The dashed boxes are possible additions.",
+      "en_sha256": "0783acfce19010ba33b101774cfdb6fc87bb34d341082de1a165072d33d4b6d1",
+      "protected": false
+    },
+    {
+      "id": "u0324-015",
+      "page": 324,
+      "kind": "paragraph",
+      "en": "have to be “instantiated” for a particular application. For this application the assessment template has been implemented. Other templates can be added at will. Each template is implemented as a separate Aion library (in this case the assessmentlib).",
+      "en_sha256": "7775c9e602179cbfa3886136723d5dd904d319ae9e9083badbf7af5bdc3dfc31",
+      "protected": false
+    },
+    {
+      "id": "u0324-016",
+      "page": 324,
+      "kind": "paragraph",
+      "en": "4. Application layer The uppermost layer contains the actual application-specific code for the system. Each application is implemented as a separate Aion library. Because the need for class specialization is avoided (see further), task templates can be connected to empty applications. The source code at the website contains the library file for the housing application (the housinglib).",
+      "en_sha256": "1a1ab6a20b56ebb53cfead7f7aeb9abd765bb2b23d4dbbcfaae293a8a34d0585",
+      "protected": false
+    },
+    {
+      "id": "u0324-017",
+      "page": 324,
+      "kind": "paragraph",
+      "en": "Compared with the Prolog implementation, the Aion implementation has one additional layer: the “task-template” layer. The Aion system is in this respect more sophisticated, as it supports more refined forms of reuse. The Aion implementation splits the “model” subsystem of the MVC architecture into two subparts: a domain-independent, task-specific part (i.e., the implemented task template) and a part containing the model elements that represent knowledge specific to the application domain. This makes it easier",
+      "en_sha256": "feb978a76ea6f0cc1ba828297856cadbd6b1b8003d84a5788a7e086b19184d2c",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0325-003",
+      "page": 325,
+      "en": "Housing - Aion - [Explorer]",
+      "context_only": true
+    },
+    {
+      "id": "u0325-004",
+      "page": 325,
+      "en": "File  Edit  View  Data  Screen  Logic  Tools  Window  Help",
+      "context_only": true
+    }
+  ]
+}

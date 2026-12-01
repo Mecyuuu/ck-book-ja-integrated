@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp157-168",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0155-013",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "the behavior of the system being diagnosed. Sometimes however, a diagnosis task is reduced to a classification task by replacing the behavioral model with direct associations between symptoms and faults. In the default method we assume that the underlying domain knowledge contains an (albeit quite simple) causal model of system behavior.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0155-014",
+      "page": 155,
+      "kind": "paragraph",
+      "en": "Default method The default method is somewhat different from the method used in the car-diagnosis application of Chapter 5. The method assumes a simple causal model in which symptoms and potential faults are placed in a causal network, and in which internal system states act as intermediate nodes. The network also contains causal links that indicate typical findings for some state (see the domain schema further on).",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0156-005",
+      "page": 156,
+      "kind": "caption",
+      "en": "Figure 6.8 Default causal-covering method for the diagnosis task.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0169-003",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "parameter “speed” of the component “processor.” This operationalization is by no means always trivial, and extensive knowledge elicitation may be required.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0169-004",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Specify skeletal design A skeletal design is a predefined format for the design: which typical collection of components should the solution contain? In many simple configuration-design problems there is just one fixed basic artifact structure with some optional components. Configuration of a personal computer system is an example of this. In this case, this function is simply a look-up of the default skeletal design. In more complex applications, several skeletal designs exist, one of which needs to be selected.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0169-005",
+      "page": 169,
+      "kind": "paragraph",
+      "en": "• Propose design extension This function is typically a task by itself with at least two alternative inferences for proposing a design extension:",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

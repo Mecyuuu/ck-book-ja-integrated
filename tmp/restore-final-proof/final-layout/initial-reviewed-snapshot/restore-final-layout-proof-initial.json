@@ -1,0 +1,408 @@
+{
+  "format": "ck-independent-final-layout-review-v1",
+  "agent": "/root/restore_final_proof",
+  "created_at_utc": "2026-12-01T10:54:47.576983+00:00",
+  "status": "reviewed_requires_targeted_recheck",
+  "html_sha256": "361502721b2b1745f206e6dc7fba5f4a9f65889744bf21d2bb87ca22896b8443",
+  "layout_report": {
+    "file": "tmp/restore-final-proof/final-layout/initial-reviewed-snapshot/layout-checks.json",
+    "sha256": "c6579f80e3d5538b3ae8b9fd90d7587291d5e949c99c76ff39ca864b7ec81482"
+  },
+  "crop_manifest": {
+    "file": "tmp/restore-final-proof/final-layout/crop-manifest.json",
+    "sha256": "bd1bef20cff9f6cbf2fd4d63b524468bc4a8161d85841b59781fd03e67e095d4"
+  },
+  "method": "Local WeasyPrint 70 screen-style HTML/CSS rendering, not a live browser",
+  "reviewed_cases": [
+    {
+      "case": "inline-prose",
+      "source_file": "tmp/restore-final-proof/final-layout/initial-reviewed-snapshot/inline-prose.png",
+      "source_sha256": "7e3a3b3241d794decb6675c20303afe25bf54dd8c6e12d42b587bd8749b3b6c2",
+      "source_size": [
+        960,
+        3304
+      ],
+      "crops": [
+        {
+          "file": "tmp/restore-final-proof/final-layout/inline-prose-01.png",
+          "sha256": "26fd11e5a86a5183161c35133c27083d37ad499fa7a9f66854c8af8fc3800ef5",
+          "source_pixel_bbox": [
+            0,
+            0,
+            960,
+            1800
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/inline-prose-02.png",
+          "sha256": "6b6289889c220a165fc2e55b2d825e258f37369c94756d923a480f27196d5894",
+          "source_pixel_bbox": [
+            0,
+            1504,
+            960,
+            3304
+          ]
+        }
+      ],
+      "source_pages": [
+        125,
+        127
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "whole_image_reviewed": true,
+      "coverage": "All unscaled overlapping crops were independently viewed; their union covers every pixel row and full image width.",
+      "evidence_ja": "PDF125の知識ロール列挙が通常本文として順序どおりに続き、5.5.3の見出しと本文が読みやすく表示される。PDF127の図5.19・全ラベル・矢印・キャプションと箇条書きが分離し、末尾のPDF128への続きリンクも見える。",
+      "status": "approved_for_rendered_snapshot"
+    },
+    {
+      "case": "task-characterization",
+      "source_file": "tmp/restore-final-proof/final-layout/initial-reviewed-snapshot/task-characterization.png",
+      "source_sha256": "4f1ee346f250f42f214a258cf5a14f9d2bee1fb6648a507dd180975c48bf6c9d",
+      "source_size": [
+        960,
+        2203
+      ],
+      "crops": [
+        {
+          "file": "tmp/restore-final-proof/final-layout/task-characterization-01.png",
+          "sha256": "c24fa6210a7be9d6142ef49f9898f795745a251cca50699405a4d9a5052e5cbb",
+          "source_pixel_bbox": [
+            0,
+            0,
+            960,
+            1800
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/task-characterization-02.png",
+          "sha256": "1d0a05dfbf1fe2b4cd5509f723e603481a2228e56e9ed779331e0f6ae5608a35",
+          "source_pixel_bbox": [
+            0,
+            403,
+            960,
+            2203
+          ]
+        }
+      ],
+      "source_pages": [
+        160
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 960,
+      "whole_image_reviewed": true,
+      "coverage": "All unscaled overlapping crops were independently viewed; their union covers every pixel row and full image width.",
+      "evidence_ja": "PDF160の日本語と英語の両列を上端から最終行まで確認した。6.6監視、一般的特徴、目標・典型例・用語・入力・出力・特徴の内容が残り、標準手法の段落とPDF161への続きもある。フィールド装飾による本文欠落や列の重なりはない。",
+      "status": "approved_for_rendered_snapshot"
+    },
+    {
+      "case": "catalog",
+      "source_file": "tmp/restore-final-proof/final-layout/initial-reviewed-snapshot/catalog.png",
+      "source_sha256": "62ad421e7db1668f060b356b745618f052c1c24e17d82261e67acc0f9444833f",
+      "source_size": [
+        960,
+        5049
+      ],
+      "crops": [
+        {
+          "file": "tmp/restore-final-proof/final-layout/catalog-01.png",
+          "sha256": "0614df21170fcd055ce5624e32b15061a87d1c5a68ce2782c204d1609cfa9868",
+          "source_pixel_bbox": [
+            0,
+            0,
+            960,
+            1800
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/catalog-02.png",
+          "sha256": "4f89bdfd24f8396836fdd0f98019792b5dbb8ac4e12751809b2d34cada9fa2ac",
+          "source_pixel_bbox": [
+            0,
+            1624,
+            960,
+            3424
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/catalog-03.png",
+          "sha256": "67fd9be2314351602b1292a23d4dd88e3ca5ae8074f838281fcead3bbdab1f49",
+          "source_pixel_bbox": [
+            0,
+            3249,
+            960,
+            5049
+          ]
+        }
+      ],
+      "source_pages": [
+        349,
+        350
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 960,
+      "whole_image_reviewed": true,
+      "coverage": "All unscaled overlapping crops were independently viewed; their union covers every pixel row and full image width.",
+      "evidence_ja": "PDF349/350の全域を確認。推論カタログの導入・列挙・13.3.2見出し・抽象化・割当ての各フィールドが両言語で残る。ページ境界の抽象化継続ラベル、処理内容・例・静的知識・典型タスク・テンプレート・制御・計算・備考が欠けず、文字の接触や切断はない。",
+      "status": "approved_for_rendered_snapshot"
+    },
+    {
+      "case": "references",
+      "source_file": "tmp/restore-final-proof/final-layout/initial-reviewed-snapshot/references.png",
+      "source_sha256": "d913f933e51840f26cf6ac0631de0ab025ee31764586bf2b445a255c44aae738",
+      "source_size": [
+        960,
+        6034
+      ],
+      "crops": [
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-01.png",
+          "sha256": "645cb025fbbfaf31bca0b1dd9cb62cd9229a175ea8359306b48e6281ed92ba79",
+          "source_pixel_bbox": [
+            0,
+            0,
+            960,
+            1800
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-02.png",
+          "sha256": "74e22923cf49859796ce26df0ecc82426c0d28429d34f17dcaf7f73b1867278e",
+          "source_pixel_bbox": [
+            0,
+            1411,
+            960,
+            3211
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-03.png",
+          "sha256": "08b626495c678c6d67a2b821d6b8240787a46de21dd918d6ac37e6ae7aade767",
+          "source_pixel_bbox": [
+            0,
+            2823,
+            960,
+            4623
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-04.png",
+          "sha256": "69050d936bbc648b77fa6fbd3c3adbff35da55a254e81369ce9bbac8a9f9286b",
+          "source_pixel_bbox": [
+            0,
+            4234,
+            960,
+            6034
+          ]
+        }
+      ],
+      "source_pages": [
+        458,
+        459
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "whole_image_reviewed": true,
+      "coverage": "All unscaled overlapping crops were independently viewed; their union covers every pixel row and full image width.",
+      "evidence_ja": "PDF458/459の全参考文献と訳題、注記、操作リンクを確認。HomebotsのMethodology接続と2つの訳題は完成した書誌の後にある。末尾Hori文献はPDF460へ続き、後半の訳題はここに重複しない。ただし結合書誌だけ19pxになる差を発見したため最終CSS再描画を待つ。",
+      "status": "targeted_recheck_required"
+    },
+    {
+      "case": "references-continuation",
+      "source_file": "tmp/restore-final-proof/final-layout/initial-reviewed-snapshot/references-continuation.png",
+      "source_sha256": "32652c8ada1b81832b3febb7a89f03179d82833ce576120d13af7a7cb6240737",
+      "source_size": [
+        960,
+        13207
+      ],
+      "crops": [
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-01.png",
+          "sha256": "235d0767e4ce9888a593ba016654b53cf3dfd6c3b186d26836265cda3da8c708",
+          "source_pixel_bbox": [
+            0,
+            0,
+            960,
+            1800
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-02.png",
+          "sha256": "a9a33c5bea793f2cb3c92a6fb8ff692c1347951e4e679cdf5a64124fbd11b9e3",
+          "source_pixel_bbox": [
+            0,
+            1630,
+            960,
+            3430
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-03.png",
+          "sha256": "8df43fe2ebf3a478131b311e6382423e17aff24883441d1ca2f3232655eb8c4f",
+          "source_pixel_bbox": [
+            0,
+            3259,
+            960,
+            5059
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-04.png",
+          "sha256": "e1b3dfddbc85d5e7ce4f0fa18b602c34cf9fabe1499e166ef398fd349cfd58f7",
+          "source_pixel_bbox": [
+            0,
+            4889,
+            960,
+            6689
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-05.png",
+          "sha256": "93269717e680642e1a62eddd876617b51340fec00a9ca61479931410719c9af9",
+          "source_pixel_bbox": [
+            0,
+            6518,
+            960,
+            8318
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-06.png",
+          "sha256": "dbd972c782b03ed537f48f3475fada7bb005e0c715e0ba78e6fae0949440e03c",
+          "source_pixel_bbox": [
+            0,
+            8148,
+            960,
+            9948
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-07.png",
+          "sha256": "1b2f93f04c77dc97e106fef6fc4d56ec4963f616e215b09cb67691a7dc4d149b",
+          "source_pixel_bbox": [
+            0,
+            9777,
+            960,
+            11577
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/references-continuation-08.png",
+          "sha256": "a99a72fe73c7774db7c1706771f5e826900d6002b9fa18160cf46cda439be824",
+          "source_pixel_bbox": [
+            0,
+            11407,
+            960,
+            13207
+          ]
+        }
+      ],
+      "source_pages": [
+        460,
+        461,
+        462
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 960,
+      "whole_image_reviewed": true,
+      "coverage": "All unscaled overlapping crops were independently viewed; their union covers every pixel row and full image width.",
+      "evidence_ja": "PDF460/461/462を全域確認。Hori、Post、Tuの3跨頁書誌は元ページに留まり、末尾segmentだけに訳題を表示する。Waern書誌のCommonKADS website注記も可視。Weggeman文献の出版地・出版社だけが独立表示される不足を見つけ、原PDFを確認して別追加groupを提案した。ほかに欠落や列重なりはない。",
+      "status": "targeted_recheck_required"
+    },
+    {
+      "case": "index",
+      "source_file": "tmp/restore-final-proof/final-layout/initial-reviewed-snapshot/index.png",
+      "source_sha256": "be721ced387c99962f116fdfde5603ed637497fd7ccb92236620cceb78f82658",
+      "source_size": [
+        390,
+        6536
+      ],
+      "crops": [
+        {
+          "file": "tmp/restore-final-proof/final-layout/index-01.png",
+          "sha256": "cf1d166e655da1881d59b416982a82e4fcdd5b84d49b8db30ca94cb73e676b54",
+          "source_pixel_bbox": [
+            0,
+            0,
+            390,
+            1800
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/index-02.png",
+          "sha256": "6dced91d260d6b629ae7c20594cafe584b3b2cb8b15f62d3aa7b11c5ec5f2f9e",
+          "source_pixel_bbox": [
+            0,
+            1579,
+            390,
+            3379
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/index-03.png",
+          "sha256": "c8b68e862cc2fee4945760ec05dcf7f7372441f9df8a0315fa07d4d2fd97cfe0",
+          "source_pixel_bbox": [
+            0,
+            3157,
+            390,
+            4957
+          ]
+        },
+        {
+          "file": "tmp/restore-final-proof/final-layout/index-04.png",
+          "sha256": "4a0e0aa7a245912b275bb6ffe9974164c703d54d76e4f9a012727bc1167967fb",
+          "source_pixel_bbox": [
+            0,
+            4736,
+            390,
+            6536
+          ]
+        }
+      ],
+      "source_pages": [
+        468
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 390,
+      "whole_image_reviewed": true,
+      "coverage": "All unscaled overlapping crops were independently viewed; their union covers every pixel row and full image width.",
+      "evidence_ja": "幅390pxのPDF468全文域を確認。日本語、固有名、長いMVC項目、範囲参照、ix、独立した405参照が折り返しながら表示される。階層字下げ・親項目の左罫線・出典/対訳操作が本文に重ならず、横方向の欠けは見えない。",
+      "status": "approved_for_rendered_snapshot"
+    }
+  ],
+  "manual_reviewed_crop_count": 23,
+  "findings": [
+    {
+      "id": "bibliography-font-consistency",
+      "severity": "minor_visual",
+      "status": "fix_planned",
+      "evidence_case": "references",
+      "issue": "Grouped bibliography uses 19px while ordinary references use 16px. The dedicated bibliography selector must also stay consistent with the ordinary reference selector across the mobile rule.",
+      "requested_change": "Limit CSS change to reference/bibliography group size; preserve text, source positions and other group kinds."
+    },
+    {
+      "id": "wegge-man-publication-line",
+      "severity": "reading_flow",
+      "status": "independent_reviews_pending",
+      "evidence_case": "references-continuation",
+      "unit_ids": [
+        "u0462-015",
+        "u0462-016"
+      ],
+      "issue": "Publication place/publisher of Weggeman (1996) is displayed as a detached separate item.",
+      "proposal": {
+        "file": "work/ja-project/workflow/restore-display-group-additions-proposal.json",
+        "sha256": "19ce165150afe3aa745e5d5e872cb232ce19a5f564199c8ce3dadf4e6c87972c"
+      },
+      "requested_change": "Use the separately approved bibliography group to join the publication line and append the exact translated-title suffix after it."
+    }
+  ],
+  "unresolved": [
+    "Final font-adjusted references render and separately approved Weggeman group render require recheck."
+  ],
+  "limits": [
+    "These are WeasyPrint screen-style fixtures, not live-browser screenshots.",
+    "All six requested fixtures were viewed in full, but this receipt is a representative layout review, not a claim that every page has been visually rendered in a native browser.",
+    "Original PDF positions and diagram geometry are validated in separate source/structural/font-outline receipts."
+  ]
+}

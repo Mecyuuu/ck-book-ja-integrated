@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "test_groups": 21,
+  "groups": [
+    "search normalization keeps literal text and normalizes width/case",
+    "physical source-page ranges are explicit and ordered",
+    "index references exclude identifier digits and retain comma-ended continuations",
+    "label sizing never silently omits a long translation",
+    "rotated labels exchange width/height without changing source box",
+    "SVG reference rewriting preserves unrelated values",
+    "translation import checks PDF, unit, original, page and source IDs",
+    "reader boots with every unit and original page mapped",
+    "Japanese figure copy preserves the exact immutable source SVG",
+    "leading bullet retains original mask without duplicate Japanese marker",
+    "figure shape nodes preserve all original geometry and image data",
+    "English and Japanese figure modes also update after offscreen navigation",
+    "source reference uses original SVG and physical/printed mapping",
+    "PDF is decoded once, remains original bytes, and routes page fragments",
+    "glossary displays translated relationship labels and target concept names",
+    "search finds both Japanese and English units without HTML injection",
+    "editing is Japanese-only and regenerates translated figure copies",
+    "saved HTML retains sources/PDF but removes Blob URLs and derived copies",
+    "saved index links retain references without linking AM-1 identifier digits",
+    "saved edits discard the old shortened label",
+    "reopening saved HTML preserves one chapter option and the edited full label"
+  ],
+  "method": "Node v24.22.3 + LinkeDOM synthetic DOM. No live-browser rendering or native PDF viewer execution.",
+  "viewer_sha256": "8f0763f683b133f4bdc84ea4bf4f57d9e04c475c104ff460bac2ad52f6e8bca0",
+  "limitations": [
+    "Browser SVG <use> hit-testing, native PDF navigation, font loading and real visual layout require browser verification."
+  ]
+}

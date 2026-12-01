@@ -1,0 +1,108 @@
+{
+  "agent": "/root/restore_final_proof",
+  "stage": "independent_display_proposal_review",
+  "status": "approved",
+  "proposal_file": "workflow/label-safe-area-additions-proposal.json",
+  "proposal_sha256": "9c45775092af9916fe613d03a1a58e3d928e6a9de6e16efa14b49ee19847aa9c",
+  "source_pdf_file": "upload/ck-book.pdf",
+  "source_pdf_sha256": "57f4c8aca4a951f56b3f519631581425704cf2d700a5c7663ce4255afdd4e489",
+  "source_corpus_sha256": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "approved_ids": [
+    "u0171-017",
+    "u0347-017"
+  ],
+  "findings": [
+    {
+      "id": "u0171-017",
+      "decision": "approved",
+      "pdf_page": 171,
+      "source_en": "computes",
+      "source_ja": "計算する",
+      "source_bbox": [
+        236.1927,
+        253.10715,
+        269.75772,
+        261.62128
+      ],
+      "source_geometry": {
+        "kind": "black_filled_arrowhead",
+        "bbox": [
+          231.5449981689453,
+          255.1209716796875,
+          236.70899963378906,
+          258.218994140625
+        ],
+        "tip_x": 236.70899963378906,
+        "drawing_sequence_number": 40
+      },
+      "approved_constraints": {
+        "left": 237.109
+      },
+      "arrow_tip_to_label_left_pt": 0.40000036621094637,
+      "reason_ja": "原PDFの黒い矢印先端が原文のフォント枠にわずかに入る一方、原文字の実字形には接しない。初期日本語画像では「計」の左端と矢印先端が実接触している。提案は黒い矢印の先端より0.4pt右へラベル左境界を限定しており、図形・文字内容・関係の向きを保持して接触を解消する方向が適切である。"
+    },
+    {
+      "id": "u0347-017",
+      "decision": "approved",
+      "pdf_page": 347,
+      "source_en": "computes",
+      "source_ja": "計算する",
+      "source_bbox": [
+        254.24789,
+        233.93359,
+        280.78207,
+        240.66426
+      ],
+      "source_geometry": {
+        "kind": "black_filled_arrowhead",
+        "bbox": [
+          250.57400512695312,
+          235.5260009765625,
+          254.656005859375,
+          237.9749755859375
+        ],
+        "tip_x": 254.656005859375,
+        "drawing_sequence_number": 41
+      },
+      "approved_constraints": {
+        "left": 255.056006
+      },
+      "arrow_tip_to_label_left_pt": 0.40000014062499645,
+      "reason_ja": "原PDFの黒い矢印先端が原文のフォント枠にわずかに入る一方、原文字の実字形には接しない。初期日本語画像では「計」の左端と矢印先端が実接触している。提案は黒い矢印の先端より0.4pt右へラベル左境界を限定しており、図形・文字内容・関係の向きを保持して接触を解消する方向が適切である。"
+    }
+  ],
+  "source_crops_viewed": [
+    {
+      "id": "u0171-017",
+      "file": "tmp/restore-final-proof/label-review/u0171-017-source.png",
+      "sha256": "ff110837c456597bb1b7b8f889e2bb7b21c86c12ef919e6a211cef673a9e50d0"
+    },
+    {
+      "id": "u0347-017",
+      "file": "tmp/restore-final-proof/label-review/u0347-017-source.png",
+      "sha256": "bcac5546712892def5d49f0ad5450bc71ba2de0a260b4b4989d6d6e642235e91"
+    }
+  ],
+  "initial_translated_comparisons_viewed": [
+    {
+      "id": "u0171-017",
+      "file": "tmp/label-rule-initial/u0171-017-detail.png",
+      "sha256": "5932bfd085e45980c75e379e0da9cefdc7817888a3f183d9dd23a715817a1503"
+    },
+    {
+      "id": "u0347-017",
+      "file": "tmp/label-rule-initial/u0347-017-detail.png",
+      "sha256": "88e4fffe1a42a3dbc73d2ae936c214763661b7dcf9dc6bb0f165f624e5fafc2e"
+    }
+  ],
+  "checks": {
+    "source_and_translation_and_bbox_exact": true,
+    "source_pdf_vector_arrow_geometry_independently_measured": true,
+    "source_and_initial_translated_glyph_contact_visually_checked": true,
+    "canonical_source_geometry_or_text_modified": false,
+    "post_application_actual_glyph_collision_check_completed": false
+  },
+  "scope_note": "この承認は exact proposal SHA の追加2境界だけに適用する。既存5境界の承認は変更しない。適用後の実字形との距離と図形不変の全体検査は統合側で別途実施する。",
+  "unresolved": [],
+  "completed_at": "2026-12-01T10:14:08.138601+00:00"
+}

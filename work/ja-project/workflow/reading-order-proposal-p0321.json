@@ -1,0 +1,14 @@
+[
+  {
+    "item_id": "p0321-flow-009",
+    "source_unit_order": ["u0321-060", "u0321-061"],
+    "unit_order": ["u0321-061", "u0321-060"],
+    "preceded_by": "u0321-059",
+    "continued_on_next_page_by": "u0322-063",
+    "proposed_by": "/root/draft_027_028",
+    "status": "pending_independent_source_review",
+    "basis": "PDF321原画像を目視確認。本文最終行ではthe role evaluation-results（u0321-061、x=143.76019、y=597.48969）が左側、). This leads...（u0321-060、x=244.82941、y=597.48938）が右側に続く。直前段落u0321-059の末尾(seeから括弧内参照を構成する。原資料の描画順と自然な読順が異なる。",
+    "image_evidence": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0321.png",
+    "purpose": "表示時の本文読順だけを修正する提案。凍結corpus、source IDs、原SVGの座標・形状は変更しない。"
+  }
+]

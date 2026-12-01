@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp349-360",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0348-008",
+      "page": 348,
+      "kind": "heading",
+      "en": "13.3 Inference Knowledge",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0348-009",
+      "page": 348,
+      "kind": "heading",
+      "en": "13.3.1 Inference Standardization",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0348-010",
+      "page": 348,
+      "kind": "paragraph",
+      "en": "Inferences are important components of knowledge models. Inferences act as the building blocks of the reasoning process. From the start, people have been interested in getting a standard set of these building blocks. There is a parallel here with design tasks. As we pointed out in Chapter 6, a design task can only be automized if the design is made up from predefined building blocks of a sufficiently large grain size. The same holds more or less for knowledge engineering itself. If we would have a standard set of inferences, the knowledge-modelling problem would be a much easier task.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0361-014",
+      "page": 361,
+      "kind": "caption",
+      "en": "Figure 13.10 Example for the work-around when you want to be able to handle multiple methods for a task. A separate decision task is used as an “in-between.” The example concerns the introduction of multiple “hypothesis generation” methods. The method “generation-strategy” has two subtasks and one transfer function of the “obtain” type. The idea is to ask an external agent (who that is, is defined in the communication model) what the grain size is of the data. Based on this information, the system will opt for one of the two generation methods.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0361-015",
+      "page": 361,
+      "kind": "paragraph",
+      "en": "The task method of this supertask then defines how the tasks need to be combined to solve the overall problem.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0361-016",
+      "page": 361,
+      "kind": "paragraph",
+      "en": "This approach works. However, you will sometimes find it is not optimal. You may discover that the reasoning process about how to combine tasks is a full knowledge-intensive task in its own right. It is a task with a metalevel flavor. Reasoning about combining tasks to achieve a goal is called “strategic reasoning.” The reader is referred to the literature for references to work on strategic reasoning. Dynamic method configuration can also be seen as strategic reasoning. This is certainly an area for further development.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

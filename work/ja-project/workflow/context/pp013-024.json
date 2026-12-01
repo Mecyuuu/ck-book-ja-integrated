@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp013-024",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0012-047",
+      "page": 12,
+      "kind": "paragraph",
+      "en": "• pointers to support tools for CommonKADS, such as diagramming tools, elicitation-support tools, CASE tools, and parsers for the languages used.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0012-048",
+      "page": 12,
+      "kind": "heading",
+      "en": "Background",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0012-049",
+      "page": 12,
+      "kind": "paragraph",
+      "en": "CommonKADS is the product of a series of international research and application projects on knowledge engineering dating back as far as 1983. Historically, knowledge systems",
+      "continuation_from": null,
+      "continuation_to": "u0013-003"
+    }
+  ],
+  "after": [
+    {
+      "id": "u0025-003",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "to software coding. Along the road, the methods are illustrated by practical examples and case studies. The sum constitutes the CommonKADS standard for knowledge analysis and knowledge-system development. Below we briefly discuss the contents of each chapter. In the next section you will find a road map for reading this book, depending on the type of reader (knowledge manager, knowledge analyst, knowledge implementor, project manager).",
+      "continuation_from": "u0024-043",
+      "continuation_to": null
+    },
+    {
+      "id": "u0025-004",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "Chapter 2 describes the baseline and rationale of CommonKADS, in particular its model-driven approach. This chapter contains some basic terminology used in this field. In Chapter 3 we pay attention to the first part of the analysis process: the modelling of the context or “environment” of a knowledge-intensive task we are interested in. We have learned that one cannot emphasize the need for context modelling enough, because the success of your application depends on it. The knowledge analysis at this level is still coarse-grained and is typically at the level of knowledge management. For this reason the next chapter deals with the issues related to knowledge management. This chapter contains an activity model for knowledge management. Together, Chapters 2, 3, and 4 provide a good introduction for readers interested primarily in knowledge management and coarse-grained knowledge analysis.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0025-005",
+      "page": 25,
+      "kind": "paragraph",
+      "en": "In Chapter 5 you will find an introduction to the major topic of this book: the methods for fine-grained knowledge modelling. Through a simple intuitive example you will learn the main ingredients needed. In Chapter 6 you will learn that a nice thing about knowledge analysis is that you do not have to build everything from scratch. For most knowledge-intensive tasks there are a number of reusable knowledge structures that give you a head start. There is a parallel here with design patterns in object-oriented analysis, but you will find the knowledge patterns to be more powerful and precise, in particular because they are grounded on a decade of research and practical experience.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

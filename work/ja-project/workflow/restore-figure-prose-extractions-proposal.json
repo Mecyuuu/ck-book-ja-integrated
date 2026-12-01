@@ -1,0 +1,363 @@
+{
+  "agent": "/root/restore_concepts_flow",
+  "status": "pending_independent_review",
+  "source_corpus_sha256": "dbcd61e377da6cfae31058d59a17db077e7f2c5b0fcf8135d163f5e1949b71f2",
+  "source_structure_sha256": "6fa854a943ba727b9a79363e98c4fe5e69c398cbec666c816eb35cc274b39833",
+  "figure_extractions": [
+    {
+      "item_id": "p0033-flow-001",
+      "pdf_page": 33,
+      "source_crop_bbox": [
+        141.75998,
+        115.81799,
+        503.55679,
+        445.37675
+      ],
+      "display_crop_bbox": [
+        141.75998,
+        115.81799,
+        503.55679,
+        292.97913
+      ],
+      "caption_id": "u0033-003",
+      "prose_unit_ids": [
+        "u0033-004"
+      ],
+      "heading_groups": [],
+      "extracted_unit_ids": [
+        "u0033-004"
+      ],
+      "source_en_sha256": {
+        "u0033-004": "1e7e7a50b4a6bf90fb58c1716f5199b2c8f9a256e0f79de42d19d6ec3e90639b",
+        "u0033-003": "be4bc50f3d3f42d8fb2ee9a7e8d9ec70a0c47c841916e20c0c8500191a3fb627"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0033.png",
+      "source_image_sha256": "338628d1056a09bbea4b4df6c24b9eddf080848241d2fb0b44d3956b38dfee20"
+    },
+    {
+      "item_id": "p0062-flow-001",
+      "pdf_page": 62,
+      "source_crop_bbox": [
+        141.75999,
+        115.95599,
+        502.75519,
+        475.25977
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        115.95599,
+        502.75519,
+        389.93924
+      ],
+      "caption_id": "u0062-016",
+      "prose_unit_ids": [
+        "u0062-017"
+      ],
+      "heading_groups": [],
+      "extracted_unit_ids": [
+        "u0062-017"
+      ],
+      "source_en_sha256": {
+        "u0062-017": "3b78049ab81bc9716da28854b0e11906cd16b118b10f72bdbf3866a93106eb6e",
+        "u0062-016": "7c97fea3100b20b8e74b10693363ab3f34255ea16ace17ebf6f491227cac166f"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0062.png",
+      "source_image_sha256": "f05a3324e3bce238c73ac1bdabc62289853b53c80ef3cf18203e4bbc2e363792"
+    },
+    {
+      "item_id": "p0071-flow-001",
+      "pdf_page": 71,
+      "source_crop_bbox": [
+        141.75999,
+        77.185,
+        536.177,
+        415.37985
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        77.185,
+        536.177,
+        349.25967
+      ],
+      "caption_id": "u0071-010",
+      "prose_unit_ids": [
+        "u0071-011"
+      ],
+      "heading_groups": [],
+      "extracted_unit_ids": [
+        "u0071-011"
+      ],
+      "source_en_sha256": {
+        "u0071-011": "033e61561ea50d83dabd200cc1c4e527b7901a46139c3c42b16c0b0bc5b5c844",
+        "u0071-010": "b24ad122d5aa927ca3ab8269a97629428e1f77511c75c4bffe55d44e50bb797c"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0071.png",
+      "source_image_sha256": "ec0eaae6d72f5df0c26685cd2d388419c556fbf988986c76248aae134e100086"
+    },
+    {
+      "item_id": "p0088-flow-001",
+      "pdf_page": 88,
+      "source_crop_bbox": [
+        141.091,
+        115.90796,
+        504.34201,
+        490.353
+      ],
+      "display_crop_bbox": [
+        141.091,
+        115.90796,
+        504.34201,
+        244.49924
+      ],
+      "caption_id": "u0088-010",
+      "prose_unit_ids": [
+        "u0088-011",
+        "u0088-012"
+      ],
+      "heading_groups": [
+        [
+          "u0088-013",
+          "u0088-014"
+        ]
+      ],
+      "extracted_unit_ids": [
+        "u0088-011",
+        "u0088-012",
+        "u0088-013",
+        "u0088-014"
+      ],
+      "source_en_sha256": {
+        "u0088-011": "038961691de3337931606360f87690e510149bae9ad0c5448d22fe7627e83fd4",
+        "u0088-012": "1aa2113a95408638c3f3257ebe3ac7b6a8ef5a02bc531484b35fbdd9bc00cca0",
+        "u0088-013": "cf0cdaad3303f6f430f548897210bf2b1e58b4ba51475c5236a16cbf145b2723",
+        "u0088-014": "bd69bc4b19d03d71eeaaaf99a9f75478ae13c39e6c1a4e7ef61842bf102bb071",
+        "u0088-010": "5b7ed1e382ac3f89b07ef4137c5f607bb5c041aec4140a195d2574f46b81d209"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0088.png",
+      "source_image_sha256": "c057ca57c623d5894d7076e833b35cde190da2eee8ff43f8be58c8bfe8b90ec1"
+    },
+    {
+      "item_id": "p0090-flow-001",
+      "pdf_page": 90,
+      "source_crop_bbox": [
+        141.75999,
+        115.90198,
+        503.12939,
+        373.62018
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        115.90198,
+        503.12939,
+        272.57919
+      ],
+      "caption_id": "u0090-010",
+      "prose_unit_ids": [
+        "u0090-011"
+      ],
+      "heading_groups": [],
+      "extracted_unit_ids": [
+        "u0090-011"
+      ],
+      "source_en_sha256": {
+        "u0090-011": "144f9035c900666ec8f52cbae464a84735ae49764850bb0ff8b4908f9f13bf08",
+        "u0090-010": "42c2ca89d6794ca4b101173891d8d22c8a5dd2ebe227a0b8998658c2e8d8ccd5"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0090.png",
+      "source_image_sha256": "afc56b32b351fe66ed8022bd1cfb70f97e23bb5e416ac50b99a50256dbea4683"
+    },
+    {
+      "item_id": "p0239-flow-001",
+      "pdf_page": 239,
+      "source_crop_bbox": [
+        141.75999,
+        115.91797,
+        506.70129,
+        481.73978
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        115.91797,
+        506.70129,
+        403.97888
+      ],
+      "caption_id": "u0239-005",
+      "prose_unit_ids": [
+        "u0239-006"
+      ],
+      "heading_groups": [],
+      "extracted_unit_ids": [
+        "u0239-006"
+      ],
+      "source_en_sha256": {
+        "u0239-006": "f0c7a697c2425eec4b19ecebacebb49741c5bdc182be4c46020c12269780d474",
+        "u0239-005": "3071391e52c3e5ffa9b649feaa4daafcbffdcc3ab528dec041c2cded85ae95c7"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0239.png",
+      "source_image_sha256": "327541069e566a980a9600d0cebeae929762ea931c4c51b3e03cbfaa5d837f6e"
+    },
+    {
+      "item_id": "p0240-flow-001",
+      "pdf_page": 240,
+      "source_crop_bbox": [
+        141.75999,
+        115.92896,
+        507.04239,
+        433.37991
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        115.92896,
+        507.04239,
+        370.61932
+      ],
+      "caption_id": "u0240-012",
+      "prose_unit_ids": [
+        "u0240-013"
+      ],
+      "heading_groups": [],
+      "extracted_unit_ids": [
+        "u0240-013"
+      ],
+      "source_en_sha256": {
+        "u0240-013": "d6aca7b7dc43a57ef27d970dd3a6717e3a177497ddf6f033e76ddfa48427c8fc",
+        "u0240-012": "aa93a47f7f8e1b23152c99ca7c61279c8f7839e3faaa1e622b85b05bb8428a3b"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0240.png",
+      "source_image_sha256": "9bd6e28604f2db895dc585a28346b54bf9f7a2d75aae99eeed94500619b22222"
+    },
+    {
+      "item_id": "p0244-flow-001",
+      "pdf_page": 244,
+      "source_crop_bbox": [
+        141.75999,
+        115.922,
+        459.09109,
+        347.89673
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        115.922,
+        459.09109,
+        302.93924
+      ],
+      "caption_id": "u0244-010",
+      "prose_unit_ids": [],
+      "heading_groups": [
+        [
+          "u0244-011",
+          "u0244-012"
+        ]
+      ],
+      "extracted_unit_ids": [
+        "u0244-011",
+        "u0244-012"
+      ],
+      "source_en_sha256": {
+        "u0244-011": "2b640621567d2a99502a5360c501dabf48c83144bda7829b9f7378f357b452fb",
+        "u0244-012": "e20355ab95e34ccf7521ecaba25e5d72ac62c7ccb9328480b1c9cc888a34287e",
+        "u0244-010": "7e73dc102c8a0e52365bc01b369f5c7405bc0c436a39a2fc1ef0caac8e3d3dfb"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0244.png",
+      "source_image_sha256": "22f7fb06e0c93e7fc3e69f479d8f12ad219fe70a6920f72c0facc62415109178"
+    },
+    {
+      "item_id": "p0409-flow-001",
+      "pdf_page": 409,
+      "source_crop_bbox": [
+        141.75999,
+        115.92896,
+        470.78165,
+        434.45724
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        115.92896,
+        470.78165,
+        361.25925
+      ],
+      "caption_id": "u0409-009",
+      "prose_unit_ids": [],
+      "heading_groups": [
+        [
+          "u0409-010",
+          "u0409-011"
+        ],
+        [
+          "u0409-012",
+          "u0409-013"
+        ]
+      ],
+      "extracted_unit_ids": [
+        "u0409-010",
+        "u0409-011",
+        "u0409-012",
+        "u0409-013"
+      ],
+      "source_en_sha256": {
+        "u0409-010": "dabbeb4a53d00ef7cb490aa9dbb72291e285128eba198151a954287e42afa927",
+        "u0409-011": "5fd19e79b2f9df8816e631771530c6207f15d6cc29c6b645cc940ddfc8754713",
+        "u0409-012": "679d55247bbd062752b38215ebbcfa205fbc402d85efa129c7ed12a860f1cd58",
+        "u0409-013": "68f1fe74b64b2756dbd3c146499341316c43406c0a1140751e875ea7ce4e4cb2",
+        "u0409-009": "17ea6d5ab08a9f9cffcfb1936e5057f3390681d564ca9629fc6ab2102fdc0607"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0409.png",
+      "source_image_sha256": "2298b086bc5b08250f52c696699b9effcc4d28826be5b7c27d5a016761d96507"
+    },
+    {
+      "item_id": "p0410-flow-001",
+      "pdf_page": 410,
+      "source_crop_bbox": [
+        141.75999,
+        115.92896,
+        503.16119,
+        433.37991
+      ],
+      "display_crop_bbox": [
+        141.75999,
+        115.92896,
+        503.16119,
+        361.25925
+      ],
+      "caption_id": "u0410-022",
+      "prose_unit_ids": [
+        "u0410-023"
+      ],
+      "heading_groups": [],
+      "extracted_unit_ids": [
+        "u0410-023"
+      ],
+      "source_en_sha256": {
+        "u0410-023": "0a34fcbb0de3474c1fa7cf37fd07eccce60e92a60a86af60aeba5ce7732d5a2b",
+        "u0410-022": "0b8343d5e80f057221937d8c30a53b8678449cab249acabf9052afd32e7159ea"
+      },
+      "reason_ja": "原PDFを目視し、図のキャプションの下に置かれた通常本文／節見出しであり、図の構成要素ではないことを確認。原図とキャプションまでを表示用に切り出し、その下の文言を同じ原ページの本文として表示する。原SVG・原文単位は変更しない。",
+      "source_image": "tmp/visual-verification/pdf/page-0410.png",
+      "source_image_sha256": "1a564fbf1913425877b5d51909b02753f9e941043594efa5ed07dd37740ee69a"
+    }
+  ],
+  "visual_evidence": [
+    {
+      "file": "work/ja-project/workflow/restore-concepts-flow/flow-source-contact-1.png",
+      "sha256": "6d890370da864fbce5de76579d5bbfbf8fc45a520f164f95e9ad20e93aeef328"
+    },
+    {
+      "file": "work/ja-project/workflow/restore-concepts-flow/flow-source-contact-2.png",
+      "sha256": "c7762b97af962d3258ceede3e38558f708c14c52794619fe38dba5afb7504cfe"
+    }
+  ],
+  "summary": {
+    "source_figures": 10,
+    "extracted_units": 17,
+    "source_geometry_changed": false
+  }
+}

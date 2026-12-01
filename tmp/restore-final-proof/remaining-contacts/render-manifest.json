@@ -1,0 +1,24 @@
+{
+  "html_sha256": "6ea4292868c9d18b91554b529cd6d7ea8b2456b9708c01122666654c65709020",
+  "method": "Inkscape with native and translated font glyphs converted to paths at their original advances and transforms. Source HTML is unchanged.",
+  "pages": [
+    {
+      "page": 240,
+      "source_svg_sha256": "d16671ce66361bb9d8e8dfe8d276c2e8666b2385baf2aa96bb3c72953a32c852",
+      "outline_file": "tmp/restore-final-proof/remaining-contacts/page-0240-outlined.svg",
+      "outline_sha256": "f26fc299e48abfb962e0c3e360a7e3909016882434a46d8ac7ebc8781f0345c0",
+      "png": "tmp/restore-final-proof/remaining-contacts/page-0240-ja.png",
+      "png_sha256": "8368ae3de139c722f2be379913519484c088d616d5b849bb3a826561baf1976a",
+      "outlined_text_nodes": 31
+    },
+    {
+      "page": 324,
+      "source_svg_sha256": "03092529dd4a93b3c5a24435cdd7f9d82645e2a8e65ff905edef3cc58e750c18",
+      "outline_file": "tmp/restore-final-proof/remaining-contacts/page-0324-outlined.svg",
+      "outline_sha256": "1d19be776f474a33aab28249727bc847d417684ddcbd6ca0e0515e4e8a061d76",
+      "png": "tmp/restore-final-proof/remaining-contacts/page-0324-ja.png",
+      "png_sha256": "19fd77e26a4a5afef5f656d7959ef36f419c3410b5d4ed71dad0d6adf691edff",
+      "outlined_text_nodes": 35
+    }
+  ]
+}

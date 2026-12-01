@@ -1,0 +1,1083 @@
+{
+  "agent": "/root/review_039_040",
+  "status": "independently_reviewed",
+  "basis": "提案本文を全件読み、引用された凍結原文の各単位と固定済みの最上位段階訳へ戻って独立照合した。図の型階層・関係引数・属性・集約と、本文の区分を分けて審査した。",
+  "proposal_path": "standards/proposals/root_glossary_linking_terms.json",
+  "proposal_hash": "865f3adf62928a8db7434958b1dbdf489454c2347b4c2b1f2d8edfdbcb1ba718",
+  "base_glossary_path": "standards/glossary.json",
+  "base_glossary_hash": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969",
+  "input_snapshot": "workflow/global-audit-039-040/input",
+  "source_unit_hashes": {
+    "u0070-013": "1b67c5ae64629cbd0dcff16ab96c9d3ce6378dafc7b4ebbecce837e0abbe76b8",
+    "u0073-048": "852525eeea515ceaa2716aaba0f28f8ace09b8e43b9eb4e6f86ce4124d4ed6ad",
+    "u0089-007": "f73773aab5f97bcfa2d1346e462589c527cca79b13c030cf19efacc212af81ef",
+    "u0091-007": "e9074c8304c50789cb349193ccf04f23c600805b128a7d8ff3d1d37c815a95bf",
+    "u0093-007": "481bba053386a6a611f58047691c3b9ad2f166a35d2e040f653183171882b0b9",
+    "u0093-012": "68ac8e54752b0d575fddf75fae24f0679b6aecc6024cf86280d1999a00750e80",
+    "u0093-014": "3cd32c07afa910116189c953fe58b1c5d9b4098f8c435cb29eda085cd719ee5b",
+    "u0094-010": "f20eaef2e815d2e5e6cd72c99ed47803f18151df0253399869d91c96a7099e3a",
+    "u0094-011": "c42c0bd65be5672a8c45e6788f467a254b18f5f357c93a9d1d61c5b5d16ab9e5",
+    "u0108-007": "ec8e2e74e96ec525407e520623dea2bdbeaab7a1366dacbc13e54dcbe9fa375d",
+    "u0109-024": "b95a2ef8113cfab1fc3c343bae8fd490166dea9fdd108776c1b0d2381183d6b7",
+    "u0109-026": "8571676535de621736c42b391ebeac60d7a383d5ca509b076c9d4f36f44bc7c7",
+    "u0112-019": "03971680ff6460cadd675b18cdfb484c465028addb71cc49af42a3b676e726b6",
+    "u0113-004": "dbc7702cd98a9082778f6e0672dd2cdaae64c3645e0006930e418217c884d3c0",
+    "u0113-007": "f58b3f7581db6ebedf2d0906f14713f92eafc3d11f879cacc6cb14737619f83d",
+    "u0114-011": "772c6953848bf5b19aedf9a34ccb066f31eacca29bdbfcb1b9821765f1060149",
+    "u0114-012": "b66ff6c29cad63680f360b3c9193c9a5758838aab0942ac309497d861e88be5b",
+    "u0114-014": "fcf0bb059df0b087cdeb77af433a58e5e1df3dd24a6d133cf6faf49302be2feb",
+    "u0114-015": "f44509b8832762820b32d7d4a6dde5e3c42baa58c3de8ab320e2709e7be53360",
+    "u0115-012": "f1a9b2f2658b30d265ff82695f79ac347cbcf76d50d4fa925f96414c54e90978",
+    "u0116-004": "5a412ef03c7b3435038c1d8fac64c0a1472e0fffaa7cd3534e80e37c790642e0",
+    "u0116-006": "b94a3a351f8052e75a9c7269f623bfe345ddd73027dcc37c6e1d78d7d1afda16",
+    "u0116-007": "3d00a98e986392b6af5eacff66efa73842ff9ffaf4136df7d2d49ac18240affe",
+    "u0116-008": "5d2fec179d81773e63cbcffb9ddaf09d1c03328ffe7696e3708ae7134cec86c3",
+    "u0116-009": "26b1ef2fcb731cec9a1e994da011829b4e27e222b61c79fea90f4a57e6e30f5c",
+    "u0116-010": "3e16ed1d4d25cdba3d599157e25380e8f36d0076ec60bc17e03910520877a371",
+    "u0116-011": "69916a568262aa36b868233e9f59fd2427ca3ea4f70e8a879fb13b5626976157",
+    "u0116-012": "b5b190b3c3caec908fd34494a0920673bf196e12025cdf45f06fa92140389889",
+    "u0116-014": "65f14d9b3c1559583ee78811c9668ea2848e339771385c8970221e4884aa6fe0",
+    "u0116-015": "2e1c99cdd592cfcdbf767694ecc0415874b36e5e56c224ebb07c04b9cf8e3b17",
+    "u0116-018": "8e5cf2776dee0c9ed8c7fb5d52683cef8fd0ca6e24f09269d58a9bbb03e2ad04",
+    "u0116-021": "bc438a195b7fbf5c3206e7cb1e7daaf8983ecb2fa0ac70ba0d5eb5bb6b6f81d2",
+    "u0116-023": "35a01232304a8f2c75ab6d0a18017cf6093248275243987f73bcaa074ba6fab5",
+    "u0116-024": "f697a510c1a6c0e6550ea396d5f4e8d3ff4b00e2c6e1b96cf60a4835ff65219a",
+    "u0120-011": "818fc3cd6bbb739dfff72fcd40b5110d447290101f51027cde5b66ff04ca1e66",
+    "u0166-023": "97ed091f8662990f8a9ff3fd7a4d188ed0b17a6138c4f9a411267a6e4721b2a6",
+    "u0166-024": "e5a5a6ccda332533c8555fbb5e27bca00f145f2ad5e2c49453a9d4b95ce95363",
+    "u0167-003": "266317439b5798c24b53dc8ed603980f8a208008c1006a22dade6d8d467471ab",
+    "u0171-030": "963afd306d6a2af68b7f537cbecb104db29dac60061f0f6096d4fa081af8d490",
+    "u0178-004": "e9ec055bcb975970418b753524e470b1cfa1fafdf878868b74a6a58fb779f468",
+    "u0178-005": "a76b06655bdaddf95e935a0e8219635f0c49b205b3404398be369d41da570dad",
+    "u0181-020": "e1d1f1bdc5454344d605553f7dbb34ec9952e2424f9f2418a8b895bf9b802dc7",
+    "u0191-008": "6a74cc97a0a6bcd72f876f1ab92a1cc8207884aed3dd9fe0247bae1e22fa435d",
+    "u0191-009": "e6764df911b50e2df2bf8ad3e76e4307029110deacdd04c8508ffa00b5ba3040",
+    "u0191-010": "561b7b122685f3ef9aba17d631ada6306734279e0d3a7f43bcbe67b8b87d732e",
+    "u0192-003": "0b74c25e4b2e7ce7cb48b767c40e90d7632c36c6d5d5db439a5ad847a2b5d6bd",
+    "u0192-004": "2607a9ed0aee959634435e7a3af628c729dc0d14084bc26a9d84c5c079ebfc2c"
+  },
+  "base_translation_files_sha256": {
+    "translations/final/pp061-072.json": "916172503094f17b37b471a57af9a4041a8095a5961ac5abfbb5631558037f08",
+    "translations/final/pp073-084.json": "300a926ded9533fda57d1fda5f109a30f1709accfac304100fcb33f9f68abeda",
+    "translations/final/pp085-096.json": "00e44a357738ac1acdfd0721331b8f455b13ef51589fdf09857e74732ca9c139",
+    "translations/final/pp097-108.json": "3a0ee93e0c19cb691d524839487a808bc8266c2efdc059d6324c2240ba25d676",
+    "translations/final/pp109-120.json": "af3c24cd246ec1534aac5cd55a9ae7f55879d463bd9c7f8b05d51dabb7d5d074",
+    "translations/final/pp157-168.json": "6505c31c0cd7538060a6d957005ce46473775661fd31b3bdd90873ebdb334e73",
+    "translations/final/pp169-180.json": "d7126ddd5638dd8438ea6c7131e76a0376b41657d7a418e852617dd248759815",
+    "translations/final/pp181-192.json": "260dee5180c137543bf704ebe45ebb5db449e23ee675d24da4d2b09cd1078757"
+  },
+  "terms": [
+    {
+      "en": "knowledge management cycle",
+      "ja": "知識管理サイクル",
+      "definition_ja": "知識管理レベルのプロセスを、概念化・省察・行動という三つの管理活動が循環するものとして捉えたモデル。知識価値連鎖とは、活動の内訳と循環性が異なる。",
+      "source_pdf_pages": [
+        93,
+        94
+      ],
+      "source_unit_ids": [
+        "u0093-014"
+      ],
+      "conceptual_category": "knowledge_management_framework",
+      "relations": [
+        {
+          "type": "has_component",
+          "target_en": "conceptualize"
+        },
+        {
+          "type": "has_component",
+          "target_en": "reflect"
+        },
+        {
+          "type": "has_component",
+          "target_en": "act"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "knowledge-value chain"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0093-014は概念化・省察・行動という3種類の管理活動と循環性を明示し、図4.2の知識価値連鎖との相違を述べる。has_componentは活動の構成であり、型の継承ではない。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0093-014"
+      ],
+      "source_en_sha256": {
+        "u0093-014": "3cd32c07afa910116189c953fe58b1c5d9b4098f8c435cb29eda085cd719ee5b"
+      }
+    },
+    {
+      "en": "agents / organizational roles",
+      "ja": "エージェント／組織内のロール",
+      "definition_ja": "第4章で知識対象レベルの構成要素を示す際の表記。図4.4とその説明では組織内のロール、図4.6とその説明ではエージェントとして扱う。これは本章での対応であり、推論の入出力を記述する知識ロールと同じ概念ではない。",
+      "source_pdf_pages": [
+        93,
+        94
+      ],
+      "source_unit_ids": [
+        "u0093-007",
+        "u0093-012",
+        "u0094-010",
+        "u0094-011"
+      ],
+      "conceptual_category": "management_object_component",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "agent"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "knowledge role"
+        },
+        {
+          "type": "component_of",
+          "target_en": "knowledge object level"
+        }
+      ],
+      "decision": "accept_with_revision",
+      "conceptual_category_before": "management_analysis_level",
+      "relations_before": [
+        {
+          "type": "related_to",
+          "target_en": "agent"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "knowledge role"
+        }
+      ],
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0093-007/012とu0094-010/011は知識対象レベルの構成要素を別の図で組織内のロール／エージェントと表す。定義はこの章内の対応に限定しており適切。ただし、この項目自身は分析レベルではないためカテゴリを構成要素へ修正し、その所属関係を明示する。",
+      "modified_fields": [
+        "conceptual_category",
+        "relations"
+      ],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "revise_for_exact_semantic_relation",
+      "category_decision": "revise_for_conceptual_role",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0093-007",
+        "u0093-012",
+        "u0094-010",
+        "u0094-011"
+      ],
+      "source_en_sha256": {
+        "u0093-007": "481bba053386a6a611f58047691c3b9ad2f166a35d2e040f653183171882b0b9",
+        "u0093-012": "68ac8e54752b0d575fddf75fae24f0679b6aecc6024cf86280d1999a00750e80",
+        "u0094-010": "f20eaef2e815d2e5e6cd72c99ed47803f18151df0253399869d91c96a7099e3a",
+        "u0094-011": "c42c0bd65be5672a8c45e6788f467a254b18f5f357c93a9d1d61c5b5d16ab9e5"
+      }
+    },
+    {
+      "en": "value chain",
+      "ja": "価値連鎖",
+      "definition_ja": "顧客に評価される製品・サービスに体現される価値を、組織の諸活動が共同で生み出すという見方。本文では知識管理を、その知識利用を促進・改善する支援活動として位置付ける。",
+      "source_pdf_pages": [
+        89
+      ],
+      "source_unit_ids": [
+        "u0089-007"
+      ],
+      "conceptual_category": "management_construct",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "knowledge-value chain"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0089-007は組織の活動が共同して顧客に評価される価値を生むと説明し、知識管理を支援活動に位置付ける。知識価値連鎖との関連を同一概念または型の継承へ強めない。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0089-007"
+      ],
+      "source_en_sha256": {
+        "u0089-007": "f73773aab5f97bcfa2d1346e462589c527cca79b13c030cf19efacc212af81ef"
+      }
+    },
+    {
+      "en": "information push",
+      "ja": "情報の押し出し",
+      "definition_ja": "第4章で知識への需要と対比される、情報を提供する側から送り出す方向性。情報の通信だけでは過剰な情報を招くことがあり、目的に沿った経験・専門知識の共有が必要だと論じられる。",
+      "source_pdf_pages": [
+        91
+      ],
+      "source_unit_ids": [
+        "u0091-007"
+      ],
+      "conceptual_category": "knowledge_management_orientation",
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target_en": "knowledge pull"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0091-007のknowledge pullとの対比、情報過多の可能性、目的に沿う経験と専門知識の共有の必要性を確認。通信一般を常に有害とする定義にはしていない。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0091-007"
+      ],
+      "source_en_sha256": {
+        "u0091-007": "e9074c8304c50789cb349193ccf04f23c600805b128a7d8ff3d1d37c815a95bf"
+      }
+    },
+    {
+      "en": "ice-cream product development process",
+      "ja": "アイスクリーム製品開発プロセス",
+      "definition_ja": "第3章の事例で重点領域となる業務プロセス。製品アイデアの創出から発売後のレビューへ至る主要な段階をもち、実現可能性検討段階もその中に位置する。",
+      "source_pdf_pages": [
+        70,
+        71,
+        73
+      ],
+      "source_unit_ids": [
+        "u0070-013",
+        "u0073-048"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "instance_of",
+          "target_en": "business process"
+        },
+        {
+          "type": "has_component",
+          "target_en": "feasibility phase"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0070-013は選定した重点領域を主要な業務プロセスと明記し、u0073-048はその中の実現可能性検討を扱う。業務プロセスの具体例というinstance_ofと、段階の包含を区別して採用。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0070-013",
+        "u0073-048"
+      ],
+      "source_en_sha256": {
+        "u0070-013": "1b67c5ae64629cbd0dcff16ab96c9d3ce6378dafc7b4ebbecce837e0abbe76b8",
+        "u0073-048": "852525eeea515ceaa2716aaba0f28f8ace09b8e43b9eb4e6f86ce4124d4ed6ad"
+      }
+    },
+    {
+      "en": "observation",
+      "ja": "観察",
+      "definition_ja": "図5.9の医療事例では、観察を行うエージェント、患者、場所、観測項目の四つを引数にもち、観測値・日付・時刻を属性にもつ、実体化された関係。",
+      "source_pdf_pages": [
+        113,
+        114
+      ],
+      "source_unit_ids": [
+        "u0113-007",
+        "u0114-014",
+        "u0114-011",
+        "u0114-012"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "reification of a relation"
+        },
+        {
+          "type": "has_attribute",
+          "target_en": "observed value"
+        }
+      ],
+      "decision": "accept_with_revision",
+      "ja_before": "観測",
+      "definition_ja_before": "図5.9の医療事例では、観測を行うエージェント、患者、場所、観測項目の四つを引数にもち、観測値・日付・時刻を属性にもつ、実体化された関係。",
+      "relations_before": [
+        {
+          "type": "related_to",
+          "target_en": "reification of a relation"
+        },
+        {
+          "type": "has_component",
+          "target_en": "observed value"
+        }
+      ],
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0113-007と図5.9で4引数とvalue/date/timeの3属性を確認。確定本文u0114-014および図ラベルu0114-011は「観察」であるため訳語を統一。観測値は関係の引数ではなく属性なので、has_componentをより明示的なhas_attributeへ修正する。",
+      "modified_fields": [
+        "ja",
+        "definition_ja",
+        "relations"
+      ],
+      "translation_decision": "revise_to_final_body_term",
+      "definition_decision": "revise_for_scope_or_consistency",
+      "relations_decision": "revise_for_exact_semantic_relation",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0113-007",
+        "u0114-014",
+        "u0114-011",
+        "u0114-012"
+      ],
+      "source_en_sha256": {
+        "u0113-007": "f58b3f7581db6ebedf2d0906f14713f92eafc3d11f879cacc6cb14737619f83d",
+        "u0114-014": "fcf0bb059df0b087cdeb77af433a58e5e1df3dd24a6d133cf6faf49302be2feb",
+        "u0114-011": "772c6953848bf5b19aedf9a34ccb066f31eacca29bdbfcb1b9821765f1060149",
+        "u0114-012": "b66ff6c29cad63680f360b3c9193c9a5758838aab0942ac309497d861e88be5b"
+      }
+    },
+    {
+      "en": "observed value",
+      "ja": "観測値",
+      "definition_ja": "図5.9の観察関係が属性として保持する、実際に観察された値。観察対象の種類を示す観測項目とは区別する。",
+      "source_pdf_pages": [
+        113,
+        114
+      ],
+      "source_unit_ids": [
+        "u0113-007",
+        "u0114-014"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "attribute_of",
+          "target_en": "observation"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "observable"
+        }
+      ],
+      "decision": "accept_with_revision",
+      "definition_ja_before": "図5.9の観測関係が属性として保持する、実際に観察された値。観察対象の種類を示す観測項目とは区別する。",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0113-007と図5.9のvalueはobservation関係の属性であり、observableという引数概念ではない。訳語「観測値」とattribute_ofを採用し、所有関係の名称のみ本文に合わせて「観察関係」とする。",
+      "modified_fields": [
+        "definition_ja"
+      ],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "revise_for_scope_or_consistency",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0113-007",
+        "u0114-014"
+      ],
+      "source_en_sha256": {
+        "u0113-007": "f58b3f7581db6ebedf2d0906f14713f92eafc3d11f879cacc6cb14737619f83d",
+        "u0114-014": "fcf0bb059df0b087cdeb77af433a58e5e1df3dd24a6d133cf6faf49302be2feb"
+      }
+    },
+    {
+      "en": "car-state",
+      "ja": "自動車の状態",
+      "definition_ja": "自動車診断事例の概念階層の上位概念。statusとobservableの属性をもち、可視の自動車状態と不可視の自動車状態に分かれる。自動車の観測項目とは別の階層をなす。",
+      "source_pdf_pages": [
+        115,
+        116
+      ],
+      "source_unit_ids": [
+        "u0115-012",
+        "u0116-004",
+        "u0116-006",
+        "u0116-007",
+        "u0116-008"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "supertype_of",
+          "target_en": "visible car state"
+        },
+        {
+          "type": "supertype_of",
+          "target_en": "invisible car state"
+        },
+        {
+          "type": "distinct_hierarchy_from",
+          "target_en": "car-observable"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0115-012および図5.11でcar-stateとcar-observableの別々の階層、status/observable属性、可視・不可視の下位型を確認。状態概念と観測項目概念を混同しない定義と関係を採用。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0115-012",
+        "u0116-004",
+        "u0116-006",
+        "u0116-007",
+        "u0116-008"
+      ],
+      "source_en_sha256": {
+        "u0115-012": "f1a9b2f2658b30d265ff82695f79ac347cbcf76d50d4fa925f96414c54e90978",
+        "u0116-004": "5a412ef03c7b3435038c1d8fac64c0a1472e0fffaa7cd3534e80e37c790642e0",
+        "u0116-006": "b94a3a351f8052e75a9c7269f623bfe345ddd73027dcc37c6e1d78d7d1afda16",
+        "u0116-007": "3d00a98e986392b6af5eacff66efa73842ff9ffaf4136df7d2d49ac18240affe",
+        "u0116-008": "5d2fec179d81773e63cbcffb9ddaf09d1c03328ffe7696e3708ae7134cec86c3"
+      }
+    },
+    {
+      "en": "boolean",
+      "ja": "真理値型",
+      "definition_ja": "真と偽を値とする標準の値型。自動車の状態が観測可能かどうかを示すobservableなどの属性に使われる。",
+      "source_pdf_pages": [
+        109,
+        116
+      ],
+      "source_unit_ids": [
+        "u0109-026",
+        "u0116-006",
+        "u0116-009",
+        "u0116-010"
+      ],
+      "conceptual_category": "value_type",
+      "relations": [
+        {
+          "type": "grouped_under",
+          "target_en": "value type"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0109-026の標準値型と図5.11のobservable:boolean、true/falseの制限を照合。booleanを観測項目という概念や観測値の一例と混同していない。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0109-026",
+        "u0116-006",
+        "u0116-009",
+        "u0116-010"
+      ],
+      "source_en_sha256": {
+        "u0109-026": "8571676535de621736c42b391ebeac60d7a383d5ca509b076c9d4f36f44bc7c7",
+        "u0116-006": "b94a3a351f8052e75a9c7269f623bfe345ddd73027dcc37c6e1d78d7d1afda16",
+        "u0116-009": "26b1ef2fcb731cec9a1e994da011829b4e27e222b61c79fea90f4a57e6e30f5c",
+        "u0116-010": "3e16ed1d4d25cdba3d599157e25380e8f36d0076ec60bc17e03910520877a371"
+      }
+    },
+    {
+      "en": "gas-dial",
+      "ja": "燃料計",
+      "definition_ja": "自動車診断事例で自動車の観測項目の下位型となる概念。図5.11ではvalue属性の値型を計器値に限定する。原図の空白入り表記とコードのハイフン入り表記は原表記として保持する。",
+      "source_pdf_pages": [
+        115,
+        116
+      ],
+      "source_unit_ids": [
+        "u0115-012",
+        "u0116-011",
+        "u0116-014"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "car-observable"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "図5.11の白抜き矢印はgas dialからcar observableへの下位型関係を示す。value属性はdial valueであり、部分全体関係ではない。空白・ハイフンの原表記差を保持する方針も確認。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0115-012",
+        "u0116-011",
+        "u0116-014"
+      ],
+      "source_en_sha256": {
+        "u0115-012": "f1a9b2f2658b30d265ff82695f79ac347cbcf76d50d4fa925f96414c54e90978",
+        "u0116-011": "69916a568262aa36b868233e9f59fd2427ca3ea4f70e8a879fb13b5626976157",
+        "u0116-014": "65f14d9b3c1559583ee78811c9668ea2848e339771385c8970221e4884aa6fe0"
+      }
+    },
+    {
+      "en": "battery-dial",
+      "ja": "バッテリー計",
+      "definition_ja": "自動車診断事例で自動車の観測項目の下位型となる概念。図5.11ではvalue属性の値型を計器値に限定する。",
+      "source_pdf_pages": [
+        115,
+        116
+      ],
+      "source_unit_ids": [
+        "u0115-012",
+        "u0116-012",
+        "u0116-015"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "car-observable"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "図5.11とu0116-012/015でcar observableの下位型とvalue:dial-valueを確認。batteryという不可視状態の概念とは別の階層にある。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0115-012",
+        "u0116-012",
+        "u0116-015"
+      ],
+      "source_en_sha256": {
+        "u0115-012": "f1a9b2f2658b30d265ff82695f79ac347cbcf76d50d4fa925f96414c54e90978",
+        "u0116-012": "b5b190b3c3caec908fd34494a0920673bf196e12025cdf45f06fa92140389889",
+        "u0116-015": "2e1c99cdd592cfcdbf767694ecc0415874b36e5e56c224ebb07c04b9cf8e3b17"
+      }
+    },
+    {
+      "en": "fuse-inspection",
+      "ja": "ヒューズの点検",
+      "definition_ja": "自動車診断事例で自動車の観測項目の下位型となる概念。図5.11ではvalueの値集合をnormalとbrokenに限定する。ヒューズ自体の状態を表す概念とは区別する。",
+      "source_pdf_pages": [
+        115,
+        116
+      ],
+      "source_unit_ids": [
+        "u0115-012",
+        "u0116-018",
+        "u0116-023"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "car-observable"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "図5.11とu0116-018/023で観測項目の下位型、normal/brokenの値集合を確認。不可視状態のfuseとは別概念である。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0115-012",
+        "u0116-018",
+        "u0116-023"
+      ],
+      "source_en_sha256": {
+        "u0115-012": "f1a9b2f2658b30d265ff82695f79ac347cbcf76d50d4fa925f96414c54e90978",
+        "u0116-018": "8e5cf2776dee0c9ed8c7fb5d52683cef8fd0ca6e24f09269d58a9bbb03e2ad04",
+        "u0116-023": "35a01232304a8f2c75ab6d0a18017cf6093248275243987f73bcaa074ba6fab5"
+      }
+    },
+    {
+      "en": "engine-behavior",
+      "ja": "エンジンの挙動",
+      "definition_ja": "自動車診断事例で可視の自動車状態の下位型となる概念。図5.11ではstatusの値集合をnormal、does-not-start、stopsに限定する。",
+      "source_pdf_pages": [
+        115,
+        116
+      ],
+      "source_unit_ids": [
+        "u0115-012",
+        "u0116-021",
+        "u0116-024"
+      ],
+      "conceptual_category": "case_concept",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "visible car state"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "図5.11とu0116-021/024でvisible car stateの下位型であり、statusの値集合がnormal/does-not-start/stopsであることを確認。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0115-012",
+        "u0116-021",
+        "u0116-024"
+      ],
+      "source_en_sha256": {
+        "u0115-012": "f1a9b2f2658b30d265ff82695f79ac347cbcf76d50d4fa925f96414c54e90978",
+        "u0116-021": "bc438a195b7fbf5c3206e7cb1e7daaf8983ecb2fa0ac70ba0d5eb5bb6b6f81d2",
+        "u0116-024": "f697a510c1a6c0e6550ea396d5f4e8d3ff4b00e2c6e1b96cf60a4835ff65219a"
+      }
+    },
+    {
+      "en": "relation tuple",
+      "ja": "関係の組（タプル）",
+      "definition_ja": "関係に参加する引数の具体的な組。関係の実体化では、この組そのものを一つの複雑なオブジェクトとして扱う。",
+      "source_pdf_pages": [
+        112,
+        113
+      ],
+      "source_unit_ids": [
+        "u0112-019",
+        "u0113-004"
+      ],
+      "conceptual_category": "domain_construct",
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "relation"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0112-019の関係の具体的な引数とu0113-004のrelation tupleを一つの複雑なオブジェクトとする説明を確認。型としてのrelationそのものと具体的な組を区別した定義を採用。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0112-019",
+        "u0113-004"
+      ],
+      "source_en_sha256": {
+        "u0112-019": "03971680ff6460cadd675b18cdfb484c465028addb71cc49af42a3b676e726b6",
+        "u0113-004": "dbc7702cd98a9082778f6e0672dd2cdaae64c3645e0006930e418217c884d3c0"
+      }
+    },
+    {
+      "en": "relation treated as an object",
+      "ja": "オブジェクトとして扱う関係",
+      "definition_ja": "関係の実体化によって、関係自身に属性をもたせたり、別の関係の引数として参加させたりできるようにした表現。本文では関係の組を一つの複雑なオブジェクトとして扱うと説明する。",
+      "source_pdf_pages": [
+        113,
+        114
+      ],
+      "source_unit_ids": [
+        "u0113-004",
+        "u0114-015"
+      ],
+      "conceptual_category": "domain_construct",
+      "relations": [
+        {
+          "type": "results_from",
+          "target_en": "reification of a relation"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0113-004は関係自身の属性と他の関係への参加を理由に実体化を導入し、u0114-015は結果を通常の概念と同様に扱うと説明する。実体化の結果という関係を採用。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0113-004",
+        "u0114-015"
+      ],
+      "source_en_sha256": {
+        "u0113-004": "dbc7702cd98a9082778f6e0672dd2cdaae64c3645e0006930e418217c884d3c0",
+        "u0114-015": "f44509b8832762820b32d7d4a6dde5e3c42baa58c3de8ab320e2709e7be53360"
+      }
+    },
+    {
+      "en": "instantiation",
+      "ja": "インスタンス化",
+      "definition_ja": "型に従う具体的なインスタンスを得ること。型を定義する領域スキーマと、その型のインスタンスを含む知識ベースとの区別に対応する。関係の組を一つのオブジェクトとして表現する関係の実体化とは区別する。",
+      "source_pdf_pages": [
+        108,
+        109,
+        120
+      ],
+      "source_unit_ids": [
+        "u0108-007",
+        "u0109-024",
+        "u0120-011"
+      ],
+      "conceptual_category": "modelling_activity",
+      "relations": [
+        {
+          "type": "results_in",
+          "target_en": "instance"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "reification of a relation"
+        }
+      ],
+      "decision": "accept",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0108-007、u0109-024、u0120-011の型と具体的インスタンスの区別に基づく説明として採用。relation tupleをオブジェクトとして扱うreificationとは別の操作・観点である。",
+      "modified_fields": [],
+      "translation_decision": "retain_proposed_ja",
+      "definition_decision": "retain_proposed_definition",
+      "relations_decision": "retain_proposed_relations",
+      "category_decision": "retain_proposed_category",
+      "relations_checked": true,
+      "independently_checked_source_ids": [
+        "u0108-007",
+        "u0109-024",
+        "u0120-011"
+      ],
+      "source_en_sha256": {
+        "u0108-007": "ec8e2e74e96ec525407e520623dea2bdbeaab7a1366dacbc13e54dcbe9fa375d",
+        "u0109-024": "b95a2ef8113cfab1fc3c343bae8fd490166dea9fdd108776c1b0d2381183d6b7",
+        "u0120-011": "818fc3cd6bbb739dfff72fcd40b5110d447290101f51027cde5b66ff04ca1e66"
+      }
+    }
+  ],
+  "additional_relation_reviews": [
+    {
+      "en": "design element",
+      "relations": [
+        {
+          "type": "supertype_of",
+          "target_en": "component"
+        },
+        {
+          "type": "supertype_of",
+          "target_en": "parameter"
+        }
+      ],
+      "source_pdf_pages": [
+        171
+      ],
+      "decision": "accept",
+      "status": "independently_reviewed",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0171-030と図6.18の白抜き矢印がcomponentとparameterの上位型であると明示する。",
+      "source_unit_ids": [
+        "u0171-030"
+      ],
+      "source_en_sha256": {
+        "u0171-030": "963afd306d6a2af68b7f537cbecb104db29dac60061f0f6096d4fa081af8d490"
+      },
+      "relations_checked": true,
+      "existing_relations": [],
+      "base_glossary_sha256": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969"
+    },
+    {
+      "en": "component",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "design element"
+        },
+        {
+          "type": "part_of",
+          "target_en": "assembly"
+        }
+      ],
+      "source_pdf_pages": [
+        166,
+        167,
+        171
+      ],
+      "decision": "accept",
+      "status": "independently_reviewed",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "組立体に対してはu0166-023の明示定義により部分、design elementに対してはu0171-030と図6.18により下位型であり、両関係を区別して採用。既存定義末尾の無条件な「下位型ではない」は別の定義修正案で限定する必要がある。",
+      "source_unit_ids": [
+        "u0166-023",
+        "u0166-024",
+        "u0167-003",
+        "u0171-030"
+      ],
+      "source_en_sha256": {
+        "u0166-023": "97ed091f8662990f8a9ff3fd7a4d188ed0b17a6138c4f9a411267a6e4721b2a6",
+        "u0166-024": "e5a5a6ccda332533c8555fbb5e27bca00f145f2ad5e2c49453a9d4b95ce95363",
+        "u0167-003": "266317439b5798c24b53dc8ed603980f8a208008c1006a22dade6d8d467471ab",
+        "u0171-030": "963afd306d6a2af68b7f537cbecb104db29dac60061f0f6096d4fa081af8d490"
+      },
+      "relations_checked": true,
+      "existing_relations": [],
+      "base_glossary_sha256": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969"
+    },
+    {
+      "en": "parameter",
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "design element"
+        }
+      ],
+      "scope": "configuration-design schema only",
+      "source_pdf_pages": [
+        171
+      ],
+      "decision": "accept",
+      "status": "independently_reviewed",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0171-030と図6.18が構成設計のスキーマにおけるdesign elementの下位型を示す。監視等でのparameter一般にこの型階層を外挿しない。",
+      "source_unit_ids": [
+        "u0167-003",
+        "u0171-030"
+      ],
+      "source_en_sha256": {
+        "u0167-003": "266317439b5798c24b53dc8ed603980f8a208008c1006a22dade6d8d467471ab",
+        "u0171-030": "963afd306d6a2af68b7f537cbecb104db29dac60061f0f6096d4fa081af8d490"
+      },
+      "relations_checked": true,
+      "existing_relations": [],
+      "base_glossary_sha256": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969"
+    },
+    {
+      "en": "unit",
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "job"
+        }
+      ],
+      "scope": "scheduling",
+      "source_pdf_pages": [
+        178,
+        179,
+        181
+      ],
+      "decision": "accept",
+      "status": "independently_reviewed",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0178-004/005とu0181-020、図6.24の白い菱形でjobが時間順のunitを集約することを確認。下位型関係ではなく構成部分の関係として採用。",
+      "source_unit_ids": [
+        "u0178-004",
+        "u0178-005",
+        "u0181-020"
+      ],
+      "source_en_sha256": {
+        "u0178-004": "e9ec055bcb975970418b753524e470b1cfa1fafdf878868b74a6a58fb779f468",
+        "u0178-005": "a76b06655bdaddf95e935a0e8219635f0c49b205b3404398be369d41da570dad",
+        "u0181-020": "e1d1f1bdc5454344d605553f7dbb34ec9952e2424f9f2418a8b895bf9b802dc7"
+      },
+      "relations_checked": true,
+      "existing_relations": [],
+      "base_glossary_sha256": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969"
+    },
+    {
+      "en": "domain-specific conceptualization",
+      "relations": [
+        {
+          "type": "component_of",
+          "target_en": "domain schema"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "method-specific conceptualization"
+        }
+      ],
+      "source_pdf_pages": [
+        191,
+        192
+      ],
+      "decision": "accept",
+      "status": "independently_reviewed",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0191-008/009は領域スキーマに少なくとも二つの部分があると明示し、u0192-003/004は領域固有部分を特定タスク手法に依存させないと説明する。構成関係と対照関係を採用。",
+      "source_unit_ids": [
+        "u0191-008",
+        "u0191-009",
+        "u0192-003",
+        "u0192-004"
+      ],
+      "source_en_sha256": {
+        "u0191-008": "6a74cc97a0a6bcd72f876f1ab92a1cc8207884aed3dd9fe0247bae1e22fa435d",
+        "u0191-009": "e6764df911b50e2df2bf8ad3e76e4307029110deacdd04c8508ffa00b5ba3040",
+        "u0192-003": "0b74c25e4b2e7ce7cb48b767c40e90d7632c36c6d5d5db439a5ad847a2b5d6bd",
+        "u0192-004": "2607a9ed0aee959634435e7a3af628c729dc0d14084bc26a9d84c5c079ebfc2c"
+      },
+      "relations_checked": true,
+      "existing_relations": [],
+      "base_glossary_sha256": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969"
+    },
+    {
+      "en": "method-specific conceptualization",
+      "relations": [
+        {
+          "type": "component_of",
+          "target_en": "domain schema"
+        },
+        {
+          "type": "contrasts_with",
+          "target_en": "domain-specific conceptualization"
+        }
+      ],
+      "source_pdf_pages": [
+        191
+      ],
+      "decision": "accept",
+      "status": "independently_reviewed",
+      "proposed_by": "/root",
+      "reviewer": "/root/review_039_040",
+      "review_reason": "u0191-008/010は領域スキーマの第2の部分として、特定問題を特定手法で解くために導入する構成要素を説明する。domain-specific conceptualizationの下位型とせず、部分と対照の関係を採用。",
+      "source_unit_ids": [
+        "u0191-008",
+        "u0191-010"
+      ],
+      "source_en_sha256": {
+        "u0191-008": "6a74cc97a0a6bcd72f876f1ab92a1cc8207884aed3dd9fe0247bae1e22fa435d",
+        "u0191-010": "561b7b122685f3ef9aba17d631ada6306734279e0d3a7f43bcbe67b8b87d732e"
+      },
+      "relations_checked": true,
+      "existing_relations": [],
+      "base_glossary_sha256": "0aaa0fdad064fbb47547ac4bb8a668be8ef2329185b58b537f31c470f3e15969"
+    }
+  ],
+  "read_evidence": {
+    "proposal_chunk": "6f4637",
+    "source_chunks": [
+      "f95398",
+      "4d75f8",
+      "7272a1"
+    ],
+    "source_units_read": [
+      "u0070-013",
+      "u0073-048",
+      "u0089-007",
+      "u0091-007",
+      "u0093-007",
+      "u0093-012",
+      "u0093-014",
+      "u0094-010",
+      "u0094-011",
+      "u0108-007",
+      "u0109-024",
+      "u0109-026",
+      "u0112-019",
+      "u0113-004",
+      "u0113-007",
+      "u0114-011",
+      "u0114-012",
+      "u0114-014",
+      "u0114-015",
+      "u0115-012",
+      "u0116-004",
+      "u0116-006",
+      "u0116-007",
+      "u0116-008",
+      "u0116-009",
+      "u0116-010",
+      "u0116-011",
+      "u0116-012",
+      "u0116-014",
+      "u0116-015",
+      "u0116-018",
+      "u0116-021",
+      "u0116-023",
+      "u0116-024",
+      "u0120-011",
+      "u0166-023",
+      "u0166-024",
+      "u0167-003",
+      "u0171-030",
+      "u0178-004",
+      "u0178-005",
+      "u0181-020",
+      "u0191-008",
+      "u0191-009",
+      "u0191-010",
+      "u0192-003",
+      "u0192-004"
+    ],
+    "changed_fields_reread_chunk": "56020e"
+  },
+  "visual_evidence": [
+    {
+      "pdf_page": 114,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0114.png",
+      "finding": "図5.9の4引数とobservationのvalue/date/time属性。"
+    },
+    {
+      "pdf_page": 116,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0116.png",
+      "finding": "図5.11の2階層と可視・不可視状態、各値制約。"
+    },
+    {
+      "pdf_page": 171,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0171.png",
+      "finding": "図6.18のdesign elementへの白抜き矢印とcomponentの集約。"
+    },
+    {
+      "pdf_page": 181,
+      "image_path": "/workspace/scratch/9e35fba136f5/tmp/visual-verification/pdf/page-0181.png",
+      "finding": "図6.24のjobからunitへの集約。"
+    }
+  ],
+  "summary": {
+    "reviewed_terms": 16,
+    "accepted_terms": 16,
+    "revised_terms": 3,
+    "ja_retained": 15,
+    "definitions_retained": 14,
+    "additional_relation_records_reviewed": 6,
+    "additional_relation_edges_reviewed": 10,
+    "unresolved_count": 0
+  },
+  "third_party_reproofread_required": true,
+  "unresolved": [],
+  "completed_at": "2026-11-30T11:46:40.082716+00:00"
+}

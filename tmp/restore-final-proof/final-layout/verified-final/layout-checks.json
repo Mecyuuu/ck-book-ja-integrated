@@ -1,0 +1,330 @@
+{
+  "method": "Local WeasyPrint 70 screen-style HTML/CSS rendering, not a live browser",
+  "preview": false,
+  "adaptations": [
+    "SVG originals/translated copies are expanded into each local fixture definition to support this renderer.",
+    "Screen-width media rules are applied explicitly.",
+    "Wide figures are clipped at the scroll container because this renderer has no interactive scrolling."
+  ],
+  "cases": [
+    {
+      "case": "chapter-ja",
+      "source_pages": [
+        18,
+        19
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 3328.28,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/chapter-ja.png",
+      "png_sha256": "67da03c212abd2b77bdcac1b78a5f9d518cebb88257beb77b36d17f07a129df9"
+    },
+    {
+      "case": "chapter-parallel",
+      "source_pages": [
+        18
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 1280,
+      "height_css_pixels": 1808.56,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/chapter-parallel.png",
+      "png_sha256": "f9a057845e6a90e42994779510a25b7826e0e501210ce8faefdb307813f5cae9"
+    },
+    {
+      "case": "chapter-mobile",
+      "source_pages": [
+        18,
+        19
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 390,
+      "height_css_pixels": 4275.91,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [
+        {
+          "tag": "{http://www.w3.org/2000/svg}svg",
+          "class": "figure-svg",
+          "x": 18.0,
+          "width": 456.1
+        }
+      ],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/chapter-mobile.png",
+      "png_sha256": "d1d0f8bd74a06f36dd5e8333e142dd9df459b8793e47565c351e75362edb1cf7"
+    },
+    {
+      "case": "labels-ja",
+      "source_pages": [
+        24
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1661.49,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/labels-ja.png",
+      "png_sha256": "101cf36972ccb594a8cd47cd2eedee386da40e31ba0fca35633e4b53ebb53989"
+    },
+    {
+      "case": "table-ja",
+      "source_pages": [
+        66
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1530.21,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/table-ja.png",
+      "png_sha256": "b3c9e96b679511959d4810d2495eaf563d08a9d2d8bd4a6c7d3fa3175b7dc52b"
+    },
+    {
+      "case": "table-mobile",
+      "source_pages": [
+        66
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 390,
+      "height_css_pixels": 1744.56,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [
+        {
+          "tag": "{http://www.w3.org/2000/svg}svg",
+          "class": "figure-svg",
+          "x": 18.0,
+          "width": 863.2
+        }
+      ],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/table-mobile.png",
+      "png_sha256": "b47f0a580243ceb331c07da7b5be4826a7815c176377365267dfcd2533ac10d8"
+    },
+    {
+      "case": "extracted-prose",
+      "source_pages": [
+        33
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1537.67,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/extracted-prose.png",
+      "png_sha256": "b60725eb2e7521ceb379421a7888459ae6dc0ed0645aa02a841cace110337bcb"
+    },
+    {
+      "case": "inline-prose",
+      "source_pages": [
+        125,
+        127
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 3278.57,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/inline-prose.png",
+      "png_sha256": "7e3a3b3241d794decb6675c20303afe25bf54dd8c6e12d42b587bd8749b3b6c2"
+    },
+    {
+      "case": "task-characterization",
+      "source_pages": [
+        160
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 2177.36,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/task-characterization.png",
+      "png_sha256": "4f1ee346f250f42f214a258cf5a14f9d2bee1fb6648a507dd180975c48bf6c9d"
+    },
+    {
+      "case": "knowledge-model",
+      "source_pages": [
+        111
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1490.81,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [
+        {
+          "tag": "{http://www.w3.org/2000/svg}svg",
+          "class": "figure-svg",
+          "x": 96.0,
+          "width": 969.8
+        }
+      ],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/knowledge-model.png",
+      "png_sha256": "76bdd8a506ad13ab383962efba67035ace811b46ee93f6a6cffbb4d230f96c5b"
+    },
+    {
+      "case": "inference",
+      "source_pages": [
+        161
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1586.75,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/inference.png",
+      "png_sha256": "ae4c11c6c7a20df81fdc1ee0aa5e170fac6576d3a9b4703eb1fc629be02f0ace"
+    },
+    {
+      "case": "screenshot",
+      "source_pages": [
+        229
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1771.29,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [
+        {
+          "tag": "{http://www.w3.org/2000/svg}svg",
+          "class": "figure-svg",
+          "x": 96.0,
+          "width": 997.3
+        }
+      ],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/screenshot.png",
+      "png_sha256": "9ce9d849fa8b2eefba25c3a1ee8d07dd87d460da4cfe5daf0fdc967f59a5d73c"
+    },
+    {
+      "case": "implementation",
+      "source_pages": [
+        328
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1638.68,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/implementation.png",
+      "png_sha256": "0503b4b9471d45afe2f89fea3fa572f38243b13f0d4393c2fa752eed8df77060"
+    },
+    {
+      "case": "guidelines",
+      "source_pages": [
+        341
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1768.0,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/guidelines.png",
+      "png_sha256": "35a72d267e5aa29c590333e080d7ce8d094e16b84e9c7c521369edc19d93bb30"
+    },
+    {
+      "case": "catalog",
+      "source_pages": [
+        349,
+        350
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 5023.55,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/catalog.png",
+      "png_sha256": "62ad421e7db1668f060b356b745618f052c1c24e17d82261e67acc0f9444833f"
+    },
+    {
+      "case": "advanced",
+      "source_pages": [
+        355
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 2460.25,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/advanced.png",
+      "png_sha256": "fa0c1971c695d5ca80fc70fa09eca04e2030b84834dc38f294030e3809377ab9"
+    },
+    {
+      "case": "notation",
+      "source_pages": [
+        454
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 1402.02,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/notation.png",
+      "png_sha256": "e5670b93657fa24dcf051edaae549fa1326f660053a06ae8d94fb799d9fd2a5f"
+    },
+    {
+      "case": "references",
+      "source_pages": [
+        458,
+        459
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 5896.74,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/references.png",
+      "png_sha256": "1c456f4e18eaa8087e502ad4627d23bf00483508f0a1f69b9f7a4b27e652ddbd"
+    },
+    {
+      "case": "references-continuation",
+      "source_pages": [
+        460,
+        461,
+        462
+      ],
+      "mode": "parallel",
+      "viewport_css_pixels": 960,
+      "height_css_pixels": 12605.8,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/references-continuation.png",
+      "png_sha256": "bbfd0224139ef7bd0d9da4fa5619e03a5ae5aaab190b9491a8e46d4d2ae9e8f1"
+    },
+    {
+      "case": "index",
+      "source_pages": [
+        468
+      ],
+      "mode": "ja",
+      "viewport_css_pixels": 390,
+      "height_css_pixels": 6510.58,
+      "rendered_pages": 1,
+      "unexpected_horizontal_overflow": [],
+      "intentional_figure_scroll_widths": [],
+      "png": "/workspace/scratch/9e35fba136f5/tmp/ja-layout/index.png",
+      "png_sha256": "be721ced387c99962f116fdfde5603ed637497fd7ccb92236620cceb78f82658"
+    }
+  ],
+  "all_cases_without_unexpected_overflow": true,
+  "html_sha256": "a6605b27a830804ca6563396e431c77a16947b72e7514bc717fc2fd321116253",
+  "dom_inventory_sha256": "7c805917da8ba0b1a0052a73f07b9163e3a09eb4cefe32035430dd3d3f596fe6",
+  "status": "PASS"
+}

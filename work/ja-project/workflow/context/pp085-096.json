@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp085-096",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0083-009",
+      "page": 83,
+      "kind": "paragraph",
+      "en": "CommonKADS aims to integrate organization process analysis and information analysis. In many knowledge projects they are very hard to separate anyway. Practical approaches to business process modelling and reengineering are proposed, e.g., in Johansson et al. (1993) and Watson (1994). The latter makes a clear link between thinking on business process reengineering and improvement, and total quality management which is reviewed concisely in Peratec (1994). Currently, most information systems methodologies are very",
+      "continuation_from": null,
+      "continuation_to": "u0084-003"
+    },
+    {
+      "id": "u0084-003",
+      "page": 84,
+      "kind": "paragraph",
+      "en": "limited in their consideration of wider organizational feasibility and benefits aspects. This still even holds for the very recent object-oriented approaches (Eriksson and Penker 1998). One of the very few exceptions is James Martin’s Information Engineering approach (Martin 1990).",
+      "continuation_from": "u0083-009",
+      "continuation_to": null
+    },
+    {
+      "id": "u0084-004",
+      "page": 84,
+      "kind": "paragraph",
+      "en": "In job, task, and workplace analysis, there is, of course, also much existing work relevant to knowledge engineering and management, from the areas of organizational behavior (Harrison 1994), human resource management (Fletcher 1997), and ergonomics (Kirwan and Ainsworth 1992). Ideas and techniques from these areas you will find reflected in the CommonKADS task and agent modelling. All in all, CommonKADS contains a state-of-the-art organization and workplace analysis method, with a special emphasis on the knowledge aspects and on its integration with modern information modelling.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0097-003",
+      "page": 97,
+      "kind": "paragraph",
+      "en": "Guideline 4-3: BE AWARE OF “HIDDEN” KNOWLEDGE Rationale: There is not a straightforward relation between the visibility of knowledge and its importance. This holds especially for “informal” knowledge that everybody takes for granted.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0097-004",
+      "page": 97,
+      "kind": "paragraph",
+      "en": "Guideline 4-4: NEVER RELY ON A SINGLE SOURCE WHEN TRYING TO LINK KNOWL-",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0097-005",
+      "page": 97,
+      "kind": "text_fragment",
+      "en": "EDGE TO AGENTS",
+      "continuation_from": null,
+      "continuation_to": "u0097-006"
+    }
+  ]
+}

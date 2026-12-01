@@ -1,0 +1,279 @@
+{
+  "method": "Independent source SVG ancestry classification; no mutation or browser rendering.",
+  "counts": {
+    "retain_shared_clip": 6,
+    "escape_text_only_clip": 12
+  },
+  "labels": [
+    {
+      "id": "u0059-005",
+      "page": 59,
+      "en": "NO",
+      "ja": "通知（NO）",
+      "clips": [
+        {
+          "reference": "url(#p0059_clip_1)",
+          "contains_shape": true,
+          "shape_descendants": 1,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "retain_shared_clip"
+    },
+    {
+      "id": "u0059-006",
+      "page": 59,
+      "en": "IN",
+      "ja": "受付（IN）",
+      "clips": [
+        {
+          "reference": "url(#p0059_clip_1)",
+          "contains_shape": true,
+          "shape_descendants": 1,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "retain_shared_clip"
+    },
+    {
+      "id": "u0059-007",
+      "page": 59,
+      "en": "DM",
+      "ja": "意思決定（DM）",
+      "clips": [
+        {
+          "reference": "url(#p0059_clip_1)",
+          "contains_shape": true,
+          "shape_descendants": 1,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "retain_shared_clip"
+    },
+    {
+      "id": "u0059-008",
+      "page": 59,
+      "en": "PAY",
+      "ja": "支払（PAY）",
+      "clips": [
+        {
+          "reference": "url(#p0059_clip_1)",
+          "contains_shape": true,
+          "shape_descendants": 1,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "retain_shared_clip"
+    },
+    {
+      "id": "u0059-009",
+      "page": 59,
+      "en": "AR",
+      "ja": "文書保管（AR）",
+      "clips": [
+        {
+          "reference": "url(#p0059_clip_1)",
+          "contains_shape": true,
+          "shape_descendants": 1,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "retain_shared_clip"
+    },
+    {
+      "id": "u0059-010",
+      "page": 59,
+      "en": "REP QC",
+      "ja": "報告（REP）　品質管理（QC）",
+      "clips": [
+        {
+          "reference": "url(#p0059_clip_1)",
+          "contains_shape": true,
+          "shape_descendants": 1,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "retain_shared_clip"
+    },
+    {
+      "id": "u0071-003",
+      "page": 71,
+      "en": "Identify stakeholders and project sponsors",
+      "ja": "利害関係者とプロジェクトのスポンサーを特定する",
+      "clips": [
+        {
+          "reference": "url(#p0071_clip_28)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0071-004",
+      "page": 71,
+      "en": "Develop factory assessment approach",
+      "ja": "工場評価のアプローチを策定する",
+      "clips": [
+        {
+          "reference": "url(#p0071_clip_32)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0071-005",
+      "page": 71,
+      "en": "Interview the stakeholders",
+      "ja": "利害関係者に面接する",
+      "clips": [
+        {
+          "reference": "url(#p0071_clip_30)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0071-006",
+      "page": 71,
+      "en": "Feasibility study results",
+      "ja": "実現可能性調査の結果",
+      "clips": [
+        {
+          "reference": "url(#p0071_clip_35)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0071-007",
+      "page": 71,
+      "en": "Assess factories",
+      "ja": "工場を評価する",
+      "clips": [
+        {
+          "reference": "url(#p0071_clip_34)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0239-003",
+      "page": 239,
+      "en": "A Society of Intelligent Loads: Homebots",
+      "ja": "知的負荷の社会：Homebots",
+      "clips": [
+        {
+          "reference": "url(#p0239_clip_8)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0239-004",
+      "page": 239,
+      "en": "Every load in the system is represented by an intelligent agent (a piece of computer software) that buys and sells power on a computational market.",
+      "ja": "システム内のすべての負荷を、計算市場で電力を売買する知的エージェント（コンピュータソフトウェア）で表す。",
+      "clips": [
+        {
+          "reference": "url(#p0239_clip_6)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0240-003",
+      "page": 240,
+      "en": "Computational Market:",
+      "ja": "計算市場：",
+      "clips": [
+        {
+          "reference": "url(#p0240_clip_2)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0240-004",
+      "page": 240,
+      "en": "bids at an auction",
+      "ja": "オークションでの入札",
+      "clips": [
+        {
+          "reference": "url(#p0240_clip_3)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0409-003",
+      "page": 409,
+      "en": "steam generator",
+      "ja": "蒸気発生器",
+      "clips": [
+        {
+          "reference": "url(#p0409_clip_14)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0410-003",
+      "page": 410,
+      "en": "pow erspectrum neutrondetector",
+      "ja": "中性子検出器のパワースペクトル",
+      "clips": [
+        {
+          "reference": "url(#p0410_clip_2)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    },
+    {
+      "id": "u0410-021",
+      "page": 410,
+      "en": "f (Hz)",
+      "ja": "f（Hz）",
+      "clips": [
+        {
+          "reference": "url(#p0410_clip_36)",
+          "contains_shape": false,
+          "shape_descendants": 0,
+          "ancestor_transform": null
+        }
+      ],
+      "action": "escape_text_only_clip"
+    }
+  ]
+}

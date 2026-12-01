@@ -1,0 +1,2387 @@
+{
+  "packet_id": "pp421-432",
+  "page_start": 421,
+  "page_end": 432,
+  "source_words": 2486,
+  "target_ids": [
+    "u0421-001",
+    "u0421-002",
+    "u0421-003",
+    "u0421-004",
+    "u0421-005",
+    "u0421-006",
+    "u0421-007",
+    "u0421-008",
+    "u0421-009",
+    "u0421-010",
+    "u0421-011",
+    "u0421-012",
+    "u0421-013",
+    "u0421-014",
+    "u0421-015",
+    "u0421-016",
+    "u0421-017",
+    "u0421-018",
+    "u0421-019",
+    "u0421-020",
+    "u0421-021",
+    "u0421-022",
+    "u0421-023",
+    "u0421-024",
+    "u0421-025",
+    "u0421-026",
+    "u0421-027",
+    "u0421-028",
+    "u0421-029",
+    "u0421-030",
+    "u0421-031",
+    "u0421-032",
+    "u0422-001",
+    "u0422-002",
+    "u0422-003",
+    "u0422-004",
+    "u0422-005",
+    "u0422-006",
+    "u0422-007",
+    "u0422-008",
+    "u0422-009",
+    "u0422-010",
+    "u0422-011",
+    "u0422-012",
+    "u0422-013",
+    "u0422-014",
+    "u0422-015",
+    "u0422-016",
+    "u0422-017",
+    "u0422-018",
+    "u0422-019",
+    "u0422-020",
+    "u0422-021",
+    "u0422-022",
+    "u0422-023",
+    "u0422-024",
+    "u0422-025",
+    "u0422-026",
+    "u0422-027",
+    "u0422-028",
+    "u0422-029",
+    "u0422-030",
+    "u0422-031",
+    "u0422-032",
+    "u0422-033",
+    "u0422-034",
+    "u0422-035",
+    "u0422-036",
+    "u0422-037",
+    "u0422-038",
+    "u0422-039",
+    "u0422-040",
+    "u0422-041",
+    "u0422-042",
+    "u0422-043",
+    "u0422-044",
+    "u0422-045",
+    "u0422-046",
+    "u0422-047",
+    "u0422-048",
+    "u0422-049",
+    "u0422-050",
+    "u0422-051",
+    "u0422-052",
+    "u0422-053",
+    "u0422-054",
+    "u0422-055",
+    "u0422-056",
+    "u0422-057",
+    "u0422-058",
+    "u0422-059",
+    "u0422-060",
+    "u0423-001",
+    "u0423-002",
+    "u0423-003",
+    "u0423-004",
+    "u0423-005",
+    "u0423-006",
+    "u0423-007",
+    "u0423-008",
+    "u0423-009",
+    "u0423-010",
+    "u0423-011",
+    "u0423-012",
+    "u0423-013",
+    "u0423-014",
+    "u0423-015",
+    "u0423-016",
+    "u0423-017",
+    "u0423-018",
+    "u0423-019",
+    "u0423-020",
+    "u0423-021",
+    "u0423-022",
+    "u0423-023",
+    "u0423-024",
+    "u0423-025",
+    "u0423-026",
+    "u0423-027",
+    "u0423-028",
+    "u0423-029",
+    "u0423-030",
+    "u0423-031",
+    "u0423-032",
+    "u0423-033",
+    "u0424-001",
+    "u0424-002",
+    "u0424-003",
+    "u0424-004",
+    "u0424-005",
+    "u0424-006",
+    "u0424-007",
+    "u0424-008",
+    "u0424-009",
+    "u0424-010",
+    "u0424-011",
+    "u0424-012",
+    "u0425-001",
+    "u0425-002",
+    "u0425-003",
+    "u0425-004",
+    "u0425-005",
+    "u0425-006",
+    "u0425-007",
+    "u0425-008",
+    "u0425-009",
+    "u0425-010",
+    "u0425-011",
+    "u0426-001",
+    "u0426-002",
+    "u0426-003",
+    "u0426-004",
+    "u0426-005",
+    "u0426-006",
+    "u0426-007",
+    "u0426-008",
+    "u0427-001",
+    "u0427-002",
+    "u0427-003",
+    "u0427-004",
+    "u0427-005",
+    "u0427-006",
+    "u0427-007",
+    "u0427-008",
+    "u0427-009",
+    "u0427-010",
+    "u0428-001",
+    "u0428-002",
+    "u0428-003",
+    "u0428-004",
+    "u0428-005",
+    "u0428-006",
+    "u0428-007",
+    "u0428-008",
+    "u0428-009",
+    "u0428-010",
+    "u0428-011",
+    "u0428-012",
+    "u0428-013",
+    "u0428-014",
+    "u0428-015",
+    "u0428-016",
+    "u0428-017",
+    "u0428-018",
+    "u0428-019",
+    "u0428-020",
+    "u0428-021",
+    "u0428-022",
+    "u0428-023",
+    "u0428-024",
+    "u0428-025",
+    "u0428-026",
+    "u0428-027",
+    "u0428-028",
+    "u0429-001",
+    "u0429-002",
+    "u0429-003",
+    "u0429-004",
+    "u0429-005",
+    "u0429-006",
+    "u0429-007",
+    "u0429-008",
+    "u0429-009",
+    "u0429-010",
+    "u0429-011",
+    "u0430-001",
+    "u0430-002",
+    "u0430-003",
+    "u0430-004",
+    "u0430-005",
+    "u0430-006",
+    "u0430-007",
+    "u0430-008",
+    "u0430-009",
+    "u0431-001",
+    "u0431-002",
+    "u0431-003",
+    "u0431-004",
+    "u0431-005",
+    "u0431-006",
+    "u0431-007",
+    "u0431-008",
+    "u0431-009",
+    "u0431-010",
+    "u0432-001",
+    "u0432-002",
+    "u0432-003",
+    "u0432-004",
+    "u0432-005",
+    "u0432-006",
+    "u0432-007",
+    "u0432-008",
+    "u0432-009",
+    "u0432-010",
+    "u0432-011",
+    "u0432-012",
+    "u0432-013",
+    "u0432-014",
+    "u0432-015",
+    "u0432-016",
+    "u0432-017",
+    "u0432-018",
+    "u0432-019",
+    "u0432-020",
+    "u0432-021",
+    "u0432-022",
+    "u0432-023",
+    "u0432-024",
+    "u0432-025",
+    "u0432-026",
+    "u0432-027",
+    "u0432-028",
+    "u0432-029",
+    "u0432-030",
+    "u0432-031",
+    "u0432-032",
+    "u0432-033",
+    "u0432-034",
+    "u0432-035",
+    "u0432-036",
+    "u0432-037"
+  ],
+  "context_before": [
+    {
+      "id": "u0420-009",
+      "page": 420,
+      "en": "CONCEPT ’Monster of Loch Ness’;\n...\nEND CONCEPT ’Monster of Loch Ness’;",
+      "context_only": true
+    },
+    {
+      "id": "u0420-010",
+      "page": 420,
+      "en": "What a name refers to is suggested by the convention Construct-name, where Construct is the type of thing the name denotes. The CML parser will take this rather literally, if the parser encounters a Concept-name, it will create a concept of the given name if it did not already exist.",
+      "context_only": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u0421-001",
+      "page": 421,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0421-002",
+      "page": 421,
+      "kind": "page_number",
+      "en": "404",
+      "en_sha256": "6b3c238ebcf1f3c07cf0e556faa82c6b8fe96840ff4b6b7e9962a2d855843a0b",
+      "protected": true
+    },
+    {
+      "id": "u0421-003",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "X ::= Y",
+      "en_sha256": "74f7722d42ca761c0b0c41c27d6e06fd94a6c060a7657f1aa55ea63c781cf20a",
+      "protected": false
+    },
+    {
+      "id": "u0421-004",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "The syntax of X (a nonterminal) is defined by Y.",
+      "en_sha256": "18950e7f1b8d22f897315003a7dc5d0f0889134135f596241d4bc86922652f14",
+      "protected": false
+    },
+    {
+      "id": "u0421-005",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "[ X ]",
+      "en_sha256": "8e2c8e52dc76bf5ed51a30672ecb21755fb0264f24cb2fa53624688b71adbddf",
+      "protected": false
+    },
+    {
+      "id": "u0421-006",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Zero or one occurrence of X.",
+      "en_sha256": "a8991b1d19923cc3b90ad45504b92ce47b4a9f9d5100d9f1c094684c4d90fdc6",
+      "protected": false
+    },
+    {
+      "id": "u0421-007",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "X*",
+      "en_sha256": "467c973a41ac639f0f96c23f14030301be89336ff794bc13ca4bed9eb2278fda",
+      "protected": false
+    },
+    {
+      "id": "u0421-008",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Zero or more occurrences of X.",
+      "en_sha256": "72772f914e897a7fe1516ae70652da0cf82b4d10f03b42baa41a8dbf24040415",
+      "protected": false
+    },
+    {
+      "id": "u0421-009",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "X+",
+      "en_sha256": "0880c9f34902a01725391c3d6db1d9b7029040bb73be99bb3bff4a736a1dcf8b",
+      "protected": false
+    },
+    {
+      "id": "u0421-010",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "One or more occurrences of X.",
+      "en_sha256": "6c0d89af1c9397300300355a74680e9c9891ee8e386bdae03cfc9a6e0fef4b32",
+      "protected": false
+    },
+    {
+      "id": "u0421-011",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "X Y ...",
+      "en_sha256": "8c94568404590a2dc9892079db81b9e398917605b33cf0e493bb838f070a4638",
+      "protected": false
+    },
+    {
+      "id": "u0421-012",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "One or more occurrences of X separated by Y. This construct is mainly used to abbreviate comma-separated lists. For example, “Name, ...” is short for “Name ⟨, Name ⟩*”.",
+      "en_sha256": "225b21223650595403974420568fb17413f86ee54e6e6350c95048b3b0e81678",
+      "protected": false
+    },
+    {
+      "id": "u0421-013",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "X | Y",
+      "en_sha256": "1c99fa38a0830def8dcf111f826c514fc897f541e7869934faef3f5268c1bffd",
+      "protected": false
+    },
+    {
+      "id": "u0421-014",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "One of X or Y (exclusive or).",
+      "en_sha256": "c98072b258a244172f24e446d5bed177dc1a0c17fc1340657b2ee6e2b4550875",
+      "protected": false
+    },
+    {
+      "id": "u0421-015",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "⟨ X ⟩",
+      "en_sha256": "2f430a0d5175a294b14da8881a770573a1c11a4c1a77b3a57a8ad48e1d467263",
+      "protected": false
+    },
+    {
+      "id": "u0421-016",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Grouping construct for specifying the scope of operators.",
+      "en_sha256": "80f8e2e3cf0b216265a67ac87fbfb3140ea03135646526d63e3f116d77761376",
+      "protected": false
+    },
+    {
+      "id": "u0421-017",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "symbol",
+      "en_sha256": "b76a7ca153c24671658335bbd08946350ffc621fa1c516e7123095d4ffd5c581",
+      "protected": false
+    },
+    {
+      "id": "u0421-018",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Bold: predefined terminal symbols of the language. In the syntax definition these symbols are given in lowercase. In a CML file they must be given in uppercase.",
+      "en_sha256": "4960f70f56642c00971024fcc4ce85f747660345829121bfae40e4c6204f6147",
+      "protected": false
+    },
+    {
+      "id": "u0421-019",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Symbol",
+      "en_sha256": "ba0e4afa93400b805dfcc4b9e6aef549269946e2d1af5ababfc3a73c67912d89",
+      "protected": false
+    },
+    {
+      "id": "u0421-020",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Capitalized: user-defined terminal symbols of the language.",
+      "en_sha256": "a80c61e91fdb518ba6f118a198296a5e11bb45e7612e28d658afbaef280a0a7c",
+      "protected": false
+    },
+    {
+      "id": "u0421-021",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "symbol",
+      "en_sha256": "b76a7ca153c24671658335bbd08946350ffc621fa1c516e7123095d4ffd5c581",
+      "protected": false
+    },
+    {
+      "id": "u0421-022",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Lowercase: nonterminal symbols.",
+      "en_sha256": "e44b349ba10060d8cb082f9a7ca697bed81705acd1d9d18c9268e50c83dd3ed9",
+      "protected": false
+    },
+    {
+      "id": "u0421-023",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "”Text”",
+      "en_sha256": "70c0ccf79ba8570de8faee358360386b7fd046a6e603f961b9891a280d300fae",
+      "protected": false
+    },
+    {
+      "id": "u0421-024",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Arbitrary text between double quotes. A double quote inside the text can be escaped with a backslash.",
+      "en_sha256": "ca2724cb0d1e20977b009e12a13ddc6740470f6d4f8f520392849326e986bbc5",
+      "protected": false
+    },
+    {
+      "id": "u0421-025",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "‘X’",
+      "en_sha256": "7a058baf568900fec460c5969aa371b37f721041a4935ba6fcfd16f8e756913d",
+      "protected": false
+    },
+    {
+      "id": "u0421-026",
+      "page": 421,
+      "kind": "figure_label",
+      "en": "Escapes the operator symbol (e.g., *) and denotes the literal X.",
+      "en_sha256": "7b3cc4cee077b77e15ab7597ee784912fc9e03c2d6f907873d0be2b732d36515",
+      "protected": false
+    },
+    {
+      "id": "u0421-027",
+      "page": 421,
+      "kind": "caption",
+      "en": "Table A.1 Conventions for syntax specification.",
+      "en_sha256": "14efb777880820acadaf7de6674bc70b72c6b2b89ac2c90d0d5484135be90f86",
+      "protected": false
+    },
+    {
+      "id": "u0421-028",
+      "page": 421,
+      "kind": "paragraph",
+      "en": "Hyphens, underbars, and spaces The ASCII character set has given us two symbols that are used interchangeably: the hyphen and the underbar. Some languages allow a hyphen in a name (e.g., Lisp), whereas others disallow it (e.g., C). CML allows both characters as it is language in which one may want to denote concepts which already have an established notation (e.g., hole-in-1). Users of CML are advised to use the notation of a concept as it appears in (public) sources. In general, the consequence is to use hyphens and spaces rather than underbars. To avoid practical problems when CML is translated into other languages, the CML parser has several options through which hyphens and spaces can be converted to underbars automatically.",
+      "en_sha256": "8c28d51cb50b8f45d358e10aa1c0b10facf7d50dacc7f879a9cde9f090b360d5",
+      "protected": false
+    },
+    {
+      "id": "u0421-029",
+      "page": 421,
+      "kind": "heading",
+      "en": "A.1.3 Operators in Expressions",
+      "en_sha256": "2a516b3e6d4488fdaa7bdc3a68980cacfbf7c9de0c2037e39aa1f124ecf22a31",
+      "protected": false
+    },
+    {
+      "id": "u0421-030",
+      "page": 421,
+      "kind": "paragraph",
+      "en": "Table A.2 lists the operators that can be used in expressions. Note that the operator for equality is == (and not =). The main entry point in the syntax for expressions is equation (Section A.2.10, p. 417). Operators are listed in order of increasing precedence. Operators of equal precedence are grouped between horizontal rules. Note that a hyphen may be used in names and is also an operator. White space around hyphens intended as a minus sign may thus be necessary.",
+      "en_sha256": "56d01e13093c2206d6a298bacd49cbf31a5c67542adc5daa343cde1e3a0b11ab",
+      "protected": false
+    },
+    {
+      "id": "u0421-031",
+      "page": 421,
+      "kind": "code",
+      "en": "CONCEPT vehicle;\nATTRIBUTES:\nno-of-wheels: INTEGER;",
+      "en_sha256": "c179d21ebae7b3a215458d665ac351a381cd7077c1e9c3c8d51e232ccf014f4e",
+      "protected": true
+    },
+    {
+      "id": "u0421-032",
+      "page": 421,
+      "kind": "code",
+      "en": "AXIOMS:\nno-of-wheels > 3;",
+      "en_sha256": "2354928d1c1d3a8f0edaa678849a4ab5cb99ffaa93d94ce188c5c94b71720e70",
+      "protected": true
+    },
+    {
+      "id": "u0422-001",
+      "page": 422,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0422-002",
+      "page": 422,
+      "kind": "page_number",
+      "en": "405",
+      "en_sha256": "a73b320dc0d3a57c03f897eb28ca91e623c5ee635db59476ba3178c90b94019f",
+      "protected": true
+    },
+    {
+      "id": "u0422-003",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Operator",
+      "en_sha256": "291101a07fe980e93b900ae85c9eb824f9e7e93d0d754be7440b9386b615cad7",
+      "protected": false
+    },
+    {
+      "id": "u0422-004",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Description",
+      "en_sha256": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+      "protected": false
+    },
+    {
+      "id": "u0422-005",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Equivalence (mathematics)",
+      "en_sha256": "388a7507b023099b1d4d00accec73ee87e364381293dd734fa14adcd78d625bd",
+      "protected": false
+    },
+    {
+      "id": "u0422-006",
+      "page": 422,
+      "kind": "code",
+      "en": "=",
+      "en_sha256": "380918b946a526640a40df5dced6516794f3d97bbd9e6bb553d037c4439f31c3",
+      "protected": true
+    },
+    {
+      "id": "u0422-007",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Assignment (programming)",
+      "en_sha256": "2e86bf7fbeee92c96422621453a00a7ba4fe8725b0bfee53d64b7e8bf0669175",
+      "protected": false
+    },
+    {
+      "id": "u0422-008",
+      "page": 422,
+      "kind": "code",
+      "en": ":=",
+      "en_sha256": "2c4e68664fd393928e6368e344947440e7fd7fe1b8a6a5a51bb48b6562f6459a",
+      "protected": true
+    },
+    {
+      "id": "u0422-009",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Less than (comparison)",
+      "en_sha256": "a89c7f2354a9cf1ce74619dc9706eda463c045609d6be43b3416f7061ce0eb72",
+      "protected": false
+    },
+    {
+      "id": "u0422-010",
+      "page": 422,
+      "kind": "code",
+      "en": "<",
+      "en_sha256": "dabd3aff769f07eb2965401eb029974ebba3407afd02b26ddb564ea5f8efae72",
+      "protected": true
+    },
+    {
+      "id": "u0422-011",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Less than or equal to (comparison)",
+      "en_sha256": "908818ab84285afaa9bd9891ae5357239e6425a9d211e641aecef2ff809bb84a",
+      "protected": false
+    },
+    {
+      "id": "u0422-012",
+      "page": 422,
+      "kind": "code",
+      "en": "<=",
+      "en_sha256": "b60080dc8b8982d2a2bff6f8f3715c1939614dc553cd223ef21832b88c815866",
+      "protected": true
+    },
+    {
+      "id": "u0422-013",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "More than (comparison)",
+      "en_sha256": "8bdd036a6d62cf94626fd9ea5200338cf37e58ad94d8acbfbe19014fdd218fef",
+      "protected": false
+    },
+    {
+      "id": "u0422-014",
+      "page": 422,
+      "kind": "code",
+      "en": ">",
+      "en_sha256": "62b67e1f685b7fef51102005dddd27774be3fee38c42965c53aab035d0b6b221",
+      "protected": true
+    },
+    {
+      "id": "u0422-015",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "More than or equal to (comparison)",
+      "en_sha256": "d24ecd0197da0cb468a9962a4a90ffd7359c013be61027252a8fabe124dd9519",
+      "protected": false
+    },
+    {
+      "id": "u0422-016",
+      "page": 422,
+      "kind": "code",
+      "en": ">=",
+      "en_sha256": "92a00d7d91da9f0f06c3f218c49c9b98323469962b291365b85d3c16b6b7f95f",
+      "protected": true
+    },
+    {
+      "id": "u0422-017",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Equal to (comparison)",
+      "en_sha256": "ada57657c96d45b78267bd619c8b03013bdb81721c9752606fbb973e75e8ff16",
+      "protected": false
+    },
+    {
+      "id": "u0422-018",
+      "page": 422,
+      "kind": "code",
+      "en": "==",
+      "en_sha256": "f16474a9900a44186e87098f5fcb153a1fab2e401e1a6db587168b204761b276",
+      "protected": true
+    },
+    {
+      "id": "u0422-019",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Not equal to (comparison)",
+      "en_sha256": "2d1619001a61a370e2b03f4ed0486fb37a280227aafa8484d991a6df6aa7adfd",
+      "protected": false
+    },
+    {
+      "id": "u0422-020",
+      "page": 422,
+      "kind": "code",
+      "en": "!=",
+      "en_sha256": "c10987bd7cf853f6ea92ddac1b6c95fa830e3aee160cc5d4ba2fea3743be1aa2",
+      "protected": true
+    },
+    {
+      "id": "u0422-021",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Implication (logical)",
+      "en_sha256": "00a27044b7461b5686c27b7ea04661fe64ff07aa86dfc467486402300dc433c0",
+      "protected": false
+    },
+    {
+      "id": "u0422-022",
+      "page": 422,
+      "kind": "code",
+      "en": "->",
+      "en_sha256": "71b37b9a8a57b848ece344578aae47e20d4a7adef967e33f39e69aeb231340fd",
+      "protected": true
+    },
+    {
+      "id": "u0422-023",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Inverse implication (logical)",
+      "en_sha256": "db1c45bca3e9854719eab07b343e72299f3422207489a76343db0ae277818fa5",
+      "protected": false
+    },
+    {
+      "id": "u0422-024",
+      "page": 422,
+      "kind": "code",
+      "en": "<-",
+      "en_sha256": "4b305dbe4d59ed228a5597bf1a6bcce153308657bc63832b5cc11e3227c810b8",
+      "protected": true
+    },
+    {
+      "id": "u0422-025",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Double implication (logical)",
+      "en_sha256": "f220535ee89ae3c4c5add71f3e9bc071b8377bd76bd42a8c183f186e5bb0a8f4",
+      "protected": false
+    },
+    {
+      "id": "u0422-026",
+      "page": 422,
+      "kind": "code",
+      "en": "<->",
+      "en_sha256": "0c65e8970e9213a7444759a52fc82967c179ad211c5b7e936bb54c4b30e05745",
+      "protected": true
+    },
+    {
+      "id": "u0422-027",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Conjunction (logical)",
+      "en_sha256": "4fb2df107b606678c93769fc5fd22c7d58d5e26342819b74970560fa022b9ac6",
+      "protected": false
+    },
+    {
+      "id": "u0422-028",
+      "page": 422,
+      "kind": "code",
+      "en": "AND",
+      "en_sha256": "bd972cc4f15d8c175061381ba53c0b85cfb33c09637e55c2cf97721fbd1b3645",
+      "protected": true
+    },
+    {
+      "id": "u0422-029",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Disjunction (logical)",
+      "en_sha256": "27ab45be0e1fdd2b07c9b3256fa4aafa6ef6d79315f4ce95107fd34904751c7c",
+      "protected": false
+    },
+    {
+      "id": "u0422-030",
+      "page": 422,
+      "kind": "code",
+      "en": "OR",
+      "en_sha256": "829e5b28af38ab3379fd0b4f3fd4f2f161326bb38dfeaf83bc97d08f60f84c88",
+      "protected": true
+    },
+    {
+      "id": "u0422-031",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Choice (logical)",
+      "en_sha256": "4e7b1bd71db1710f233ce8c7eafe70ac55b103e5bdf386711a2c366e44132c7f",
+      "protected": false
+    },
+    {
+      "id": "u0422-032",
+      "page": 422,
+      "kind": "code",
+      "en": "XOR",
+      "en_sha256": "a275a3e7dd3d2f90dae0ef8fd049bea71aec464d87f66791100beaf633ac6d7d",
+      "protected": true
+    },
+    {
+      "id": "u0422-033",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Addition (arithmetic)",
+      "en_sha256": "d308939f2d4dabaf36db9cebcfcbf0031a4c4132952844b110d32ed21583edbf",
+      "protected": false
+    },
+    {
+      "id": "u0422-034",
+      "page": 422,
+      "kind": "code",
+      "en": "+",
+      "en_sha256": "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+      "protected": true
+    },
+    {
+      "id": "u0422-035",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Subtraction (arithmetic)",
+      "en_sha256": "4dff9ae7668289bc141cf4893678c78accdaae0c4fd25f94144e1a921d7db0fd",
+      "protected": false
+    },
+    {
+      "id": "u0422-036",
+      "page": 422,
+      "kind": "code",
+      "en": "-",
+      "en_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+      "protected": true
+    },
+    {
+      "id": "u0422-037",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Multiplication (arithmetic)",
+      "en_sha256": "c7bd88c6582f4fa6a6d3d10ae51ac31e171f1da7b05e1951df6102022ad1c989",
+      "protected": false
+    },
+    {
+      "id": "u0422-038",
+      "page": 422,
+      "kind": "code",
+      "en": "*",
+      "en_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "protected": true
+    },
+    {
+      "id": "u0422-039",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Division (arithmetic)",
+      "en_sha256": "6f57e36b1703565f6f67ff4e7d1e5aeccd7eb9b74a2ab748248ac7f358acd41b",
+      "protected": false
+    },
+    {
+      "id": "u0422-040",
+      "page": 422,
+      "kind": "code",
+      "en": "/",
+      "en_sha256": "8a5edab282632443219e051e4ade2d1d5bbc671c781051bf1437897cbdfea0f1",
+      "protected": true
+    },
+    {
+      "id": "u0422-041",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Exponentiation (arithmetic)",
+      "en_sha256": "1b063b80681bb8d2b58c1a99d491e863c110ca8af147f50376af848bcbe6818a",
+      "protected": false
+    },
+    {
+      "id": "u0422-042",
+      "page": 422,
+      "kind": "code",
+      "en": "**",
+      "en_sha256": "983987033f0e117011e531dc33ad9bb15290bba41a414d830fb5cbdbcda2ff17",
+      "protected": true
+    },
+    {
+      "id": "u0422-043",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Negation (arithmetic)",
+      "en_sha256": "77820ca0acd129b30b4953b2e11566802c39ee5e846c6e5fcc1c6452e131330a",
+      "protected": false
+    },
+    {
+      "id": "u0422-044",
+      "page": 422,
+      "kind": "code",
+      "en": "-",
+      "en_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+      "protected": true
+    },
+    {
+      "id": "u0422-045",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Negation (logical)",
+      "en_sha256": "68c6b5d0bb9c66457f4174fe8399f1a0d6200c7a28340074bb448de0e7205e2c",
+      "protected": false
+    },
+    {
+      "id": "u0422-046",
+      "page": 422,
+      "kind": "code",
+      "en": "NOT",
+      "en_sha256": "8be3365cabaa6a0f90d2e64f03fa78268c135fe0b0758b576b447e9b2068d75d",
+      "protected": true
+    },
+    {
+      "id": "u0422-047",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Dereference (programming)",
+      "en_sha256": "861a8d408ca4494b8e34e7b34b4a96f047aa69ceda71f677b9040bc9d5848a1e",
+      "protected": false
+    },
+    {
+      "id": "u0422-048",
+      "page": 422,
+      "kind": "code",
+      "en": ".",
+      "en_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+      "protected": true
+    },
+    {
+      "id": "u0422-049",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Derivative (mathematics)",
+      "en_sha256": "8940c6ebd3a671bbd676e4a649d9725205b4b1b0bde84afc01d9ec507e868e1c",
+      "protected": false
+    },
+    {
+      "id": "u0422-050",
+      "page": 422,
+      "kind": "code",
+      "en": "‘",
+      "en_sha256": "ba29466502cd10866097bea469d1f99cd94cf150a3b719986b8d8ae6908dea3c",
+      "protected": true
+    },
+    {
+      "id": "u0422-051",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Grouping",
+      "en_sha256": "b3c6e63fa9679a23c1d76910f6fc574d71dcd6ffb6079b757a4a9d8c85398e86",
+      "protected": false
+    },
+    {
+      "id": "u0422-052",
+      "page": 422,
+      "kind": "code",
+      "en": "( ...\n)",
+      "en_sha256": "25734b8f1f35fb3dbdbb92163277a9600bef4a70319bc20772eec48c85ad3699",
+      "protected": true
+    },
+    {
+      "id": "u0422-053",
+      "page": 422,
+      "kind": "figure_label",
+      "en": "Subscript",
+      "en_sha256": "cd512a33cc6f1c1a36fbee92a2d32e017bf5d84691a8a99dc5d00396178f8dff",
+      "protected": false
+    },
+    {
+      "id": "u0422-054",
+      "page": 422,
+      "kind": "code",
+      "en": "[ ...\n]",
+      "en_sha256": "04a0db7ed47eee60f0b1b4ed07d3cc515e98d382802a42e5ed69de8090ccdc64",
+      "protected": true
+    },
+    {
+      "id": "u0422-055",
+      "page": 422,
+      "kind": "caption",
+      "en": "Table A.2 List of expression operators.",
+      "en_sha256": "bb15f0ea1cb97e1dd10cfd21693778fc42a72703aa7bef7b6b7c99153fc74183",
+      "protected": false
+    },
+    {
+      "id": "u0422-056",
+      "page": 422,
+      "kind": "heading",
+      "en": "A.2 Language Syntax",
+      "en_sha256": "5a8a954636322360a93479ac7e3da2026a7df051617370de3264e6880d5434da",
+      "protected": false
+    },
+    {
+      "id": "u0422-057",
+      "page": 422,
+      "kind": "heading",
+      "en": "A.2.1 Synonyms",
+      "en_sha256": "96ec5f2e3223071dac481032ef57f0cb175935bdb218abf76299e092802d6a0b",
+      "protected": false
+    },
+    {
+      "id": "u0422-058",
+      "page": 422,
+      "kind": "paragraph",
+      "en": "Table Table A.3 lists the synonyms of terms used in the CML syntax specification. The term in the left column is used in this document, the term(s) in the right column give synonyms used in previous versions of CML and are still accepted by the CML parser.",
+      "en_sha256": "ece8f5fe6852be862f9adf4ad8a142bdf54d3f72ade820e19a482cfe5b1ae8ff",
+      "protected": false
+    },
+    {
+      "id": "u0422-059",
+      "page": 422,
+      "kind": "heading",
+      "en": "A.2.2 Knowledge Model",
+      "en_sha256": "1bdae1844f724dbe194b5acc836b8ebdc9002e68e60e87e8b0b75d3bbc879ad3",
+      "protected": false
+    },
+    {
+      "id": "u0422-060",
+      "page": 422,
+      "kind": "text_fragment",
+      "en": "knowledge-model::= knowledge-model Knowledge-model ; [ terminology ] domain-knowledge inference-knowledge task-knowledge [ psm-knowledge ] end knowledge-model [ Knowledge-model ; ] .",
+      "en_sha256": "6d11869edc17e1c90fcd1c70237675a26c84b9aeca7d860d9867718132475ed7",
+      "protected": false
+    },
+    {
+      "id": "u0423-001",
+      "page": 423,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0423-002",
+      "page": 423,
+      "kind": "page_number",
+      "en": "406",
+      "en_sha256": "f64f410744d9470ffe2d6b9ee6f042cdffcc42a745d2568146e8782ea828ff48",
+      "protected": true
+    },
+    {
+      "id": "u0423-003",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "Old version (still valid)",
+      "en_sha256": "e1b7f020306985e7f5f9b2aa5573f9d5c678465ae57fa2be883639b912597752",
+      "protected": false
+    },
+    {
+      "id": "u0423-004",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "Term",
+      "en_sha256": "c6f3bfd45614178abb5730fa5acd9aa446f914c4ebfea3574dd281b19d437f07",
+      "protected": false
+    },
+    {
+      "id": "u0423-005",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "attributes",
+      "en_sha256": "f1b4db36f908e557e2321176b6d345f5a700d4fba979381605327fdc1c8adbf7",
+      "protected": false
+    },
+    {
+      "id": "u0423-006",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "properties",
+      "en_sha256": "96adb92452863058fa1616efcc89c6e7c92a0c49148dfbd3e127ce829a45406e",
+      "protected": false
+    },
+    {
+      "id": "u0423-007",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "domain-schema",
+      "en_sha256": "34c4eb685ef1248290b507f2c9b2581ebed60ecfbe311032cdbd053ed2c06f11",
+      "protected": false
+    },
+    {
+      "id": "u0423-008",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "ontology, domain-knowledge-schema",
+      "en_sha256": "e3c8c194e302399605cfed35d7abf3fc3fe3aa98159ca377e26773d23c3911af",
+      "protected": false
+    },
+    {
+      "id": "u0423-009",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "knowledge-base",
+      "en_sha256": "e6684f6c66b56af3aee16ee130769ce8e3faa4e8aa23c55e3693e8bfd31d0ec2",
+      "protected": false
+    },
+    {
+      "id": "u0423-010",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "domain-model",
+      "en_sha256": "48f36c45d592c849f327c884c7b0729b942056c5f3a7f3ca0df3f0796711dae9",
+      "protected": false
+    },
+    {
+      "id": "u0423-011",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "knowledge-model",
+      "en_sha256": "b1aa0550b8668ae83ae0809c1083d0d848efa587aaccac1c60eedbf9034f9d36",
+      "protected": false
+    },
+    {
+      "id": "u0423-012",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "expertise-model",
+      "en_sha256": "9f971763cb817cf8e96db5fe0c3109b9a4e71b039bb41517ed01ce9b7a32be6c",
+      "protected": false
+    },
+    {
+      "id": "u0423-013",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "list-of",
+      "en_sha256": "f843eea06ae00a43372310e4a740f0f928ffae5764b4f68c7f984233ded43f23",
+      "protected": false
+    },
+    {
+      "id": "u0423-014",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "listof, list",
+      "en_sha256": "93fadb958d9a63599e7f3c8f3d638986b9e8c9bbf9cee4e04f729caf207a296f",
+      "protected": false
+    },
+    {
+      "id": "u0423-015",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "rule-type",
+      "en_sha256": "184ea41b471eea441f10563dbb7b1b608ee88078d939303415889343741a3ea8",
+      "protected": false
+    },
+    {
+      "id": "u0423-016",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "rule-schema",
+      "en_sha256": "60e0200a22172d6b1534de34b0ae3fd1e6f68a8ec5565a0d1e103eb9c15a5946",
+      "protected": false
+    },
+    {
+      "id": "u0423-017",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "set-of",
+      "en_sha256": "fbb2eb069090d6bf60d9cc6469254866d8f7f972f217b14ccb43831341d96822",
+      "protected": false
+    },
+    {
+      "id": "u0423-018",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "setof, set",
+      "en_sha256": "959d34fca484f0e15a82e0bb96f68cd9eea087733b523ea6a446dce291cb823f",
+      "protected": false
+    },
+    {
+      "id": "u0423-019",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "specification",
+      "en_sha256": "83ae2f5a38db4ea1ec02e0210a84469fdc50dafe1b6a08a6d0904027baf6f32e",
+      "protected": false
+    },
+    {
+      "id": "u0423-020",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "spec",
+      "en_sha256": "d4f02eaafd1a9e9de7d10972ca8e47fa7a985825c3c9c1e249c72683cb3e4f19",
+      "protected": false
+    },
+    {
+      "id": "u0423-021",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "use",
+      "en_sha256": "a3b142af6e97cfc3bb23e409ab83467af7d16ded7dc0632be6a6a9023e49ce8b",
+      "protected": false
+    },
+    {
+      "id": "u0423-022",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "uses, import",
+      "en_sha256": "bd4feafe6bd90394404a8b653b3077f563b4236506896f7aa0316242b404da7f",
+      "protected": false
+    },
+    {
+      "id": "u0423-023",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "value-specification",
+      "en_sha256": "9901f3a79484a4f8f5aa3e36717147e44b1a063e3d23ed9b0f27a60b112dc8c2",
+      "protected": false
+    },
+    {
+      "id": "u0423-024",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "value-spec",
+      "en_sha256": "53bffd05434ce5d3c13155eb00b85736a7e3b31ee21ee8fed5283729b2c366c9",
+      "protected": false
+    },
+    {
+      "id": "u0423-025",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "value-type",
+      "en_sha256": "bec06b2002c9ef2842be0d2667888bff87cc0cf032dc4c05c96dbcab0ba87889",
+      "protected": false
+    },
+    {
+      "id": "u0423-026",
+      "page": 423,
+      "kind": "figure_label",
+      "en": "value-set",
+      "en_sha256": "40a063a817a59096cee9d563403782a3f148219c2d11d8c4aed1b43f587c5e8f",
+      "protected": false
+    },
+    {
+      "id": "u0423-027",
+      "page": 423,
+      "kind": "caption",
+      "en": "Table A.3 Synonyms of language terms.",
+      "en_sha256": "2caa2f0910809e87ce835d595c55fe20fae22cd314064388735bf66687eea069",
+      "protected": false
+    },
+    {
+      "id": "u0423-028",
+      "page": 423,
+      "kind": "paragraph",
+      "en": "It is usual for psm knowledge to be defined separately, for example as part of a library of PSMs.",
+      "en_sha256": "c67e949602cc679327bee59e3d97ce9ec4de52ba659c556b068b7ab5df555cd4",
+      "protected": false
+    },
+    {
+      "id": "u0423-029",
+      "page": 423,
+      "kind": "heading",
+      "en": "A.2.3 Domain Knowledge",
+      "en_sha256": "3ae3980c00baa0743eeae86e3078d3ee7fe29997f23d354bb12178dc2e102ba0",
+      "protected": false
+    },
+    {
+      "id": "u0423-030",
+      "page": 423,
+      "kind": "text_fragment",
+      "en": "domain-knowledge::= domain-knowledge Domain-knowledge ; [ terminology ] ⟨ domain-schema | ontology-mapping | knowledge-base ⟩ * end domain-knowledge [ Domain-knowledge ; ] .",
+      "en_sha256": "e5c1c2932e1b1975755a8e611b9a807c16a50e1c8c1a6ed383c6a35b59821381",
+      "protected": false
+    },
+    {
+      "id": "u0423-031",
+      "page": 423,
+      "kind": "paragraph",
+      "en": "Domain Schema",
+      "en_sha256": "b929f505f833a57135bf9690894b9e73eb6fe251a64217eb99f8d4e2967a8fa3",
+      "protected": false
+    },
+    {
+      "id": "u0423-032",
+      "page": 423,
+      "kind": "paragraph",
+      "en": "A domain-schema is defined through the specification of types or constructs. CML provides several representational primitives: concept (Section A.2.3, p. 407), relation (Section A.2.3, p. 409), and rule-type (Section A.2.3, p. 408). The keyword definitions, to introduce the constructs defined in the schema, is no longer required.",
+      "en_sha256": "dc9c87fccdc02e60d145585064d0ca7a81a4574eb1f7811237531c8b8640ab90",
+      "protected": false
+    },
+    {
+      "id": "u0423-033",
+      "page": 423,
+      "kind": "text_fragment",
+      "en": "domain-schema::= domain-schema Domain-schema ; [ terminology ] [ use : use-construct , ... ; ] [ definitions : ] domain-construct* end domain-schema [ Domain-schema ; ] . use-construct::= Domain-schema | Construct from Domain-schema . domain-construct::= binary-relation | concept | mathematical-model | relation | rule-type | value-type .",
+      "en_sha256": "839ee11223e1a5edfb003256be09aca79c6fd3bfff009c7c4fb5cf4d73225e7c",
+      "protected": false
+    },
+    {
+      "id": "u0424-001",
+      "page": 424,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0424-002",
+      "page": 424,
+      "kind": "page_number",
+      "en": "407",
+      "en_sha256": "a5abb1500bdeaef41e2edd598c015edfaa46793051b82d7da60a70efbf786da4",
+      "protected": true
+    },
+    {
+      "id": "u0424-003",
+      "page": 424,
+      "kind": "paragraph",
+      "en": "Concept",
+      "en_sha256": "54287be80625eb6dcacb590762cf62c48e4b53407439e12463d75df68607d715",
+      "protected": false
+    },
+    {
+      "id": "u0424-004",
+      "page": 424,
+      "kind": "paragraph",
+      "en": "The notion of concept is used to represent a class of real or mental objects in the domain being studied. The term concept corresponds roughly to the term entity in ER-modelling and class in object-oriented approaches.",
+      "en_sha256": "6a34b21afa8909194122bbed179fc80de0baabb9b28a2d74a032a98a4f84b26e",
+      "protected": false
+    },
+    {
+      "id": "u0424-005",
+      "page": 424,
+      "kind": "paragraph",
+      "en": "Every concept has a name, a unique symbol which can serve as an identifier of the concept, possible super concepts (multiple inheritance is allowed).",
+      "en_sha256": "706538a929182540680c6450233219b1798cfd63de067d9c55488cacdd047d00",
+      "protected": false
+    },
+    {
+      "id": "u0424-006",
+      "page": 424,
+      "kind": "text_fragment",
+      "en": "concept::= concept Concept ; [ terminology ] [ super-type-of : Concept , ... ; [ disjoint : yes | no ; ] [ complete : yes | no ; ] ] [ sub-type-of : Concept , ... ; ] [ has-parts : has-part+ ] [ part-of : Concept , ... ; ] [ viewpoints : viewpoint+ ] [ attributes ] [ axioms ] end concept [ Concept ; ] . has-part::= Concept ; [ role ] [ cardinality ] . viewpoint::= dimension : Concept , ... ; [ disjoint : yes | no ; ] [ complete : yes | no ; ] .",
+      "en_sha256": "ae9b2fad554df3ee8e647633e3ae6c13406b0b774498ce266aab874f1db7e325",
+      "protected": false
+    },
+    {
+      "id": "u0424-007",
+      "page": 424,
+      "kind": "paragraph",
+      "en": "Axioms",
+      "en_sha256": "588ca2cc76fb62f7b1da6bf55270c8800653feb762b1f12b3be71b1fa083c405",
+      "protected": false
+    },
+    {
+      "id": "u0424-008",
+      "page": 424,
+      "kind": "paragraph",
+      "en": "The axioms slot supports the specification of (mathematical) relationships that are defined to be true.",
+      "en_sha256": "9a6179f1855f821b5cfe411893efc71f9e6db3f897039456292f08271ef62abf",
+      "protected": false
+    },
+    {
+      "id": "u0424-009",
+      "page": 424,
+      "kind": "text_fragment",
+      "en": "axioms::= axioms : equation ; ... .",
+      "en_sha256": "cbda5a68f034758e378480f56fdb38b849d05cc1902928542ba412127c47f52b",
+      "protected": false
+    },
+    {
+      "id": "u0424-010",
+      "page": 424,
+      "kind": "paragraph",
+      "en": "Examples Consider the definition of a chess-square:",
+      "en_sha256": "f8800db3003cd535f6048f89e87d6b821bd4f10ca9ca00a226198258f005f5fb",
+      "protected": false
+    },
+    {
+      "id": "u0424-011",
+      "page": 424,
+      "kind": "code",
+      "en": "CONCEPT chess-square;\nATTRIBUTES:\nrank: INTEGER;\nfile: INTEGER;",
+      "en_sha256": "aa462dd8c8db53bb823b899d0ff8664f4ec9b3ebb19128c069624935b02febec",
+      "protected": true
+    },
+    {
+      "id": "u0424-012",
+      "page": 424,
+      "kind": "code",
+      "en": "AXIOMS:\n1 >= rank >= 8;\n1 >= file >= 8;\nEND CONCEPT chess-square;",
+      "en_sha256": "b276c291935b73741cd6554627c4e6f90be81e2731247ef76dc7227d66151e89",
+      "protected": true
+    },
+    {
+      "id": "u0425-001",
+      "page": 425,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0425-002",
+      "page": 425,
+      "kind": "page_number",
+      "en": "408",
+      "en_sha256": "e6f47e008cc58b38596e6fdf2f50a0fea93fd10543e652522aeab3aa71355719",
+      "protected": true
+    },
+    {
+      "id": "u0425-003",
+      "page": 425,
+      "kind": "paragraph",
+      "en": "This restricts the value of the rank (column) and file (row) of a chess-square to be between 1 and 8.",
+      "en_sha256": "6c24296010c5593583f20a6d068f47c9488a3960e6aeba697dbd1722db15026c",
+      "protected": false
+    },
+    {
+      "id": "u0425-004",
+      "page": 425,
+      "kind": "paragraph",
+      "en": "Attributes",
+      "en_sha256": "4b0ed88f7d99420fb3ba2c68e20992280f6dcac4afaf32da17bee89c656c2ccf",
+      "protected": false
+    },
+    {
+      "id": "u0425-005",
+      "page": 425,
+      "kind": "paragraph",
+      "en": "Most constructs in CML can have attributes. An attribute is a (possibly multi-valued) function into a value set. A number of value sets are assumed to be predefined, see type-range (Section A.2.3, p. 410). The value sets can also be defined by the user, see value-type (Section A.2.3, p. 410). The value set of an attribute cannot be another construct, relations between constructs have to be modelled as a (binary) relation.",
+      "en_sha256": "9b56f36ecb86bb2169085fd4317d8e186cd4dac62a86e625c55e457a678e54bd",
+      "protected": false
+    },
+    {
+      "id": "u0425-006",
+      "page": 425,
+      "kind": "text_fragment",
+      "en": "attributes::= attributes : attribute+ . attribute::= Attribute : type-range ; [ cardinality ] [ differentiation-of : Attribute ( Concept ) ; ] [ default-value : Value ; ] .",
+      "en_sha256": "7efd545189747e55a6ded46c899fc76381527b22bd0457af1b0564cc1492df9c",
+      "protected": false
+    },
+    {
+      "id": "u0425-007",
+      "page": 425,
+      "kind": "paragraph",
+      "en": "Semantics. The cardinality of an attribute defines how many values that particular attribute may take. If the cardinality is omitted it is assumed to be precisely one. An attribute can be a differentiation of an attribute of a super construct, both the name and value set of the attribute can be differentiated. Consider the following example.",
+      "en_sha256": "7a058dc83aa9d12b01e06dc6dad88c3143a6f8c073895cacf1ab6d342582f55a",
+      "protected": false
+    },
+    {
+      "id": "u0425-008",
+      "page": 425,
+      "kind": "code",
+      "en": "CONCEPT vehicle;\nATTRIBUTES:\nwheels: INTEGER;\nEND CONCEPT vehicle;",
+      "en_sha256": "f9bac9621e3da74df1bdfbe0ddd2226e7821503872d11bb56f1ab0b02840aacc",
+      "protected": true
+    },
+    {
+      "id": "u0425-009",
+      "page": 425,
+      "kind": "code",
+      "en": "CONCEPT human;\nATTRIBUTES:\nlegs: INTEGER;\nDIFFERENTIATION-OF: wheels(vehicle);\nEND CONCEPT human;",
+      "en_sha256": "6a0146bc412c6ec9d84ef3cf16b944fc756a50150d71c606c4ae2d92c730a663",
+      "protected": true
+    },
+    {
+      "id": "u0425-010",
+      "page": 425,
+      "kind": "paragraph",
+      "en": "Rule Type",
+      "en_sha256": "725b37e67b0ce2d7c4765b3b7dcb807bf7f0543aceca7b000f150c1b7770b079",
+      "protected": false
+    },
+    {
+      "id": "u0425-011",
+      "page": 425,
+      "kind": "text_fragment",
+      "en": "rule-type::= rule-type Rule-type ; [ terminology ] rule-type-body [ examples : \"Text\" ; ] end rule-type [ Rule-type ; ] . rule-type-body::= constraint-rule-type | implication-rule-type . constraint-rule-type::= constraint : user-defined-type ; [ cardinality ] .",
+      "en_sha256": "9aa1bb53341c27caa91c9b40657607cb1b44c3339c87467d8e34125169612b4e",
+      "protected": false
+    },
+    {
+      "id": "u0426-001",
+      "page": 426,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0426-002",
+      "page": 426,
+      "kind": "page_number",
+      "en": "409",
+      "en_sha256": "480f5a496560ae4228bb7977ecf29b2c589d7a7aa6b609534566af8cbc229a9e",
+      "protected": true
+    },
+    {
+      "id": "u0426-003",
+      "page": 426,
+      "kind": "text_fragment",
+      "en": "implication-rule-type::= antecedent : user-defined-type ; [ cardinality ] consequent : user-defined-type ; [ cardinality ] connection-symbol : Name ; .",
+      "en_sha256": "fb989047df2a59a4b091a6901679999cfc90daa4fbcf79b80eeac5ba53a4068d",
+      "protected": false
+    },
+    {
+      "id": "u0426-004",
+      "page": 426,
+      "kind": "paragraph",
+      "en": "Mathematical Model",
+      "en_sha256": "442661d5c73e6bbcb4e4f75199429c531001308d68247ee3afa5f76a62f2f3f3",
+      "protected": false
+    },
+    {
+      "id": "u0426-005",
+      "page": 426,
+      "kind": "text_fragment",
+      "en": "mathematical-model::= mathematical-model Mathematical-model ; [ terminology ] [ parameters : parameter+ ] [ equations : equation-list ] end mathematical-model [ Mathematical-model ; ] . parameter::= Parameter : type-range ; . equation-list::= ⟨ equation | model-reference ⟩ + . model-reference::= model Mathematical-model ( [ function-arguments ] ) .",
+      "en_sha256": "7576d7a5b7a7a85c231036f6c02a61503df46cf4e03e8bbac99e08a0ead2c75f",
+      "protected": false
+    },
+    {
+      "id": "u0426-006",
+      "page": 426,
+      "kind": "paragraph",
+      "en": "Relation",
+      "en_sha256": "1367485dc3c39a2a918a21a3b951306c8bc8c2b2176fc4e4b99edf2f064101e1",
+      "protected": false
+    },
+    {
+      "id": "u0426-007",
+      "page": 426,
+      "kind": "paragraph",
+      "en": "The notion of relation is a central construct in modelling a domain. In CML we allow various forms of relations to cater for the specific requirements imposed by KBSs. The relation construct is used to link any type of objects to each other, including concepts and relations. CML supports two types of relation arguments: a single concept; and a set of such objects.",
+      "en_sha256": "bf597b09ed5625a128e151067118a46db3c67536df8d571bcfc8cbad22b8c5c8",
+      "protected": false
+    },
+    {
+      "id": "u0426-008",
+      "page": 426,
+      "kind": "text_fragment",
+      "en": "relation::= relation Relation ; [ terminology ] [ sub-type-of : Relation , ... ; ] arguments : argument+ [ attributes ] [ axioms ] end relation [ Relation ; ] . argument::= argument-type ; [ role : Role ; ] [ cardinality ] . argument-type::= domain-construct-type | set-of domain-construct-type | list-of domain-construct-type . domain-construct-type::= built-in-type | user-defined-type . built-in-type::= object | concept | rule-type | relation | binary-relation | mathematical-model | value-type . user-defined-type::= Concept | Rule-type | Structure | Relation | Binary-relation | Mathematical-model .",
+      "en_sha256": "62a4776205a0dbee2e90409fed89a043f0d382205bf9fdaf7e64c93f10b49757",
+      "protected": false
+    },
+    {
+      "id": "u0427-001",
+      "page": 427,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0427-002",
+      "page": 427,
+      "kind": "page_number",
+      "en": "410",
+      "en_sha256": "612111a352a571cbed3927ec6f74948849bcc9fe8489bf4f0d6235afdc0a4ad7",
+      "protected": true
+    },
+    {
+      "id": "u0427-003",
+      "page": 427,
+      "kind": "paragraph",
+      "en": "Binary Relation",
+      "en_sha256": "5e5509237a090689f08634a6aba5ccbbbe0b50c0b1ffa7b62c18b939ef7134b7",
+      "protected": false
+    },
+    {
+      "id": "u0427-004",
+      "page": 427,
+      "kind": "text_fragment",
+      "en": "binary-relation::= binary-relation Relation ; [ terminology ] [ sub-type-of : Relation , ... ; ] [ inverse : Relation ; ] argument-1 : argument argument-2 : argument [ relation-type ] [ attributes ] [ axioms ] end binary-relation [ Relation ; ] . relation-type::= transitive | asymmetric | symmetric | irreflexive | reflexive | antisymmetric .",
+      "en_sha256": "bb8b56df114c7d70ebb64aae083e8a4d4ca29b583572cb25518b28682168c629",
+      "protected": false
+    },
+    {
+      "id": "u0427-005",
+      "page": 427,
+      "kind": "paragraph",
+      "en": "Type Range",
+      "en_sha256": "3b0ec2b6541d9765d7f42faf64619faa2ed74ab00f14bb27f970dd8c08604f8a",
+      "protected": false
+    },
+    {
+      "id": "u0427-006",
+      "page": 427,
+      "kind": "text_fragment",
+      "en": "type-range::= primitive-type | primitive-range | Value-type | { String-value , ...} . primitive-type::= number | integer | natural | real | image | string | boolean | universal | date | text . primitive-range::= number-range open-bracket Number , max-number close-bracket | integer-range open-bracket Integer , max-integer close-bracket .",
+      "en_sha256": "8f644614cd62798a4d3fc76f378c4362023d2d71dba9bc6bfc597767fb65c75f",
+      "protected": false
+    },
+    {
+      "id": "u0427-007",
+      "page": 427,
+      "kind": "paragraph",
+      "en": "Value Type",
+      "en_sha256": "343bf1d0b0c04d59885fe0262f2f74f299f8c4279155d8fbbdf0576b828206ea",
+      "protected": false
+    },
+    {
+      "id": "u0427-008",
+      "page": 427,
+      "kind": "text_fragment",
+      "en": "value-type::= value-type Value-type ; [ terminology ] [ type : nominal | ordinal ; ] ⟨ value-list : { Value , ...} ⟩ | ⟨ value-specification : primitive-type | \"Text\" ⟩ ; [ attributes ] end value-type [ Value-type ; ] .",
+      "en_sha256": "d38ce12d6b8594d1253eb02047c760032cf924b5d381727a008df92e44b00234",
+      "protected": false
+    },
+    {
+      "id": "u0427-009",
+      "page": 427,
+      "kind": "heading",
+      "en": "A.2.4 Knowledge Base",
+      "en_sha256": "3c7f114fb7e3cf93a0f274e91071a64beb1469ff779fd99f3af4b1d489564e77",
+      "protected": false
+    },
+    {
+      "id": "u0427-010",
+      "page": 427,
+      "kind": "text_fragment",
+      "en": "knowledge-base::= knowledge-base Knowledge-base ; [ terminology ] use : knowledge-base-use , ... ; [ [ instances : ] ⟨ instance | tuple ⟩ + ] [ variables : variable-declaration ; ... ; ] [ expressions : knowledge-base-expression ... ; ] [ annotations : \"Text\" ; ] [ attributes ] end knowledge-base [ Knowledge-base ; ] .",
+      "en_sha256": "ca53eb83e5b87195720b736b46fff436c5a68a563c43a51599b41dd75c3c0b8b",
+      "protected": false
+    },
+    {
+      "id": "u0428-001",
+      "page": 428,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0428-002",
+      "page": 428,
+      "kind": "page_number",
+      "en": "411",
+      "en_sha256": "52f14fc33ef45dd80ac2626077948f44d8d211d5f24bf9db333c9403968e634a",
+      "protected": true
+    },
+    {
+      "id": "u0428-003",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "knowledge-base-use",
+      "en_sha256": "8702ba91c70fbe60e90f94e76fc91b7c8753a3edbd13e57c3de72118c7f1c509",
+      "protected": false
+    },
+    {
+      "id": "u0428-004",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0428-005",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "Domain-schema | Rule-type from Domain-schema .",
+      "en_sha256": "9bf3f65fe5d1e6d04143e79d8708d8583040b08852054b60f20f2efc5b9de54d",
+      "protected": false
+    },
+    {
+      "id": "u0428-006",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "variable-declaration",
+      "en_sha256": "ece5186a48a1217d5b4b90210805d7e6e0b1473768ad635171c4df71b9ca4012",
+      "protected": false
+    },
+    {
+      "id": "u0428-007",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0428-008",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "Variable , ... : Variable-type ; .",
+      "en_sha256": "86fa471547c0a6bd9f1bf56fd31cc3aa29dd0d1aa6f1709d7422b22ef8fc5f47",
+      "protected": false
+    },
+    {
+      "id": "u0428-009",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "knowledge-base-expression",
+      "en_sha256": "42f497aa5390b2aeda871db1b9e1e34fc269ed30e1600367dfcb6656a99289b6",
+      "protected": false
+    },
+    {
+      "id": "u0428-010",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0428-011",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "variable-declaration |",
+      "en_sha256": "d1d36b0d1ffe23d38fdbaed581abe54e211ca23753cfaf5e0c4da3b235edbed6",
+      "protected": false
+    },
+    {
+      "id": "u0428-012",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "rule-type-instance |",
+      "en_sha256": "f8a00aaeafea3f0798f14d61e17576aed93b8ad3fefbd98c8c5d6d2bde135af7",
+      "protected": false
+    },
+    {
+      "id": "u0428-013",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "\"Text\" .",
+      "en_sha256": "585a01d1ffd354277ef972273174dfb03860fefe471556cc0701081fcca066a0",
+      "protected": false
+    },
+    {
+      "id": "u0428-014",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "rule-type-expression",
+      "en_sha256": "a07fda9d7474414ce29917c4a3ed54d61984b7fcbb9b533174a91ae1e779cf27",
+      "protected": false
+    },
+    {
+      "id": "u0428-015",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0428-016",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "equation | type-operator rule-type-expression | rule-type-expression part-operator rule-type-expression .",
+      "en_sha256": "7ae465778a63d3120cce1414baefbeab462923dd5018760c3ac120354d4a44fd",
+      "protected": false
+    },
+    {
+      "id": "u0428-017",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "type-operator",
+      "en_sha256": "580cd520899e4c6bfd9a0d198a14b05a3e6467a4b77d1d20c827747e2e79b10e",
+      "protected": false
+    },
+    {
+      "id": "u0428-018",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0428-019",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "sub-type-of | super-type-of | type-of .",
+      "en_sha256": "6f76780ba25d941fb2805b83790aa8bf7234e44f0f338e904d2a32434819718c",
+      "protected": false
+    },
+    {
+      "id": "u0428-020",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "part-operator",
+      "en_sha256": "dacb0d237a640664883a85a13c373e309fdf908e6d271d1448619bc67ae7cf3a",
+      "protected": false
+    },
+    {
+      "id": "u0428-021",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0428-022",
+      "page": 428,
+      "kind": "figure_label",
+      "en": "has-part | dimension | role .",
+      "en_sha256": "5b0f85bd75c0eb10fa9302ea6d62f191c646ce24f33a270135f2f8000dc4068c",
+      "protected": false
+    },
+    {
+      "id": "u0428-023",
+      "page": 428,
+      "kind": "paragraph",
+      "en": "Instances",
+      "en_sha256": "aa8c181ac3381dcd5890e42f64315a2540a9c7b35897570cf72f7ec1227e52e3",
+      "protected": false
+    },
+    {
+      "id": "u0428-024",
+      "page": 428,
+      "kind": "paragraph",
+      "en": "A knowledge base normally contains instances of the constructs defined in a domain schema. The constructs for which instances can be defined is listed in the following table.",
+      "en_sha256": "e9627d90334f16e22080ff8825839e76f8c33af6841841c09ea1570b2fdf6266",
+      "protected": false
+    },
+    {
+      "id": "u0428-025",
+      "page": 428,
+      "kind": "paragraph",
+      "en": "Domain schema Knowledge base Defines",
+      "en_sha256": "1e34bf003fe60ff89df77d498b7d15abde8f880048dc937bc7262bba212c63e0",
+      "protected": false
+    },
+    {
+      "id": "u0428-026",
+      "page": 428,
+      "kind": "paragraph",
+      "en": "concept instance Attribute values and parts binary-relation tuple Arguments and attribute values relation tuple Arguments and attribute values",
+      "en_sha256": "b3adddb6847a34ce2a4383627909780a49403bb9c698c1974ad919f5fbadec89",
+      "protected": false
+    },
+    {
+      "id": "u0428-027",
+      "page": 428,
+      "kind": "paragraph",
+      "en": "Instances of concepts have a name to uniquely identify them. The names of these instances can then be referred to in instances of relations. It is not necessary for names of instance to be meaningful at all, they can be arbitrary identifiers.",
+      "en_sha256": "03f718a8ed1155d0a7fb98d85f7c3122714aa9e68f83516e17a1e88e33007f90",
+      "protected": false
+    },
+    {
+      "id": "u0428-028",
+      "page": 428,
+      "kind": "text_fragment",
+      "en": "instance::= instance Instance ; [ terminology ] instance-of : user-defined-type ; [ has-parts : ⟨ Instance ; [ role : Role ; ] ⟩ + ] [ attributes : ⟨ Attribute : Value ; ⟩ + ] end instance [ Instance ; ] . tuple::= tuple [ terminology ] instance-of : user-defined-type ; [⟨ argument-1 : Instance ; argument-2 : Instance ; ⟩ | ⟨ arguments : Instance , ... ; ⟩ ] [ attributes : ⟨ Attribute : Value ; ⟩ + ] end tuple .",
+      "en_sha256": "6a7777e96ea7f9f152e3ca713b1adf183b8c0819a3969c368e141b41beddafc0",
+      "protected": false
+    },
+    {
+      "id": "u0429-001",
+      "page": 429,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0429-002",
+      "page": 429,
+      "kind": "page_number",
+      "en": "412",
+      "en_sha256": "fabf5b7fedb3e62a81c9298b19706249ee128011bf9d94867681020c16f8b741",
+      "protected": true
+    },
+    {
+      "id": "u0429-003",
+      "page": 429,
+      "kind": "code",
+      "en": "DOMAIN-SCHEMA tournament-participation;",
+      "en_sha256": "baba9758abba333a88b4650d8c36d0e39259be8f85cebc9f61a3e0148cccb8e7",
+      "protected": true
+    },
+    {
+      "id": "u0429-004",
+      "page": 429,
+      "kind": "code",
+      "en": "CONCEPT player;\nATTRIBUTES:\nname: STRING;\nnationality: STRING;\nEND CONCEPT player;",
+      "en_sha256": "c2c3d9b545b488ada4e00d5d5c90fe7927fb7e7d7e5e59e4b6481a6e616fd90d",
+      "protected": true
+    },
+    {
+      "id": "u0429-005",
+      "page": 429,
+      "kind": "code",
+      "en": "CONCEPT tournament;\nATTRIBUTES:\ncity: STRING;\nparticipants: INTEGER;\ndates: STRING;\nrounds: INTEGER;\nEND CONCEPT tournament;",
+      "en_sha256": "36e3f23c5efa467899c930f35b85b2600a0ceda5abb607c2d57c1653857921b6",
+      "protected": true
+    },
+    {
+      "id": "u0429-006",
+      "page": 429,
+      "kind": "code",
+      "en": "BINARY-RELATION played-in;\nARGUMENT-1:\nplayer;\nARGUMENT-2:\ntournament;\nATTRIBUTES:\nscore: REAL;\nEND BINARY-RELATION played-in;",
+      "en_sha256": "22d0a45884fe9cfc6b1e34ba19b618bc0e48c93642261da90e240384066bcda3",
+      "protected": true
+    },
+    {
+      "id": "u0429-007",
+      "page": 429,
+      "kind": "code",
+      "en": "END DOMAIN-SCHEMA tournament-participation;",
+      "en_sha256": "f37d358030b8eea1c401bd05202a7579e614d8262c97bce6be7ec1ea17f74a07",
+      "protected": true
+    },
+    {
+      "id": "u0429-008",
+      "page": 429,
+      "kind": "caption",
+      "en": "Figure A.11 Domain schema for participation in chess tournaments.",
+      "en_sha256": "1e2835b21b65e64b6543b8462b40e9f89ff7a0a626ddfbd459b0c43febfe1210",
+      "protected": false
+    },
+    {
+      "id": "u0429-009",
+      "page": 429,
+      "kind": "paragraph",
+      "en": "Example A simple domain schema for players who can participate in tournaments is shown in Figure A.11. For a particular tournament, for example the first match for the chess World Championship, we have the instances shown in Figure A.12. The example illustrates that for each instance, obviously, the construct that defines the instances must be given (with instance-of). The arguments of a tuple refer to the names of instances.",
+      "en_sha256": "2b024e4c1eb83899c22257acc41fc816ced64b0d712e1222c91e4fcc1185110b",
+      "protected": false
+    },
+    {
+      "id": "u0429-010",
+      "page": 429,
+      "kind": "heading",
+      "en": "A.2.5 Inference Knowledge",
+      "en_sha256": "2b69c2983852accd88629205908e8328d4e26a173e3ee4ec82ad17c68bb98684",
+      "protected": false
+    },
+    {
+      "id": "u0429-011",
+      "page": 429,
+      "kind": "text_fragment",
+      "en": "inference-knowledge::= inference-knowledge Inference-knowledge ; [ terminology ] [ use : use-construct , ... ; ] ⟨ inference | knowledge-role | transfer-function ⟩ * end inference-knowledge [ Inference-knowledge ; ] .",
+      "en_sha256": "0f50318f6748fb812d86a9b14218cf3142adef2882edeeec32e06215a81441cc",
+      "protected": false
+    },
+    {
+      "id": "u0430-001",
+      "page": 430,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0430-002",
+      "page": 430,
+      "kind": "page_number",
+      "en": "413",
+      "en_sha256": "1c49f22f6de9bd15e5e566fa8983be4cfa4709abf0f95edf96dcd3d6249c2649",
+      "protected": true
+    },
+    {
+      "id": "u0430-003",
+      "page": 430,
+      "kind": "code",
+      "en": "KNOWLEDGE-BASE ’World Chess Championships’;\nUSE: tournament-participation;",
+      "en_sha256": "44bb70c6a58b72c5d47bf68dd270b986ea9f1fccd061bfd7d9ddeb8de90f8ca3",
+      "protected": true
+    },
+    {
+      "id": "u0430-004",
+      "page": 430,
+      "kind": "code",
+      "en": "INSTANCE steinitz;\nINSTANCE-OF: player;\nATTRIBUTES:\nname: ’William Steinitz’;\nnationality: AUT;\nEND INSTANCE",
+      "en_sha256": "bbde2088bc812b5492024c51e4b4a5fb10e1e09df5819dc9865d5ffbd92745c3",
+      "protected": true
+    },
+    {
+      "id": "u0430-005",
+      "page": 430,
+      "kind": "code",
+      "en": "INSTANCE zukertort;\nINSTANCE-OF: player;\nATTRIBUTES:\nname: ’Johannes Zukertort’;\nnationality: POL;\nEND INSTANCE",
+      "en_sha256": "f057c6f078824e65be96c9081956efbf1ebfbf2b37758f1d4c004dc2d5bcb70f",
+      "protected": true
+    },
+    {
+      "id": "u0430-006",
+      "page": 430,
+      "kind": "code",
+      "en": "INSTANCE ’WCC 01’;\nINSTANCE-OF: tournament;\nATTRIBUTES:\ncity: ’New York, St Louis, New Orleans (USA)’;\ndates: ’January 3 - March 11, 1886’;\nparticipants: 2;\nrounds: 20;\nEND INSTANCE",
+      "en_sha256": "240fa6bdc88aab46ef78c40195bc66d3391c67de39316cb0dbbe5abaf0a255b7",
+      "protected": true
+    },
+    {
+      "id": "u0430-007",
+      "page": 430,
+      "kind": "code",
+      "en": "TUPLE\nINSTANCE-OF: played-in;\nARGUMENT-1: steinitz;\nARGUMENT-2: ’WCC 01’;\nATTRIBUTES:\nscore: 12.5;\nEND TUPLE",
+      "en_sha256": "a857eafa5c51483b22d20f7a96f9bf8eba67290fd6d46e9288cbe4f30643ede5",
+      "protected": true
+    },
+    {
+      "id": "u0430-008",
+      "page": 430,
+      "kind": "code",
+      "en": "TUPLE\nINSTANCE-OF: played-in;\nARGUMENT-1: zukertort;\nARGUMENT-2: ’WCC 01’;\nATTRIBUTES:\nscore: 7.5;\nEND TUPLE\nEND KNOWLEDGE-BASE ’World Chess Championships’;",
+      "en_sha256": "1fbe09122f807dd2dd576b25dd446d9295469ce4f332356278e7e38cd577b597",
+      "protected": true
+    },
+    {
+      "id": "u0430-009",
+      "page": 430,
+      "kind": "caption",
+      "en": "Figure A.12 Example instances in the chess knowledge base.",
+      "en_sha256": "7d8f0d186371ca73e9aeb5908bc848b3462dabd68871ef1ca8d60fb7dcb611de",
+      "protected": false
+    },
+    {
+      "id": "u0431-001",
+      "page": 431,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0431-002",
+      "page": 431,
+      "kind": "page_number",
+      "en": "414",
+      "en_sha256": "8111eb1556229541d7d2720a51203037e78ee57fb2e407e0da4a805473dab7af",
+      "protected": true
+    },
+    {
+      "id": "u0431-003",
+      "page": 431,
+      "kind": "paragraph",
+      "en": "Inference",
+      "en_sha256": "ae5b8a4c6ac9aa79b9fa5676a05734984afeba28277a24d2f3baffa9354ccc7f",
+      "protected": false
+    },
+    {
+      "id": "u0431-004",
+      "page": 431,
+      "kind": "text_fragment",
+      "en": "inference::= inference Inference ; [ terminology ] [ operation-type : Name ; ] roles : input : Dynamic-knowledge-role , ... ; output : Dynamic-knowledge-role , ... ; [ static : Static-knowledge-role , ... ; ] [ specification ] end inference [ Inference ; ] .",
+      "en_sha256": "64216dda600d7fea2e286b3011383a9245e663726f52e1a03762f6e840cf087a",
+      "protected": false
+    },
+    {
+      "id": "u0431-005",
+      "page": 431,
+      "kind": "paragraph",
+      "en": "Transfer Function",
+      "en_sha256": "ca86e6816f2aa5c59dd05138be0a5eaa11b2a8e4dcd12bca13fa674d4de78534",
+      "protected": false
+    },
+    {
+      "id": "u0431-006",
+      "page": 431,
+      "kind": "text_fragment",
+      "en": "transfer-function::= transfer-function Transfer-function ; [ terminology ] type : ⟨ provide | receive | obtain | present ⟩ roles : input : Dynamic-knowledge-role , ... ; output : Dynamic-knowledge-role , ... ; end transfer-function [ Transfer-function ; ] .",
+      "en_sha256": "30280cf5b158f41b49a563116b7cf256720a3e0f80a7aed3acaa39006b34a67f",
+      "protected": false
+    },
+    {
+      "id": "u0431-007",
+      "page": 431,
+      "kind": "paragraph",
+      "en": "Knowledge Role",
+      "en_sha256": "d92b1024a00b11c891492f02fbb9e5e7eba50e344a32e7cfa3c6d3a7cfa948cc",
+      "protected": false
+    },
+    {
+      "id": "u0431-008",
+      "page": 431,
+      "kind": "text_fragment",
+      "en": "knowledge-role::= knowledge-role Knowledge-role ; [ terminology ] type : static | dynamic ; domain-mapping : ⟨ dynamic-domain-reference | static-domain-reference ⟩ ; end knowledge-role [ Knowledge-role ; ] . dynamic-domain-::= domain-construct-type | reference set-of domain-construct-type | list-of domain-construct-type . static-domain-reference::= domain-construct-type from Knowledge-base .",
+      "en_sha256": "61981bce6cf1e08ef6d8da8112a8dacac211ea72011d787fd9719f1de9728d5b",
+      "protected": false
+    },
+    {
+      "id": "u0431-009",
+      "page": 431,
+      "kind": "heading",
+      "en": "A.2.6 Task Knowledge",
+      "en_sha256": "c1721a5d2bec7cda32944143a047bf79648045419e95962a3b5a4b169456db0f",
+      "protected": false
+    },
+    {
+      "id": "u0431-010",
+      "page": 431,
+      "kind": "text_fragment",
+      "en": "task-knowledge::= task-knowledge Task-knowledge ; [ terminology ] [ use : Inference-knowledge , ... ; ] task-element* end task-knowledge [ Task-knowledge ; ] .",
+      "en_sha256": "89c43c84a50a3e42706e0e914a2878cdef1449e5a705307ed656eca70ca22081",
+      "protected": false
+    },
+    {
+      "id": "u0432-001",
+      "page": 432,
+      "kind": "running_header",
+      "en": "Appendix",
+      "en_sha256": "2d4b3e2813c6058b5f056f91316db8c83f4d685cc5596bc61e4bb14d4b4b1680",
+      "protected": false
+    },
+    {
+      "id": "u0432-002",
+      "page": 432,
+      "kind": "page_number",
+      "en": "415",
+      "en_sha256": "fc72c98a6c2916c1bbf9f39fce094f5785bb6f1d656971520b660b2e8a760fe3",
+      "protected": true
+    },
+    {
+      "id": "u0432-003",
+      "page": 432,
+      "kind": "paragraph",
+      "en": "Task",
+      "en_sha256": "4bc74b21357c6cf5cca8f66b4d4ee948be64d0396feb434c9645e168ad61ceaf",
+      "protected": false
+    },
+    {
+      "id": "u0432-004",
+      "page": 432,
+      "kind": "text_fragment",
+      "en": "task::= task Task [ terminology ] [ domain-name : Domain ; ] [ goal : \"Text\" ; ] roles : input : role-description+ output : role-description+ [ specification : \"Text\" ; ] end task [ Task ; ] . role-description::= Task-role : \"Text\" ; .",
+      "en_sha256": "5b1f5e4e34f1b189804172d01ed3849e990bba58b44018d117b555bab9985550",
+      "protected": false
+    },
+    {
+      "id": "u0432-005",
+      "page": 432,
+      "kind": "paragraph",
+      "en": "Task Method",
+      "en_sha256": "b1c68d6d2026ed6ee5640d6bfe5cbaa337895a85ea38bf90ced5191812820206",
+      "protected": false
+    },
+    {
+      "id": "u0432-006",
+      "page": 432,
+      "kind": "paragraph",
+      "en": "The decomposition of a task method allows the specification of a function if it is not known whether the decomposition is an inference or a tasks. This facilitates the construction of flexible libraries.",
+      "en_sha256": "b95aaec192c12e2369633f6e0a7898408f5ba6eab382373955d2287dfcb7f569",
+      "protected": false
+    },
+    {
+      "id": "u0432-007",
+      "page": 432,
+      "kind": "text_fragment",
+      "en": "task-method::= task-method Task-method ; [ realizes : Task ; ] task-decomposition [ roles : intermediate : role-description+ ] control-structure : control-structure [ assumptions : \"Text\" ; ] end task-method [ Task-method ; ] .",
+      "en_sha256": "df59c2f1d4219e0ee3a67e4261df6ad6ad6b0dcb691aa8c3aba4f62b3da478a9",
+      "protected": false
+    },
+    {
+      "id": "u0432-008",
+      "page": 432,
+      "kind": "heading",
+      "en": "A.2.7 Control Structure",
+      "en_sha256": "36d0f72b697ed2ed75c5e6b746c3b48e6f0818bff8afa1809c8ee098056296cc",
+      "protected": false
+    },
+    {
+      "id": "u0432-009",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "control-structure",
+      "en_sha256": "ccc54d140cb3f403ff4968ecf54a4eb38efb7267d763414d1c294b2a75686bea",
+      "protected": false
+    },
+    {
+      "id": "u0432-010",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-011",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "pseudo-code .",
+      "en_sha256": "59e6384ee7e16065fdb93b4c2335b635c8e08a8d3d10c49af6dac397901734cd",
+      "protected": false
+    },
+    {
+      "id": "u0432-012",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "pseudo-code",
+      "en_sha256": "596dde89f0732325a899225eba6d569de666d028cc0965671b3373d2336d5c3f",
+      "protected": false
+    },
+    {
+      "id": "u0432-013",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-014",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "statement+ | ⟨ { pseudo-code } ⟩ .",
+      "en_sha256": "f7669ac8de897868343c8816336e42469e76b3a4158bcb08a835c762ad58827f",
+      "protected": false
+    },
+    {
+      "id": "u0432-015",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "statement",
+      "en_sha256": "b111c6e1d318f203063e5c16bab43c108326af0aa2f7b65760c95547a43dbe52",
+      "protected": false
+    },
+    {
+      "id": "u0432-016",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-017",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "function-call ; |",
+      "en_sha256": "19afd399c1219897d951412b45d6a846ae58fdc5607bbcc33cae29d8206265ac",
+      "protected": false
+    },
+    {
+      "id": "u0432-018",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "control-loop | conditional-statement |",
+      "en_sha256": "33dc8ee92981027e57bcf963b1b073832074e709d988dd59c01a44d706e5b472",
+      "protected": false
+    },
+    {
+      "id": "u0432-019",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "role-operation |",
+      "en_sha256": "d41175d8404312c278e02ce3670374e89903d947665f5eaa477e84d76ba60e69",
+      "protected": false
+    },
+    {
+      "id": "u0432-020",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "\"Text\" ; .",
+      "en_sha256": "a67f0756b939cbe29c568b3820512701e10a2abf52bf4d8ae78c0c39fe160f9e",
+      "protected": false
+    },
+    {
+      "id": "u0432-021",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "function-call",
+      "en_sha256": "5be1bfd1f6e2705666f3e3726c7f3d963f6386aec0ec25391347cd01ee3320b3",
+      "protected": false
+    },
+    {
+      "id": "u0432-022",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-023",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "function ( [ proc-input ] [ ‘->’ proc-output ] ) ; .",
+      "en_sha256": "c6444219fa0ed6c107b96f297765a6cae4d10bda83e98386ac3da9653b1c9b95",
+      "protected": false
+    },
+    {
+      "id": "u0432-024",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "function",
+      "en_sha256": "78f9ac018e554365069108352dacabb7fbd15246edf19400677e3b54fe24e126",
+      "protected": false
+    },
+    {
+      "id": "u0432-025",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-026",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "Task | Inference | transfer-function .",
+      "en_sha256": "133347dd73f85a430224bb868b68ee5f8d9d23f69f0ee6498285ccb80a0ad262",
+      "protected": false
+    },
+    {
+      "id": "u0432-027",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "proc-input",
+      "en_sha256": "a4a62c823ccc41739fbb0c153ee96e080ac405a9ec0c7a39e1b807edfb3c5167",
+      "protected": false
+    },
+    {
+      "id": "u0432-028",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-029",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "Role ‘+’ ... .",
+      "en_sha256": "d5320eb2665d74bef0d65f3846af2951a7fa429043d68b169d3b2582ffbcbebd",
+      "protected": false
+    },
+    {
+      "id": "u0432-030",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "proc-output",
+      "en_sha256": "45b5793621a1648cda52a5e67dfe6d3273c2e2e9e0e531d552f1cd4cfd4b820f",
+      "protected": false
+    },
+    {
+      "id": "u0432-031",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-032",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "Role ‘+’ ... .",
+      "en_sha256": "d5320eb2665d74bef0d65f3846af2951a7fa429043d68b169d3b2582ffbcbebd",
+      "protected": false
+    },
+    {
+      "id": "u0432-033",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "control-loop",
+      "en_sha256": "0e2766b6675ecdc03965ae5b7ba992fcc6d4774b1e7e3a6561f43ac4f24744b8",
+      "protected": false
+    },
+    {
+      "id": "u0432-034",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "::=",
+      "en_sha256": "05dae9181e9c291590b40c98701a3edb572290fa6d1053aa7fffda5dba3ecb35",
+      "protected": true
+    },
+    {
+      "id": "u0432-035",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "⟨ repeat pseudo-code until control-condition ; end repeat ⟩ |",
+      "en_sha256": "142c32ed3e7e22edfaaddff27971ee791f2dee7d01d097a3cd1e3e1128a48fbc",
+      "protected": false
+    },
+    {
+      "id": "u0432-036",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "⟨ while control-condition do pseudo-code end while ⟩ |",
+      "en_sha256": "064e39debf2818fff19be723cadccea0a37c9abe08ebf290c131f83cde1eca9d",
+      "protected": false
+    },
+    {
+      "id": "u0432-037",
+      "page": 432,
+      "kind": "figure_label",
+      "en": "⟨ for-each Role in Role do pseudo-code end for-each ⟩ .",
+      "en_sha256": "2cc59d0ed743c50eb43d960331f81104e6e95eadb4e54ccd304699c72aac5bbc",
+      "protected": false
+    }
+  ],
+  "context_after": [
+    {
+      "id": "u0433-003",
+      "page": 433,
+      "en": "control-condition",
+      "context_only": true
+    },
+    {
+      "id": "u0433-004",
+      "page": 433,
+      "en": "::=",
+      "context_only": true
+    }
+  ]
+}

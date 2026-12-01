@@ -1,0 +1,15 @@
+{
+  "The small rasterized personal name is visually ambiguous; the transcription is not guaranteed.": "原画像の小さな人名は判読が難しく、転記を確定できていない。",
+  "Small underlined organization acronym in the source image.": "原画像の下線付き組織略号が小さく、判読に不確かさがある。",
+  "Clipped at the right edge in the source; only the visible text is transcribed.": "原画像の右端で文字が切れているため、見えている範囲のみを転記している。",
+  "The status text ends at the right edge; the covered continuation is not transcribed.": "ステータス表示が右端で途切れている。隠れた続きは転記していない。",
+  "Partially overlapped by Eva I. card.": "一部がEva I.のカードに重なって隠れている。",
+  "The rest of this label is clipped.": "このラベルの続きは原画像で切れている。",
+  "The remainder is clipped by the pane boundary in the source image.": "続きは原画像のペイン境界で切れている。",
+  "Only the visible prefix is transcribed; the rest is occluded by the Processes tab.": "見えている先頭部分のみを転記している。続きはProcessesタブで隠れている。",
+  "Only the visible suffix is transcribed; the preceding letters are occluded by the Processes tab.": "見えている末尾部分のみを転記している。前の文字はProcessesタブで隠れている。",
+  "Right edge clips the rest of this line. No unseen continuation has been added.": "この行の続きは右端で切れている。見えない部分は補っていない。",
+  "The following line is obscured by the lower pane.": "次の行は下側のペインに隠れている。",
+  "Approximate toolbar bounds; source pixels are preserved.": "ツールバーの文字範囲は概算で指定している。原画像の画素は保持している。",
+  "Right edge is clipped by the source screenshot.": "原スクリーンショットの右端で文字が切れている。"
+}

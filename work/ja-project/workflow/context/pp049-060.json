@@ -1,0 +1,56 @@
+{
+  "packet_id": "pp049-060",
+  "context_only": true,
+  "before": [
+    {
+      "id": "u0048-021",
+      "page": 48,
+      "kind": "heading",
+      "en": "3.3.3 Breakdown of the Business Process",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0048-022",
+      "page": 48,
+      "kind": "paragraph",
+      "en": "The process is also specified in more detail with the help of a separate worksheet. The business process is broken down into smaller tasks, because an envisaged knowledge system always carries out a specific task — and this has to fit properly into the process as a whole. Often, some process adaptations are needed by changing tasks, or combining or connecting them differently. To investigate this aspect better, Table 3.3 presents a worksheet (numbered OM-3) to specify details of the task breakdown of the business process. A rough indication is given how knowledge-intensive these tasks are and what knowledge is used. You might find it difficult to establish the knowledge-intensiveness of a task at this point, but after reading more about knowledge-intensive task types in Chapter 6 you will have background knowledge to help you in this respect.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0048-023",
+      "page": 48,
+      "kind": "paragraph",
+      "en": "Also, an indication is given of the significance of each task, e.g., on an ordinal scale of 1-5. There are no hard rules for assessing task significance and it can be tricky, but it is typically a combination of effort required, resources required, task criticality, and task complexity.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ],
+  "after": [
+    {
+      "id": "u0061-003",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "Technical feasibility The main technical risk associated with the knowledge system according to the above analysis is how to deal with (or perhaps better, how to leave it to humans) the gray aspects (improper cheat or fudge data) of decision-making. These provide very good examples of tacit knowledge in the organization, hard to explicate and formalize in a computational fashion. The alternative solution, focusing on improving archiving and reporting, did not appear to pose technical risks, at least at the first stage (we mention in passing that it did later on).",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0061-004",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "Project feasibility For the knowledge-system solution, the technical risk combined with the limited benefits expected in terms of time saved gives rise to wonder whether it is wise to continue now in the initially suggested direction. On the other hand, a project targeted at archiving and reporting would need, as a first step, to ensure participation and commitment from the various actors, or need to downscale desired procedural changes to a more restricted and local level to start with.",
+      "continuation_from": null,
+      "continuation_to": null
+    },
+    {
+      "id": "u0061-005",
+      "page": 61,
+      "kind": "paragraph",
+      "en": "Proposed actions Based on the organization model results, the best proposal obviously is to redirect the project from a knowledge system for decision-making, to simplifying the workflow and procedures related to archiving and reporting. Therefore, it was proposed to refrain from building a knowledge system for decision support, and to start working on the bottlenecks in archiving, which were now perceived — due to the organization model study — as the most crucial ones in dealing with the application backlog.",
+      "continuation_from": null,
+      "continuation_to": null
+    }
+  ]
+}

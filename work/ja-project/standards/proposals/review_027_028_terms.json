@@ -1,0 +1,707 @@
+{
+  "agent": "/root/review_027_028",
+  "status": "independently_reviewed",
+  "basis": "PDF313–336の凍結原文とdraft全705単位の原文・ja・notes・保持理由を独立に実読し、17語の全参照元を確認。図12.1–12.15および図13.1は原画像で照合。用語の採用訳、条件と範囲、構成/型継承/実装/ロールの関係、固有名と識別子の扱いを確認した。",
+  "proposal_hash": "4aeaf4e7c4b7a8d840ba6dc9d5488fc3467eda1556d1054a3cb896162b985f46",
+  "source_hashes": {
+    "pp313-324": "db9cdfda48d9d6a975a18a56d3f1fd8e75e7debbc02adbf0480088b3a099c63d",
+    "pp325-336": "b1585eb9824b72a9e02813189b697fe962882fd9ba4ccd2dfd17382cae0c568a"
+  },
+  "source_compact_hashes": {
+    "pp313-324": "db9cdfda48d9d6a975a18a56d3f1fd8e75e7debbc02adbf0480088b3a099c63d",
+    "pp325-336": "b1585eb9824b72a9e02813189b697fe962882fd9ba4ccd2dfd17382cae0c568a"
+  },
+  "term_count": 17,
+  "decision_counts": {
+    "accept": 13,
+    "accept_with_definition_revision": 4
+  },
+  "terms": [
+    {
+      "en": "baseline architecture",
+      "ja": "基本アーキテクチャ",
+      "definition_ja": "第12章のProlog実装で、オブジェクト指向の基本機能と、アプリケーションオブジェクトからその可視化を分離する仕組みを提供する基盤。プロジェクト管理上の確定状態を表すbaseline（ベースライン）とは文脈が異なる。",
+      "conceptual_category": "implementation_architecture_layer",
+      "source_unit_ids": [
+        "u0314-006",
+        "u0314-007",
+        "u0314-012"
+      ],
+      "source_pdf_pages": [
+        314
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "Prolog implementation architecture"
+        },
+        {
+          "type": "supports",
+          "target_en": "structure-preserving design"
+        }
+      ],
+      "review_reason": "u0314-006/007/012で、小規模なO-O基本機能と表示更新の分離を行う基盤であることを確認。管理上のbaselineと区別する定義を採用。",
+      "hierarchy_review": "Prolog実装アーキテクチャの構成層であり、CommonKADSのモデル体系や設計モデルの上位型ではない。",
+      "proper_term_review": "baselineはこの文脈の一般的なアーキテクチャ名であり、プロジェクト管理上の確定版とは別義。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0314-006",
+        "u0314-007",
+        "u0314-012"
+      ]
+    },
+    {
+      "en": "object-oriented primitive",
+      "ja": "オブジェクト指向基本機能",
+      "definition_ja": "Prolog上に設けた小規模な型システムの基本機能。クラス・属性・操作の定義、オブジェクト生成や変更などの動作、属性値や上位クラスを調べる問合せの三つの種類を含む。ここでのclassesは基本機能の分類を意味し、すべてがオブジェクト指向のクラスであるという意味ではない。",
+      "conceptual_category": "implementation_primitive",
+      "source_unit_ids": [
+        "u0314-007",
+        "u0314-008",
+        "u0314-009",
+        "u0314-010",
+        "u0314-011",
+        "u0315-010"
+      ],
+      "source_pdf_pages": [
+        314,
+        315
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "baseline architecture"
+        }
+      ],
+      "review_reason": "u0314-007〜011の三種類と図12.2のDEFINITIONS/ACTIONS/QUERIESを原画像でも照合。classesを三つの種類と解することを確認。",
+      "hierarchy_review": "基本アーキテクチャに属する機能群。定義/動作/問合せという分類とオブジェクトのクラス継承を区別する。",
+      "proper_term_review": "O-Oはobject-orientedの略記。コードの各述語名とは区別する一般概念。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0314-007",
+        "u0314-008",
+        "u0314-009",
+        "u0314-010",
+        "u0314-011",
+        "u0315-010"
+      ]
+    },
+    {
+      "en": "framework",
+      "ja": "フレームワーク",
+      "definition_ja": "再利用のためのソフトウェア構造と拡張点の枠組み。第12章のオブジェクト指向フレームワークは、関連するサービスの集合を提供する拡張可能なサブシステムであり、協調するまとまりのあるクラス群から成る。通常はハリウッドの原則に基づくコールバック型の制御方式を使い、フックへアプリケーション固有のコードを与えて拡張する。フックには、可能な場合に既定の実装を提供する。",
+      "proposal_kind": "existing_entry_definition_extension",
+      "conceptual_category": "implementation_construct",
+      "source_unit_ids": [
+        "u0325-041"
+      ],
+      "source_pdf_pages": [
+        325
+      ],
+      "relations": [
+        {
+          "type": "has_subtype",
+          "target_en": "domain-oriented framework"
+        },
+        {
+          "type": "has_subtype",
+          "target_en": "agent-oriented framework"
+        },
+        {
+          "type": "uses",
+          "target_en": "Hollywood principle"
+        }
+      ],
+      "review_reason": "u0325-041はオブジェクト指向フレームワークの定義であり、制御方式にはtypically、既定実装にはwherever possibleの限定がある。既存の広い定義を保った上で、両限定と適用範囲を明示する。",
+      "hierarchy_review": "サービスを提供するサブシステムであり、クラス群はその構成要素。領域指向/エージェント指向はフレームワークの種類。",
+      "proper_term_review": "AionやCommonKADSという固有名とは別の実装概念。",
+      "decision": "accept_with_definition_revision",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revise_scope_or_semantics",
+      "relations_decision": "retain_draft_relations",
+      "original_definition_ja": "関連するサービスの集合のための、拡張可能なサブシステム。サービス提供のために協調する、まとまりのあるクラス群から成る。第12章では、フレームワーク側がアプリケーションのコードを呼び出す制御方式と、フックへのアプリケーション固有コードの提供によって拡張を実現する。",
+      "independently_checked_source_ids": [
+        "u0325-041"
+      ]
+    },
+    {
+      "en": "domain-oriented framework",
+      "ja": "領域指向フレームワーク",
+      "definition_ja": "領域内の情報構造を対象とするフレームワークの種類。エージェントの仕事やタスクの実装を対象とするエージェント指向フレームワークと区別される。領域スキーマそのものを指す名称ではない。",
+      "conceptual_category": "framework_type",
+      "source_unit_ids": [
+        "u0325-042",
+        "u0326-003"
+      ],
+      "source_pdf_pages": [
+        325,
+        326
+      ],
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "framework"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "agent-oriented framework"
+        }
+      ],
+      "review_reason": "u0325-042と次頁u0326-003の境界を接続し、領域の情報構造を対象とする第1の種類として確認。",
+      "hierarchy_review": "frameworkの種類。domain schema自体の別名や、agent-oriented frameworkの構成要素ではない。",
+      "proper_term_review": "特定製品名ではなく対象に基づく一般的分類名。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0325-042",
+        "u0326-003"
+      ]
+    },
+    {
+      "en": "agent-oriented framework",
+      "ja": "エージェント指向フレームワーク",
+      "definition_ja": "行為主体の仕事やタスクを実装する場合に適用するフレームワークの種類。第12章では、CommonKADSの知識モデルと通信モデルが、知識集約型タスクを遂行するエージェントの可能な振る舞いを記述することから、この種類のフレームワークが必要とされる。",
+      "conceptual_category": "framework_type",
+      "source_unit_ids": [
+        "u0325-042",
+        "u0326-003",
+        "u0326-004"
+      ],
+      "source_pdf_pages": [
+        325,
+        326
+      ],
+      "relations": [
+        {
+          "type": "subtype_of",
+          "target_en": "framework"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "domain-oriented framework"
+        }
+      ],
+      "review_reason": "u0325-042〜u0326-004で行為主体の仕事またはタスクを実装する用途、知識/通信モデルとの対応を確認。",
+      "hierarchy_review": "frameworkの種類。エージェントモデル自体やエージェントという実行主体とは区別する。",
+      "proper_term_review": "agentは人に限らない。本章のAion実装はこの種類の具体例。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0325-042",
+        "u0326-003",
+        "u0326-004"
+      ]
+    },
+    {
+      "en": "Hollywood principle",
+      "ja": "ハリウッドの原則",
+      "definition_ja": "フレームワークがアプリケーション固有のコードを呼び出すという、コールバックに基づく制御の原則。原文では「こちらを呼び出さないでください。こちらから呼び出します」と表現される。",
+      "conceptual_category": "framework_control_principle",
+      "source_unit_ids": [
+        "u0325-041"
+      ],
+      "source_pdf_pages": [
+        325
+      ],
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "control regimen"
+        },
+        {
+          "type": "used_by",
+          "target_en": "framework"
+        }
+      ],
+      "review_reason": "u0325-041のdon’t call us, we’ll call youと、フックにアプリケーションコードを提供するコールバックの向きを照合。",
+      "hierarchy_review": "制御の原則であり、frameworkやhookの上位型ではない。",
+      "proper_term_review": "原文で命名された原則の名称。引用は日本語で対応させる。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0325-041"
+      ]
+    },
+    {
+      "en": "hook",
+      "ja": "フック",
+      "definition_ja": "フレームワークが提供する、アプリケーション固有のコードを追加して汎用実装を精緻化またはオーバーライドするための拡張箇所。第12章のAion実装では、インターフェース定義が特殊化用のフックを提供する。型そのものや知識ロールそのものとは区別する。",
+      "conceptual_category": "framework_extension_point",
+      "source_unit_ids": [
+        "u0325-041",
+        "u0326-009",
+        "u0329-067"
+      ],
+      "source_pdf_pages": [
+        325,
+        326,
+        329
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "framework"
+        },
+        {
+          "type": "implemented_using",
+          "target_en": "interface"
+        }
+      ],
+      "review_reason": "u0325-041/0326-009/0329-067で提供側のフレームワークと実装側のアプリケーション、精緻化/オーバーライドの機能を確認。",
+      "hierarchy_review": "拡張箇所であり、インターフェースはその実現手段。型そのものや知識ロールそのものと同一視しない。",
+      "proper_term_review": "汎用的な拡張機構の呼称で、Aionの特定クラス名ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0325-041",
+        "u0326-009",
+        "u0329-067"
+      ]
+    },
+    {
+      "en": "framework layer",
+      "ja": "フレームワーク層",
+      "definition_ja": "Aion実装の四つの層のうち、タスク指向アプリケーションのフレームワークを実現する基本的なアーキテクチャ機能を提供する層。framelibでFrameAgentなどのクラスと関連インターフェースを定義し、状態変化を監視するオブザーバパターンの小さなライブラリも含む。各層の関係はアーキテクチャの構成関係であり、型の上下位関係ではない。",
+      "conceptual_category": "implementation_architecture_layer",
+      "source_unit_ids": [
+        "u0323-064",
+        "u0326-004",
+        "u0325-038",
+        "u0326-006"
+      ],
+      "source_pdf_pages": [
+        323,
+        325,
+        326
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "Aion implementation architecture"
+        }
+      ],
+      "review_reason": "u0323-064と図12.10でframelibの役割を確認。u0326-006では小さなobserverライブラリもこの層に含むので、framelibだけで層が尽くされると読めない定義に補強。",
+      "hierarchy_review": "Aionの四つのアーキテクチャ層の一部。層間関係は構成と利用であり、クラス継承ではない。",
+      "proper_term_review": "framelib/FrameLIBは実装ライブラリの識別子。FrameAgentはそこで定義されるクラス。",
+      "decision": "accept_with_definition_revision",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revise_scope_or_semantics",
+      "relations_decision": "retain_draft_relations",
+      "original_definition_ja": "Aion実装の四つの層のうち、タスク指向アプリケーションのフレームワークを実現する基本的なアーキテクチャ機能を提供する層。framelibで実装され、FrameAgentなどのクラスと関連インターフェースを定義する。各層の関係はアーキテクチャの構成関係であり、型の上下位関係ではない。",
+      "independently_checked_source_ids": [
+        "u0323-064",
+        "u0326-004",
+        "u0325-038",
+        "u0326-006"
+      ]
+    },
+    {
+      "en": "CommonKADS layer",
+      "ja": "CommonKADS層",
+      "definition_ja": "CommonKADSの分析オブジェクトを実装するための汎用クラスなどを提供するアーキテクチャ層。Aion事例では知識モデルのオブジェクトを対象とし、commonkadslibで実装する。推論・タスク・動的ロールの追跡機能も提供する。層自体が知識モデルの上位型という意味ではない。",
+      "conceptual_category": "implementation_architecture_layer",
+      "source_unit_ids": [
+        "u0323-065",
+        "u0326-008",
+        "u0327-041"
+      ],
+      "source_pdf_pages": [
+        323,
+        326,
+        327
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "Aion implementation architecture"
+        },
+        {
+          "type": "implements",
+          "target_en": "knowledge model"
+        }
+      ],
+      "review_reason": "u0323-065の現時点では知識モデルオブジェクトに限るという範囲、u0326-008のクラス/動的ロール、u0327-041の追跡機能を確認。",
+      "hierarchy_review": "アーキテクチャの構成層。分析の知識モデルを実装することと、その上位型であることは異なる。",
+      "proper_term_review": "CommonKADSの固有名とcommonkadslibの識別子を保持する。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0323-065",
+        "u0326-008",
+        "u0327-041"
+      ]
+    },
+    {
+      "en": "task-template layer",
+      "ja": "タスクテンプレート層",
+      "definition_ja": "Aionアーキテクチャに設けた、タスクテンプレートの実装を集める層。各ライブラリは、あるタスク型の既定の実装を提供し、個別アプリケーション向けにインスタンス化する。本事例のassessmentlibは評価テンプレートを実装する。MVCのモデルサブシステムのうち領域に依存しないタスク固有部分を担い、アプリケーション固有部分と分離される。",
+      "conceptual_category": "implementation_architecture_layer",
+      "source_unit_ids": [
+        "u0323-066",
+        "u0324-015",
+        "u0324-017",
+        "u0328-045",
+        "u0328-048",
+        "u0328-049"
+      ],
+      "source_pdf_pages": [
+        323,
+        324,
+        328
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "Aion implementation architecture"
+        },
+        {
+          "type": "implements",
+          "target_en": "task template"
+        }
+      ],
+      "review_reason": "u0323-066→0324-015のインスタンス化、u0324-017のMVCモデル分割、u0328-045/048/049のtask type実装を照合。",
+      "hierarchy_review": "タスク型/テンプレートの実装を提供する構成層。領域非依存の部分と応用領域固有部分を分ける。",
+      "proper_term_review": "assessmentlibは本事例の具体的ライブラリであり、層全体の同義語ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0323-066",
+        "u0324-015",
+        "u0324-017",
+        "u0328-045",
+        "u0328-048",
+        "u0328-049"
+      ]
+    },
+    {
+      "en": "application layer",
+      "ja": "アプリケーション層",
+      "definition_ja": "アーキテクチャの汎用機能を使って、個別アプリケーションに固有のコードを定義する層。Aion事例ではアプリケーションごとに個別ライブラリを定義し、領域知識の表現、テンプレートとの対応付け、必要な推論手法などをコード化する。複数のテンプレートを使う場合には、それらの組合せに関する戦略的知識も必要となる。",
+      "conceptual_category": "implementation_architecture_layer",
+      "source_unit_ids": [
+        "u0324-016",
+        "u0329-069",
+        "u0330-003",
+        "u0330-004",
+        "u0330-007"
+      ],
+      "source_pdf_pages": [
+        324,
+        329,
+        330
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target_en": "Aion implementation architecture"
+        },
+        {
+          "type": "uses",
+          "target_en": "task-template layer"
+        }
+      ],
+      "review_reason": "u0324-016とu0329-069〜0330-007でライブラリの単位、領域知識、対応付け、推論手法、複数テンプレート時の戦略的知識の条件を確認。",
+      "hierarchy_review": "汎用層を利用するアーキテクチャの構成部分。アプリケーションが下位層のサブタイプであるという意味ではない。",
+      "proper_term_review": "housinglibは具体例の識別子であり、application layer一般とは区別する。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0324-016",
+        "u0329-069",
+        "u0330-003",
+        "u0330-004",
+        "u0330-007"
+      ]
+    },
+    {
+      "en": "frame agent",
+      "ja": "フレームエージェント",
+      "definition_ja": "第12章のAionフレームワークで、能動的な行為主体のようなオブジェクトを表す一般クラスの概念。図12.10と図12.11では、TaskObjectとInferenceがFrameAgentの下位クラスで、TaskはTaskObjectの下位クラスである。これは実装上のクラス継承関係であり、知識モデルの機能分解におけるタスクと推論の関係とは区別する。コード識別子FrameAgentは原綴りを保持する。",
+      "conceptual_category": "implementation_class",
+      "source_unit_ids": [
+        "u0325-019",
+        "u0325-020",
+        "u0326-004",
+        "u0326-008",
+        "u0327-021",
+        "u0327-028"
+      ],
+      "source_pdf_pages": [
+        325,
+        326,
+        327
+      ],
+      "relations": [
+        {
+          "type": "defined_in",
+          "target_en": "framework layer"
+        },
+        {
+          "type": "supertype_of",
+          "target_en": "inference implementation class"
+        },
+        {
+          "type": "supertype_of",
+          "target_en": "task implementation class"
+        }
+      ],
+      "review_reason": "u0325-019/020と図12.10、u0327-021/028と図12.11によりFrameAgent→TaskObject→Task、およびFrameAgent→Inferenceを確認。直接/間接の継承が分かる定義へ補強。",
+      "hierarchy_review": "実装クラスの継承。分析時のタスク分解と基本推論の関係を実装の型階層へ一般化しない。",
+      "proper_term_review": "FrameAgentという実装識別子を保持し、自然言語のframe agentはフレームエージェントとする。",
+      "decision": "accept_with_definition_revision",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revise_scope_or_semantics",
+      "relations_decision": "add_transitive_supertype_relation_to_task_implementation_class",
+      "original_definition_ja": "第12章のAionフレームワークで、能動的な行為主体のようなオブジェクトを表す一般クラスの概念。推論とタスクのクラスは、このクラス階層の下位クラスとして定義される。知識モデルの機能分解によるタスクと推論の関係とは異なる、実装上のクラス継承関係である。コード識別子FrameAgentは原綴りを保持する。",
+      "original_relations": [
+        {
+          "type": "defined_in",
+          "target_en": "framework layer"
+        },
+        {
+          "type": "supertype_of",
+          "target_en": "inference implementation class"
+        }
+      ],
+      "independently_checked_source_ids": [
+        "u0325-019",
+        "u0325-020",
+        "u0326-004",
+        "u0326-008",
+        "u0327-021",
+        "u0327-028"
+      ]
+    },
+    {
+      "en": "interface",
+      "ja": "インターフェース",
+      "definition_ja": "外部主体との接点や、ソフトウェア要素間の契約・操作の定義を指す。第12章のAionでは、クラス内部の定義を含まないクラス定義として捉えられ、アプリケーションオブジェクトが担う必要のある、または担えるロールを指定する。Javaのインターフェースに類似し、既存クラスへクラスのパターンや振る舞いのパターンを加えて単一継承の制約に対処する。ここでいう実装の契約としての意味と、UIなどの接点一般という用法は文脈で区別する。",
+      "proposal_kind": "existing_entry_definition_extension",
+      "conceptual_category": "implementation_construct",
+      "source_unit_ids": [
+        "u0326-005",
+        "u0326-008",
+        "u0326-009"
+      ],
+      "source_pdf_pages": [
+        326
+      ],
+      "relations": [
+        {
+          "type": "related_to",
+          "target_en": "hook"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "user interface"
+        }
+      ],
+      "review_reason": "u0326-005のmay/need、Javaとの類似、single inheritanceの制約、008/009の動的ロールと特殊化フックを確認。既存用語集の一般的な接点/契約という意味を失わないよう、Aion文脈の説明を併記する定義に修正。",
+      "hierarchy_review": "インターフェースは実装の契約を定める。IDynamicRoleで動的知識ロールを実装することと、全インターフェースが知識ロールであることは異なる。",
+      "proper_term_review": "一般語とAion/Javaの技術用語を区別する。先頭Iは本実装の命名規約である。",
+      "decision": "accept_with_definition_revision",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "revise_scope_or_semantics",
+      "relations_decision": "retain_draft_relations",
+      "original_definition_ja": "第12章のAion実装では、クラス内部の定義を含まないクラス定義として捉えられ、アプリケーションオブジェクトが担う必要のある、または担うことのできるロールを指定するもの。Javaのインターフェースに類似する。これによって既存クラスに振る舞いなどのパターンを加え、単一継承の制約を克服する。UIという接点一般の意味とは文脈を区別する。",
+      "independently_checked_source_ids": [
+        "u0326-005",
+        "u0326-008",
+        "u0326-009"
+      ]
+    },
+    {
+      "en": "observer pattern",
+      "ja": "オブザーバパターン",
+      "definition_ja": "クラスの状態変化を監視する汎用的な方法を定義するデザインパターン。第12章のAion実装では独立のライブラリにコード化され、CommonKADSに固有の追跡機能の基盤として使用される。",
+      "conceptual_category": "design_pattern",
+      "source_unit_ids": [
+        "u0326-006",
+        "u0327-041"
+      ],
+      "source_pdf_pages": [
+        326,
+        327
+      ],
+      "relations": [
+        {
+          "type": "instance_of",
+          "target_en": "design pattern"
+        },
+        {
+          "type": "supports",
+          "target_en": "tracer"
+        }
+      ],
+      "review_reason": "u0326-006の汎用監視パターンとu0327-041のCommonKADSトレーサへの使用を確認。",
+      "hierarchy_review": "名前付きデザインパターンの一例。監視タスクmonitoringそのものや、トレーサの上位クラスではない。",
+      "proper_term_review": "observerというパターンの原名に対応する。ライブラリ識別子observer_libは原綴りを保持。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0326-006",
+        "u0327-041"
+      ]
+    },
+    {
+      "en": "tracer",
+      "ja": "トレーサ",
+      "definition_ja": "実装されたシステムの動作を追跡し、タスクや推論の状態と動的ロールの内容の変化を表示する機能。第12章では、プロトタイプの妥当性確認、開発者によるデバッグ、領域専門家への推論過程の実演に用いる。追跡する機能自体と、結果として得られる追跡記録は区別する。",
+      "conceptual_category": "implementation_trace_facility",
+      "source_unit_ids": [
+        "u0320-040",
+        "u0321-055",
+        "u0328-046",
+        "u0330-010",
+        "u0330-011"
+      ],
+      "source_pdf_pages": [
+        320,
+        321,
+        328,
+        330
+      ],
+      "relations": [
+        {
+          "type": "produces",
+          "target_en": "reasoning trace"
+        },
+        {
+          "type": "supports",
+          "target_en": "validation"
+        }
+      ],
+      "review_reason": "u0320-040/0321-055の追跡と停止、u0328-046/0330-010/011のデバッグ・専門家への実演、三画面の対象を確認。",
+      "hierarchy_review": "追跡する機能と出力のreasoning traceを区別する。推論知識/タスク知識そのものの構成要素として定義しない。",
+      "proper_term_review": "CommonKADS tracerやCK-viewerは文脈上の具体的実装であり、tracer一般と同義ではない。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0320-040",
+        "u0321-055",
+        "u0328-046",
+        "u0330-010",
+        "u0330-011"
+      ]
+    },
+    {
+      "en": "disjointedness",
+      "ja": "排他性",
+      "definition_ja": "下位型関係の意味的性質であり、上位型の各インスタンスが高々一つの下位型に属するという性質。複数の下位型への所属を認める重複可能性と対置される。網羅性とは別の性質であり、下位型への所属が必須かどうかは排他性だけでは決まらない。",
+      "conceptual_category": "subtype_relation_semantic_property",
+      "source_unit_ids": [
+        "u0335-009",
+        "u0335-010",
+        "u0335-012",
+        "u0336-008"
+      ],
+      "source_pdf_pages": [
+        335,
+        336
+      ],
+      "relations": [
+        {
+          "type": "property_of",
+          "target_en": "subtype relation"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "completeness"
+        },
+        {
+          "type": "related_to",
+          "target_en": "disjoint"
+        }
+      ],
+      "review_reason": "u0335-010のat most oneとoverlapping、u0335-012と図13.1の複数所属/所属なしの許容を確認。",
+      "hierarchy_review": "下位型関係の意味的性質。網羅性とは独立であり、0個の下位型への所属の可否をこれだけでは決めない。",
+      "proper_term_review": "一般語の分離ではなく型の意味に限る用語。DISJOINTの構文キーワードは原綴り保持。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0335-009",
+        "u0335-010",
+        "u0335-012",
+        "u0336-008"
+      ]
+    },
+    {
+      "en": "completeness",
+      "ja": "網羅性",
+      "definition_ja": "下位型関係の意味的性質であり、上位型の各インスタンスが少なくとも一つの下位型に属するという性質。下位型への所属が任意である部分性と対置される。排他性とは別の性質であり、一つのインスタンスが複数の下位型に属せるかどうかは網羅性だけでは決まらない。一般語としての完全性とは文脈を区別する。",
+      "conceptual_category": "subtype_relation_semantic_property",
+      "source_unit_ids": [
+        "u0335-009",
+        "u0335-011",
+        "u0335-012",
+        "u0336-008"
+      ],
+      "source_pdf_pages": [
+        335,
+        336
+      ],
+      "relations": [
+        {
+          "type": "property_of",
+          "target_en": "subtype relation"
+        },
+        {
+          "type": "distinct_from",
+          "target_en": "disjointedness"
+        },
+        {
+          "type": "related_to",
+          "target_en": "complete"
+        }
+      ],
+      "review_reason": "u0335-011のat least oneとpartial、u0335-012と図13.1のCOMPLETE:NOを確認。",
+      "hierarchy_review": "下位型関係の網羅性。排他性とは独立であり、多重所属を網羅性だけでは排除しない。",
+      "proper_term_review": "本箇所の網羅性を、実装/仕様の一般的完全性とは区別する。COMPLETEはコード内で保持。",
+      "decision": "accept",
+      "translation_decision": "retain_draft_ja",
+      "definition_decision": "retain_draft_definition",
+      "relations_decision": "retain_draft_relations",
+      "independently_checked_source_ids": [
+        "u0335-009",
+        "u0335-011",
+        "u0335-012",
+        "u0336-008"
+      ]
+    }
+  ],
+  "conceptual_audit": [
+    "Prologの三層とAionの四層はアーキテクチャの構成であり、型継承ではない。",
+    "実装クラスのFrameAgent/TaskObject/Task/Inferenceの型階層と、分析時のタスク分解を区別した。",
+    "インターフェースは動的ロールや拡張フックを実装する機構であり、知識ロール一般と同一視しない。",
+    "タスクテンプレートは領域非依存のタスク固有実装で、アプリケーション層の領域知識やインスタンスと分ける。",
+    "排他性の高々一つと網羅性の少なくとも一つは独立の意味的性質。図13.1のNO/NOは複数所属と無所属の双方を許容する。"
+  ],
+  "unresolved": [],
+  "completed_at": "2026-11-30T11:11:46.663762+00:00"
+}
