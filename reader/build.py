@@ -1,5 +1,8 @@
 """Generate the chapter reader from the released integrated HTML."""
 import argparse
+import os
+import subprocess
+import tempfile
 from html import escape, unescape
 import json
 from pathlib import Path
@@ -54,7 +57,42 @@ def document(title, body, script=False):
             f'{js}</head><body data-mode="ja">{body}</body></html>')
 
 
-def prepare(markup, chapter, targets):
+def export_japanese_figures(destination, units):
+    ui = ROOT / "work/ja-project/ui"
+    if not (ui / "test-deps/node_modules/linkedom").is_dir():
+        raise RuntimeError(f"Install the SVG renderer first: npm ci --prefix {ui / 'test-deps'}")
+    destination.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as temp:
+        # Run the released renderer in its expected directory layout, keeping
+        # its verification reports outside the archived distribution.
+        project = Path(temp) / "work/ja-project"
+        runtime = project / "ui"
+        runtime.mkdir(parents=True)
+        shutil.copyfile(ui / "test-full-document.cjs", runtime / "test-full-document.cjs")
+        for name in ("viewer.js", "test-deps"):
+            (runtime / name).symlink_to(ui / name)
+        subprocess.run(
+            ["node", str(runtime / "test-full-document.cjs"), str(ROOT / "output/ck-book-ja/ck-book.html")],
+            env={**os.environ, "CK_SAVE_ALL_SVG": "1"}, check=True,
+        )
+        reports = project / "reports"
+        report = json.loads((reports / "full-document-dom.json").read_text())
+        by_id = {unit["id"]: unit for unit in units}
+        translated = set()
+        pages = set()
+        for label in report["label_stats"]:
+            unit = by_id[label["id"]]
+            translated.add(unit.get("figure_id") or unit["item_id"])
+            pages.add(label["page"])
+        for number in sorted(pages):
+            name = f"{number:04d}.svg"
+            shutil.copyfile(reports / "translated-svg-samples" / ("page-" + name), destination / name)
+        if not translated:
+            raise ValueError("No translated figures were exported")
+        return translated
+
+
+def prepare(markup, chapter, targets, translated):
     def href(target):
         destination = targets[target]
         path = f"{destination}.html" if destination != chapter else ""
@@ -74,10 +112,15 @@ def prepare(markup, chapter, targets):
         r'<details class="cover"><summary>表紙を表示（約13 MB）</summary>\1</details>',
         markup, flags=re.S,
     )
+    def viewport(match):
+        figure_id, svg, page = match[2], match[3], int(match[4])
+        has_ja = " data-has-ja" if figure_id in translated else ""
+        return (f'{match[1]}<div class="figure-viewport" data-figure-page="{page:04d}"{has_ja}>{svg}'
+                '<span class="figure-status" role="status"></span></div>')
+
     return re.sub(
-        r'<div class="figure-viewport">(<svg\b[^>]*data-page="(\d+)"[^>]*>.*?</svg>)</div>',
-        lambda m: f'<div class="figure-viewport" data-figure-page="{int(m[2]):04d}">{m[1]}'
-        '<span class="figure-status" role="status"></span></div>', markup, flags=re.S,
+        r'(<figure\b[^>]*\sid="([^"]+)"[^>]*>)<div class="figure-viewport">(<svg\b[^>]*data-page="(\d+)"[^>]*>.*?</svg>)</div>',
+        viewport, markup, flags=re.S,
     )
 
 
@@ -155,10 +198,11 @@ def build(out):
             heading = unit["ja"].strip()
             if heading and not heading.isdecimal() and heading != chapter_titles[chapter_id]:
                 outlines[chapter_id].append((unit["id"], heading))
+    translated = export_japanese_figures(out / "figures/ja", data["units"])
     figure_pages = set()
     for index, chapter in enumerate(chapters):
         chapter_id = chapter["id"]
-        markup = "".join(prepare(pages[p], chapter_id, targets)
+        markup = "".join(prepare(pages[p], chapter_id, targets, translated)
                          for p in range(chapter["page"], chapter["page_end"] + 1))
         figure_pages.update(re.findall(r'data-figure-page="(\d{4})"', markup))
         (out / f"{chapter_id}.html").write_text(chapter_document(chapters, index, markup, outlines), encoding="utf-8")
@@ -172,6 +216,8 @@ def build(out):
         (figures / f"{page}.svg").write_text(svg.replace("<svg ", f'<svg id="source-svg-{page}" ', 1), encoding="utf-8")
     fonts = figures / "fonts"
     fonts.mkdir(exist_ok=True)
+    for name in ("CKJapanese-Regular.woff2", "CKSymbols-Regular.woff2"):
+        shutil.copyfile(ROOT / "output/ck-book-ja/fonts" / name, fonts / name)
     for index in range(10):
         name = f"CKF{index}.woff"
         shutil.copyfile(ROOT / "output/ck-book-html/fonts" / name, fonts / name)
