@@ -3,7 +3,25 @@
 const mode = document.getElementById("mode");
 const allowedModes = new Set(["ja", "parallel", "en"]);
 const menu = document.querySelector(".chapter-menu");
-if (matchMedia("(max-width: 850px)").matches) menu.open = false;
+const mobile = matchMedia("(max-width: 850px)");
+const drawer = document.getElementById("mobile-menu");
+const trigger = document.getElementById("open-menu");
+const outline = menu.querySelector("nav");
+
+function adaptMenu() {
+  const useDrawer = mobile.matches && typeof drawer.showModal === "function";
+  if (drawer.open) drawer.close();
+  trigger.hidden = !useDrawer;
+  menu.hidden = useDrawer;
+  (useDrawer ? drawer : menu).append(outline);
+}
+adaptMenu();
+mobile.addEventListener("change", adaptMenu);
+trigger.addEventListener("click", () => drawer.showModal());
+document.getElementById("close-menu").addEventListener("click", () => drawer.close());
+outline.addEventListener("click", event => {
+  if (drawer.open && event.target.closest("a")) drawer.close();
+});
 
 try {
   const saved = localStorage.getItem("commonkads-reading-mode");
