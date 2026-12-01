@@ -1,8 +1,0 @@
-{
-  "build_integrated.py": "315ceb269071971aa10fa5597957be90f15a7eaa7f01e018915a7c23f0d4003d",
-  "ui/viewer.js": "297f96b285157855325b4762f0a9ca18c05b85241e1129936116f7f425521fa4",
-  "flow_overlay.py": "eaec1b746f1f87492b0a15a7bd16f9f59dd444fdff15f4b578cb6906a2a77faa",
-  "label_safe_areas.py": "f03f73917077476614964ab634bd927e02fd4808fbddb051f7704add0e4a9e7c",
-  "ui/test-viewer.cjs": "f8ea7f7869244f812e05f1cb6341ff4b8b598c3fea492951d2328247523e7a32",
-  "ui/test-full-document.cjs": "f04206ff1970f059d2838ba103be600eaff5e8e4a79874c20ab129ad17912e05"
-}
