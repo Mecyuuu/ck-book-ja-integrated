@@ -117,3 +117,19 @@ body[data-mode="parallel"] .prose-unit > :not(.unit-ja, .unit-en) { grid-column:
 .cover { margin-block: .85rem; }
 .cover summary { color: var(--accent); }
 .figure-viewport:has(.figure-status:not(:empty)) { min-height: 4rem; }
+.outline ul { list-style: none; padding: 0 0 .4rem .75rem; border-left: 1px solid var(--line); }
+.outline .subsection { padding-left: .7rem; }
+.outline summary { padding: .6rem .3rem; }
+.outline a { font-size: .87rem; }
+#mobile-menu { box-sizing: border-box; margin: auto 0 0; width: 100%; max-width: none; max-height: 85dvh; padding: 0 1rem max(.8rem, env(safe-area-inset-bottom)); border: 0; border-radius: 1rem 1rem 0 0; background: #f8f7f2; color: var(--ink); overscroll-behavior: contain; }
+#mobile-menu::backdrop { background: rgb(15 26 25 / 45%); }
+#mobile-menu > header { position: sticky; top: 0; background: #f8f7f2; display: flex; align-items: center; justify-content: space-between; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+#mobile-menu :is(summary, a, button), #open-menu { min-height: 44px; }
+#mobile-menu summary { padding-block: .8rem; }
+body:has(#mobile-menu[open]) { overflow: hidden; }
+@media (max-width: 850px) {
+  .toolbar { gap: .4rem; padding: max(.4rem, env(safe-area-inset-top)) max(.6rem, env(safe-area-inset-right)) .4rem max(.6rem, env(safe-area-inset-left)); }
+  .toolbar select { font-size: 16px; min-height: 44px; }
+  .layout { padding-inline: max(1rem, env(safe-area-inset-left)) max(1rem, env(safe-area-inset-right)); }
+  .contents .chapters a { min-height: 44px; }
+}

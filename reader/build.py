@@ -31,10 +31,25 @@ def chapter_list(chapters, current=None):
     ) + '</ul>'
 
 
+def sidebar(chapters, current, outlines):
+    entries = []
+    for chapter in chapters:
+        path = chapter["id"] + ".html"
+        active = chapter == current
+        items = [f'<li><a href="{path}#chapter-title">章の先頭</a></li>']
+        for uid, heading in outlines[chapter["id"]]:
+            nested = ' class="subsection"' if re.match(r"^(?:[A-Z]|\d+)\.\d+\.\d+", heading) else ""
+            items.append(f'<li{nested}><a href="{path}#{uid}">{escape(heading)}</a></li>')
+        opened = " open" if active else ""
+        entries.append(f'<li><details{opened}><summary>{escape(title(chapter))}</summary>'
+                       f'<ul>{"".join(items)}</ul></details></li>')
+    return '<ul class="chapters outline">' + "".join(entries) + '</ul>'
+
+
 def document(title, body, script=False):
     js = '<script src="reader.js" defer></script>' if script else ""
     return ('<!doctype html><html lang="ja"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             f'<title>{escape(title)} | CommonKADS</title><link rel="stylesheet" href="reader.css">'
             f'{js}</head><body data-mode="ja">{body}</body></html>')
 
@@ -79,18 +94,20 @@ def local_contents(markup):
     return ""
 
 
-def chapter_document(chapters, index, markup):
+def chapter_document(chapters, index, markup, outlines):
     chapter = chapters[index]
     heading = title(chapter)
     previous = chapter_link(chapters[index - 1], direction="prev") if index else ""
     following = chapter_link(chapters[index + 1], direction="next") if index + 1 < len(chapters) else ""
     body = ('<a class="skip" href="#chapter-title">本文へ</a>'
-            '<header class="toolbar"><a href="index.html">全体の目次</a>'
+            '<header class="toolbar"><button type="button" id="open-menu" hidden aria-haspopup="dialog">章・節目次</button><a href="index.html">全体の目次</a>'
             '<label hidden id="mode-control">表示 <select id="mode">'
             '<option value="ja">日本語</option><option value="parallel">対訳</option>'
             '<option value="en">英語</option></select></label></header>'
             '<div class="layout"><aside><details class="chapter-menu" open><summary>章一覧</summary>'
-            f'<nav aria-label="章一覧">{chapter_list(chapters, chapter)}</nav></details></aside>'
+            f'<nav aria-label="章一覧">{sidebar(chapters, chapter, outlines)}</nav></details></aside>'
+            '<dialog id="mobile-menu" aria-labelledby="menu-title"><header><strong id="menu-title">章・節目次</strong>'
+            '<button type="button" id="close-menu">閉じる</button></header></dialog>'
             f'<main><header class="chapter-title"><h1 id="chapter-title" tabindex="-1">{escape(heading)}</h1>'
             f'<p lang="en">{escape(chapter["title_en"])}</p>{local_contents(markup)}</header>'
             '<noscript><p>図表の表示と本文の言語切り替えには JavaScript が必要です。</p></noscript>'
@@ -130,13 +147,21 @@ def build(out):
             '<p class="full-version"><a href="integrated.html">従来の統合版（PDF付き、約77 MB）</a></p></main>')
     (out / "index.html").write_text(document("目次", home), encoding="utf-8")
 
+    outlines = {chapter["id"]: [] for chapter in chapters}
+    chapter_titles = {chapter["id"]: chapter["title_ja"].split(" / ", 1)[0] for chapter in chapters}
+    for unit in data["units"]:
+        if unit.get("display_kind", unit["kind"]) == "heading":
+            chapter_id = targets[unit["id"]]
+            heading = unit["ja"].strip()
+            if heading and not heading.isdecimal() and heading != chapter_titles[chapter_id]:
+                outlines[chapter_id].append((unit["id"], heading))
     figure_pages = set()
     for index, chapter in enumerate(chapters):
         chapter_id = chapter["id"]
         markup = "".join(prepare(pages[p], chapter_id, targets)
                          for p in range(chapter["page"], chapter["page_end"] + 1))
         figure_pages.update(re.findall(r'data-figure-page="(\d{4})"', markup))
-        (out / f"{chapter_id}.html").write_text(chapter_document(chapters, index, markup), encoding="utf-8")
+        (out / f"{chapter_id}.html").write_text(chapter_document(chapters, index, markup, outlines), encoding="utf-8")
 
     figures = out / "figures"
     figures.mkdir(exist_ok=True)
